@@ -16,9 +16,16 @@ git -C C:\Users\cesar\.claude\skills\futbol-predictor push
 
 1. Entra a claude.ai/code (también funciona desde la app de Claude en el celular).
 2. Conecta tu cuenta de GitHub y da acceso al repositorio `carrillotorres92-ai/Pronos-Fut`.
-3. En el entorno de la nube, permite acceso a internet a: `www.football-data.co.uk`,
-   `site.api.espn.com` (y demás dominios `*.espn.com`) y la búsqueda web.
-   Comando de preparación: `pip install -r requirements.txt`.
+3. En el entorno de la nube ("Default"), cambia el acceso a la red para permitir
+   exactamente estos dominios (la prueba del 27-oct falló con 403 sin ellos):
+   - `www.football-data.co.uk`
+   - `site.api.espn.com`
+   Instala con `python -m pip install -r requirements.txt` (el `pip` suelto apunta a otra
+   versión de Python en la nube).
+
+Rutinas creadas (claude.ai/code/routines):
+- `trig_01ALYifvyK96u31W6Czc6g6J` — Pronósticos de fútbol (nube, cada 6 h). Pausada hasta el cambio.
+- `trig_014qxXqcn3gk9WEvNChhuZum` — corrida de prueba (una vez; se puede re-armar).
 
 ## 3. Crear la tarea programada en la nube
 
