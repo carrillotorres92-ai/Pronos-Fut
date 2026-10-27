@@ -1,0 +1,11 @@
+{
+ "liga": "E0",
+ "fecha": "2026-10-25",
+ "partidos": 456,
+ "rps_base": 0.2283,
+ "rps_modelo": 0.2064,
+ "rps_mercado": 0.2031,
+ "sim_apuestas": 371,
+ "sim_rendimiento": -0.1294,
+ "sim_peor_racha": -48.0
+}

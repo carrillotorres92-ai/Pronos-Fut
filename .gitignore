@@ -1,0 +1,6 @@
+# Salidas temporales que se regeneran en cada corrida
+datos/dashboard_tmp/
+datos/notas_tmp/
+__pycache__/
+*.pyc
+.venv/

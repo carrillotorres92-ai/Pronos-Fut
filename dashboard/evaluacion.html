@@ -1,0 +1,554 @@
+<style>
+.ev { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); }
+.ev h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.ev h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.ev-take { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; max-width: 75ch; }
+.ev-bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; justify-content: space-between; }
+.ev-select { font: inherit; color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); }
+.ev-select:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.ev-kpis { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); }
+.ev-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: grid; gap: 2px; align-content: start; }
+.ev-kpi b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.ev-kpi span { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ev-kpi .ev-good { color: var(--color-ok); } .ev-kpi .ev-badv { color: var(--color-bad); }
+.ev-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+.ev-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; display: grid; gap: var(--cds-gap-sm); align-content: start; }
+.ev-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; max-width: 75ch; }
+.ev-chart { position: relative; min-height: 220px; }
+.ev-chart svg { display: block; overflow: visible; }
+.ev-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.ev-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.ev-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; }
+.ev-tip .h { color: var(--cds-text-secondary); }
+.ev-tw { overflow-x: auto; }
+.ev-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.ev-table th { text-align: left; color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); padding: 6px 8px 6px 0; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.ev-table td { padding: 6px 8px 6px 0; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.ev-table td small { display: block; color: var(--color-fg-muted); }
+.ev-table .n { text-align: right; white-space: nowrap; }
+.ev-cellbar { display: flex; align-items: center; gap: 6px; justify-content: flex-end; }
+.ev-cellbar span.b { display: inline-block; height: 8px; border-radius: 4px; background: var(--cds-chart-muted); }
+.ev-cellbar span.b.hi { background: var(--cds-chart-status-critical); }
+.ev-up { color: var(--color-ok); } .ev-down { color: var(--color-bad); }
+.ev [hidden] { display: none !important; }
+[data-dash-source-state="refreshing"] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+[data-dash-source-state="empty"] { color: transparent; }
+</style>
+
+<div class="ev">
+  <header id="resumen">
+    <div class="ev-bar">
+      <h1>Evaluación de pronósticos</h1>
+      <select class="ev-select" id="ev-liga" aria-label="Liga" data-source="resumen"></select>
+    </div>
+    <p class="ev-take dash-skeleton" id="ev-take">—</p>
+  </header>
+
+  <section class="ev-kpis" id="cifras" aria-label="Cifras principales"></section>
+
+  <section class="ev-card" id="por-dia">
+    <h2>Error por día</h2>
+    <p class="ev-note">RPS promedio de los pronósticos publicados para los partidos de cada fecha (error de las probabilidades 1X2; 0 es perfecto, menor es mejor). Mercado: las cuotas sin margen; línea base: las frecuencias históricas de la liga.</p>
+    <div class="ev-legend" id="ev-dia-leg"></div>
+    <div class="ev-chart" id="ev-dia" data-source="por_dia"></div>
+  </section>
+
+  <div class="ev-grid">
+    <section class="ev-card" id="por-liga">
+      <h2>Error por liga</h2>
+      <p class="ev-note">RPS publicado por liga, de mayor a menor. La marca vertical es el RPS del mercado en los mismos partidos con cuotas.</p>
+      <div class="ev-chart" id="ev-ligas" data-source="resumen"></div>
+    </section>
+    <section class="ev-card" id="calibracion">
+      <h2>Calibración del favorito</h2>
+      <p class="ev-note">Por rango de probabilidad del favorito: la probabilidad media que dimos y cuántas veces ganó de verdad. Si están cerca, las probabilidades significan lo que dicen.</p>
+      <div class="ev-legend" id="ev-cal-leg"></div>
+      <div class="ev-chart" id="ev-cal" data-source="calibracion"></div>
+    </section>
+  </div>
+
+  <section class="ev-card" id="donde">
+    <h2>Dónde aumenta el error</h2>
+    <p class="ev-note">El mismo RPS partido en grupos. La barra roja marca el grupo con más error en cada corte.</p>
+    <div class="ev-tw">
+      <table class="ev-table" id="ev-tipo" data-source="por_tipo" data-row-key="clave">
+        <thead><tr><th data-field="dimension">Corte</th><th data-field="valor">Grupo</th><th class="n" data-field="partidos">Partidos</th><th class="n" data-field="acierto">Favorito acertado</th><th class="n" data-field="rps">RPS</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ev-card" id="mercados">
+    <h2>Error por mercado</h2>
+    <p class="ev-note">Cada mercado con su métrica y una referencia: la línea base de la liga en el 1X2, 0.25 (probabilidad fija de 50%) en más/menos y ambos marcan, y el fallo esperado según la probabilidad anunciada en las recomendaciones. Mejora positiva = mejor que la referencia. Las estadísticas por partido se miden en unidades (córners, faltas…) y se llenan con los pronósticos publicados desde el 25 de octubre.</p>
+    <div class="ev-tw">
+      <table class="ev-table" id="ev-merc" data-source="por_mercado" data-row-key="clave">
+        <thead><tr><th data-field="mercado">Mercado</th><th data-field="metrica">Métrica</th><th class="n" data-field="partidos">Partidos</th><th class="n" data-field="error">Error publicado</th><th class="n" data-field="referencia">Referencia</th><th class="n" data-field="mejora">Mejora</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ev-card" id="jugadores">
+    <h2>Pronósticos por jugador</h2>
+    <p class="ev-note">Principales jugadores y porteros publicados en cada partido, todas las ligas. «Fue titular» frente a la probabilidad de titularidad anunciada; el resto, solo cuando fue titular: anotó frente a la probabilidad de anotar, 1 o más tiros a puerta frente a su probabilidad, y error medio en tiros y atajadas. Se llena con los pronósticos publicados desde el 26 de octubre de 2026.</p>
+    <div class="ev-tw">
+      <table class="ev-table" id="ev-jug" data-source="evaluacion_jugadores" data-row-key="posicion">
+        <thead><tr><th data-field="posicion">Posición</th><th class="n" data-field="previstos">Previstos</th><th class="n" data-field="fue_titular">Fue titular</th><th class="n" data-field="p_titular_media">Titular previsto</th><th class="n" data-field="anoto">Anotó</th><th class="n" data-field="p_anota_media">Anota previsto</th><th class="n" data-field="tiro_puerta">1+ a puerta</th><th class="n" data-field="p_tiro_puerta_media">Previsto</th><th class="n" data-field="error_tiros">Error tiros</th><th class="n" data-field="error_atajadas">Error atajadas</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ev-card" id="peores">
+    <h2>Pronósticos más fallados</h2>
+    <p class="ev-note">Los partidos donde el resultado real tenía menos probabilidad en lo publicado.</p>
+    <div class="ev-tw">
+      <table class="ev-table" id="ev-peores" data-source="evaluados" data-row-key="partido_id">
+        <thead><tr><th data-field="fecha">Fecha</th><th data-field="partido">Partido</th><th data-field="marcador">Marcador</th><th class="n" data-field="p_resultado">Prob. del resultado</th><th data-field="favorito">Favorito</th><th class="n" data-field="p_favorito">Prob. favorito</th><th data-field="fuente">Fuente</th><th class="n" data-field="rps">RPS</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+const EV_TODAS = 'Todas';
+dash.calc('resumen', {
+  inputs: ['evaluados'],
+  title: 'Resumen por liga',
+  description: 'Promedios por liga y en total: RPS publicado, del modelo, de la línea base y del mercado (solo partidos con cuotas), favorito acertado, Brier de más de 2.5 y ambos marcan, y recomendaciones cumplidas.',
+  fn: (evaluados) => {
+    const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+    const ok = (v) => v !== null && v !== undefined && v !== '';
+    const ligas = ['Todas', ...new Set(evaluados.map((r) => r.liga))];
+    return ligas.map((liga) => {
+      const g = liga === 'Todas' ? evaluados : evaluados.filter((r) => r.liga === liga);
+      const col = (k, rows = g) => rows.filter((r) => ok(r[k])).map((r) => Number(r[k]));
+      const mk = g.filter((r) => ok(r.rps_mercado));
+      const rec = g.filter((r) => ok(r.recomendacion_ok));
+      const fechas = g.map((r) => String(r.fecha)).sort();
+      const pubCc = mean(col('rps', mk));
+      const rpsMk = mean(col('rps_mercado', mk));
+      return {
+        liga, partidos: g.length, desde: fechas[0], hasta: fechas[fechas.length - 1],
+        rps: mean(col('rps')), rps_modelo: mean(col('rps_modelo')), rps_base: mean(col('rps_base')),
+        con_cuotas: mk.length, rps_con_cuotas: pubCc, rps_mercado: rpsMk,
+        brecha_mercado: rpsMk ? pubCc / rpsMk - 1 : null,
+        acierto: mean(col('acierto')), brier_mas_2_5: mean(col('brier_mas_2_5')), brier_ambos: mean(col('brier_ambos')),
+        recomendaciones: rec.length, rec_cumplidas: rec.length ? mean(col('recomendacion_ok', rec)) : null,
+        rec_prob: rec.length ? mean(col('p_recomendacion', rec)) : null,
+      };
+    });
+  },
+});
+dash.calc('por_dia', {
+  inputs: ['evaluados'],
+  title: 'Error por día',
+  description: 'Por liga (y en total) y fecha del partido: partidos, RPS publicado, del mercado (partidos con cuotas) y de la línea base, y favorito acertado.',
+  fn: (evaluados) => {
+    const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+    const ok = (v) => v !== null && v !== undefined && v !== '';
+    const out = [];
+    ['Todas', ...new Set(evaluados.map((r) => r.liga))].forEach((liga) => {
+      const g = liga === 'Todas' ? evaluados : evaluados.filter((r) => r.liga === liga);
+      [...new Set(g.map((r) => String(r.fecha)))].sort().forEach((fecha) => {
+        const d = g.filter((r) => String(r.fecha) === fecha);
+        const mk = d.filter((r) => ok(r.rps_mercado));
+        out.push({ clave: liga + '|' + fecha, liga, fecha, partidos: d.length,
+          rps: mean(d.map((r) => Number(r.rps))), rps_base: mean(d.map((r) => Number(r.rps_base))),
+          rps_mercado: mk.length ? mean(mk.map((r) => Number(r.rps_mercado))) : null,
+          acierto: mean(d.map((r) => Number(r.acierto))) });
+      });
+    });
+    return out;
+  },
+});
+dash.calc('calibracion', {
+  inputs: ['evaluados'],
+  title: 'Calibración del favorito',
+  description: 'Por liga (y en total) y rango de probabilidad del favorito publicado: partidos, probabilidad media del favorito y frecuencia con que ganó.',
+  fn: (evaluados) => {
+    const tramos = [[0, 0.45, 'Menos de 45%'], [0.45, 0.55, '45–55%'], [0.55, 0.65, '55–65%'], [0.65, 1.01, '65% o más']];
+    const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+    const out = [];
+    ['Todas', ...new Set(evaluados.map((r) => r.liga))].forEach((liga) => {
+      const g = liga === 'Todas' ? evaluados : evaluados.filter((r) => r.liga === liga);
+      tramos.forEach(([lo, hi, tramo], orden) => {
+        const d = g.filter((r) => Number(r.p_favorito) >= lo && Number(r.p_favorito) < hi);
+        if (!d.length) return;
+        const p = mean(d.map((r) => Number(r.p_favorito)));
+        const a = mean(d.map((r) => Number(r.acierto)));
+        out.push({ clave: liga + '|' + tramo, liga, tramo, orden, partidos: d.length, p_media: p, acierto: a, diferencia: a - p });
+      });
+    });
+    return out;
+  },
+});
+dash.calc('por_tipo', {
+  inputs: ['evaluados'],
+  title: 'Error por grupo',
+  description: 'Por liga (y en total): RPS publicado y favorito acertado según el resultado real, la fuente (con o sin cuotas) y quién era el favorito.',
+  fn: (evaluados) => {
+    const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+    const cortes = [['Resultado real', 'resultado'], ['Fuente', 'fuente'], ['Favorito', 'favorito']];
+    const out = [];
+    ['Todas', ...new Set(evaluados.map((r) => r.liga))].forEach((liga) => {
+      const g = liga === 'Todas' ? evaluados : evaluados.filter((r) => r.liga === liga);
+      cortes.forEach(([dimension, k]) => {
+        [...new Set(g.map((r) => r[k]))].sort().forEach((valor) => {
+          const d = g.filter((r) => r[k] === valor);
+          out.push({ clave: liga + '|' + dimension + '|' + valor, liga, dimension, valor, partidos: d.length,
+            rps: mean(d.map((r) => Number(r.rps))), acierto: mean(d.map((r) => Number(r.acierto))) });
+        });
+      });
+    });
+    return out;
+  },
+});
+dash.calc('por_mercado', {
+  inputs: ['evaluados'],
+  title: 'Error por mercado',
+  description: 'Por liga (y en total): error de cada mercado frente a su referencia (línea base en 1X2, 0.25 en más/menos y ambos marcan, fallo esperado en recomendaciones) y error medio de las estadísticas esperadas.',
+  fn: (evaluados) => {
+    const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+    const ok = (v) => v !== null && v !== undefined && v !== '';
+    const out = [];
+    ['Todas', ...new Set(evaluados.map((r) => r.liga))].forEach((liga) => {
+      const g = liga === 'Todas' ? evaluados : evaluados.filter((r) => r.liga === liga);
+      const add = (mercado, metrica, rows, error, referencia) => {
+        if (!rows.length) return;
+        out.push({ clave: liga + '|' + mercado, liga, mercado, metrica, partidos: rows.length, error, referencia,
+          mejora: referencia ? 1 - error / referencia : null });
+      };
+      add('Resultado 1X2', 'RPS', g, mean(g.map((r) => Number(r.rps))), mean(g.map((r) => Number(r.rps_base))));
+      const o = g.filter((r) => ok(r.brier_mas_2_5));
+      add('Más/menos 2.5 goles', 'Brier', o, mean(o.map((r) => Number(r.brier_mas_2_5))), 0.25);
+      const b = g.filter((r) => ok(r.brier_ambos));
+      add('Ambos marcan', 'Brier', b, mean(b.map((r) => Number(r.brier_ambos))), 0.25);
+      const rc = g.filter((r) => ok(r.recomendacion_ok));
+      add('Recomendación del día', 'Fallo', rc, 1 - mean(rc.map((r) => Number(r.recomendacion_ok))), 1 - mean(rc.map((r) => Number(r.p_recomendacion))));
+      [['tap', 'Tiros a puerta'], ['cor', 'Córners'], ['fal', 'Faltas'], ['ama', 'Amarillas']].forEach(([k, lab]) => {
+        const s = g.filter((r) => ok(r[k + '_error']));
+        add(lab, 'Error medio (unidades)', s, mean(s.map((r) => Number(r[k + '_error']))), null);
+      });
+    });
+    return out;
+  },
+});
+
+(() => {
+  const st = { liga: EV_TODAS, linked: false };
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const mark = (n, source, field, where) => { n.dataset.source = source; if (field) n.dataset.field = field; if (where) n.dataset.where = where; return n; };
+  const enc = encodeURIComponent;
+  const f4 = d3.format('.4f'), f3 = d3.format('.3f'), pct = d3.format('.0%'), pct1 = d3.format('.1%'), sgn = d3.format('+.1%'), f1 = d3.format('.1f');
+  const has = (v) => v !== null && v !== undefined && v !== '' && !Number.isNaN(Number(v));
+  const fmtDia = (s) => new Intl.DateTimeFormat('es', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(String(s).slice(0, 10) + 'T12:00:00Z'));
+  const fmtLargo = (s) => new Intl.DateTimeFormat('es', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(String(s).slice(0, 10) + 'T12:00:00Z'));
+  const sel = document.getElementById('ev-liga');
+  sel.addEventListener('change', () => { st.liga = sel.value; draw(); });
+
+  function failed(box, D) {
+    box.replaceChildren();
+    if (D.status === 'error') {
+      const m = el('div', 'ev-note', 'No se pudo cargar');
+      m.style.cssText = 'display:flex;align-items:center;justify-content:center;min-height:inherit';
+      box.append(m);
+    } else box.classList.add('dash-skeleton');
+  }
+  function tip(box) {
+    let t = box.querySelector('.ev-tip');
+    if (!t) { t = el('div', 'ev-tip'); t.hidden = true; box.append(t); }
+    return t;
+  }
+  function placeTip(box, t, x, y) {
+    t.hidden = false;
+    const w = t.offsetWidth, W = box.clientWidth;
+    t.style.left = Math.max(0, Math.min(W - w, x - w / 2)) + 'px';
+    t.style.top = Math.max(0, y - t.offsetHeight - 10) + 'px';
+  }
+
+  // ---- encabezado y cifras ----
+  function drawHead(R, T) {
+    const take = document.getElementById('ev-take');
+    const kp = document.getElementById('cifras');
+    take.replaceChildren(); kp.replaceChildren();
+    if (R.status !== 'ok') { take.classList.add('dash-skeleton'); take.textContent = '—'; return; }
+    take.classList.remove('dash-skeleton');
+    const ligas = R.data.map((r) => r.liga);
+    if (sel !== document.activeElement) {
+      sel.replaceChildren(...ligas.map((l) => new Option(l === EV_TODAS ? 'Todas las ligas' : l, l)));
+      sel.value = ligas.includes(st.liga) ? st.liga : EV_TODAS;
+    }
+    if (!ligas.includes(st.liga)) st.liga = EV_TODAS;
+    const r = R.data.find((x) => x.liga === st.liga);
+    if (!r) return;
+    const w = 'liga=' + enc(st.liga);
+    // conclusión: total o liga, y el grupo con más error
+    take.append(mark(el('span', null, String(r.partidos)), 'resumen', 'partidos', w), el('span', null, ' partidos evaluados, del '),
+      mark(el('span', null, fmtLargo(r.desde)), 'resumen', 'desde', w), el('span', null, ' al '),
+      mark(el('span', null, fmtLargo(r.hasta)), 'resumen', 'hasta', w), el('span', null, '. Lo publicado tiene un RPS de '),
+      mark(el('span', null, f4(r.rps)), 'resumen', 'rps', w));
+    if (has(r.rps_mercado)) {
+      take.append(el('span', null, '; en los partidos con cuotas, '), mark(el('span', null, f4(r.rps_con_cuotas)), 'resumen', 'rps_con_cuotas', w),
+        el('span', null, ' frente a '), mark(el('span', null, f4(r.rps_mercado)), 'resumen', 'rps_mercado', w), el('span', null, ' del mercado'));
+    }
+    if (st.liga === EV_TODAS) {
+      const peor = R.data.filter((x) => x.liga !== EV_TODAS && Number(x.partidos) >= 5).sort((a, b) => b.rps - a.rps)[0];
+      if (peor) take.append(el('span', null, '. El error más alto está en '), mark(el('span', null, peor.liga), 'resumen', 'liga', 'liga=' + enc(peor.liga)),
+        el('span', null, ' ('), mark(el('span', null, f4(peor.rps)), 'resumen', 'rps', 'liga=' + enc(peor.liga)), el('span', null, ')'));
+    }
+    if (T.status === 'ok') {
+      const res = T.data.filter((x) => x.liga === st.liga && x.dimension === 'Resultado real').sort((a, b) => b.rps - a.rps)[0];
+      if (res) take.append(el('span', null, ', y por resultado en los que terminaron en '),
+        el('span', null, res.valor === 'Empate' ? 'empate' : 'victoria ' + (res.valor === 'Local' ? 'local' : 'visitante')),
+        el('span', null, ' ('), mark(el('span', null, f4(res.rps)), 'por_tipo', 'rps', 'clave=' + enc(res.clave)), el('span', null, ')'));
+    }
+    take.append(el('span', null, '.'));
+    if (Number(r.partidos) < 100) take.append(el('span', null, ' Con menos de 100 partidos las diferencias todavía dependen mucho del azar.'));
+
+    const kpi = (val, field, label, cls) => { const k = el('div', 'ev-kpi'); k.append(mark(el('b', cls || null, val), 'resumen', field, w), el('span', null, label)); return k; };
+    kp.append(...[
+      kpi(String(r.partidos), 'partidos', 'partidos evaluados'),
+      kpi(f4(r.rps), 'rps', 'RPS publicado'),
+      has(r.rps_mercado) ? kpi(f4(r.rps_mercado), 'rps_mercado', 'RPS del mercado (' + r.con_cuotas + ' con cuotas)') : null,
+      has(r.brecha_mercado) ? kpi(sgn(r.brecha_mercado), 'brecha_mercado', 'error frente al mercado (negativo = mejor)', r.brecha_mercado > 0 ? 'ev-badv' : 'ev-good') : null,
+      kpi(f4(r.rps_base), 'rps_base', 'RPS línea base'),
+      kpi(pct(r.acierto), 'acierto', 'favorito acertado'),
+      Number(r.recomendaciones) > 0 ? kpi(pct(r.rec_cumplidas), 'rec_cumplidas', 'recomendaciones cumplidas (' + r.recomendaciones + ')') : null,
+    ].filter(Boolean));
+  }
+
+  // ---- error por día ----
+  function drawDia(D) {
+    const box = document.getElementById('ev-dia');
+    const leg = document.getElementById('ev-dia-leg');
+    if (D.status !== 'ok') { failed(box, D); leg.replaceChildren(); return; }
+    box.classList.remove('dash-skeleton');
+    box.replaceChildren();
+    const rows = D.data.filter((r) => r.liga === st.liga).map((r) => ({ ...r, d: new Date(String(r.fecha).slice(0, 10) + 'T12:00:00Z') }));
+    const series = [['rps', 'Publicado', dash.colors[0]], ['rps_mercado', 'Mercado', dash.colors[1]], ['rps_base', 'Línea base', 'var(--cds-chart-muted)']];
+    leg.replaceChildren(...series.map(([, n, c]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(n)); return s; }));
+    if (!rows.length) { box.append(el('p', 'ev-note', 'Sin partidos evaluados en esta liga.')); return; }
+    const W = box.clientWidth || 600, H = 220, m = { t: 10, r: 16, b: 28, l: 48 };
+    const ymax = d3.max(rows, (r) => d3.max(series, ([k]) => (has(r[k]) ? Number(r[k]) : 0))) || 0.3;
+    const x = rows.length > 1 ? d3.scaleUtc(d3.extent(rows, (r) => r.d), [m.l, W - m.r]) : d3.scaleUtc([d3.utcDay.offset(rows[0].d, -1), d3.utcDay.offset(rows[0].d, 1)], [m.l, W - m.r]);
+    const y = d3.scaleLinear([0, ymax * 1.1], [H - m.b, m.t]).nice();
+    const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('.2f')).tickSize(-(W - m.l - m.r)))
+      .attr('font-size', null).attr('font-family', null)
+      .call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'); g.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); });
+    const nt = Math.max(2, Math.min(rows.length, Math.floor((W - m.l - m.r) / 80)));
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickFormat(d3.utcFormat('%-d %b')).tickSizeOuter(0))
+      .attr('font-size', null).attr('font-family', null)
+      .call((g) => { g.select('.domain').attr('stroke', 'var(--cds-chart-axis)'); g.selectAll('line').remove(); g.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); });
+    series.forEach(([k, , c], i) => {
+      const pts = rows.filter((r) => has(r[k]));
+      const line = d3.line().x((r) => x(r.d)).y((r) => y(Number(r[k])));
+      svg.append('path').attr('d', line(pts)).attr('fill', 'none').attr('stroke', c).attr('stroke-width', i === 0 ? 2.5 : 1.5)
+        .attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round').attr('stroke-dasharray', i === 2 ? '4 3' : null);
+      svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (r) => x(r.d)).attr('cy', (r) => y(Number(r[k]))).attr('r', i === 0 ? 4 : 3).attr('fill', c);
+    });
+    const t = tip(box);
+    svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (r) => x(r.d) - 14).attr('y', m.t).attr('width', 28).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+      .on('mousemove', (ev, r) => {
+        t.replaceChildren(el('div', 'h', fmtDia(r.fecha) + ' · ' + r.partidos + ' partidos'));
+        series.forEach(([k, n]) => { if (has(r[k])) t.append(el('div', null, n + ': ' + f4(r[k]))); });
+        t.append(el('div', null, 'Favorito acertado: ' + pct(r.acierto)));
+        const [px] = d3.pointer(ev, box);
+        placeTip(box, t, px, y(Number(r.rps)) * box.clientWidth / W);
+      })
+      .on('mouseleave', () => { t.hidden = true; });
+  }
+
+  // ---- error por liga ----
+  function drawLigas(R) {
+    const box = document.getElementById('ev-ligas');
+    if (R.status !== 'ok') { failed(box, R); return; }
+    box.classList.remove('dash-skeleton');
+    box.replaceChildren();
+    const rows = R.data.filter((r) => r.liga !== EV_TODAS).sort((a, b) => b.rps - a.rps);
+    if (!rows.length) { box.append(el('p', 'ev-note', 'Sin datos.')); return; }
+    const W = box.clientWidth || 400, bh = 22, gap = 8, m = { t: 4, r: 56, b: 4 };
+    const meas = d3.select(box).append('svg').attr('width', 0).attr('height', 0);
+    const labW = Math.min(W * 0.45, d3.max(rows, (r) => { const tx = meas.append('text').style('font-size', 'var(--cds-font-size-caption)').text(r.liga); const w = tx.node().getComputedTextLength(); tx.remove(); return w; }) + 8);
+    meas.remove();
+    const H = m.t + rows.length * (bh + gap) + m.b;
+    const xmax = d3.max(rows, (r) => Math.max(Number(r.rps), has(r.rps_mercado) ? Number(r.rps_mercado) : 0));
+    const x = d3.scaleLinear([0, xmax * 1.05], [labW, W - m.r]);
+    const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
+    const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${m.t + i * (bh + gap)})`);
+    g.append('text').attr('x', 0).attr('y', bh / 2).attr('dy', '0.35em').attr('fill', (r) => (r.liga === st.liga ? 'var(--color-fg)' : 'var(--color-fg-muted)'))
+      .style('font-size', 'var(--cds-font-size-caption)').style('font-weight', (r) => (r.liga === st.liga ? 600 : 400)).text((r) => r.liga);
+    g.append('rect').attr('x', labW).attr('y', 2).attr('height', bh - 4).attr('rx', 4).attr('width', (r) => Math.max(2, x(Number(r.rps)) - labW))
+      .attr('fill', (r, i) => (i === 0 ? 'var(--cds-chart-status-critical)' : (st.liga === EV_TODAS || r.liga === st.liga ? dash.colors[0] : 'var(--cds-chart-muted)')));
+    g.filter((r) => has(r.rps_mercado)).append('line').attr('x1', (r) => x(Number(r.rps_mercado))).attr('x2', (r) => x(Number(r.rps_mercado)))
+      .attr('y1', -1).attr('y2', bh + 1).attr('stroke', 'var(--color-fg)').attr('stroke-width', 2);
+    g.append('text').attr('x', (r) => x(Number(r.rps)) + 6).attr('y', bh / 2).attr('dy', '0.35em').attr('fill', 'var(--color-fg)')
+      .style('font-size', 'var(--cds-font-size-caption)').style('font-variant-numeric', 'tabular-nums').text((r) => f3(r.rps));
+    const t = tip(box);
+    g.on('mousemove', (ev, r) => {
+      t.replaceChildren(el('div', 'h', r.liga + ' · ' + r.partidos + ' partidos'), el('div', null, 'Publicado: ' + f4(r.rps)));
+      if (has(r.rps_mercado)) t.append(el('div', null, 'Mercado: ' + f4(r.rps_mercado) + ' (' + r.con_cuotas + ' con cuotas)'));
+      t.append(el('div', null, 'Línea base: ' + f4(r.rps_base)), el('div', null, 'Favorito acertado: ' + pct(r.acierto)));
+      const [px, py] = d3.pointer(ev, box);
+      placeTip(box, t, px, py);
+    }).on('mouseleave', () => { t.hidden = true; });
+  }
+
+  // ---- calibración ----
+  function drawCal(C) {
+    const box = document.getElementById('ev-cal');
+    const leg = document.getElementById('ev-cal-leg');
+    if (C.status !== 'ok') { failed(box, C); leg.replaceChildren(); return; }
+    box.classList.remove('dash-skeleton');
+    box.replaceChildren();
+    const rows = C.data.filter((r) => r.liga === st.liga).sort((a, b) => a.orden - b.orden);
+    const ser = [['p_media', 'Probabilidad que dimos', 'var(--cds-chart-muted)'], ['acierto', 'Ganó de verdad', dash.colors[0]]];
+    leg.replaceChildren(...ser.map(([, n, c]) => { const s = el('span'); const i = el('i'); i.style.background = c; s.append(i, document.createTextNode(n)); return s; }));
+    if (!rows.length) { box.append(el('p', 'ev-note', 'Sin datos.')); return; }
+    const W = box.clientWidth || 400, H = 220, m = { t: 16, r: 8, b: 40, l: 40 };
+    const x0 = d3.scaleBand(rows.map((r) => r.tramo), [m.l, W - m.r]).padding(0.25);
+    const x1 = d3.scaleBand(ser.map((s) => s[0]), [0, x0.bandwidth()]).padding(0.12);
+    const y = d3.scaleLinear([0, 1], [H - m.b, m.t]);
+    const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`);
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(pct).tickSize(-(W - m.l - m.r)))
+      .attr('font-size', null).attr('font-family', null)
+      .call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'); g.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); });
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(${x0(r.tramo)},0)`);
+    ser.forEach(([k, , c]) => {
+      g.append('rect').attr('x', x1(k)).attr('width', Math.min(32, x1.bandwidth())).attr('y', (r) => y(Number(r[k]))).attr('height', (r) => H - m.b - y(Number(r[k])))
+        .attr('rx', 4).attr('fill', c);
+    });
+    g.append('text').attr('x', x0.bandwidth() / 2).attr('y', H - m.b + 16).attr('text-anchor', 'middle').attr('fill', 'var(--color-fg)')
+      .style('font-size', 'var(--cds-font-size-caption)').text((r) => r.tramo);
+    g.append('text').attr('x', x0.bandwidth() / 2).attr('y', H - m.b + 30).attr('text-anchor', 'middle').attr('fill', 'var(--color-fg-muted)')
+      .style('font-size', 'var(--cds-font-size-caption)').text((r) => r.partidos + ' partidos');
+    const t = tip(box);
+    g.on('mousemove', (ev, r) => {
+      t.replaceChildren(el('div', 'h', 'Favorito ' + r.tramo + ' · ' + r.partidos + ' partidos'),
+        el('div', null, 'Probabilidad media: ' + pct1(r.p_media)), el('div', null, 'Ganó: ' + pct1(r.acierto)),
+        el('div', null, 'Diferencia: ' + sgn(r.diferencia)));
+      const [px, py] = d3.pointer(ev, box);
+      placeTip(box, t, px, py);
+    }).on('mouseleave', () => { t.hidden = true; });
+  }
+
+  // ---- tablas ----
+  function cellBar(v, max, hi) {
+    const d = el('div', 'ev-cellbar');
+    const b = el('span', 'b' + (hi ? ' hi' : ''));
+    b.style.width = (max > 0 ? Math.max(2, Number(v) / max * 60) : 0) + 'px';
+    d.append(el('span', null, f4(v)), b);
+    return d;
+  }
+  function drawTipo(T) {
+    const tb = document.querySelector('#ev-tipo tbody');
+    tb.replaceChildren();
+    if (T.status !== 'ok') { tb.classList.add('dash-skeleton'); return; }
+    tb.classList.remove('dash-skeleton');
+    const rows = T.data.filter((r) => r.liga === st.liga);
+    const max = d3.max(rows, (r) => Number(r.rps)) || 0;
+    [...new Set(rows.map((r) => r.dimension))].forEach((dim) => {
+      const g = rows.filter((r) => r.dimension === dim).sort((a, b) => b.rps - a.rps);
+      g.forEach((r, i) => {
+        const tr = el('tr');
+        tr.dataset.key = r.clave;
+        const td = el('td', 'n');
+        td.append(cellBar(r.rps, max, i === 0 && g.length > 1));
+        tr.append(el('td', null, i === 0 ? r.dimension : ''), el('td', null, r.valor), el('td', 'n', String(r.partidos)), el('td', 'n', pct(r.acierto)), td);
+        tb.append(tr);
+      });
+    });
+  }
+  function drawMerc(Mk) {
+    const tb = document.querySelector('#ev-merc tbody');
+    tb.replaceChildren();
+    if (Mk.status !== 'ok') { tb.classList.add('dash-skeleton'); return; }
+    tb.classList.remove('dash-skeleton');
+    const rows = Mk.data.filter((r) => r.liga === st.liga);
+    rows.forEach((r) => {
+      const tr = el('tr');
+      tr.dataset.key = r.clave;
+      const un = r.metrica.startsWith('Error medio');
+      const fmt = un ? f1 : r.metrica === 'Fallo' ? pct : f4;
+      const mj = el('td', 'n' + (has(r.mejora) ? (r.mejora > 0 ? ' ev-up' : ' ev-down') : ''), has(r.mejora) ? sgn(r.mejora) : '—');
+      tr.append(el('td', null, r.mercado), el('td', null, r.metrica), el('td', 'n', String(r.partidos)), el('td', 'n', fmt(r.error)),
+        el('td', 'n', has(r.referencia) ? fmt(r.referencia) : '—'), mj);
+      tb.append(tr);
+    });
+    if (!rows.find((r) => r.metrica.startsWith('Error medio'))) {
+      const tr = el('tr');
+      const td = el('td', 'ev-note', 'Tiros a puerta, córners, faltas y amarillas: todavía no hay partidos jugados con estas estimaciones registradas.');
+      td.colSpan = 6;
+      tr.append(td);
+      tb.append(tr);
+    }
+  }
+  function drawPeores(E) {
+    const tb = document.querySelector('#ev-peores tbody');
+    tb.replaceChildren();
+    if (E.status !== 'ok') { tb.classList.add('dash-skeleton'); return; }
+    tb.classList.remove('dash-skeleton');
+    E.data.filter((r) => st.liga === EV_TODAS || r.liga === st.liga)
+      .sort((a, b) => Number(a.p_resultado) - Number(b.p_resultado)).slice(0, 12)
+      .forEach((r) => {
+        const tr = el('tr');
+        tr.dataset.key = r.partido_id;
+        const p = el('td');
+        p.append(el('span', null, r.partido), el('small', null, r.liga));
+        const res = el('td');
+        res.append(el('span', null, r.marcador), el('small', null, r.resultado));
+        tr.append(el('td', null, fmtDia(r.fecha)), p, res, el('td', 'n', pct(r.p_resultado)), el('td', null, r.favorito),
+          el('td', 'n', pct(r.p_favorito)), el('td', null, r.fuente), el('td', 'n', f3(r.rps)));
+        tb.append(tr);
+      });
+  }
+
+  function drawJug(Jd) {
+    const tb = document.querySelector('#ev-jug tbody');
+    tb.replaceChildren();
+    if (Jd.status !== 'ok') { tb.classList.add('dash-skeleton'); return; }
+    tb.classList.remove('dash-skeleton');
+    const rows = Array.isArray(Jd.data) ? Jd.data : [];
+    if (!rows.length) {
+      const tr = el('tr');
+      const td = el('td', 'ev-note', 'Todavía no hay partidos jugados con pronósticos por jugador registrados.');
+      td.colSpan = 10;
+      tr.append(td);
+      tb.append(tr);
+      return;
+    }
+    const P = (x) => (has(x) ? pct(x) : '—');
+    const N = (x) => (has(x) ? f1(x) : '—');
+    rows.forEach((r) => {
+      const tr = el('tr');
+      tr.dataset.key = r.posicion;
+      tr.append(el('td', null, r.posicion), el('td', 'n', String(r.previstos)), el('td', 'n', P(r.fue_titular)), el('td', 'n', P(r.p_titular_media)),
+        el('td', 'n', P(r.anoto)), el('td', 'n', P(r.p_anota_media)), el('td', 'n', P(r.tiro_puerta)), el('td', 'n', P(r.p_tiro_puerta_media)),
+        el('td', 'n', N(r.error_tiros)), el('td', 'n', N(r.error_atajadas)));
+      tb.append(tr);
+    });
+  }
+
+  function draw() {
+    const R = dash.data('resumen'), T = dash.data('por_tipo');
+    drawJug(dash.data('evaluacion_jugadores'));
+    drawHead(R, T);
+    drawDia(dash.data('por_dia'));
+    drawLigas(R);
+    drawCal(dash.data('calibracion'));
+    drawTipo(T);
+    drawMerc(dash.data('por_mercado'));
+    drawPeores(dash.data('evaluados'));
+    if (!st.linked && R.status === 'ok') {
+      st.linked = true;
+      const named = document.getElementById(location.hash.slice(1));
+      if (named) named.scrollIntoView();
+    }
+  }
+  dash.onData(draw);
+})();
+</script>

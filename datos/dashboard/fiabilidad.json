@@ -1,0 +1,82 @@
+[
+ {
+  "liga": "Liga MX",
+  "rps_base": 0.2287,
+  "rps_modelo": 0.2111,
+  "rps_mercado": 0.2039,
+  "partidos": 450,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "LaLiga",
+  "rps_base": 0.2245,
+  "rps_modelo": 0.1972,
+  "rps_mercado": 0.1929,
+  "partidos": 463,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "Premier League",
+  "rps_base": 0.2283,
+  "rps_modelo": 0.2064,
+  "rps_mercado": 0.2031,
+  "partidos": 456,
+  "fecha": "2026-10-25"
+ },
+ {
+  "liga": "Serie A",
+  "rps_base": 0.2352,
+  "rps_modelo": 0.1997,
+  "rps_mercado": 0.1953,
+  "partidos": 447,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "Bundesliga",
+  "rps_base": 0.2323,
+  "rps_modelo": 0.1981,
+  "rps_mercado": 0.1922,
+  "partidos": 356,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "Ligue 1",
+  "rps_base": 0.2302,
+  "rps_modelo": 0.2048,
+  "rps_mercado": 0.2008,
+  "partidos": 366,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "Eredivisie",
+  "rps_base": 0.23,
+  "rps_modelo": 0.1963,
+  "rps_mercado": 0.1962,
+  "partidos": 384,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "Primeira Liga",
+  "rps_base": 0.2327,
+  "rps_modelo": 0.1816,
+  "rps_mercado": 0.1735,
+  "partidos": 382,
+  "fecha": "2026-10-26"
+ },
+ {
+  "liga": "Champions League",
+  "rps_base": 0.2366,
+  "rps_modelo": 0.1982,
+  "rps_mercado": null,
+  "partidos": 430,
+  "fecha": "2026-10-23"
+ },
+ {
+  "liga": "MLS",
+  "rps_base": 0.2249,
+  "rps_modelo": 0.2196,
+  "rps_mercado": 0.2099,
+  "partidos": 451,
+  "fecha": "2026-10-23"
+ }
+]

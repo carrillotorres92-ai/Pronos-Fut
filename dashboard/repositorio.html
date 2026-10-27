@@ -1,0 +1,119 @@
+<title>Repositorio de pronósticos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: portada tipo planilla de jornada; tres fichas de acceso en una fila (una columna en el teléfono), luego cómo leer y cobertura. */
+:root {
+  --bg: #f3f5f1; --panel: #ffffff; --ink: #16201a; --muted: #5a675f; --line: #d6ddd5;
+  --pitch: #1d6b47; --pitch-soft: #e3efe8; --chalk: #b4561f;
+  --f-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 6px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1411; --panel: #171e1a; --ink: #e4eae5; --muted: #98a59c; --line: #2a342e;
+  --pitch: #5bbf8c; --pitch-soft: #1d2b23; --chalk: #e08a52; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1411; --panel: #171e1a; --ink: #e4eae5; --muted: #98a59c; --line: #2a342e;
+  --pitch: #5bbf8c; --pitch-soft: #1d2b23; --chalk: #e08a52; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 32px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1; letter-spacing: .005em; }
+h2 { font-size: 1.6rem; line-height: 1.1; }
+h3 { font-size: .95rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.lede { color: var(--muted); max-width: 64ch; margin: 10px 0 0; font-size: 1.02rem; }
+.sched { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-family: var(--f-data); font-size: .82rem; color: var(--muted); }
+.sched b { color: var(--ink); font-weight: 500; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 20px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.card .tag { justify-self: start; font-family: var(--f-data); font-size: .72rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.card .tag.pub { border-color: var(--pitch); color: var(--pitch); }
+.card .tag.priv { border-color: var(--chalk); color: var(--chalk); }
+.card p { margin: 0; }
+.card ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 3px; color: var(--muted); font-size: .92rem; }
+.go { justify-self: start; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600;
+  background: var(--pitch); color: var(--panel); padding: 9px 16px; border-radius: var(--r); margin-top: 4px; }
+.go:hover { filter: brightness(1.08); }
+.go:focus-visible { outline: 2px solid var(--pitch); outline-offset: 3px; }
+.go span { font-family: var(--f-data); font-weight: 400; }
+.info { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.box { border-top: 2px solid var(--line); padding-top: 12px; display: grid; gap: 8px; align-content: start; }
+.box p, .box ul { margin: 0; color: var(--muted); font-size: .92rem; }
+.box ul { padding-left: 1.1rem; display: grid; gap: 3px; }
+.ligas { display: flex; flex-wrap: wrap; gap: 6px; }
+.ligas span { font-size: .85rem; padding: 3px 10px; border-radius: 999px; background: var(--pitch-soft); color: var(--ink); }
+.foot { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; max-width: 75ch; }
+@media (prefers-reduced-motion: no-preference) { .go { transition: filter .15s; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Repositorio de pronósticos</h1>
+    <p class="lede">Pronósticos estadísticos de fútbol para la próxima jornada de 10 ligas, su evaluación contra los resultados reales y el cuaderno donde los analistas agregan el contexto que el modelo no ve.</p>
+    <div class="sched"><span>Actualización: <b>11:59</b> y <b>23:59</b> (hora del centro de México)</span><span>Modelo: Dixon-Coles + tiros a puerta + Elo, 80% mercado cuando hay cuotas</span></div>
+  </header>
+
+  <section class="cards" aria-label="Herramientas">
+    <article class="card" id="pronosticos">
+      <span class="tag pub">Para consultar</span>
+      <h2>Pronósticos</h2>
+      <p>La próxima jornada de cada liga, partido por partido.</p>
+      <ul>
+        <li>Probabilidad 1X2, tres escenarios de marcador y goles esperados</li>
+        <li>Tiros a puerta, córners, faltas, amarillas y goles por mitad</li>
+        <li>Recomendación por partido y tu propia lista de selecciones</li>
+      </ul>
+      <a class="go" href="https://claude.ai/artifact/AMYQjJcJk1K522x8DbeSjP" target="_blank" rel="noopener">Abrir pronósticos <span>→</span></a>
+    </article>
+
+    <article class="card" id="evaluacion">
+      <span class="tag pub">Para consultar</span>
+      <h2>Evaluación</h2>
+      <p>Qué tan bien salió lo publicado, una vez jugados los partidos.</p>
+      <ul>
+        <li>Error frente al mercado y a la línea base de cada liga</li>
+        <li>Error por día, por liga y por rango de probabilidad</li>
+        <li>Mercados con más error y los pronósticos más fallados</li>
+      </ul>
+      <a class="go" href="https://claude.ai/artifact/5TFD5t8atYi4emBi2Z1Bq9" target="_blank" rel="noopener">Abrir evaluación <span>→</span></a>
+    </article>
+
+    <article class="card" id="cuaderno">
+      <span class="tag priv">Para analistas</span>
+      <h2>Cuaderno del analista</h2>
+      <p>Notas de contexto por partido: motivación, rotaciones, cambio de técnico, clásicos, condiciones.</p>
+      <ul>
+        <li>Cada nota mueve la probabilidad 2, 4 o 6 puntos</li>
+        <li>Se publica aparte en Pronósticos, sin reemplazar el modelo</li>
+        <li>Se mide contra el resultado para saber qué criterio aporta</li>
+      </ul>
+      <a class="go" href="https://claude.ai/artifact/T6y2G6ghdQH4sc1TDf9DoB" target="_blank" rel="noopener">Abrir cuaderno <span>→</span></a>
+    </article>
+  </section>
+
+  <section class="info" aria-label="Cómo usarlo">
+    <div class="box">
+      <h3>Cómo leer los números</h3>
+      <ul>
+        <li>Son probabilidades, no certezas: un favorito de 60% pierde o empata 4 de cada 10 veces.</li>
+        <li>RPS mide el error de las probabilidades 1X2: 0 es perfecto y menor es mejor; el mercado ronda 0.20.</li>
+        <li>Cuota justa = 1 / probabilidad, sin el margen de la casa de apuestas.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Ligas</h3>
+      <div class="ligas"><span>Liga MX</span><span>LaLiga</span><span>Premier League</span><span>Serie A</span><span>Bundesliga</span><span>Ligue 1</span><span>Eredivisie</span><span>Primeira Liga</span><span>Champions League</span><span>MLS</span></div>
+    </div>
+    <div class="box">
+      <h3>Acceso</h3>
+      <p>Cada herramienta abre en su propia página de claude.ai y pide iniciar sesión con una cuenta de Claude (gratuita). Si una no abre, pide acceso a quien te compartió este enlace.</p>
+    </div>
+  </section>
+
+  <p class="foot">En los backtests el pronóstico no le gana al mercado de apuestas, así que su valor esperado contra las cuotas reales suele ser negativo. Úsalo como referencia, no como invitación a apostar. Si apuestas, hazlo con montos que puedas perder.</p>
+</div>
