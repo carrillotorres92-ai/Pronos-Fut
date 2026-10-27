@@ -64,14 +64,6 @@
   "fecha": "2026-10-26"
  },
  {
-  "liga": "Champions League",
-  "rps_base": 0.2366,
-  "rps_modelo": 0.1982,
-  "rps_mercado": null,
-  "partidos": 430,
-  "fecha": "2026-10-23"
- },
- {
   "liga": "MLS",
   "rps_base": 0.2249,
   "rps_modelo": 0.2196,
