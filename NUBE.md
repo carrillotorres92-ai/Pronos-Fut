@@ -5,20 +5,17 @@ registros de pronósticos (`datos/registro_*.csv`, lo único irremplazable) y la
 
 ## 1. Subir el repositorio a GitHub (una sola vez)
 
-1. En github.com → **New repository** → nombre `futbol-predictor`, **Private**, sin README.
-2. En esta carpeta (`C:\Users\cesar\.claude\skills\futbol-predictor`):
+Hecho el 27-oct-2026: repositorio privado https://github.com/carrillotorres92-ai/Pronos-Fut
+(remoto `origin`, rama `main`). Para subir cambios desde la PC:
 
 ```
-git remote add origin https://github.com/<tu-usuario>/futbol-predictor.git
-git push -u origin main
+git -C C:\Users\cesar\.claude\skills\futbol-predictor push
 ```
-
-La primera vez Git abre el navegador para iniciar sesión en GitHub.
 
 ## 2. Conectar GitHub con Claude Code en la nube
 
 1. Entra a claude.ai/code (también funciona desde la app de Claude en el celular).
-2. Conecta tu cuenta de GitHub y da acceso al repositorio `futbol-predictor`.
+2. Conecta tu cuenta de GitHub y da acceso al repositorio `carrillotorres92-ai/Pronos-Fut`.
 3. En el entorno de la nube, permite acceso a internet a: `www.football-data.co.uk`,
    `site.api.espn.com` (y demás dominios `*.espn.com`) y la búsqueda web.
    Comando de preparación: `pip install -r requirements.txt`.
