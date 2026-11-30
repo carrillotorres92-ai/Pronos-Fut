@@ -1,8 +1,11 @@
 {
  "liga": "D1",
- "fecha": "2026-10-23",
- "partidos": 356,
- "rps_base": 0.2323,
- "rps_modelo": 0.1981,
- "rps_mercado": 0.1922
+ "fecha": "2026-11-30",
+ "partidos": 399,
+ "rps_base": 0.2313,
+ "rps_modelo": 0.1977,
+ "rps_mercado": 0.1917,
+ "sim_apuestas": 328,
+ "sim_rendimiento": -0.1522,
+ "sim_peor_racha": -73.9
 }

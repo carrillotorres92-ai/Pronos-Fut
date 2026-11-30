@@ -17,11 +17,18 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from registro_util import previas
+
 from dashboard_export import LABEL
 from fd_common import DATA_DIR, load_league, played
 from models import implied_probs
 
 REGISTRO = "registro_pronosticos.csv"
+LIGAS_EXCLUIDAS: set[str] = set()  # BRA y ARG estuvieron fuera del 31-oct al 22-nov-2026; volvieron a pedido del usuario
+# Fechas locales verificadas contra ESPN (24-nov-2026) para registros viejos que guardaron la fecha del Reino Unido
+# o una fecha reprogramada: "liga|local|visitante|fecha_mostrada" -> fecha real en hora local.
+_FL = DATA_DIR / "fechas_locales.json"
+FECHAS_LOCALES: dict = json.loads(_FL.read_text(encoding="utf-8")) if _FL.exists() else {}
 
 
 def rps(P, y):
@@ -47,6 +54,40 @@ def settle(code, r) -> float:
               "btts_si": hg > 0 and ag > 0, "btts_no": not (hg > 0 and ag > 0)}
     if code in simple:
         return float(simple[code])
+    # mercados derivados de la matriz (15-nov-2026)
+    tot = hg + ag
+    if code in ("dnb_1", "dnb_2"):
+        return np.nan if hg == ag else float((hg > ag) if code == "dnb_1" else (hg < ag))
+    if code in ("par", "impar"):
+        return float(tot % 2 == (0 if code == "par" else 1))
+    if code == "gana_cero_1":
+        return float(hg > ag and ag == 0)
+    if code == "gana_cero_2":
+        return float(hg < ag and hg == 0)
+    if code.startswith("hc_"):
+        side, h = code[3], float(code.split(":")[1])
+        return float((hg - ag if side == "l" else ag - hg) + h > 0)
+    if code.startswith("ms:"):
+        a, b = code[3:].split("-")
+        return float(hg == int(a) and ag == int(b))
+    if code.startswith(("1t_1", "1t_X", "1t_2", "mmg_", "htft:", "2t_")):
+        _v = lambda k: r.get(k, np.nan) if hasattr(r, "get") else getattr(r, k, np.nan)
+        h1, a1 = _v("hthg"), _v("htag")
+        if pd.isna(h1) or pd.isna(a1):
+            return np.nan
+        g1, g2 = h1 + a1, tot - h1 - a1
+        lab = lambda x, y: "1" if x > y else "X" if x == y else "2"
+        if code in ("1t_1", "1t_X", "1t_2"):
+            return float(lab(h1, a1) == code[3])
+        if code.startswith("mmg_"):
+            return float(lab(g1, g2) == code[4])
+        if code.startswith("htft:"):
+            return float(f"{lab(h1, a1)}/{lab(hg, ag)}" == code[5:])
+        ln = float(code.split(":")[1])
+        return float(g2 > ln) if code.startswith("2t_mas") else float(g2 < ln)
+    if code.startswith(("gl_", "gv_")):
+        v, ln = (hg if code[1] == "l" else ag), float(code.split(":")[1])
+        return float(v > ln) if "_mas:" in code else float(v < ln)
     kind, ln = code.split(":")
     pre, side = kind.rsplit("_", 1)
     if pre == "goles":
@@ -68,13 +109,16 @@ def evaluate(log: pd.DataFrame) -> pd.DataFrame:
             res = played(load_league(code))
         except SystemExit:
             continue
-        lg = lg.copy()
+        lg = previas(lg)  # solo publicaciones anteriores a la hora de inicio
         lg["fecha_partido"] = pd.to_datetime(lg["fecha_partido"])
         lg["dia_pred"] = pd.to_datetime(lg["fecha_prediccion"]).dt.normalize()
         stat_cols = [c for c in ("hthg", "htag", *sum(STAT_TOT.values(), ())) if c in res.columns]
         m = lg.merge(res[["date", "home", "away", "hg", "ag", "odds_h", "odds_d", "odds_a", *stat_cols]],
                      left_on=["local", "visitante"], right_on=["home", "away"])
         m = m[(m.date - m.fecha_partido).dt.days.abs() <= 3]
+        # si hay dos resultados del mismo cruce cerca (copa y liga), cada pronóstico se queda con el más cercano
+        m = m.assign(_d=(m.date - m.fecha_partido).dt.days.abs()).sort_values("_d") \
+             .drop_duplicates(["local", "visitante", "fecha_prediccion", "fecha_partido"])
         m = m[m.dia_pred <= m.date.dt.normalize()]          # solo pronósticos previos al partido
         if m.empty:
             continue
@@ -87,7 +131,11 @@ def evaluate(log: pd.DataFrame) -> pd.DataFrame:
             # las que se publicaron con el pronóstico
             mk = next((implied_probs(*o) for o in ((r.odds_h, r.odds_d, r.odds_a), (r.cuota_l, r.cuota_e, r.cuota_v))
                        if all(pd.notna(x) and x > 1 for x in o)), None)
-            row = {"liga": LABEL.get(code, code), "date": r.date,
+            # fecha local (24-nov-2026): football-data fecha en hora del Reino Unido, así que los partidos
+            # nocturnos de América salían con el día siguiente; la del registro viene de ESPN en hora local
+            fecha = r.fecha_partido if (r.date.normalize() - r.fecha_partido.normalize()).days == 1 else r.date
+            fecha = pd.Timestamp(FECHAS_LOCALES.get(f"{code}|{r.local}|{r.visitante}|{fecha:%Y-%m-%d}", fecha))
+            row = {"liga": LABEL.get(code, code), "date": fecha,
                    "y": 0 if r.hg > r.ag else 1 if r.hg == r.ag else 2,
                    "final": [r.p_final_l, r.p_final_e, r.p_final_v],
                    "modelo": [r.p_modelo_l, r.p_modelo_e, r.p_modelo_v],
@@ -180,8 +228,11 @@ def evaluate_players(path: Path) -> list[dict]:
         return []
     import jugadores as J
     R = pd.read_csv(path)
+    if "liga" in R:
+        R = R[~R.liga.isin(LIGAS_EXCLUIDAS)]
     R["fecha_partido"] = pd.to_datetime(R.fecha_partido)
     R = R[pd.to_datetime(R.fecha_prediccion).dt.normalize() <= R.fecha_partido]
+    R = R[R.index.isin(previas(R.assign(fecha_partido=R.fecha_partido.dt.strftime("%Y-%m-%d"))).index)]
     R = R.sort_values("fecha_prediccion").groupby(["pid", "fecha_partido"]).tail(1)
     R = R[R.fecha_partido < pd.Timestamp.now().normalize()]
     if R.empty:
@@ -274,7 +325,8 @@ def main():
     path = DATA_DIR / REGISTRO
     summary = []
     if path.exists():
-        E = evaluate(pd.read_csv(path))
+        R0 = pd.read_csv(path)
+        E = evaluate(R0[~R0.liga.isin(LIGAS_EXCLUIDAS)])  # ligas quitadas del dashboard
         if not E.empty:
             summary = summarize(E)
             (out.parent / "evaluados.json").write_text(

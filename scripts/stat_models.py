@@ -13,7 +13,7 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-from scipy.optimize import minimize
+from scipy.optimize import brentq, minimize
 from scipy.stats import nbinom, poisson
 
 from fd_common import has_stats
@@ -31,7 +31,40 @@ W_TOTALS = 0.4
 LEAGUE_XI = {"USA": 0.006}
 # Peso de las cuotas en la probabilidad 1X2 final cuando el partido tiene cuotas: el
 # mercado fue más preciso que el modelo en todas las ligas probadas (óptimo 0.7–1.0).
-W_MARKET = 0.8
+W_MARKET = 1.0  # 2-nov-2026: con cuotas previas y desmarginado de Shin, 0.9 supera a 0.8 (Europa −0.20%,
+#                IC −0.31%/−0.10%; MEX+USA −0.18%, IC −0.34%/−0.03%; misma dirección en ambas mitades)
+# 24-nov-2026: 1.0 supera a 0.9 en las tres pruebas (RPS 1.0 − 0.9): cierre, 14 ligas desde jul-2025, 5,615
+# partidos −0.00021 (ee 0.00007; 12 de 14 ligas); cuotas previas, 9 ligas europeas, 3,913 partidos −0.00013
+# (ee 0.00007); lo publicado en 2026-27, 540 partidos −0.00014 (ee 0.00020). Con cuotas, el 1X2 es el mercado.
+# Excepción: en la Saudi Pro League las cuotas de ESPN (DraftKings, la única fuente) no superaron
+# al modelo (ago–oct 2026, 94 partidos: RPS 0.1704 modelo, 0.1726 mercado, 0.1704 mitad y mitad);
+# en Champions sí (53 partidos: 0.1962 → 0.1804 con 0.8). Provisional: revisar con más partidos.
+W_MARKET_LIGA = {"SAU": 0.5}
+
+
+# Recalibración del 1X2 cuando NO hay cuotas (1-nov-2026): el modelo solo subestima a los favoritos claros
+# (backtest de 1,189 partidos sin cuotas, Saudi y Champions). p^a normalizado con a = 1.2 (validado fuera de
+# muestra con a = 1.17 entrenado en la primera mitad: RPS −1.1%, z −2.8; a óptimo con todo = 1.26). Con cuotas
+# no se aplica: ahí no cambiaba nada (RPS −0.07%, z −0.75).
+CALIB_SIN_CUOTAS = 1.2
+
+# Mercados de goles con las cuotas de más/menos 2.5 (9-nov-2026). Lo publicado (0.4 modelo + 0.6 frecuencia de la
+# liga) apenas le ganaba a la frecuencia (Brier 0.2417 vs 0.2449); el mercado de apertura daba 0.2379. Walk-forward
+# de 2,967 partidos de 7 ligas europeas: peso óptimo del mercado 0.9 en la 1ª mitad; en la 2ª, Brier de más 2.5
+# −1.8% (IC −2.9% a −0.7%). Los goles esperados se escalan hasta igualar esa probabilidad y de la matriz escalada,
+# sin mezclar con la liga, salen las demás líneas: más 1.5 −0.8% (IC −1.7% a +0.1%), más 3.5 −1.9% (−3.2% a −0.6%),
+# ambos marcan −0.4% (−1.2% a +0.4%). Factor típico 1.03 (90% entre 0.91 y 1.17). Sin cuotas de goles, como antes.
+W_MARKET_OU = 0.9
+
+
+def calibrar(p, a: float = CALIB_SIN_CUOTAS) -> list[float]:
+    q = [max(float(x), 1e-9) ** a for x in p]
+    s = sum(q)
+    return [x / s for x in q]
+
+
+def w_market(code: str) -> float:
+    return W_MARKET_LIGA.get(code.upper(), W_MARKET)
 # Peso de los efectos de equipo en las estadísticas publicadas (la media de la liga pone el
 # resto, en escala logarítmica). Walk-forward de 12 meses en 9 ligas (oct-2026): en córners
 # y amarillas el modelo por equipo no superaba a la media de la liga y en tiros a puerta
@@ -266,9 +299,12 @@ class MatchModel:
     def mix(self, p: float, kind: str, line: float | None = None) -> float:
         return self.w_totals * p + (1 - self.w_totals) * self.freq(kind, line)
 
-    def predict(self, home: str, away: str, referee: str | None = None, contexto: dict | None = None) -> dict:
+    def predict(self, home: str, away: str, referee: str | None = None, contexto: dict | None = None,
+                ou_mercado: float | None = None) -> dict:
         """referee: árbitro designado, si se conoce (ajusta las faltas donde hay datos).
-        contexto: {"clasico": bool, "nada": bool} (contexto.py), ajusta amarillas y faltas."""
+        contexto: {"clasico": bool, "nada": bool} (contexto.py), ajusta amarillas y faltas.
+        ou_mercado: probabilidad sin margen de más 2.5 según las cuotas; si se da, los mercados de goles se
+        calculan con los goles esperados escalados hacia el mercado (W_MARKET_OU)."""
         contexto = contexto or {}
         lam, mu = self.goals(home, away)
         mk = markets(score_matrix_from(lam, mu, self.dc.rho))
@@ -277,8 +313,24 @@ class MatchModel:
         for ln in (1.5, 2.5, 3.5):
             mk[f"over_{ln}"] = self.mix(mk[f"over_{ln}"], "goles", ln)
         mk["btts"] = self.mix(mk["btts"], "btts")
+        ou_info = None
+        if ou_mercado is not None and np.isfinite(ou_mercado) and 0.05 < ou_mercado < 0.95:
+            objetivo = W_MARKET_OU * ou_mercado + (1 - W_MARKET_OU) * mk["over_2.5"]
+            f = lambda s: markets(score_matrix_from(lam * s, mu * s, self.dc.rho))["over_2.5"] - objetivo
+            try:
+                s = brentq(f, 0.3, 3.0)
+            except ValueError:
+                s = None
+            if s is not None:
+                lam, mu = lam * s, mu * s
+                mk2 = markets(score_matrix_from(lam, mu, self.dc.rho))
+                for k in ("over_1.5", "over_2.5", "over_3.5", "btts", "top_scores"):
+                    mk[k] = mk2[k]
+                ou_info = {"mercado": float(ou_mercado), "factor": float(s)}
         out = {"goles": mk, "p_goles": p_goal, "elo": p_elo, "final": blend(p_goal, p_elo, self.w_dc),
                "xg": (lam, mu), "usa_tiros": self.sot is not None and self.alpha < 1}
+        if ou_info:
+            out["goles_mercado"] = ou_info
         mdc = markets(self.dc.score_matrix(home, away))
         out["dixon_coles"] = (mdc["p_home"], mdc["p_draw"], mdc["p_away"])
         out["escenarios"] = scenarios(score_matrix_from(lam, mu, self.dc.rho), out["final"])

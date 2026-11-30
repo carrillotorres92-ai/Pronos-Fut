@@ -1,19 +1,19 @@
-date,home,away,odds_h,odds_d,odds_a,hora
-2026-10-30,Casa Pia,Sp Lisbon,,,,14:15
-2026-10-31,Moreirense,Estrela,,,,09:30
-2026-10-31,Porto,Estoril,,,,14:30
-2026-11-01,Arouca,Nacional,,,,09:30
-2026-11-01,Academico Viseu,Rio Ave,,,,12:00
-2026-11-01,Maritimo,Santa Clara,,,,12:00
-2026-11-01,Sp Braga,Famalicao,,,,14:30
-2026-11-02,Benfica,Alverca,,,,14:15
-2026-11-02,Gil Vicente,Guimaraes,,,,14:15
-2026-11-06,Famalicao,Arouca,,,,14:45
-2026-11-07,Nacional,Academico Viseu,,,,09:30
-2026-11-07,Alverca,Casa Pia,,,,12:00
-2026-11-07,Sp Lisbon,Moreirense,,,,14:30
-2026-11-08,Guimaraes,Porto,,,,12:00
-2026-11-08,Estrela,Benfica,,,,14:30
-2026-11-08,Estoril,Maritimo,,,,09:30
-2026-11-08,Santa Clara,Gil Vicente,,,,09:30
-2026-11-08,Rio Ave,Sp Braga,,,,14:30
+date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
+2026-12-04,Sp Lisbon,Maritimo,,,,,1.1538461538461537,7.0,12.0,,,,1.5010013653930785,2.9960025442553717,,,,,,,,,,,,,,,,14:15
+2026-12-05,Nacional,Benfica,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:30
+2026-12-05,Santa Clara,Porto,,,,,7.0,4.2,1.434782608695652,,,,2.038647342995169,1.9627906976744187,,,,,,,,,,,,,,,,12:00
+2026-12-05,Sp Braga,Arouca,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:30
+2026-12-06,Famalicao,Academico Viseu,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:30
+2026-12-06,Estoril,Guimaraes,,,,,3.35,3.5,2.0,,,,1.7738095238095242,2.2923076923076917,,,,,,,,,,,,,,,,12:00
+2026-12-06,Estrela,Gil Vicente,,,,,2.55,3.2,2.65,,,,2.1836734693877546,1.8448275862068968,,,,,,,,,,,,,,,,09:30
+2026-12-06,Rio Ave,Casa Pia,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:30
+2026-12-07,Alverca,Moreirense,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:15
+2026-12-11,Academico Viseu,Arouca,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:15
+2026-12-12,Estoril,Santa Clara,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:30
+2026-12-12,Maritimo,Rio Ave,,,,,,,,,,,,,,,,,,,,,,,,,,,,12:00
+2026-12-12,Gil Vicente,Sp Lisbon,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:30
+2026-12-13,Porto,Estrela,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:30
+2026-12-13,Casa Pia,Nacional,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:30
+2026-12-13,Moreirense,Famalicao,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:30
+2026-12-13,Guimaraes,Alverca,,,,,,,,,,,,,,,,,,,,,,,,,,,,12:00
+2026-12-14,Benfica,Sp Braga,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:15

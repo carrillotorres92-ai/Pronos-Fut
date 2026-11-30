@@ -1,0 +1,5 @@
+﻿(sin calendario de 365Scores para 2026-11-25: <urlopen error [Errno 11001] getaddrinfo failed>)
+(sin calendario de 365Scores para 2026-11-26: <urlopen error [Errno 11001] getaddrinfo failed>)
+0 de 55 partidos cruzados con 365Scores
+0 jugadores nuestros con estado de 365Scores -> C:\Users\cesar\.claude\skills\futbol-predictor\datos\fuente365\2026-11-25_0744.json
+Sin bajas ni dudas que aplicar.

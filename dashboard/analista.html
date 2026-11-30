@@ -91,6 +91,13 @@ th { text-align: left; font-weight: 600; color: var(--muted); border-bottom: 1px
 td { border-bottom: 1px solid var(--line); padding: 6px 8px 6px 0; }
 td.n, th.n { text-align: right; font-family: var(--f-data); }
 .up { color: var(--ok); } .down { color: var(--bad); }
+.picks-pegar { display: grid; gap: 8px; margin-top: 16px; }
+.pick { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.pick b { font-weight: 500; overflow-wrap: anywhere; }
+.pick small { color: var(--muted); font-size: .8rem; grid-column: 1; }
+.pick .acts { grid-row: 1 / span 2; grid-column: 2; }
+.pick .acts button { padding: 3px 10px; font-size: .82rem; }
+.picks-box { border: 1px solid var(--pitch); background: var(--pitch-soft); border-radius: var(--r); padding: 12px; margin-top: 12px; display: grid; gap: 8px; }
 @media (prefers-reduced-motion: no-preference) { .row, .seg span { transition: background .15s, border-color .15s; } }
 </style>
 
@@ -112,7 +119,7 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
           <option value="notas">Con notas</option>
         </select>
       </div>
-      <div class="list" id="lista"><p class="empty">Los partidos aparecen aquí cuando la actualización de las 11:59 o 23:59 los publica.</p></div>
+      <div class="list" id="lista"><p class="empty">Los partidos aparecen aquí cuando la actualización de las 00:00, 06:00, 12:00 o 18:00 los publica.</p></div>
     </section>
 
     <section class="box" id="ficha" aria-live="polite">
@@ -126,11 +133,23 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
     <div id="hist-body"><p class="empty">Todavía no hay notas de partidos ya jugados. El historial se llena después de cada actualización.</p></div>
   </section>
 
+  <section class="box" id="mis-picks" aria-labelledby="t-picks">
+    <h2 id="t-picks">Mis picks</h2>
+    <p class="lede">La lista que armas en «Mi lista» del dashboard de pronósticos. Se guarda en tu espacio privado (nadie más la ve aquí) y al día siguiente se evalúa en el menú «Día anterior» del dashboard, en la fila «Picks personales». Solo se guardan picks de partidos que aún no empiezan.</p>
+    <div id="picks-revisar"></div>
+    <div class="picks-pegar">
+      <label class="lbl" for="picks-code">¿La lista no llegó con el enlace? Pega aquí el código de «Guardar mis picks»</label>
+      <textarea id="picks-code" rows="2" placeholder="Código de tu lista"></textarea>
+      <div class="actions"><button type="button" id="picks-leer">Revisar código</button><span class="msg" id="picks-msg"></span></div>
+    </div>
+    <div id="picks-lista"></div>
+  </section>
+
   <section class="box" aria-labelledby="t-reglas">
     <h3 id="t-reglas">Reglas de la nota</h3>
     <ul class="rules">
       <li>Una nota dice que un evento es 2, 4 o 6 puntos más probable de lo que dice el pronóstico. Varias notas sobre el mismo mercado suman, con tope de 6 puntos.</li>
-      <li>Se puede escribir o corregir hasta la hora de inicio. Cuenta la última versión que tomó la actualización (11:59 o 23:59) antes del partido.</li>
+      <li>Se puede escribir o corregir hasta la hora de inicio. Cuenta la última versión que tomó la actualización (00:00, 06:00, 12:00 o 18:00) antes del partido.</li>
       <li>En partidos con cuotas la nota se muestra aparte y no cambia la probabilidad publicada, que es 80% mercado.</li>
       <li>Escribe la razón concreta (quién falta, qué se juega, qué cambió). La razón queda a la vista en el dashboard.</li>
     </ul>
@@ -144,7 +163,7 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
   const ORDEN = ['Liga MX', 'LaLiga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1', 'Eredivisie', 'Primeira Liga',
     'Champions League', 'MLS'];
   const st = { partidos: [], actualizado: null, notas: [], rend: null, sel: null, editId: null,
-    liga: '', ver: 'todos', db: null, user: null, me: null, canWrite: true, profiles: {} };
+    liga: '', ver: 'todos', db: null, user: null, me: null, canWrite: true, profiles: {}, picks: [], porGuardar: null };
 
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -197,11 +216,10 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
     resultado: { lab: 'Resultado', dirs: (p) => [['local', 'Gana ' + p.local], ['empate', 'Empate'], ['visitante', 'Gana ' + p.visitante]] },
     goles: { lab: 'Goles', dirs: () => [['mas', 'Más de 2.5'], ['menos', 'Menos de 2.5']] },
     amarillas: { lab: 'Amarillas', dirs: (p) => [['mas', 'Más de ' + p.ama_linea], ['menos', 'Menos de ' + p.ama_linea]] },
-    faltas: { lab: 'Faltas', dirs: (p) => [['mas', 'Más de ' + p.fal_linea], ['menos', 'Menos de ' + p.fal_linea]] },
   };
   function probBase(p, mer, dir) {
     if (mer === 'resultado') return Number({ local: p.p_local_aj, empate: p.p_empate_aj, visitante: p.p_visita_aj }[dir]);
-    const over = Number({ goles: p.over_2_5, amarillas: p.ama_mas, faltas: p.fal_mas }[mer]);
+    const over = Number({ goles: p.over_2_5, amarillas: p.ama_mas }[mer]);
     return dir === 'mas' ? over : 1 - over;
   }
   function describe(n, p) {
@@ -239,8 +257,7 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
     const stats = el('div', 'stats');
     [[pct(p.p_local_aj), 'Gana ' + p.local], [pct(p.p_empate_aj), 'Empate'], [pct(p.p_visita_aj), 'Gana ' + p.visitante],
       [pct(p.over_2_5), 'Más de 2.5 goles'],
-      p.ama_linea != null ? [pct(p.ama_mas), 'Más de ' + p.ama_linea + ' amarillas'] : null,
-      p.fal_linea != null ? [pct(p.fal_mas), 'Más de ' + p.fal_linea + ' faltas'] : null]
+      p.ama_linea != null ? [pct(p.ama_mas), 'Más de ' + p.ama_linea + ' amarillas'] : null]
       .filter(Boolean).forEach(([v, l]) => { const s = el('div', 'stat'); s.append(el('b', null, v), el('span', null, l)); stats.append(s); });
     box.append(stats);
 
@@ -300,7 +317,7 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
     fsF.append(sf);
     g1.append(fsF, seg({ id: 'n-conf', label: 'Confianza' }, [['baja', 'Baja'], ['media', 'Media'], ['alta', 'Alta']], v.confianza));
     f.append(g1);
-    const merOpts = Object.entries(MERCADOS).filter(([k]) => (k !== 'amarillas' || p.ama_linea != null) && (k !== 'faltas' || p.fal_linea != null)).map(([k, m]) => [k, m.lab]);
+    const merOpts = Object.entries(MERCADOS).filter(([k]) => (k !== 'amarillas' || p.ama_linea != null)).map(([k, m]) => [k, m.lab]);
     f.append(seg({ id: 'n-mer', label: 'Mercado' }, merOpts, v.mercado));
     const dirBox = el('div');
     dirBox.id = 'dir-box';
@@ -369,7 +386,7 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
         st.editId = null;
         drawFicha();
         const m2 = $('n-msg');
-        if (m2) m2.textContent = 'Nota guardada. Aparece en el dashboard con la próxima actualización (11:59 o 23:59).';
+        if (m2) m2.textContent = 'Nota guardada. Aparece en el dashboard con la próxima actualización (00:00, 06:00, 12:00 o 18:00).';
       } catch (err) {
         ok.disabled = false;
         if (err && err.code === 'invalid_argument') { st.canWrite = false; msg.textContent = 'No tienes permiso para guardar notas en esta página.'; }
@@ -380,6 +397,100 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
     });
     return f;
   }
+
+  // ---- mis picks (privados: data/users/<yo>) ----
+  const hash32 = (str, seed) => { let h = seed >>> 0; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h.toString(16).padStart(8, '0'); };
+  const pickId = (k) => { const t = k.clave + '|' + k.codigo + '|' + k.fecha; return 'pick-' + hash32(t, 2166136261) + hash32(t, 2654435761); };
+  const empezado = (k) => new Date(k.fecha + 'T' + (k.hora || '00:00') + ':00') <= new Date();
+  function leerCodigo(code) {
+    try {
+      const b64 = String(code).trim().replace(/^#?picks=/, '').replace(/-/g, '+').replace(/_/g, '/');
+      const bin = atob(b64 + '='.repeat((4 - b64.length % 4) % 4));
+      const arr = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+      if (!Array.isArray(arr)) return null;
+      const str = (v, n) => (typeof v === 'string' ? v.slice(0, n) : '');
+      const out = arr.slice(0, 50).map((x) => ({ clave: str(x.c, 160), codigo: str(x.s, 60), fecha: str(x.f, 10), hora: str(x.h, 5),
+        liga: str(x.l, 60), partido: str(x.p, 120), mercado: str(x.m, 140), prob: Number.isFinite(Number(x.q)) ? Number(x.q) : null }))
+        .filter((k) => k.clave.split('|').length === 3 && k.codigo && /^\d{4}-\d{2}-\d{2}$/.test(k.fecha));
+      return out.length ? out : null;
+    } catch (e) { return null; }
+  }
+  function drawRevisar() {
+    const box = $('picks-revisar');
+    box.replaceChildren();
+    if (!st.porGuardar) return;
+    const nuevos = st.porGuardar.filter((k) => !empezado(k));
+    const w = el('div', 'picks-box');
+    w.append(el('h3', null, 'Lista recibida: ' + st.porGuardar.length + (st.porGuardar.length === 1 ? ' pick' : ' picks')));
+    st.porGuardar.forEach((k) => {
+      const d = el('div', 'pick');
+      d.append(el('b', null, k.mercado + (k.prob != null ? ' · ' + pct(k.prob) : '')),
+        el('small', null, k.partido + ' · ' + k.liga + ' · ' + fmtDia(k.fecha) + (k.hora ? ' ' + k.hora : '') + (empezado(k) ? ' · ya empezó, no se guarda' : '')));
+      w.append(d);
+    });
+    const acts = el('div', 'actions');
+    const ok = el('button', 'primary', nuevos.length ? 'Guardar ' + nuevos.length + (nuevos.length === 1 ? ' pick' : ' picks') : 'Nada que guardar');
+    ok.type = 'button';
+    ok.disabled = !nuevos.length || !st.db || !st.me;
+    const no = el('button', null, 'Descartar');
+    no.type = 'button';
+    const msg = el('span', 'msg', !st.db || !st.me ? 'Abre esta página con tu cuenta de claude.ai para guardar.' : '');
+    no.addEventListener('click', () => { st.porGuardar = null; drawRevisar(); });
+    ok.addEventListener('click', async () => {
+      ok.disabled = true;
+      msg.className = 'msg'; msg.textContent = 'Guardando…';
+      try {
+        const now = new Date().toISOString();
+        for (const k of nuevos) {
+          await st.db.collection('data/users/' + st.me).doc(pickId(k)).set({ ...k, guardado: now });
+        }
+        st.porGuardar = null;
+        drawRevisar();
+        $('picks-msg').className = 'msg';
+        $('picks-msg').textContent = 'Picks guardados. Se evalúan al día siguiente del partido en «Día anterior».';
+      } catch (e) {
+        ok.disabled = false;
+        msg.className = 'msg err';
+        msg.textContent = e && e.code === 'quota_exceeded' ? 'Llegaste al límite de picks guardados: quita algunos.' : 'No se pudo guardar. Revisa tu conexión e inténtalo de nuevo.';
+      }
+    });
+    acts.append(ok, no, msg);
+    w.append(acts);
+    box.append(w);
+  }
+  function drawPicks() {
+    const box = $('picks-lista');
+    box.replaceChildren();
+    if (!st.db) return;
+    const hace7 = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+    const ks = st.picks.filter((k) => String(k.fecha) >= hace7)
+      .sort((a, b) => (String(a.fecha) + a.hora).localeCompare(String(b.fecha) + b.hora) || String(a.partido).localeCompare(String(b.partido)));
+    box.append(el('h3', null, ks.length ? 'Guardados (últimos 7 días)' : 'Todavía no tienes picks guardados'));
+    ks.forEach((k) => {
+      const d = el('div', 'pick');
+      d.append(el('b', null, k.mercado + (k.prob != null ? ' · ' + pct(k.prob) : '')),
+        el('small', null, k.partido + ' · ' + fmtDia(k.fecha) + (k.hora ? ' ' + k.hora : '') + (empezado(k) ? ' · se evalúa en «Día anterior»' : ' · pendiente')));
+      if (!empezado(k)) {
+        const acts = el('div', 'acts');
+        const x = el('button', null, 'Quitar');
+        x.type = 'button';
+        x.addEventListener('click', async () => {
+          x.disabled = true;
+          try { await st.db.collection('data/users/' + st.me).doc(k.id).delete(); } catch (e) { x.disabled = false; }
+        });
+        acts.append(x);
+        d.append(acts);
+      }
+      box.append(d);
+    });
+  }
+  $('picks-leer').addEventListener('click', () => {
+    const ks = leerCodigo($('picks-code').value);
+    $('picks-msg').className = ks ? 'msg' : 'msg err';
+    $('picks-msg').textContent = ks ? '' : 'El código no es válido: cópialo completo desde «Guardar mis picks» del dashboard.';
+    st.porGuardar = ks;
+    drawRevisar();
+  });
 
   async function borrar(id) {
     try { await st.db.doc('notas/' + id).delete(); }
@@ -441,8 +552,8 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
 
   function draw() {
     $('actualizado').textContent = st.actualizado
-      ? 'Partidos de la actualización del ' + new Date(st.actualizado).toLocaleString('es', { dateStyle: 'long', timeStyle: 'short' }) + '. Se renuevan a las 11:59 y 23:59.'
-      : (st.db ? 'Todavía no hay partidos publicados. Llegan con la próxima actualización (11:59 o 23:59).' : 'Abre esta página con tu cuenta de claude.ai para ver los partidos y escribir notas.');
+      ? 'Partidos de la actualización del ' + new Date(st.actualizado).toLocaleString('es', { dateStyle: 'long', timeStyle: 'short' }) + '. Se renuevan a las 00:00, 06:00, 12:00 y 18:00.'
+      : (st.db ? 'Todavía no hay partidos publicados. Llegan con la próxima actualización (00:00, 06:00, 12:00 o 18:00).' : 'Abre esta página con tu cuenta de claude.ai para ver los partidos y escribir notas.');
     drawFilters();
     drawList();
     if (!document.getElementById('nota-form')?.contains(document.activeElement)) drawFicha();
@@ -453,6 +564,8 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
   $('f-ver').addEventListener('change', (e) => { st.ver = e.target.value; drawList(); });
 
   (async () => {
+    const h = location.hash.match(/picks=([A-Za-z0-9_-]+)/);
+    if (h) { st.porGuardar = leerCodigo(h[1]); drawRevisar(); if (st.porGuardar) $('mis-picks').scrollIntoView(); }
     draw();
     if (!window.claude?.use) return;
     const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
@@ -471,6 +584,13 @@ td.n, th.n { text-align: right; font-family: var(--f-data); }
       draw();
     }, () => draw());
     db.doc('datos/rendimiento').onSnapshot((s) => { st.rend = s.exists ? s.data() : null; drawHist(); }, () => {});
+    if (st.me) {
+      db.collection('data/users/' + st.me).onSnapshot((q) => {
+        st.picks = q.docs.filter((d) => d.id.startsWith('pick-')).map((d) => ({ id: d.id, ...d.data() }));
+        drawPicks();
+      }, () => {});
+    }
+    drawRevisar();
     db.collection('notas').onSnapshot((q) => {
       st.notas = q.docs.map((d) => ({ id: d.id, ...d.data() }));
       draw();

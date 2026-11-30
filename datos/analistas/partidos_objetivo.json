@@ -1,0 +1,1042 @@
+[
+{
+"liga": "SAU",
+"liga_nombre": "Saudi Pro League",
+"fecha": "2026-11-27",
+"hora": "06:15",
+"local": "Al Kholood",
+"visitante": "Al Khaleej"
+},
+{
+"liga": "SAU",
+"liga_nombre": "Saudi Pro League",
+"fecha": "2026-11-27",
+"hora": "08:20",
+"local": "Al Qadsiah",
+"visitante": "Al Fayha"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-27",
+"hora": "11:00",
+"local": "Alanyaspor",
+"visitante": "Konyaspor"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-27",
+"hora": "11:00",
+"local": "Rizespor",
+"visitante": "Kasimpasa"
+},
+{
+"liga": "SAU",
+"liga_nombre": "Saudi Pro League",
+"fecha": "2026-11-27",
+"hora": "11:30",
+"local": "Al Ittihad",
+"visitante": "Neom SC"
+},
+{
+"liga": "AUT",
+"liga_nombre": "Bundesliga de Austria",
+"fecha": "2026-11-27",
+"hora": "12:30",
+"local": "Grazer AK",
+"visitante": "Altach"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-27",
+"hora": "13:00",
+"local": "Groningen",
+"visitante": "Willem II"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-27",
+"hora": "13:30",
+"local": "Werder Bremen",
+"visitante": "Borussia Mönchengladbach"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-27",
+"hora": "13:45",
+"local": "Oud-Heverlee Leuven",
+"visitante": "Kortrijk"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-27",
+"hora": "13:45",
+"local": "Brest",
+"visitante": "Paris FC"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-27",
+"hora": "13:45",
+"local": "Venezia",
+"visitante": "Bologna"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-27",
+"hora": "14:00",
+"local": "Nottingham Forest",
+"visitante": "Chelsea"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-27",
+"hora": "14:00",
+"local": "Levante",
+"visitante": "Racing de Santander"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-27",
+"hora": "14:15",
+"local": "Marítimo",
+"visitante": "Nacional"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-27",
+"hora": "17:00",
+"local": "Fluminense",
+"visitante": "Cruzeiro"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-27",
+"hora": "19:00",
+"local": "Columbus Crew",
+"visitante": "Inter Miami"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-27",
+"hora": "21:00",
+"local": "Real Salt Lake",
+"visitante": "Vancouver Whitecaps"
+},
+{
+"liga": "SAU",
+"liga_nombre": "Saudi Pro League",
+"fecha": "2026-11-28",
+"hora": "06:15",
+"local": "Al Hazem",
+"visitante": "Al Nassr"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-28",
+"hora": "07:00",
+"local": "Betis",
+"visitante": "Rayo Vallecano"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-28",
+"hora": "07:00",
+"local": "Samsunspor",
+"visitante": "Genclerbirligi"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-28",
+"hora": "08:00",
+"local": "Frosinone",
+"visitante": "Parma"
+},
+{
+"liga": "SAU",
+"liga_nombre": "Saudi Pro League",
+"fecha": "2026-11-28",
+"hora": "08:20",
+"local": "Al Ettifaq",
+"visitante": "Al Hilal"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-28",
+"hora": "08:30",
+"local": "Colonia",
+"visitante": "Elversberg"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-28",
+"hora": "08:30",
+"local": "Hamburg",
+"visitante": "Bayern Múnich"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-28",
+"hora": "08:30",
+"local": "Mainz",
+"visitante": "Union Berlin"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-28",
+"hora": "08:30",
+"local": "Paderborn",
+"visitante": "Schalke 04"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-28",
+"hora": "09:00",
+"local": "Westerlo",
+"visitante": "RAAL La Louviere"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-28",
+"hora": "09:00",
+"local": "Leeds",
+"visitante": "Coventry"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-28",
+"hora": "09:00",
+"local": "Manchester United",
+"visitante": "Brentford"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-28",
+"hora": "09:15",
+"local": "Málaga",
+"visitante": "Athletic Club"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-28",
+"hora": "09:30",
+"local": "Excelsior",
+"visitante": "Telstar"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-28",
+"hora": "09:30",
+"local": "Arouca",
+"visitante": "Rio Ave"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-28",
+"hora": "09:30",
+"local": "Moreirense",
+"visitante": "Santa Clara"
+},
+{
+"liga": "AUT",
+"liga_nombre": "Bundesliga de Austria",
+"fecha": "2026-11-28",
+"hora": "10:00",
+"local": "Austria Vienna",
+"visitante": "Wolfsberger AC"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-28",
+"hora": "10:00",
+"local": "Gaziantep",
+"visitante": "Amedspor"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-28",
+"hora": "10:15",
+"local": "Angers",
+"visitante": "Lens"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-28",
+"hora": "11:00",
+"local": "Torino",
+"visitante": "Lazio"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-28",
+"hora": "11:15",
+"local": "Cercle Brugge",
+"visitante": "Mechelen"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-28",
+"hora": "11:30",
+"local": "Stuttgart",
+"visitante": "Eintracht Fráncfort"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-28",
+"hora": "11:30",
+"local": "Ipswich",
+"visitante": "Aston Villa"
+},
+{
+"liga": "SAU",
+"liga_nombre": "Saudi Pro League",
+"fecha": "2026-11-28",
+"hora": "11:30",
+"local": "Al Ahli",
+"visitante": "Al Taawoun"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-28",
+"hora": "11:30",
+"local": "Elche",
+"visitante": "Atlético de Madrid"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-28",
+"hora": "11:30",
+"local": "Charlotte",
+"visitante": "Chicago Fire"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-28",
+"hora": "11:45",
+"local": "PSV",
+"visitante": "Go Ahead Eagles"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-28",
+"hora": "12:00",
+"local": "Académico de Viseu",
+"visitante": "Alverca"
+},
+{
+"liga": "AUT",
+"liga_nombre": "Bundesliga de Austria",
+"fecha": "2026-11-28",
+"hora": "12:30",
+"local": "A. Lustenau",
+"visitante": "SK Rapid"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-28",
+"hora": "13:30",
+"local": "Houston Dynamo",
+"visitante": "San Jose Earthquakes"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "Lommel SK",
+"visitante": "Waregem"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "Charleroi",
+"visitante": "Beveren"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "Le Havre",
+"visitante": "Strasbourg"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "Le Mans",
+"visitante": "Lille"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "Nice",
+"visitante": "Troyes"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "PSG",
+"visitante": "Lorient"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-28",
+"hora": "13:45",
+"local": "Inter de Milán",
+"visitante": "Genoa"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-28",
+"hora": "14:00",
+"local": "Cambuur",
+"visitante": "Sparta Rotterdam"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-28",
+"hora": "14:00",
+"local": "Real Madrid",
+"visitante": "Alavés"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-28",
+"hora": "14:30",
+"local": "Vitória de Guimarães",
+"visitante": "Estrela"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-28",
+"hora": "15:30",
+"local": "Philadelphia Union",
+"visitante": "New England Revolution"
+},
+{
+"liga": "ARG",
+"liga_nombre": "Liga Profesional Argentina",
+"fecha": "2026-11-28",
+"hora": "17:00",
+"local": "Velez Sarsfield",
+"visitante": "Independiente"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-28",
+"hora": "17:30",
+"local": "FC Cincinnati",
+"visitante": "Nashville SC"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-28",
+"hora": "18:00",
+"local": "Botafogo RJ",
+"visitante": "Bahia"
+},
+{
+"liga": "ARG",
+"liga_nombre": "Liga Profesional Argentina",
+"fecha": "2026-11-28",
+"hora": "19:00",
+"local": "Instituto",
+"visitante": "River Plate"
+},
+{
+"liga": "MEX",
+"liga_nombre": "Liga MX",
+"fecha": "2026-11-28",
+"hora": "19:00",
+"local": "Atlas",
+"visitante": "Toluca"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-28",
+"hora": "19:30",
+"local": "Los Angeles FC",
+"visitante": "St. Louis City"
+},
+{
+"liga": "MEX",
+"liga_nombre": "Liga MX",
+"fecha": "2026-11-28",
+"hora": "21:10",
+"local": "América",
+"visitante": "Monterrey"
+},
+{
+"liga": "USA",
+"liga_nombre": "MLS",
+"fecha": "2026-11-28",
+"hora": "21:30",
+"local": "Portland Timbers",
+"visitante": "FC Dallas"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-29",
+"hora": "04:30",
+"local": "Corum",
+"visitante": "Kocaelispor"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-29",
+"hora": "05:15",
+"local": "Den Haag",
+"visitante": "Utrecht"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-29",
+"hora": "05:30",
+"local": "Udinese",
+"visitante": "Fiorentina"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-29",
+"hora": "06:00",
+"local": "Everton",
+"visitante": "Liverpool"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-29",
+"hora": "06:30",
+"local": "St Truiden",
+"visitante": "Genk"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-29",
+"hora": "07:00",
+"local": "Valencia",
+"visitante": "Osasuna"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-29",
+"hora": "07:00",
+"local": "Eyupspor",
+"visitante": "Buyuksehyr"
+},
+{
+"liga": "AUT",
+"liga_nombre": "Bundesliga de Austria",
+"fecha": "2026-11-29",
+"hora": "07:30",
+"local": "Sturm Graz",
+"visitante": "Tirol"
+},
+{
+"liga": "AUT",
+"liga_nombre": "Bundesliga de Austria",
+"fecha": "2026-11-29",
+"hora": "07:30",
+"local": "Ried",
+"visitante": "Hartberg"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-29",
+"hora": "07:30",
+"local": "Feyenoord",
+"visitante": "Ajax"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-29",
+"hora": "07:30",
+"local": "For Sittard",
+"visitante": "Heerenveen"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-29",
+"hora": "08:00",
+"local": "Auxerre",
+"visitante": "Marseille"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-29",
+"hora": "08:00",
+"local": "Sassuolo",
+"visitante": "Napoli"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-29",
+"hora": "08:05",
+"local": "Brighton",
+"visitante": "Newcastle"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-29",
+"hora": "08:05",
+"local": "Crystal Palace",
+"visitante": "Hull"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-29",
+"hora": "08:05",
+"local": "Fulham",
+"visitante": "Bournemouth"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-29",
+"hora": "08:05",
+"local": "Sunderland",
+"visitante": "Tottenham"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-29",
+"hora": "08:30",
+"local": "Freiburg",
+"visitante": "RB Leipzig"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-29",
+"hora": "09:00",
+"local": "Antwerp",
+"visitante": "Anderlecht"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-29",
+"hora": "09:15",
+"local": "Deportivo La Coruña",
+"visitante": "Barcelona"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-29",
+"hora": "09:45",
+"local": "Zwolle",
+"visitante": "AZ Alkmaar"
+},
+{
+"liga": "AUT",
+"liga_nombre": "Bundesliga de Austria",
+"fecha": "2026-11-29",
+"hora": "10:00",
+"local": "Salzburg",
+"visitante": "LASK"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-29",
+"hora": "10:00",
+"local": "Fenerbahce",
+"visitante": "Erzurumspor"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-29",
+"hora": "10:15",
+"local": "Toulouse",
+"visitante": "Rennes"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-29",
+"hora": "10:30",
+"local": "Hoffenheim",
+"visitante": "Augsburg"
+},
+{
+"liga": "E0",
+"liga_nombre": "Premier League",
+"fecha": "2026-11-29",
+"hora": "10:30",
+"local": "Arsenal",
+"visitante": "Manchester City"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-29",
+"hora": "11:00",
+"local": "Roma",
+"visitante": "Monza"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-29",
+"hora": "11:30",
+"local": "Standard",
+"visitante": "Brujas"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-29",
+"hora": "11:30",
+"local": "Celta de Vigo",
+"visitante": "Villarreal"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-29",
+"hora": "12:00",
+"local": "Gil Vicente",
+"visitante": "Estoril"
+},
+{
+"liga": "B1",
+"liga_nombre": "Primera División de Bélgica",
+"fecha": "2026-11-29",
+"hora": "12:15",
+"local": "St. Gilloise",
+"visitante": "Gent"
+},
+{
+"liga": "D1",
+"liga_nombre": "Bundesliga",
+"fecha": "2026-11-29",
+"hora": "12:30",
+"local": "Borussia Dortmund",
+"visitante": "Bayer Leverkusen"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-29",
+"hora": "13:00",
+"local": "Coritiba",
+"visitante": "Flamengo RJ"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-29",
+"hora": "13:00",
+"local": "Vitoria",
+"visitante": "Santos"
+},
+{
+"liga": "N1",
+"liga_nombre": "Eredivisie",
+"fecha": "2026-11-29",
+"hora": "13:00",
+"local": "Nijmegen",
+"visitante": "Twente"
+},
+{
+"liga": "F1",
+"liga_nombre": "Ligue 1",
+"fecha": "2026-11-29",
+"hora": "13:45",
+"local": "Lyon",
+"visitante": "Monaco"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-29",
+"hora": "13:45",
+"local": "Como",
+"visitante": "Juventus"
+},
+{
+"liga": "ARG",
+"liga_nombre": "Liga Profesional Argentina",
+"fecha": "2026-11-29",
+"hora": "14:00",
+"local": "Rosario Central",
+"visitante": "Barracas Central"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-29",
+"hora": "14:00",
+"local": "Real Sociedad",
+"visitante": "Sevilla"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-29",
+"hora": "14:30",
+"local": "Porto",
+"visitante": "Sporting de Lisboa"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-29",
+"hora": "15:30",
+"local": "Corinthians",
+"visitante": "Gremio"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-29",
+"hora": "15:30",
+"local": "Internacional",
+"visitante": "Bragantino"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-29",
+"hora": "15:30",
+"local": "Mirassol",
+"visitante": "Athletico-PR"
+},
+{
+"liga": "BRA",
+"liga_nombre": "Brasileirão",
+"fecha": "2026-11-29",
+"hora": "16:30",
+"local": "Atletico-MG",
+"visitante": "Vasco"
+},
+{
+"liga": "ARG",
+"liga_nombre": "Liga Profesional Argentina",
+"fecha": "2026-11-29",
+"hora": "17:30",
+"local": "Boca Juniors",
+"visitante": "Gimnasia L.P."
+},
+{
+"liga": "MEX",
+"liga_nombre": "Liga MX",
+"fecha": "2026-11-29",
+"hora": "19:07",
+"local": "Chivas",
+"visitante": "Pachuca"
+},
+{
+"liga": "MEX",
+"liga_nombre": "Liga MX",
+"fecha": "2026-11-29",
+"hora": "21:00",
+"local": "Cruz Azul",
+"visitante": "León"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-30",
+"hora": "10:00",
+"local": "Goztep",
+"visitante": "Trabzonspor"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-30",
+"hora": "11:30",
+"local": "Lecce",
+"visitante": "Atalanta"
+},
+{
+"liga": "T1",
+"liga_nombre": "Superliga de Turquía",
+"fecha": "2026-11-30",
+"hora": "12:00",
+"local": "Besiktas",
+"visitante": "Galatasaray"
+},
+{
+"liga": "I1",
+"liga_nombre": "Serie A",
+"fecha": "2026-11-30",
+"hora": "13:45",
+"local": "Cagliari",
+"visitante": "AC Milan"
+},
+{
+"liga": "SP1",
+"liga_nombre": "LaLiga",
+"fecha": "2026-11-30",
+"hora": "14:00",
+"local": "Espanyol",
+"visitante": "Getafe"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-30",
+"hora": "14:15",
+"local": "Benfica",
+"visitante": "Famalicão"
+},
+{
+"liga": "P1",
+"liga_nombre": "Primeira Liga",
+"fecha": "2026-11-30",
+"hora": "14:15",
+"local": "Casa Pia",
+"visitante": "Sporting de Braga"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "12:00",
+"local": "Antequera CF",
+"visitante": "Levante"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "12:00",
+"local": "Reus FC Reddis",
+"visitante": "Racing de Santander"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "12:30",
+"local": "Huesca",
+"visitante": "Girona"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "13:00",
+"local": "Albacete",
+"visitante": "Las Palmas"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "13:00",
+"local": "Ponferradina",
+"visitante": "Andorra"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "14:00",
+"local": "CD Extremadura",
+"visitante": "Betis"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "14:00",
+"local": "CE Europa",
+"visitante": "Rayo Vallecano"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "14:00",
+"local": "Cartagena",
+"visitante": "Elche"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "14:00",
+"local": "Gimnástica Torrelavega",
+"visitante": "Alavés"
+},
+{
+"liga": "CDR",
+"liga_nombre": "Copa del Rey",
+"fecha": "2026-12-01",
+"hora": "14:00",
+"local": "Numancia",
+"visitante": "Athletic Club"
+}
+]

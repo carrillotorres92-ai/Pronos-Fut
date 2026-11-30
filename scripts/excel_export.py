@@ -129,12 +129,11 @@ def main():
         ("Ambos marcan", "ambos_marcan", PCT),
         ("1T Local", "ht_local", PCT), ("1T Empate", "ht_empate", PCT), ("1T Visita", "ht_visita", PCT),
     ]
-    for nom, k in (("Tiros puerta", "tap"), ("Córners", "cor"), ("Amarillas", "ama"), ("Faltas", "fal")):
+    for nom, k in (("Tiros puerta", "tap"), ("Córners", "cor"), ("Amarillas", "ama")):
         cp += [(f"{nom} Local", f"{k}_local", DEC1), (f"{nom} Visita", f"{k}_visita", DEC1)]
         cp += [(f"{nom} total", (lambda n: lambda f, r: f"={L(n + ' Local')}{f}+{L(n + ' Visita')}{f}")(nom), DEC1)]
     cp += [
         ("Línea amarillas", "ama_linea", DEC1), ("P más amarillas", "ama_mas", PCT),
-        ("Línea faltas", "fal_linea", DEC1), ("P más faltas", "fal_mas", PCT),
         ("Marcador más probable", "esc1_marcador", None), ("P marcador", "esc1_prob_marcador", PCT),
         ("Árbitro", "arbitro", None), ("Clásico", "clasico", None),
         ("Elo Local", "elo_local", ENT), ("Elo Visita", "elo_visita", ENT),

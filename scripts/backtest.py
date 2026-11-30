@@ -17,6 +17,7 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
+from europa import CON_INFERIOR, COPAS_POOL, INFERIOR, a_inferior, equipos_liga
 from fd_common import DATA_DIR, league_name, load_league, played
 from models import blend, implied_probs, markets, score_matrix_from
 from stat_models import ALPHA, TEAM_WEIGHT, W_TOTALS, MatchModel, xi_for
@@ -64,16 +65,19 @@ def main():
                     help="Peso del modelo frente a la frecuencia de la liga en mercados de totales")
     ap.add_argument("--json", action="store_true",
                     help="Guardar el resumen en futbol_data/<LIGA>_backtest.json (lo usa dashboard_export.py)")
+    ap.add_argument("--dump", help="CSV con las probabilidades 1X2 de cada componente por partido (para stacking.py)")
     a = ap.parse_args()
     if a.xi is None:
         a.xi = xi_for(a.league)
 
     df = played(load_league(a.league)).sort_values("date").reset_index(drop=True)
-    cup = a.league.upper() == "UCL"  # conjunto europeo: se entrena con todo y se evalúa solo la Champions
+    code = a.league.upper()
+    cup = code in COPAS_POOL  # conjunto de la copa: se entrena con todo y se evalúa solo la copa
+    inferior = code in CON_INFERIOR
     if cup:
         seasons = sorted(df.season.unique())
-        ucl = df[(df.league == "UCL") & (df.season >= seasons[-3])]
-        start = int(ucl.index[0]) if a.test_matches == 0 else int(df.index[df.league == "UCL"][-a.test_matches])
+        ucl = df[(df.league == code) & (df.season >= seasons[-3])]
+        start = int(ucl.index[0]) if a.test_matches == 0 else int(df.index[df.league == code][-a.test_matches])
     elif a.test_matches:
         start = len(df) - a.test_matches
     else:
@@ -84,7 +88,7 @@ def main():
     start = max(start, 200)
     test = df.iloc[start:]
     if cup:
-        test = test[test.league == "UCL"]
+        test = test[test.league == code]
     print(f"{a.league.upper()} {league_name(a.league)}: entrenando con datos previos y evaluando "
           f"{len(test)} partidos ({test.date.min():%Y-%m-%d} a {test.date.max():%Y-%m-%d}), "
           f"reentrenando cada {a.refit_days} días…")
@@ -95,9 +99,15 @@ def main():
         t1 = t0 + pd.Timedelta(days=a.refit_days)
         train = df[df.date < t0]
         win = test[(test.date >= t0) & (test.date < t1)]
+        if inferior and len(win):
+            # equipos sin liga en los datos previos -> un solo equipo de categoría inferior;
+            # se evalúan solo los partidos con al menos un equipo de liga
+            dom = equipos_liga(train, code)
+            train, win = a_inferior(train, dom), a_inferior(win, dom)
+            win = win[(win.home != INFERIOR) | (win.away != INFERIOR)]
         if len(win):
             mm = MatchModel(xi=a.xi, w_dc=a.w_dc, alpha=a.alpha, w_totals=a.w_tot).fit(
-                train, ref_date=t0, freq_df=train[train.league == "UCL"] if cup else None)
+                train, ref_date=t0, freq_df=train[train.league == code] if cup else None)
             tb = mm._train  # partidos de los que sale la línea base (en Champions, solo los de Champions)
             tg = tb.hg + tb.ag
             base = {"1x2": ((tb.hg > tb.ag).mean(), (tb.hg == tb.ag).mean(), (tb.hg < tb.ag).mean()),
@@ -123,6 +133,7 @@ def main():
                     continue  # equipo sin historial previo
                 lam_dc, mu_dc = mm.dc.expected_goals(r.home, r.away)
                 row = {"date": r.date, "y": 0 if r.hg > r.ag else 1 if r.hg == r.ag else 2,
+                       "home": r.home, "away": r.away, "hg": int(r.hg), "ag": int(r.ag),
                        "o25": int(r.hg + r.ag > 2.5), "rho": mm.dc.rho,
                        "lam_dc": lam_dc, "mu_dc": mu_dc, "lam_s": np.nan, "mu_s": np.nan,
                        "elo": mm.elo.probs(r.home, r.away), "base": base["1x2"], "base_o25": base["o25"],
@@ -191,6 +202,17 @@ def main():
         names["enst"] = f"Ensamble DC+tiros+Elo"
         order += ["dct", "enst"]
     main_key = "enst" if tiros else "ens"
+
+    if a.dump:
+        al = a.alpha if tiros else 1.0           # goles esperados como los usa el ensamble
+        D = pd.DataFrame({"date": R.date, "y": y, "home": R.home, "away": R.away, "hg": R.hg, "ag": R.ag, "rho": R.rho,
+                          "lam": np.where(has_s, al * R.lam_dc + (1 - al) * R.lam_s.fillna(0), R.lam_dc),
+                          "mu": np.where(has_s, al * R.mu_dc + (1 - al) * R.mu_s.fillna(0), R.mu_dc)})
+        for k in order + ["mkt"]:
+            v = P[k] if k in P else np.array([m if m is not None else (np.nan,) * 3 for m in R.mkt])
+            D[f"{k}_1"], D[f"{k}_x"], D[f"{k}_2"] = v[:, 0], v[:, 1], v[:, 2]
+        D.to_csv(a.dump, index=False)
+        print(f"Probabilidades por componente -> {a.dump}")
 
     T = pd.DataFrame({names[k]: metrics(P[k], y) for k in order}).T
     print(f"\nPartidos evaluados: {len(R)}\n\n## 1X2 (90 minutos)\n")

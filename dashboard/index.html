@@ -1,70 +1,74 @@
-﻿<style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+/* Escala propia, un paso más grande que la del tema; escudos y barras al estilo de las apps de marcadores */
+.lx { --lx-fs-cap: 0.95rem; --lx-fs-body: 1.0625rem; --lx-fs-head: 1.3rem; --lx-fs-title: clamp(1.75rem, 1.2rem + 1.6vw, 2.35rem); --lx-fs-hero: clamp(2.2rem, 1.4rem + 2.6vw, 3.2rem);
+  --lx-ease: cubic-bezier(.2, .7, .2, 1); --lx-lift: 0 6px 18px -10px color-mix(in srgb, var(--color-fg) 45%, transparent); }
 .lx { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); }
-.lx-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
-.lx-take { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; font-size: var(--cds-font-size-body); }
+.lx-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-title); margin: 0; text-wrap: balance; }
+.lx-take { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; font-size: var(--lx-fs-body); }
 .lx-tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); }
-.lx-tab { font: inherit; font-size: var(--cds-font-size-body); padding: var(--cds-pad-sm) var(--cds-pad-md); border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); border-radius: var(--cds-radius); cursor: pointer; }
+.lx-tab { font: inherit; font-size: var(--lx-fs-body); padding: var(--cds-pad-sm) var(--cds-pad-md); border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); border-radius: var(--cds-radius); cursor: pointer; }
 .lx-tab[aria-selected="true"] { border-color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
 .lx-tab:focus-visible, .lx-row:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
 .lx-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
-.lx-card h2, .lx-card h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
-.lx-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; }
+.lx-card h2, .lx-card h3 { font-size: var(--lx-fs-head); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.lx-note { color: var(--color-fg-muted); font-size: var(--lx-fs-cap); margin: var(--cds-gap-xs) 0 0; }
 .lx-fiab { display: flex; flex-wrap: wrap; gap: var(--cds-gap-lg); align-items: baseline; }
 .lx-fiab .lx-kpi { display: grid; gap: 2px; }
-.lx-kpi b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
-.lx-kpi span { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.lx-kpi b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-title); font-variant-numeric: tabular-nums; }
+.lx-kpi span { color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
 .lx-main { display: grid; gap: var(--cds-gap-md); }
 @media (min-width: 960px) { .lx-main { grid-template-columns: minmax(17rem, 22rem) minmax(0, 1fr); align-items: start; } }
 .lx-list { display: grid; gap: var(--cds-gap-xs); }
 .lx-row { font: inherit; text-align: left; display: grid; gap: var(--cds-gap-xs); width: 100%; padding: var(--cds-pad-sm) var(--cds-pad-md); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
 .lx-row[aria-pressed="true"] { border-color: var(--color-fg); }
-.lx-row-top { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.lx-row-teams { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
+.lx-row-top { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--lx-fs-cap); color: var(--color-fg-muted); }
+.lx-row-teams { font-weight: var(--cds-font-weight-medium); font-size: var(--lx-fs-body); }
 .lx-stack { display: flex; height: 8px; border-radius: 4px; overflow: hidden; gap: 2px; }
 .lx-stack span { display: block; height: 100%; }
 .lx-stack.big { height: 14px; border-radius: 7px; }
-.lx-legend { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.lx-legend { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--lx-fs-cap); font-variant-numeric: tabular-nums; }
 .lx-detail { display: grid; gap: var(--cds-gap-md); min-width: 0; }
-.lx-match-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.lx-match-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-title); margin: 0; text-wrap: balance; }
 .lx-badges { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin-top: var(--cds-gap-sm); }
-.lx-badge { font-size: var(--cds-font-size-caption); padding: 2px var(--cds-pad-sm); border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); }
+.lx-badge { font-size: var(--lx-fs-cap); padding: 2px var(--cds-pad-sm); border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); }
 .lx-badge.warn { color: var(--color-warn); border-color: currentColor; }
 .lx-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 .lx-outcomes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); }
 .lx-outcome { display: grid; gap: 2px; }
-.lx-outcome b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
-.lx-outcome span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); overflow-wrap: anywhere; }
-.lx-stack-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 4px; }
+.lx-outcome b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-title); font-variant-numeric: tabular-nums; }
+.lx-outcome span { font-size: var(--lx-fs-cap); color: var(--color-fg-muted); overflow-wrap: anywhere; }
+.lx-stack-label { font-size: var(--lx-fs-cap); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 4px; }
 .lx-scen { display: grid; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); }
 .lx-scen-row { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) auto; gap: var(--cds-gap-sm); align-items: center; }
-.lx-scen-score { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
-.lx-scen-label { font-size: var(--cds-font-size-body); }
-.lx-scen-label small { display: block; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.lx-scen-score { font-family: var(--font-anthropic-serif); font-size: var(--lx-fs-title); font-variant-numeric: tabular-nums; }
+.lx-scen-label { font-size: var(--lx-fs-body); }
+.lx-scen-label small { display: block; color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
 .lx-scen-p { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
 .lx-scen-row.top .lx-scen-score { color: var(--color-fg); }
 .lx-scen-row:not(.top) { color: var(--color-fg-muted); }
 .lx-bars { display: grid; gap: var(--cds-gap-xs); margin-top: var(--cds-gap-md); }
-.lx-bar { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) 3.2rem; gap: var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); }
+.lx-bar { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) 3.2rem; gap: var(--cds-gap-sm); align-items: center; font-size: var(--lx-fs-cap); }
 .lx-bar-track { height: 10px; background: var(--cds-chart-grid); border-radius: 5px; overflow: hidden; }
 .lx-bar-fill { height: 100%; border-radius: 5px; }
 .lx-bar-v { text-align: right; font-variant-numeric: tabular-nums; }
 .lx-total { display: flex; align-items: baseline; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
-.lx-total b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
-.lx-total span { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.lx-total b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-title); font-variant-numeric: tabular-nums; }
+.lx-total span { color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
 .lx-mk { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); }
 .lx-mk div { display: grid; gap: 2px; }
-.lx-mk b { font-variant-numeric: tabular-nums; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
-.lx-mk span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.lx-mk b { font-variant-numeric: tabular-nums; font-size: var(--lx-fs-head); font-weight: var(--cds-font-weight-medium); }
+.lx-mk span { font-size: var(--lx-fs-cap); color: var(--color-fg-muted); }
 .lx-fly-head, .lx-fly { display: grid; grid-template-columns: 3rem minmax(0, 1fr) 7.5rem minmax(0, 1fr) 3rem; gap: var(--cds-gap-sm); align-items: center; }
-.lx-fly-head { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-md); }
+.lx-fly-head { font-size: var(--lx-fs-cap); color: var(--color-fg-muted); margin-top: var(--cds-gap-md); }
 .lx-fly-head .r, .lx-fly .r { text-align: right; }
 .lx-fly { padding-block: 6px; border-top: 1px solid var(--color-border-line); font-variant-numeric: tabular-nums; }
-.lx-fly .lab { text-align: center; font-size: var(--cds-font-size-caption); }
+.lx-fly .lab { text-align: center; font-size: var(--lx-fs-cap); }
 .lx-fly .lab small { display: block; color: var(--color-fg-muted); }
 .lx-fly .left, .lx-fly .right { height: 10px; display: flex; }
 .lx-fly .left { justify-content: flex-end; }
 .lx-fly .left span, .lx-fly .right span { display: block; height: 100%; border-radius: 5px; }
-.lx-news { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 0; max-width: 65ch; }
+.lx-news { font-size: var(--lx-fs-body); margin: var(--cds-gap-sm) 0 0; max-width: 65ch; }
 @media (max-width: 520px) {
   .lx-fly-head, .lx-fly { grid-template-columns: 2.6rem minmax(0, 1fr) 5.5rem minmax(0, 1fr) 2.6rem; }
   .lx-bar { grid-template-columns: 4.5rem minmax(0, 1fr) 3rem; }
@@ -77,29 +81,34 @@
 .lx-hoy { margin-left: var(--cds-gap-xs); color: var(--color-ok); border-color: currentColor; vertical-align: middle; }
 .lx-combo-kpis { display: flex; flex-wrap: wrap; gap: var(--cds-gap-lg); margin-top: var(--cds-gap-md); }
 .lx-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); align-items: end; }
-.lx-controls label { display: grid; gap: 2px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 0; }
-.lx-select { font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); max-width: 100%; }
-.lx-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 4px var(--cds-pad-sm); cursor: pointer; white-space: nowrap; }
+.lx-controls label { display: grid; gap: 2px; font-size: var(--lx-fs-cap); color: var(--color-fg-muted); min-width: 0; }
+.lx-select { font: inherit; font-size: var(--lx-fs-body); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); max-width: 100%; }
+.lx-btn { font: inherit; font-size: var(--lx-fs-cap); color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 4px var(--cds-pad-sm); cursor: pointer; white-space: nowrap; }
+.lx-code { font: inherit; font-family: var(--font-mono, monospace); font-size: var(--lx-fs-cap); width: 100%; box-sizing: border-box; color: var(--color-fg-muted); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); resize: vertical; overflow-wrap: anywhere; }
+.lx-guardar { display: grid; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); padding-top: var(--cds-gap-md); border-top: 1px solid var(--color-border-line); }
+.lx-guardar .lx-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); }
+.lx-guardar a.lx-btn { text-decoration: none; font-weight: var(--cds-font-weight-medium); border-color: var(--color-fg); }
+.lx-code { font: inherit; font-family: var(--font-mono, monospace); font-size: var(--cds-font-size-caption); width: 100%; box-sizing: border-box; color: var(--color-fg-muted); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); resize: vertical; overflow-wrap: anywhere; }
 .lx-btn[aria-pressed="true"] { border-color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
 .lx-btn:focus-visible, .lx-opt:focus-visible, .lx-select:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
 .lx-grupo { margin-top: var(--cds-gap-md); }
-.lx-grupo h4 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.lx-grupo h4 { font-size: var(--lx-fs-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
 .lx-opts { display: grid; gap: var(--cds-gap-xs); grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); }
 .lx-opt { font: inherit; text-align: left; display: grid; gap: 2px; padding: var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
 .lx-opt[aria-pressed="true"] { border-color: var(--color-fg); background: var(--color-panel); box-shadow: inset 3px 0 0 var(--color-ok); }
-.lx-opt .t { font-size: var(--cds-font-size-caption); }
+.lx-opt .t { font-size: var(--lx-fs-cap); }
 .lx-opt .v { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-variant-numeric: tabular-nums; }
 .lx-opt .v b { font-weight: var(--cds-font-weight-medium); }
-.lx-opt .v small { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.lx-opt .v small { color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
 .lx-warn { color: var(--color-warn); }
 .lx-hum { color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
 .lx-sem-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
 .lx-sem-card { display: grid; gap: var(--cds-gap-sm); align-content: start; }
 .lx-sem-head { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); align-items: start; }
 .lx-sem-head b { font-weight: var(--cds-font-weight-medium); display: block; overflow-wrap: anywhere; }
-.lx-sem-head small { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-.lx-sem-score { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.lx-sem-rows { display: grid; font-size: var(--cds-font-size-caption); }
+.lx-sem-head small { color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
+.lx-sem-score { font-family: var(--font-anthropic-serif); font-size: var(--lx-fs-title); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lx-sem-rows { display: grid; font-size: var(--lx-fs-cap); }
 .lx-sem-row { display: grid; grid-template-columns: 7rem minmax(0, 1fr) minmax(0, 1fr); gap: var(--cds-gap-sm); padding: 5px 0; border-top: 1px solid var(--color-border-line); font-variant-numeric: tabular-nums; }
 .lx-sem-hdr { color: var(--color-fg-muted); border-top: 0; }
 .lx-sem-txt { overflow-wrap: anywhere; }
@@ -107,38 +116,537 @@
 .lx-sem-no { color: var(--color-bad); }
 .lx-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .lx-table-wrap { overflow-x: auto; }
-.lx-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.lx-table { width: 100%; border-collapse: collapse; font-size: var(--lx-fs-cap); font-variant-numeric: tabular-nums; }
 .lx-table th { text-align: left; color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); padding: 6px 6px 6px 0; border-bottom: 1px solid var(--color-border-line); }
 .lx-table td { padding: 6px 6px 6px 0; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
 .lx-table td small { display: block; color: var(--color-fg-muted); }
 .lx-table .num { text-align: right; white-space: nowrap; }
 @media (max-width: 520px) { .lx-tab-combos { margin-left: 0; } }
+.lx-subtabs { margin-top: calc(-1 * var(--cds-gap-sm)); padding-left: var(--cds-pad-md); border-left: 2px solid var(--color-border-line); }
+.lx-subtabs .lx-tab { font-size: var(--lx-fs-cap); padding: 4px var(--cds-pad-sm); }
+/* --- escudos --- */
+.lx-crest { width: var(--sz, 28px); height: var(--sz, 28px); flex: none; display: inline-grid; place-items: center; object-fit: contain; }
+span.lx-crest { border-radius: 50%; background: var(--color-bg); border: 1px solid var(--color-border-line); color: var(--color-fg-muted); font-size: calc(var(--sz, 28px) * .38); font-weight: var(--cds-font-weight-medium); letter-spacing: .02em; }
+/* --- pestañas como píldoras --- */
+.lx-tab { border-radius: 999px; transition: background-color .18s, border-color .18s, color .18s, transform .18s var(--lx-ease); }
+.lx-tab:hover { border-color: var(--color-fg-muted); transform: translateY(-1px); }
+.lx-tab[aria-selected="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.lx-subtabs .lx-tab[aria-selected="true"] { background: var(--color-panel); color: var(--color-fg); box-shadow: inset 0 -2px 0 var(--color-fg); }
+/* --- lista de partidos --- */
+.lx-list-tools { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); align-items: center; margin-top: var(--cds-gap-md); }
+.lx-chip { font: inherit; font-size: var(--lx-fs-cap); padding: 3px 12px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg-muted); cursor: pointer; transition: all .15s; }
+.lx-chip:hover { color: var(--color-fg); border-color: var(--color-fg-muted); }
+.lx-chip[aria-pressed="true"] { color: var(--color-fg); border-color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.lx-chip:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.lx-chip.sort { margin-left: auto; }
+.lx-row { gap: 8px; padding: 12px 14px; transition: transform .18s var(--lx-ease), box-shadow .18s, border-color .18s; position: relative; }
+.lx-row:hover { transform: translateY(-2px); box-shadow: var(--lx-lift); border-color: var(--color-fg-muted); }
+.lx-row[aria-pressed="true"] { border-color: var(--color-fg); box-shadow: inset 4px 0 0 var(--color-fg), var(--lx-lift); background: var(--color-panel); }
+.lx-row-team { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: var(--lx-fs-body); }
+.lx-row-team .nm { overflow-wrap: anywhere; line-height: 1.35; }
+.lx-row-team .pc { font-variant-numeric: tabular-nums; color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
+.lx-row-team.fav .nm { font-weight: var(--cds-font-weight-medium); }
+.lx-row-team.fav .pc { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.lx-time { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+.lx-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: calc(var(--lx-fs-cap) * .9); border: 1px solid currentColor; }
+.lx-pill.mkt { color: var(--color-ok); }
+.lx-day { font-size: var(--lx-fs-cap); color: var(--color-fg-muted); text-transform: capitalize; letter-spacing: .03em; padding: 6px 2px 0; }
+.lx-stack span { transition: width .6s var(--lx-ease); }
+.lx-bar-fill, .lx-fly .left span, .lx-fly .right span { transition: width .6s var(--lx-ease); }
+/* --- marcador del partido --- */
+.lx-hero { position: relative; overflow: hidden; }
+.lx-hero::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(60% 120% at 0% 0%, color-mix(in srgb, var(--c-local, transparent) 16%, transparent), transparent 70%),
+              radial-gradient(60% 120% at 100% 0%, color-mix(in srgb, var(--c-visita, transparent) 16%, transparent), transparent 70%); }
+.lx-hero > * { position: relative; }
+.lx-hero-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; color: var(--color-fg-muted); font-size: var(--lx-fs-cap); text-align: center; }
+.lx-board { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: var(--cds-gap-md); align-items: center; margin-top: var(--cds-gap-md); }
+.lx-side { display: grid; justify-items: center; gap: 8px; text-align: center; min-width: 0; }
+.lx-side .lx-match-title { font-size: var(--lx-fs-head); font-family: var(--font-anthropic-sans); font-weight: var(--cds-font-weight-medium); overflow-wrap: anywhere; }
+.lx-side b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-hero); line-height: 1; font-variant-numeric: tabular-nums; }
+.lx-side small { color: var(--color-fg-muted); font-size: var(--lx-fs-cap); }
+.lx-mid { display: grid; justify-items: center; gap: 4px; color: var(--color-fg-muted); }
+.lx-mid .vs { font-size: var(--lx-fs-cap); letter-spacing: .2em; }
+.lx-mid b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--lx-fs-title); color: var(--color-fg); font-variant-numeric: tabular-nums; }
+.lx-mid small { font-size: var(--lx-fs-cap); }
+.lx-hero .lx-stack.big { margin-top: var(--cds-gap-md); height: 16px; border-radius: 8px; }
+.lx-hero .lx-badges { justify-content: center; }
+@media (max-width: 520px) { .lx-board { gap: var(--cds-gap-sm); } .lx-side .lx-crest { --sz: 52px !important; } }
+/* --- dona 1X2 --- */
+.lx-donut-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); align-items: center; margin-top: var(--cds-gap-md); }
+.lx-donut { width: min(100%, 12rem); justify-self: center; }
+.lx-donut svg { display: block; width: 100%; height: auto; overflow: visible; }
+.lx-donut path { cursor: pointer; transition: opacity .2s, transform .2s var(--lx-ease); transform-origin: center; }
+.lx-donut path.dim { opacity: .35; }
+.lx-donut path.on { transform: scale(1.04); }
+.lx-donut .c1 { font-family: var(--font-anthropic-serif); font-size: 30px; fill: var(--color-fg); }
+.lx-donut .c2 { font-size: 11px; fill: var(--color-fg-muted); }
+.lx-outcomes.side { grid-template-columns: 1fr; margin-top: 0; gap: 6px; }
+.lx-outcomes.side .lx-outcome { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--cds-radius); cursor: default; transition: background-color .15s; }
+.lx-outcomes.side .lx-outcome.on { background: var(--color-bg); }
+.lx-outcomes.side .lx-outcome b { font-size: var(--lx-fs-head); }
+.lx-outcomes.side .lx-outcome span { font-size: var(--lx-fs-body); color: var(--color-fg); overflow-wrap: normal; }
+.lx-dot { width: 12px; height: 12px; border-radius: 50%; }
+.lx-sem-head .lx-crest { vertical-align: middle; }
+.lx-sem-teams { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+/* ===== Tema oscuro con acento lima (inspirado en paneles de apuestas deportivas). Un solo look,
+   independiente del tema del visor: todos los colores se redefinen dentro de .lx ===== */
+.lx { --lx-ink: #0b0c09; --lx-card: #171a14; --lx-card2: #20241b; --lx-line: rgba(236, 244, 214, .09);
+  --lx-lime: #d4f02f; --lx-lime-ink: #10120a; --lx-orange: #f5a524; --lx-red: #ef4b3f; --lx-white: #f1f4ea; --lx-mute: #9ca393;
+  --lx-c-local: var(--lx-lime); --lx-c-empate: #5d6356; --lx-c-visita: var(--lx-orange);
+  --color-fg: var(--lx-white); --color-fg-muted: var(--lx-mute); --color-bg: #10120e; --color-panel: var(--lx-card);
+  --color-border-line: var(--lx-line); --color-ok: var(--lx-lime); --color-warn: var(--lx-orange); --color-bad: var(--lx-red);
+  --cds-chart-grid: #2a2e24; --cds-chart-muted: var(--lx-c-empate); --cds-radius: 16px;
+  --lx-lift: 0 10px 28px -14px rgba(212, 240, 47, .35);
+  color-scheme: dark; color: var(--lx-white); border-radius: 30px; padding: clamp(16px, 3vw, 34px);
+  background: radial-gradient(70% 40% at 0% 0%, rgba(212, 240, 47, .09), transparent 60%),
+              radial-gradient(50% 30% at 100% 100%, rgba(245, 165, 36, .06), transparent 60%), var(--lx-ink); }
+.lx a { color: var(--lx-lime); }
+.lx-head h1 { font-family: var(--font-anthropic-sans); font-weight: 700; letter-spacing: -.02em; }
+.lx-kpi b, .lx-side b, .lx-mid b, .lx-outcome b, .lx-total b, .lx-scen-score, .lx-sem-score, .lx-donut .c1, .lx-gauge .g1 {
+  font-family: var(--font-anthropic-sans) !important; font-weight: 700 !important; letter-spacing: -.01em; }
+.lx-card { background: linear-gradient(165deg, var(--lx-card2), var(--lx-card) 55%); border: 1px solid var(--lx-line); border-radius: 26px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05), 0 18px 40px -30px rgba(0, 0, 0, .9); }
+.lx-card h2, .lx-card h3 { font-weight: 700; letter-spacing: -.01em; }
+/* pestañas: píldoras oscuras; la activa, lima */
+.lx-tab { background: #181b15; border-color: var(--lx-line); color: var(--lx-white); }
+.lx-tab[aria-selected="true"] { background: var(--lx-lime); border-color: var(--lx-lime); color: var(--lx-lime-ink); }
+.lx-subtabs { border-left-color: var(--lx-lime); }
+.lx-subtabs .lx-tab { background: transparent; border-color: transparent; color: var(--lx-mute); }
+.lx-subtabs .lx-tab[aria-selected="true"] { background: transparent; color: var(--lx-lime); box-shadow: inset 0 -2px 0 var(--lx-lime); border-radius: 0; }
+/* KPIs como fichas con ícono y barra de color en la base */
+.lx-fiab, .lx-combo-kpis { gap: var(--cds-gap-sm); align-items: stretch; }
+.lx-kpi { position: relative; overflow: hidden; display: grid; gap: 4px; align-content: start; min-width: 9.5rem; flex: 1 1 9.5rem;
+  padding: 14px 16px 18px; border-radius: 22px; background: linear-gradient(170deg, #22261d, #14170f); border: 1px solid var(--lx-line); }
+.lx-kpi::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 0; height: 4px; border-radius: 4px 4px 0 0; background: var(--kc, var(--lx-lime)); }
+.lx-kpi b { font-size: var(--lx-fs-title); }
+.lx-kpi .ic { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 6px;
+  background: color-mix(in srgb, var(--kc, var(--lx-lime)) 22%, #0d0f0a); color: var(--kc, var(--lx-lime)); font-weight: 700; font-size: 1.05rem; }
+.lx-kpi:nth-child(3n+2) { --kc: var(--lx-orange); }
+.lx-kpi:nth-child(3n) { --kc: var(--lx-red); }
+.lx-kpi.gauge { flex: 2 1 16rem; align-content: center; justify-items: center; }
+.lx-gauge svg { display: block; width: 100%; max-width: 17rem; height: auto; }
+.lx-gauge .g1 { font-size: 34px; fill: var(--lx-white); }
+.lx-gauge .g2 { font-size: 12px; fill: var(--lx-mute); }
+/* lista: el partido elegido se rellena de lima, como la ficha activa de la referencia */
+.lx-row { background: #13160f; border-color: var(--lx-line); border-radius: 20px; }
+.lx-row[aria-pressed="true"] { background: var(--lx-lime); border-color: var(--lx-lime); color: var(--lx-lime-ink); box-shadow: var(--lx-lift); }
+.lx-row[aria-pressed="true"] .lx-row-top, .lx-row[aria-pressed="true"] .lx-row-team .pc, .lx-row[aria-pressed="true"] .lx-time { color: var(--lx-lime-ink); }
+.lx-row[aria-pressed="true"] .lx-pill.mkt { color: var(--lx-lime-ink); }
+.lx-row[aria-pressed="true"] .lx-stack span:nth-child(1) { background: var(--lx-lime-ink) !important; }
+.lx-row[aria-pressed="true"] .lx-stack span:nth-child(2) { background: rgba(16, 18, 10, .28) !important; }
+.lx-row[aria-pressed="true"] .lx-stack span:nth-child(3) { background: #fff8 !important; }
+.lx-row img.lx-crest, .lx-sem-teams img.lx-crest { background: #f1f4ea; border-radius: 50%; padding: 3px; box-sizing: border-box; }
+.lx-pill.mkt { color: var(--lx-lime); background: rgba(212, 240, 47, .08); }
+.lx-chip { background: #181b15; border-color: var(--lx-line); color: var(--lx-mute); }
+.lx-chip[aria-pressed="true"] { background: var(--lx-lime); color: var(--lx-lime-ink); border-color: var(--lx-lime); }
+.lx-day { text-transform: uppercase; font-size: calc(var(--lx-fs-cap) * .85); letter-spacing: .12em; color: var(--lx-lime); }
+/* marcador: escudos con anillo lima */
+.lx-side .lx-crest { box-sizing: content-box; padding: 10px; border-radius: 50%; background: #f1f4ea; box-shadow: 0 0 0 3px var(--lx-lime), 0 0 0 9px rgba(212, 240, 47, .12); }
+.lx-side span.lx-crest { background: #20241b; }
+.lx-mid .vs { color: var(--lx-lime); font-weight: 700; }
+.lx-badge { background: rgba(212, 240, 47, .07); border-color: rgba(212, 240, 47, .35); color: var(--lx-white); }
+.lx-bar-track { background: #2a2e24; height: 8px; }
+.lx-select, .lx-btn, .lx-code { background: #12140f; border-color: var(--lx-line); color: var(--lx-white); border-radius: 999px; }
+.lx-code { border-radius: 16px; }
+.lx-opt { background: #13160f; border-color: var(--lx-line); border-radius: 16px; }
+.lx-opt[aria-pressed="true"] { background: rgba(212, 240, 47, .12); border-color: var(--lx-lime); box-shadow: inset 3px 0 0 var(--lx-lime); }
+.lx-table th { color: var(--lx-mute); }
+.lx-sig { display: inline-block; margin-left: 8px; padding: 0 7px; border-radius: 999px; font-size: calc(var(--lx-fs-cap) * .82); font-weight: 600; vertical-align: 1px;
+  color: var(--lx-orange); border: 1px solid currentColor; }
+.lx-sig.internacional { color: var(--lx-lime); }
+.lx-row[aria-pressed="true"] .lx-sig { color: var(--lx-lime-ink); }
+.lx-badge-cierre { border-color: var(--lx-lime); color: var(--lx-lime); font-weight: 600; }
+.lx-badge-sig { border-color: rgba(245, 165, 36, .55); background: rgba(245, 165, 36, .08); }
+.lx-badge-sig.internacional { border-color: rgba(212, 240, 47, .6); background: rgba(212, 240, 47, .1); }
+.lx-pc { display: flex; align-items: center; gap: 10px; }
+.lx-pc .crs { display: inline-flex; flex: none; }
+.lx-pc .crs .lx-crest + .lx-crest { margin-left: -8px; }
+.lx-pc img.lx-crest, .lx-vs img.lx-crest { background: #f1f4ea; border-radius: 50%; padding: 3px; box-sizing: border-box; box-shadow: 0 0 0 2px var(--lx-card); }
+.lx-pc .nm { font-size: var(--lx-fs-body); }
+.lx-table td small { padding-left: 0; }
+.lx-vs { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: var(--cds-gap-md); margin-top: var(--cds-gap-md);
+  padding: 14px; border-radius: 22px; background: linear-gradient(170deg, #22261d, #14170f); border: 1px solid var(--lx-line); }
+.lx-vs .eq { display: grid; justify-items: center; gap: 6px; text-align: center; min-width: 0; overflow-wrap: anywhere; }
+.lx-vs .mid { display: grid; justify-items: center; gap: 2px; color: var(--lx-mute); font-size: var(--lx-fs-cap); }
+.lx-vs .x { color: var(--lx-lime); font-weight: 700; letter-spacing: .2em; }
+/* ===== Tema claro «verde bosque y crema» (5-nov-2026): encabezado verde profundo que se monta
+   sobre un fondo crema, tarjetas blancas muy redondeadas, etiquetas menta y ámbar, tipografía
+   ligera. Un solo look, independiente del tema del visor: todos los colores se redefinen dentro
+   de .lx. Los nombres de variables (--lx-lime, --lx-white…) se conservan por compatibilidad:
+   --lx-lime es ahora el acento verde y --lx-white el color del texto. ===== */
+.lx { --lx-ink: #f7f3e8; --lx-card: #ffffff; --lx-card2: #ffffff; --lx-line: #e7e2d4;
+  --lx-green: #0f5747; --lx-green-2: #166b58; --lx-mint: #dcefe6; --lx-mint-2: #edf6f1; --lx-amber-bg: #fbe7a9;
+  --lx-lime: #13624f; --lx-lime-ink: #ffffff; --lx-orange: #d9932b; --lx-red: #cc5a43; --lx-white: #17302a; --lx-mute: #6c7a73;
+  --lx-c-local: #13624f; --lx-c-empate: #b9cbc3; --lx-c-visita: #e0a640;
+  --color-fg: var(--lx-white); --color-fg-muted: var(--lx-mute); --color-bg: #fbf9f3; --color-panel: var(--lx-card);
+  --color-border-line: var(--lx-line); --color-ok: var(--lx-lime); --color-warn: var(--lx-orange); --color-bad: var(--lx-red);
+  --cds-chart-grid: #ece8dc; --cds-chart-muted: var(--lx-c-empate); --cds-radius: 16px;
+  --lx-lift: 0 12px 26px -16px rgba(15, 87, 71, .45);
+  color-scheme: light; color: var(--lx-white); border-radius: 30px; padding: clamp(16px, 3vw, 34px); padding-top: 0;
+  font-family: "Plus Jakarta Sans", var(--font-anthropic-sans); background: var(--lx-ink); overflow: hidden; }
+.lx a { color: var(--lx-green-2); }
+/* encabezado: banda verde a todo el ancho con título, resumen y pestañas */
+.lx-head { margin: 0 calc(-1 * clamp(16px, 3vw, 34px)); padding: clamp(22px, 3.4vw, 40px) clamp(16px, 3vw, 34px) clamp(54px, 6vw, 76px);
+  display: grid; gap: var(--cds-gap-md); color: #fff;
+  background: radial-gradient(60% 120% at 100% 0%, rgba(255, 255, 255, .08), transparent 60%),
+              linear-gradient(160deg, #136250, var(--lx-green) 70%); }
+.lx-head { margin-bottom: calc(-1 * clamp(38px, 4.6vw, 58px)); position: relative; z-index: 0; }
+.lx-head ~ * { position: relative; z-index: 1; }
+.lx-head h1 { font-family: "Plus Jakarta Sans", var(--font-anthropic-sans); font-weight: 600; letter-spacing: -.02em; color: #fff; }
+.lx-head .lx-take { color: rgba(255, 255, 255, .78); }
+.lx-kpi b, .lx-side b, .lx-mid b, .lx-outcome b, .lx-total b, .lx-scen-score, .lx-sem-score, .lx-donut .c1, .lx-gauge .g1 {
+  font-family: "Plus Jakarta Sans", var(--font-anthropic-sans) !important; font-weight: 600 !important; letter-spacing: -.02em; }
+.lx-card { background: var(--lx-card); border: 1px solid var(--lx-line); border-radius: 24px;
+  box-shadow: 0 1px 0 rgba(23, 48, 42, .03), 0 18px 36px -30px rgba(23, 48, 42, .35); }
+.lx-card h2, .lx-card h3 { font-weight: 600; letter-spacing: -.01em; }
+/* pestañas: en la banda, píldoras translúcidas; la activa, blanca con texto verde */
+.lx-head .lx-tab { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .9); }
+.lx-head .lx-tab:hover { background: rgba(255, 255, 255, .16); }
+.lx-head .lx-tab[aria-selected="true"] { background: #fff; border-color: #fff; color: var(--lx-green); }
+.lx-subtabs { border-left-color: rgba(255, 255, 255, .35); }
+.lx-head .lx-subtabs .lx-tab { background: transparent; border-color: transparent; color: rgba(255, 255, 255, .7); }
+.lx-head .lx-subtabs .lx-tab[aria-selected="true"] { background: transparent; color: #fff; box-shadow: inset 0 -2px 0 #fff; border-radius: 0; }
+.lx-tab:focus-visible { outline-color: #fff; }
+/* KPIs como fichas blancas con ícono menta y etiqueta de color */
+.lx-fiab, .lx-combo-kpis { gap: var(--cds-gap-sm); align-items: stretch; }
+.lx-kpi { position: relative; overflow: hidden; display: grid; gap: 4px; align-content: start; min-width: 9.5rem; flex: 1 1 9.5rem;
+  padding: 14px 16px 16px; border-radius: 20px; background: #fff; border: 1px solid var(--lx-line);
+  box-shadow: 0 14px 30px -26px rgba(23, 48, 42, .5); }
+.lx-kpi::after { content: ""; position: absolute; left: 16px; right: 16px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0;
+  background: var(--kc, var(--lx-lime)); opacity: .55; }
+.lx-kpi b { font-size: var(--lx-fs-title); }
+.lx-kpi .ic { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 6px;
+  background: color-mix(in srgb, var(--kc, var(--lx-lime)) 14%, #fff); color: var(--kc, var(--lx-lime)); font-weight: 700; font-size: 1.05rem; }
+.lx-kpi:nth-child(3n+2) { --kc: var(--lx-orange); }
+.lx-kpi:nth-child(3n) { --kc: var(--lx-red); }
+.lx-kpi.gauge { flex: 2 1 16rem; align-content: center; justify-items: center; }
+.lx-gauge svg { display: block; width: 100%; max-width: 17rem; height: auto; }
+.lx-gauge .g1 { font-size: 34px; fill: var(--lx-white); }
+.lx-gauge .g2 { font-size: 12px; fill: var(--lx-mute); }
+/* lista: el partido elegido se rellena de verde profundo */
+.lx-row { background: #fff; border-color: var(--lx-line); border-radius: 18px; }
+.lx-row:hover { border-color: #cfdcd5; }
+.lx-row[aria-pressed="true"] { background: var(--lx-green); border-color: var(--lx-green); color: #fff; box-shadow: var(--lx-lift); }
+.lx-row[aria-pressed="true"] .lx-row-top, .lx-row[aria-pressed="true"] .lx-row-team .pc, .lx-row[aria-pressed="true"] .lx-time { color: rgba(255, 255, 255, .85); }
+.lx-row[aria-pressed="true"] .lx-pill.mkt { color: #fff; background: rgba(255, 255, 255, .16); }
+.lx-row[aria-pressed="true"] .lx-stack span:nth-child(1) { background: #fff !important; }
+.lx-row[aria-pressed="true"] .lx-stack span:nth-child(2) { background: rgba(255, 255, 255, .4) !important; }
+.lx-row[aria-pressed="true"] .lx-stack span:nth-child(3) { background: var(--lx-amber-bg) !important; }
+.lx-row img.lx-crest, .lx-sem-teams img.lx-crest { background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; box-shadow: 0 0 0 1px var(--lx-line); }
+.lx-pill.mkt { color: var(--lx-green); background: var(--lx-mint); }
+.lx-pill.solo { color: #7a5414; background: #fdf3d4; border-color: var(--lx-amber-bg); }
+.lx-row[aria-pressed="true"] .lx-pill.solo { color: var(--lx-green); background: #fff; }
+.lx-chip { background: #fff; border-color: var(--lx-line); color: var(--lx-mute); }
+.lx-chip[aria-pressed="true"] { background: var(--lx-green); color: #fff; border-color: var(--lx-green); }
+.lx-day { text-transform: uppercase; font-size: calc(var(--lx-fs-cap) * .85); letter-spacing: .12em; color: var(--lx-green-2); }
+/* marcador: escudos sobre círculo blanco con aro menta */
+.lx-side .lx-crest { box-sizing: content-box; padding: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px var(--lx-mint), 0 0 0 9px var(--lx-mint-2); }
+.lx-side span.lx-crest { background: var(--lx-mint-2); }
+.lx-mid .vs { color: var(--lx-green-2); font-weight: 700; }
+.lx-badge { background: var(--lx-mint-2); border-color: var(--lx-mint); color: var(--lx-white); }
+.lx-bar-track { background: #eeeadf; height: 8px; }
+.lx-select, .lx-btn, .lx-code { background: #fff; border-color: var(--lx-line); color: var(--lx-white); border-radius: 999px; }
+.lx-btn:hover { border-color: var(--lx-green-2); }
+.lx-code { border-radius: 16px; background: var(--lx-ink); }
+.lx-opt { background: #fff; border-color: var(--lx-line); border-radius: 16px; }
+.lx-opt[aria-pressed="true"] { background: var(--lx-mint-2); border-color: var(--lx-green-2); box-shadow: inset 3px 0 0 var(--lx-green-2); }
+.lx-table th { color: var(--lx-mute); font-weight: 500; }
+.lx-sig { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 999px; font-size: calc(var(--lx-fs-cap) * .82); font-weight: 600; vertical-align: 1px;
+  color: #7a5414; background: var(--lx-amber-bg); border: 0; }
+.lx-sig.internacional { color: var(--lx-green); background: var(--lx-mint); }
+.lx-row[aria-pressed="true"] .lx-sig { color: var(--lx-green); background: #fff; }
+.lx-badge-cierre { border-color: var(--lx-mint); background: var(--lx-mint); color: var(--lx-green); font-weight: 600; }
+.lx-badge-sig { border-color: var(--lx-amber-bg); background: #fdf3d4; }
+.lx-badge-sig.internacional { border-color: var(--lx-mint); background: var(--lx-mint-2); }
+.lx-pc { display: flex; align-items: center; gap: 10px; }
+.lx-pc .crs { display: inline-flex; flex: none; }
+.lx-pc .crs .lx-crest + .lx-crest { margin-left: -8px; }
+.lx-pc img.lx-crest, .lx-vs img.lx-crest { background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--lx-line); }
+.lx-pc .nm { font-size: var(--lx-fs-body); }
+.lx-table td small { padding-left: 0; }
+.lx-vs { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: var(--cds-gap-md); margin-top: var(--cds-gap-md);
+  padding: 14px; border-radius: 20px; background: var(--lx-mint-2); border: 1px solid var(--lx-mint); }
+.lx-vs .eq { display: grid; justify-items: center; gap: 6px; text-align: center; min-width: 0; overflow-wrap: anywhere; }
+.lx-vs .mid { display: grid; justify-items: center; gap: 2px; color: var(--lx-mute); font-size: var(--lx-fs-cap); }
+.lx-vs .x { color: var(--lx-green-2); font-weight: 700; letter-spacing: .2em; }
+/* pestañas y fichas fuera del encabezado (p. ej., regiones en Posiciones) */
+.lx-tab { background: #fff; border-color: var(--lx-line); color: var(--lx-white); }
+.lx-tab[aria-selected="true"] { background: var(--lx-green); border-color: var(--lx-green); color: #fff; }
+.lx-kpi { box-sizing: border-box; }
+/* contexto del partido: movimiento del mercado, descanso y actualización (5-nov-2026) */
+.lx-ctx { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); }
+.lx-ctx-item { border: 1px solid var(--lx-line); border-radius: 16px; padding: 10px 14px; background: var(--color-bg); display: grid; gap: 4px; align-content: start; }
+.lx-ctx-item h4 { margin: 0; font-size: var(--lx-fs-cap); font-weight: 600; color: var(--lx-mute); text-transform: uppercase; letter-spacing: .08em; }
+.lx-ctx-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; font-size: var(--lx-fs-cap); }
+.lx-ctx-row b { font-weight: 600; margin-left: auto; text-align: right; }
+.lx-ctx-row .up { color: var(--lx-green-2); }
+.lx-ctx-row .down { color: var(--lx-red); }
+.lx-ctx-item small { color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .9); }
+/* navegación por secciones (5-nov-2026): menú principal + submenú de la sección */
+.lx-head .lx-main-tabs { gap: 6px; padding: 4px; border-radius: 999px; background: rgba(0, 0, 0, .14); width: fit-content; max-width: 100%; }
+.lx-head .lx-main-tabs .lx-tab { border-color: transparent; background: transparent; font-weight: 500; }
+.lx-head .lx-main-tabs .lx-tab-combos { margin-left: 0; }
+.lx-head .lx-main-tabs .lx-tab[aria-selected="true"] { background: #fff; color: var(--lx-green); }
+.lx-head .lx-regtabs .lx-tab, .lx-head .lx-restabs .lx-tab { font-size: var(--lx-fs-cap); padding: 4px 14px; }
+.lx-head .lx-restabs .lx-tab-combos { margin-left: 0; }
+/* bloques plegables: clic en el título para mostrar u ocultar */
+.lx-fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lx-fold > summary::-webkit-details-marker { display: none; }
+.lx-fold > summary h2, .lx-fold > summary h3 { margin: 0; }
+.lx-fold > summary::after { content: "Mostrar ▾"; flex: none; font-size: var(--lx-fs-cap); color: var(--lx-green-2); padding: 3px 12px;
+  border-radius: 999px; background: var(--lx-mint-2); border: 1px solid var(--lx-mint); }
+.lx-fold[open] > summary::after { content: "Ocultar ▴"; }
+.lx-fold > summary:hover::after { background: var(--lx-mint); }
+.lx-fold > summary:focus-visible { outline: 2px solid var(--lx-green-2); outline-offset: 4px; border-radius: 8px; }
+.lx-fold > :not(summary) { animation: lx-fold-in .2s var(--lx-ease); }
+@keyframes lx-fold-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.lx-fold + .lx-fold { margin-top: var(--cds-gap-md); padding-top: var(--cds-gap-md); border-top: 1px solid var(--lx-line); }
+#fiabilidad { padding-block: 16px; }
+/* tarjetas plegables de la ficha del partido; una cerrada no se estira junto a una abierta */
+.lx-grid > .lx-card:has(> .lx-fold:not([open])) { align-self: start; }
+.lx-fold-card[open] > summary { margin-bottom: var(--cds-gap-xs); }
+/* ===== Celular y tableta (6-nov-2026) ===== */
+.lx-top { position: fixed; right: 14px; bottom: 16px; z-index: 20; font: inherit; font-size: var(--lx-fs-cap); font-weight: 600;
+  padding: 10px 16px; border-radius: 999px; border: 0; background: var(--lx-green); color: #fff; box-shadow: var(--lx-lift); cursor: pointer; }
+.lx-list-hint { display: none; }
+@media (max-width: 959px) {
+  /* objetivos táctiles de al menos ~40 px */
+  .lx-tab, .lx-chip, .lx-btn, .lx-select { min-height: 40px; }
+  .lx-head .lx-regtabs .lx-tab, .lx-head .lx-restabs .lx-tab { padding: 8px 16px; }
+  .lx-head .lx-subtabs .lx-tab, .lx-subtabs .lx-tab { padding: 8px 12px; }
+  .lx-chip { padding: 8px 14px; }
+  .lx-fold > summary { min-height: 40px; }
+  .lx-controls label { min-width: 0; flex: 1 1 14rem; }
+  .lx-controls label .lx-select, .lx-controls .lx-select { width: 100%; min-width: 0; }
+}
+@media (max-width: 640px) {
+  /* lista de partidos en carrusel horizontal: el detalle queda justo debajo */
+  .lx-list { grid-auto-flow: column; grid-auto-columns: 84%; grid-template-columns: none; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory; gap: 10px; padding: 2px 2px 12px; scrollbar-width: thin; }
+  .lx-list > .lx-row { scroll-snap-align: start; }
+  .lx-list > .lx-day { writing-mode: vertical-rl; transform: rotate(180deg); align-self: stretch; text-align: center; padding: 8px 2px; white-space: nowrap; }
+  .lx-list-hint { display: block; margin: 6px 0 0; color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .9); }
+  .lx-main { gap: var(--cds-gap-sm); }
+  .lx-head h1 { font-size: 1.6rem; }
+  .lx-head { gap: 10px; }
+  .lx-top { bottom: max(16px, env(safe-area-inset-bottom)); }
+}
+/* que nada ensanche la página en celular y tableta: lo deslizable se desliza por dentro y no le pide ancho al visor */
+@media (max-width: 959px) {
+  .lx, .lx > *, .lx-main > *, .lx-card, .lx-detail, .lx-detail > * { min-width: 0; }
+  .lx-head .lx-main-tabs { width: auto; }
+  .lx-tabs, .lx-list-tools, .lx-table-wrap, .lx-ctx, .lx-controls { contain: inline-size; }
+}
+@media (max-width: 640px) {
+  .lx-list { contain: inline-size; }
+  .lx-head .lx-main-tabs { flex-wrap: wrap; overflow: visible; border-radius: 22px; gap: 4px; }
+  .lx-head .lx-main-tabs .lx-tab { padding: 8px 14px; }
+}
+@media (max-width: 640px) {
+  .lx { padding: 14px; padding-top: 0; border-radius: 22px; }
+  .lx-head { margin-inline: -14px; padding-inline: 14px; }
+  .lx-kpi { flex: 1 1 calc(50% - var(--cds-gap-sm)); min-width: 0; padding: 12px 12px 16px; }
+  .lx-kpi.gauge { flex-basis: 100%; }
+  .lx-kpi .ic { width: 32px; height: 32px; }
+  .lx-card { border-radius: 20px; }
+  .lx-side .lx-crest { padding: 6px; }
+  .lx-vs { padding: 10px; gap: 8px; }
+}
+/* ===== Adaptación al tamaño de pantalla =====
+   ≥1400 px: lista más ancha; 641–959 px (tableta): lista en dos columnas; ≤640 px (celular):
+   márgenes compactos, pestañas deslizables, fichas de 2 en 2 y tablas convertidas en tarjetas */
+@media (min-width: 1400px) {
+  .lx-main { grid-template-columns: minmax(20rem, 27rem) minmax(0, 1fr); }
+  .lx-detail .lx-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+}
+@media (min-width: 641px) and (max-width: 959px) {
+  .lx-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lx-day { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .lx { --lx-fs-cap: 0.9rem; --lx-fs-body: 1rem; --lx-fs-head: 1.15rem; border-radius: 22px; padding: 14px; gap: var(--cds-gap-md); }
+  .lx-card { padding: 16px; border-radius: 20px; }
+  .lx-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; margin-inline: -4px; padding-inline: 4px; }
+  .lx-tabs::-webkit-scrollbar { display: none; }
+  .lx-tab { flex: none; }
+  .lx-tab-combos { margin-left: 0; }
+  .lx-subtabs { padding-left: var(--cds-pad-sm); }
+  .lx-kpi { flex: 1 1 calc(50% - var(--cds-gap-sm)); min-width: 0; padding: 12px 12px 16px; }
+  .lx-kpi b { font-size: 1.45rem; }
+  .lx-kpi .ic { width: 32px; height: 32px; }
+  .lx-kpi.gauge { flex-basis: 100%; }
+  .lx-list-tools { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+  .lx-list-tools .lx-chip { flex: none; }
+  .lx-chip.sort { margin-left: 0; }
+  .lx-board { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 6px; }
+  .lx-side b { font-size: 1.9rem; }
+  .lx-side .lx-crest { padding: 6px; }
+  .lx-scen-row { grid-template-columns: 3.4rem minmax(0, 1fr) auto; }
+  .lx-vs { padding: 10px; gap: 8px; }
+  .lx-vs .lx-crest { --sz: 34px !important; }
+  /* tablas como tarjetas: cada fila es una ficha y cada celda lleva el nombre de su columna */
+  .lx-table-wrap:not(:has(.lx-standings)) { overflow-x: visible; }
+  .lx-table:not(.lx-standings), .lx-table:not(.lx-standings) tbody, .lx-table:not(.lx-standings) tr, .lx-table:not(.lx-standings) td { display: block; width: 100%; box-sizing: border-box; }
+  .lx-table:not(.lx-standings) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .lx-table:not(.lx-standings) tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; padding: 12px 14px; margin-bottom: 10px;
+    border: 1px solid var(--lx-line); border-radius: 18px; background: #fff; }
+  .lx-table:not(.lx-standings) td { border: 0; padding: 3px 0; text-align: left !important; white-space: normal !important; }
+  .lx-table:not(.lx-standings) td[data-label]::before { content: attr(data-label); display: block; color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .85); }
+  .lx-table:not(.lx-standings) td:first-child, .lx-table td[colspan], #lx-rec td:last-child, #lx-lista td:last-child { grid-column: 1 / -1; }
+  .lx-table:not(.lx-standings) td:first-child::before, #lx-rec td:last-child::before, #lx-lista td:last-child::before { display: none; }
+  #lx-rec td:last-child .lx-btn, #lx-lista td:last-child .lx-btn { width: 100%; padding: 8px; }
+}
+.lx-pos { display: grid; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-md); }
+.lx-pos-grupo { margin: var(--cds-gap-sm) 0 0; color: var(--lx-lime); font-size: var(--lx-fs-body) !important; }
+.lx-standings { font-size: var(--lx-fs-body); }
+.lx-standings th, .lx-standings td { padding: 9px 8px; vertical-align: middle; }
+.lx-standings td:first-child { box-shadow: inset 4px 0 0 var(--zc, transparent); padding-left: 12px; color: var(--lx-mute); }
+.lx-standings tbody tr { transition: background-color .15s; }
+.lx-standings tbody tr:hover { background: var(--lx-mint-2); }
+.lx-standings td.pts { color: var(--lx-lime); font-weight: 700; }
+.lx-standings th.pts { color: var(--lx-lime); }
+.lx-pos-eq { display: flex; align-items: center; gap: 10px; min-width: 9rem; }
+.lx-pos-eq img.lx-crest { background: #fff; border-radius: 50%; padding: 3px; box-sizing: border-box; }
+.lx-standings td.forma { white-space: nowrap; }
+.lx-f { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; margin-right: 3px; font-size: 11px; font-weight: 700; }
+.lx-f-G { background: var(--lx-green-2); color: #fff; }
+.lx-f-E { background: #d9e3de; color: var(--lx-white); }
+.lx-f-P { background: var(--lx-red); color: #fff; }
+.lx-pos-leyenda { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--lx-mute); font-size: var(--lx-fs-cap); margin-top: var(--cds-gap-sm); }
+.lx-pos-leyenda > span { display: inline-flex; align-items: center; gap: 6px; }
+@media (max-width: 640px) {
+  .lx-standings .opt, .lx-standings th.forma, .lx-standings td.forma { display: none; }
+  .lx-standings th, .lx-standings td { padding: 8px 5px; }
+  .lx-pos-eq { min-width: 0; gap: 6px; }
+  .lx-pos-eq span { overflow-wrap: anywhere; }
+}
+.lx-cal-grid { display: grid; gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); align-items: start; }
+@media (max-width: 860px) { .lx-cal-grid { grid-template-columns: 1fr; } }
+.lx-cal-chart { position: relative; max-width: 26rem; width: 100%; }
+.lx-cal-chart svg { display: block; width: 100%; height: auto; }
+.lx-ax { fill: var(--lx-mute); font-size: 10px; }
+.lx-tip { position: absolute; z-index: 2; max-width: 190px; padding: 6px 10px; border-radius: 12px; background: var(--lx-green); color: #fff;
+  border: 0; box-shadow: var(--lx-lift); font-size: var(--lx-fs-cap); pointer-events: none; }
+.lx-cal-kpis { align-content: start; }
+@media (prefers-reduced-motion: reduce) { .lx * { transition: none !important; } }
 [data-dash-source-state="refreshing"] { opacity: .5; transition: opacity var(--cds-dur-slow); }
 [data-dash-source-state="empty"] { color: transparent; }
+/* ===== Tarjetas del día (17-nov-2026; formato de tarjeta de pronósticos 18-nov): por competición, filas agrupadas por riesgo ===== */
+.lx-tar { display: grid; gap: var(--cds-gap-md); }
+.lx-tar-claves { display: grid; gap: 8px; padding: 16px 20px; border-radius: 22px; background: var(--lx-green); color: #fff; }
+.lx-tar-claves h3 { font-size: var(--lx-fs-cap); text-transform: uppercase; letter-spacing: .14em; color: var(--lx-amber-bg); margin: 0; }
+.lx-tar-claves ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.lx-tar-claves li { display: flex; gap: 10px; align-items: baseline; }
+.lx-tar-claves li::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--lx-amber-bg); transform: translateY(-1px); }
+.lx-tar-card { padding: 0; overflow: hidden; }
+.lx-tar-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 8px 16px; padding: 16px 20px 12px; border-bottom: 1px solid var(--lx-line); }
+.lx-tar-head h3 { font-size: var(--lx-fs-head); }
+.lx-tar-res { display: flex; flex-wrap: wrap; gap: 6px; }
+.lx-tar-head small { display: block; color: var(--lx-mute); font-size: var(--lx-fs-cap); margin-top: 2px; text-transform: capitalize; }
+.lx-tar-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) 6.5rem minmax(0, 1.9fr); gap: 16px; padding: 8px 20px; font-size: calc(var(--lx-fs-cap) * .85); text-transform: uppercase; letter-spacing: .08em; color: var(--lx-mute); background: var(--lx-ink); }
+.lx-tar-nivel { display: flex; align-items: center; gap: 8px; padding: 10px 20px 4px; font-weight: 700; font-size: var(--lx-fs-cap); text-transform: uppercase; letter-spacing: .1em; }
+.lx-tar-nivel::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+.lx-tar-nivel.Bajo { color: var(--lx-green-2); }
+.lx-tar-nivel.Medio { color: #b07a1c; }
+.lx-tar-nivel.Alto { color: var(--lx-red); }
+.lx-rg { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: calc(var(--lx-fs-cap) * .85); font-weight: 700; white-space: nowrap; }
+.lx-rg.Bajo { color: var(--lx-green); background: var(--lx-mint); }
+.lx-rg.Medio { color: #7a5414; background: var(--lx-amber-bg); }
+.lx-rg.Alto { color: #8f2f22; background: #f8ddd7; }
+.lx-rg.solo { color: var(--lx-mute); background: var(--lx-ink); border: 1px dashed var(--lx-line); }
+.lx-tar-row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) 6.5rem minmax(0, 1.9fr); gap: 8px 16px; padding: 12px 20px; border-top: 1px solid var(--lx-line); align-items: center; }
+.lx-tar-row .eqs { display: grid; gap: 5px; min-width: 0; }
+.lx-tar-row .eqs .e { display: flex; align-items: center; gap: 8px; min-width: 0; overflow-wrap: anywhere; font-weight: 500; }
+.lx-tar-row .eqs small { color: var(--lx-mute); font-size: var(--lx-fs-cap); font-variant-numeric: tabular-nums; }
+.lx-tar-row .sl { display: grid; gap: 6px; justify-items: start; min-width: 0; }
+.lx-tar-row .sl b { font-weight: 800; letter-spacing: .02em; line-height: 1.2; overflow-wrap: anywhere; }
+.lx-tar-row .sl b.Bajo { color: var(--lx-green-2); }
+.lx-tar-row .sl b.Medio { color: #a06b10; }
+.lx-tar-row .sl b.Alto { color: var(--lx-red); }
+.lx-tar-row .nm { display: grid; gap: 2px; justify-items: center; text-align: center; font-variant-numeric: tabular-nums; }
+.lx-tar-row .nm .p { font-size: var(--lx-fs-title); font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.lx-tar-row .nm small { color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .9); }
+.lx-tar-row .an { margin: 0; font-size: var(--lx-fs-cap); line-height: 1.45; padding: 8px 12px; border-radius: 12px; background: var(--lx-mint-2); border: 1px solid var(--lx-mint); min-width: 0; }
+.lx-tar-row .sin { grid-column: 2 / -1; color: var(--lx-mute); font-style: italic; font-size: var(--lx-fs-cap); }
+.lx-tar-pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding: 12px 20px; background: var(--lx-mint-2); border-top: 1px solid var(--lx-mint); font-size: var(--lx-fs-cap); }
+.lx-tar-pie b { font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .lx-tar-cols { display: none; }
+  .lx-tar-row { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
+  .lx-tar-row .eqs { grid-column: 1; }
+  .lx-tar-row .nm { grid-column: 2; grid-row: 1 / span 2; }
+  .lx-tar-row .sl { grid-column: 1; }
+  .lx-tar-row .an, .lx-tar-row .sin { grid-column: 1 / -1; }
+}
+/* Análisis partido a partido (19-nov-2026): una ficha por partido con barra 1X2, cifras y cuatro bloques de texto */
+.lx-ana { display: grid; gap: var(--cds-gap-md); }
+.lx-ana-claves li b { margin-right: 6px; }
+.lx-ana-sec { font-size: var(--lx-fs-cap); text-transform: uppercase; letter-spacing: .1em; color: var(--lx-mute); margin: 4px 0 -4px; }
+.lx-ana-card { display: grid; gap: 12px; }
+.lx-ana-card .when { font-size: var(--lx-fs-cap); color: var(--lx-mute); text-transform: capitalize; }
+.lx-ana-card h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: var(--lx-fs-head); margin: 2px 0 0; }
+.lx-ana-card h3 .vs { color: var(--lx-mute); font-weight: 500; font-size: .75em; }
+.lx-ana-card h3 .e { display: inline-flex; align-items: center; gap: 8px; min-width: 0; overflow-wrap: anywhere; }
+.lx-ana-tag { margin: 0; font-weight: 700; color: var(--lx-green-2); }
+.lx-ana-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.lx-ana-chips span { font-size: calc(var(--lx-fs-cap) * .9); font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--lx-mint-2); border: 1px solid var(--lx-mint); }
+.lx-ana-chips .alta { color: var(--lx-red); } .lx-ana-chips .media { color: #a06b10; } .lx-ana-chips .baja { color: var(--lx-green-2); }
+.lx-ana-bar { display: flex; height: 28px; border-radius: 8px; overflow: hidden; font-variant-numeric: tabular-nums; }
+.lx-ana-bar span { display: flex; align-items: center; justify-content: center; min-width: 2.4rem; color: #fff; font-size: var(--lx-fs-cap); font-weight: 700; }
+.lx-ana-barlab { display: flex; justify-content: space-between; gap: 8px; font-size: calc(var(--lx-fs-cap) * .9); color: var(--lx-mute); margin-top: -6px; }
+.lx-ana-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.lx-ana-stats div { border-top: 1px solid var(--lx-line); padding-top: 6px; display: grid; }
+.lx-ana-stats small { color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .85); text-transform: uppercase; letter-spacing: .05em; }
+.lx-ana-stats b { font-size: var(--lx-fs-head); font-variant-numeric: tabular-nums; }
+.lx-ana-txt { margin: 0; display: grid; gap: 10px; }
+.lx-ana-txt div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 12px; }
+.lx-ana-txt dt { font-weight: 700; font-size: calc(var(--lx-fs-cap) * .9); text-transform: uppercase; letter-spacing: .06em; color: var(--lx-mute); padding-top: 2px; }
+.lx-ana-txt dd { margin: 0; min-width: 0; }
+.lx-ana-txt .lect dt { color: var(--lx-green-2); }
+.lx-ana-txt .lect dd { padding: 8px 12px; border-radius: 12px; background: var(--lx-mint-2); border: 1px solid var(--lx-mint); }
+.lx-ana-txt .risk dt { color: var(--lx-red); }
+.lx-ana-txt .new dt { color: #a06b10; }
+.lx-ana-txt .new dd { padding: 8px 12px; border-radius: 12px; border: 1px solid #e3c477; background: color-mix(in srgb, #f2c94c 14%, transparent); }
+.lx-ana-txt .fin dd { font-weight: 700; }
+.lx-ana-chips .fin { background: #2f3a24; color: #fff; border-color: transparent; }
+.lx-ana-minis { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--cds-gap-md); }
+.lx-ana-mini { display: grid; gap: 8px; align-content: start; }
+.lx-ana-mini p { margin: 0; color: var(--lx-mute); font-size: var(--lx-fs-cap); }
+@media (max-width: 560px) { .lx-ana-txt div { grid-template-columns: 1fr; gap: 2px; } }
 </style>
 
 <div class="lx">
+  <button type="button" class="lx-top" id="lx-top" aria-label="Volver al menú" hidden>↑ Menú</button>
   <header class="lx-head" id="resumen">
     <h1>Pronósticos de fútbol</h1>
     <p class="lx-take dash-skeleton" id="lx-take">—</p>
+    <nav class="lx-tabs lx-main-tabs" role="tablist" aria-label="Sección" id="lx-tabs"></nav>
+    <nav class="lx-tabs lx-regtabs" role="tablist" aria-label="Región" id="lx-regiones" hidden></nav>
+    <nav class="lx-tabs lx-subtabs" role="tablist" aria-label="Liga" id="lx-subtabs" hidden></nav>
+    <nav class="lx-tabs lx-restabs" role="tablist" aria-label="Resultados" id="lx-resultados" hidden></nav>
   </header>
 
-  <nav class="lx-tabs" role="tablist" aria-label="Liga" id="lx-tabs"></nav>
-
   <section class="lx-card" id="fiabilidad">
-    <h2>Qué tan fiable es el pronóstico en esta liga</h2>
+    <details class="lx-fold" id="fold-fiab">
+    <summary><h2>Qué tan fiable es el pronóstico en esta liga</h2></summary>
     <p class="lx-note">Backtest sin mirar el futuro sobre la última temporada y media. RPS: error de las probabilidades 1X2, menor es mejor.</p>
     <div class="lx-fiab" id="lx-fiab" style="margin-top: var(--cds-gap-md)"></div>
-    <h3 style="margin-top: var(--cds-gap-lg)" id="rendimiento-real">Rendimiento real de lo publicado</h3>
+    </details>
+    <details class="lx-fold" id="fold-real">
+    <summary><h3 id="rendimiento-real">Rendimiento real de lo publicado</h3></summary>
     <p class="lx-note">Pronósticos guardados antes de cada partido y evaluados con el resultado. Se llena a medida que se juegan los partidos pronosticados desde el 23 de octubre de 2026.</p>
     <div class="lx-fiab" id="lx-real" data-source="rendimiento" style="margin-top: var(--cds-gap-md)"></div>
+    </details>
   </section>
 
   <div class="lx-main">
     <section class="lx-card" id="partidos">
       <h2>Partidos</h2>
-      <p class="lx-note">Elige un partido para ver su pronóstico completo. ¿Tienes contexto que el modelo no ve? <a href="https://claude.ai/artifact/T6y2G6ghdQH4sc1TDf9DoB" target="_blank" rel="noopener">Escríbelo en el Cuaderno del analista</a>.</p>
-      <div class="lx-list" id="lx-list" style="margin-top: var(--cds-gap-md)"></div>
+      <p class="lx-note">Elige un partido para ver su pronóstico completo. ¿Tienes contexto que el modelo no ve? <a href="https://claude.ai/artifact/W7eK5Q7ML7uqLdczuKktYo" target="_blank" rel="noopener">Escríbelo en el Cuaderno del analista</a>.</p>
+      <div class="lx-list-tools" id="lx-list-tools"></div>
+      <p class="lx-list-hint">Desliza para ver más partidos; toca uno para ver su pronóstico abajo.</p>
+      <div class="lx-list" id="lx-list" style="margin-top: var(--cds-gap-sm)"></div>
     </section>
     <section class="lx-detail" id="detalle"></section>
   </div>
@@ -146,7 +654,7 @@
   <section id="semana" class="lx-combos" hidden>
     <section class="lx-card" id="semana-resumen">
       <h2>Semana anterior <span class="lx-note" id="lx-sem-titulo"></span></h2>
-      <p class="lx-note lx-wide">Partidos jugados de lunes a domingo, con el último pronóstico publicado antes de cada uno frente al resultado real. Ganador: el resultado más probable que publicamos. Goles, córners, amarillas y tiros a puerta: totales esperados frente a reales. Anotadores: los tres jugadores con más probabilidad de anotar (si eran titulares) y quién marcó de verdad (✓ si coincidió). Es ilustrativo y se renueva cada lunes a las 00:00.</p>
+      <p class="lx-note lx-wide">Partidos jugados de lunes a domingo, con el último pronóstico publicado antes de cada uno frente al resultado real. Ganador: el resultado más probable que publicamos. Goles, córners, amarillas y tiros a puerta: totales esperados frente a reales. Recomendación: la selección que publicamos para ese partido en «Recomendaciones», con su probabilidad, y si se cumplió. Anotadores: los tres jugadores con más probabilidad de anotar (si eran titulares) y quién marcó de verdad (✓ si coincidió). Es ilustrativo y se renueva cada lunes a las 00:00.</p>
       <div class="lx-controls"><label>Liga<select class="lx-select" id="lx-sem-liga" aria-label="Liga de la semana anterior"></select></label></div>
       <div class="lx-combo-kpis" id="lx-sem-kpis" data-source="semana_resumen"></div>
     </section>
@@ -156,17 +664,69 @@
   <section id="dia" class="lx-combos" hidden>
     <section class="lx-card" id="dia-resumen">
       <h2>Día anterior <span class="lx-note" id="lx-dia-titulo"></span></h2>
-      <p class="lx-note lx-wide">Partidos jugados ayer (fecha local), con el último pronóstico publicado antes de cada uno frente al resultado real: ganador, goles, córners, amarillas, tiros a puerta y anotadores, igual que en «Semana anterior». Es ilustrativo y se renueva cada día cerca de la 1:00 con los partidos de la víspera.</p>
+      <p class="lx-note lx-wide">Partidos jugados ayer (fecha local), con el último pronóstico publicado antes de cada uno frente al resultado real: ganador, recomendación del partido, goles, córners, amarillas, tiros a puerta y anotadores, igual que en «Semana anterior». «Picks personales»: las selecciones que guardaste desde «Mi lista» en el Cuaderno, con ✓ si se cumplieron (las de jugador quedan anuladas si no fue titular). Es ilustrativo y se renueva cada día cerca de la 1:00 con los partidos de la víspera.</p>
       <div class="lx-controls"><label>Liga<select class="lx-select" id="lx-dia-liga" aria-label="Liga del día anterior"></select></label></div>
       <div class="lx-combo-kpis" id="lx-dia-kpis" data-source="dia_resumen"></div>
     </section>
     <div class="lx-sem-grid" id="lx-dia" data-source="dia"></div>
   </section>
 
+  <section id="calibracion" class="lx-combos" hidden>
+    <section class="lx-card" id="calibracion-curva">
+      <h2>Calibración</h2>
+      <p class="lx-note lx-wide">¿Lo que publicamos como 60% ocurre cerca de 60 de cada 100 veces? Cada punto agrupa las probabilidades de un tramo de 10 puntos: su posición horizontal es la probabilidad media publicada y la vertical, la frecuencia real. Sobre la diagonal, calibración perfecta; arriba, el resultado ocurrió más de lo anunciado. «Histórico»: backtests sin mirar el futuro con la misma mezcla que se publica; «En vivo»: lo publicado desde el 23 de octubre de 2026 (muestra todavía chica).</p>
+      <nav class="lx-tabs" role="tablist" aria-label="Origen de la calibración" id="lx-cal-origen" style="margin-top: var(--cds-gap-md)"></nav>
+      <div class="lx-list-tools" id="lx-cal-mercado"></div>
+      <div class="lx-controls"><label>Competición<select class="lx-select" id="lx-cal-liga" aria-label="Competición de la calibración"></select></label></div>
+      <div class="lx-cal-grid">
+        <div class="lx-cal-chart" id="lx-cal-chart" data-source="calibracion"></div>
+        <div class="lx-fiab lx-cal-kpis" id="lx-cal-kpis" data-source="metricas"></div>
+      </div>
+      <p class="lx-note lx-wide">Brier y log loss: error de las probabilidades (menor es mejor). ROI simulado a 1 unidad con las cuotas reales, solo en 1X2: «al favorito» apuesta siempre al resultado más probable publicado; «valor del modelo» solo cuando el modelo ve 5% o más de valor frente a la cuota. Un ROI negativo es lo esperado: el margen de las casas y la precisión del mercado lo hacen muy difícil de superar. No es una invitación a apostar.</p>
+    </section>
+    <section class="lx-card" id="calibracion-tabla">
+      <h3>Por competición</h3>
+      <div class="lx-table-wrap" style="margin-top: var(--cds-gap-sm)">
+        <table class="lx-table lx-standings" id="lx-cal-tabla" data-source="metricas" data-row-key="clave">
+          <thead><tr><th data-field="liga">Competición</th><th class="num" data-field="n">Partidos</th><th class="num" data-field="brier">Brier</th><th class="num" data-field="log_loss">Log loss</th><th class="num" data-field="rps">RPS</th><th class="num" data-field="acierto">Acierto</th><th class="num" data-field="roi_favorito">ROI favorito</th><th class="num" data-field="roi_valor">ROI valor</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <section id="posiciones" class="lx-combos" hidden>
+    <section class="lx-card" id="posiciones-tabla">
+      <h2>Posiciones</h2>
+      <p class="lx-note lx-wide">Tabla oficial de cada liga según ESPN, actualizada con los resultados de cada día. Solo de consulta: no cambia los pronósticos. Racha: últimos cinco partidos en esa competición, el más reciente a la derecha (G gana, E empata, P pierde). El color a la izquierda marca la zona de la tabla.</p>
+      <nav class="lx-tabs" role="tablist" aria-label="Región de las posiciones" id="lx-pos-regiones" style="margin-top: var(--cds-gap-md)"></nav>
+      <nav class="lx-tabs lx-subtabs" role="tablist" aria-label="Liga de las posiciones" id="lx-pos-ligas" style="margin-top: var(--cds-gap-sm)"></nav>
+      <div class="lx-pos" id="lx-pos" data-source="posiciones"></div>
+    </section>
+  </section>
+
+  <section id="tarjetas" class="lx-combos" hidden>
+    <section class="lx-card" id="tarjetas-intro">
+      <h2>Tarjetas del día</h2>
+      <p class="lx-note lx-wide">Una tarjeta por competición con una selección por partido que aún no empieza (la misma de «Recomendaciones»), su probabilidad, la cuota justa, la de la casa en el resultado y un análisis breve escrito con los datos: tabla, racha, goles esperados, movimiento de la cuota y lo que puede tumbar la selección. El riesgo sale solo de la probabilidad: Bajo 70% o más, Medio 60–70%, Alto menos de 60% (un 70% falla 3 de cada 10 veces). «Todas juntas» multiplica las probabilidades de la tarjeta. Son estimaciones, no consejos de apuesta; si apuestas, hazlo con montos que puedas perder.</p>
+      <div class="lx-list-tools" id="lx-tar-tools"></div>
+    </section>
+    <div class="lx-tar" id="lx-tar" data-source="tarjetas"></div>
+  </section>
+
+  <section id="analisis" class="lx-combos" hidden>
+    <section class="lx-card" id="analisis-intro">
+      <h2>Análisis</h2>
+      <p class="lx-note lx-wide">LaLiga, Premier League, Champions League, Liga MX, Serie A, Bundesliga y Ligue 1: elige la liga y el encuentro en los menús. Análisis partido a partido escrito como lo haría un analista: además de las probabilidades del modelo (mezcladas con las casas donde hay cuotas), el contexto de cada equipo, las bajas y dudas publicadas, el riesgo de rotación por el calendario europeo, lo que cada uno se juega y qué puede romper el pronóstico. Las bajas son las publicadas al día del análisis y pueden cambiar; las alineaciones se confirman unos 60 minutos antes. Son probabilidades, no consejos de apuesta.</p>
+      <div class="lx-list-tools" id="lx-ana-tools"></div>
+    </section>
+    <div class="lx-ana" id="lx-ana" data-source="analisis"></div>
+  </section>
+
   <section id="pronosticos" class="lx-combos" hidden>
     <section class="lx-card" id="recomendaciones">
       <h2>Recomendación por partido</h2>
-      <p class="lx-note lx-wide">Una selección por partido: entre las que tienen de 55% a 85% de probabilidad, la que más se aparta de lo típico en su liga (columna «Típico»). Mercados considerados: resultado, doble oportunidad, goles, ambos marcan, faltas y tiros a puerta. Córners y amarillas quedan fuera porque su pronóstico por partido casi no mejora la media de la liga. Las probabilidades no le ganan al mercado en los backtests: es una referencia, no una invitación a apostar. Si apuestas, hazlo con montos que puedas perder.</p>
+      <p class="lx-note lx-wide">Una selección por partido: entre las que tienen de 55% a 85% de probabilidad, la que más se aparta de lo típico en su liga (columna «Típico»). Mercados considerados: resultado, doble oportunidad, goles, ambos marcan y tiros a puerta. Córners y amarillas quedan fuera porque su pronóstico por partido casi no mejora la media de la liga. Las probabilidades no le ganan al mercado en los backtests: es una referencia, no una invitación a apostar. Si apuestas, hazlo con montos que puedas perder.</p>
       <div class="lx-controls">
         <label>Liga<select class="lx-select" id="lx-rec-liga" aria-label="Liga de las recomendaciones"></select></label>
         <label>Fecha<select class="lx-select" id="lx-rec-fecha" aria-label="Fecha de las recomendaciones"></select></label>
@@ -202,22 +762,44 @@
         </table>
       </div>
       <div class="lx-controls"><button type="button" class="lx-btn" id="lx-vaciar">Vaciar lista</button></div>
+      <div class="lx-guardar" id="lx-guardar" hidden>
+        <h3>Guardar mis picks</h3>
+        <p class="lx-note lx-wide">Guarda esta lista para evaluarla al día siguiente en «Día anterior», en la fila «Picks personales». Se guarda en tu espacio privado del Cuaderno del analista: copia el código, abre el Cuaderno y pégalo en «Mis picks». Solo cuentan los picks de partidos que aún no empiezan.</p>
+        <textarea class="lx-code" id="lx-guardar-code" rows="3" readonly aria-label="Código de mi lista para pegar en el Cuaderno"></textarea>
+        <div class="lx-controls">
+          <button type="button" class="lx-btn" id="lx-guardar-copiar">Copiar código</button>
+          <a class="lx-btn" id="lx-guardar-link" href="https://claude.ai/artifact/W7eK5Q7ML7uqLdczuKktYo" target="_blank" rel="noopener">Abrir el Cuaderno →</a>
+        </div>
+      </div>
     </section>
   </section>
 </div>
 
 <script>
+// 19-nov-2026: claude.ai no podía revisar los archivos grandes del artefacto y no dejaba compartirlo públicamente,
+// así que mercados (8 partes) y escudos (3 partes) se suben en archivos de menos de 1 MB y aquí se vuelven a unir.
+dash.calc('mercados', {
+  inputs: ['mercados_1', 'mercados_2', 'mercados_3', 'mercados_4', 'mercados_5', 'mercados_6', 'mercados_7', 'mercados_8'],
+  title: 'Mercados por partido',
+  description: 'Todas las selecciones de cada partido (resultado, doble oportunidad, goles, ambos marcan, derivados, estadísticas y jugadores) con su probabilidad, la típica de la liga y las cuotas; une las 8 partes en que se sube el archivo.',
+  fn: (...partes) => partes.flat(),
+});
+dash.calc('logos', {
+  inputs: ['logos_1', 'logos_2', 'logos_3'],
+  title: 'Escudos de los equipos',
+  description: 'Escudo (48 px) y color principal de cada club y selección, de ESPN; une las 3 partes en que se sube el archivo.',
+  fn: (...partes) => partes.flat(),
+});
 dash.calc('totales', {
   inputs: ['partidos'],
   title: 'Totales por partido',
-  description: 'Suma de local y visitante de goles por mitad, tiros a puerta, córners, faltas y amarillas esperados.',
+  description: 'Suma de local y visitante de goles por mitad, tiros a puerta, córners y amarillas esperados.',
   fn: (partidos) => partidos.map((p) => ({
     id: p.id,
     g1t_total: Number(p.g1t_local) + Number(p.g1t_visita),
     g2t_total: Number(p.g2t_local) + Number(p.g2t_visita),
     tap_total: Number(p.tap_local) + Number(p.tap_visita),
     cor_total: Number(p.cor_local) + Number(p.cor_visita),
-    fal_total: Number(p.fal_local) + Number(p.fal_visita),
     ama_total: Number(p.ama_local) + Number(p.ama_visita),
   })),
 });
@@ -229,10 +811,15 @@ const resumenComparacion = (rows) => {
   return ['Todas', ...new Set(rows.map((r) => r.liga))].map((liga) => {
     const g = liga === 'Todas' ? rows : rows.filter((r) => r.liga === liga);
     const an = g.filter((x) => ok(x.anotadores_acertados));
-    return { liga, partidos: g.length, ganador_acertado: mean(g.map((x) => Number(x.acierto_ganador))),
+    const rc = g.filter((x) => ok(x.recomendacion_acertada));
+    const pk = g.filter((x) => ok(x.picks_liquidados));
+    const suma = (xs, k) => xs.reduce((a, x) => a + Number(x[k]), 0);
+    return { liga, partidos: g.length,
+      picks_acertados: pk.length ? suma(pk, 'picks_acertados') : null, picks_liquidados: pk.length ? suma(pk, 'picks_liquidados') : null, ganador_acertado: mean(g.map((x) => Number(x.acierto_ganador))),
       error_goles: err(g, 'goles_previstos', 'goles_reales'), error_corners: err(g, 'corners_previstos', 'corners_reales'),
       error_amarillas: err(g, 'amarillas_previstas', 'amarillas_reales'), error_tiros_puerta: err(g, 'tiros_puerta_previstos', 'tiros_puerta_reales'),
-      anotadores_acertados: an.length ? an.reduce((a, x) => a + Number(x.anotadores_acertados), 0) : null };
+      anotadores_acertados: an.length ? an.reduce((a, x) => a + Number(x.anotadores_acertados), 0) : null,
+      recomendaciones_acertadas: rc.length ? suma(rc, 'recomendacion_acertada') : null, recomendaciones_evaluadas: rc.length || null };
   });
 };
 dash.calc('semana_resumen', {
@@ -274,20 +861,37 @@ dash.calc('por_liga', {
 
 (() => {
   // orden preferido de las pestañas; una liga nueva en los datos se añade al final
-  const ORDEN = ['Liga MX', 'LaLiga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1', 'Eredivisie', 'Primeira Liga',
-    'Champions League', 'MLS'];
+  const ORDEN = ['LaLiga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1', 'Eredivisie', 'Primeira Liga',
+    'Champions League', 'Europa League', 'Conference League', 'Copa del Rey', 'Carabao Cup', 'Liga MX', 'MLS',
+    'Saudi Pro League', 'Liga de Naciones UEFA', 'Liga de Naciones Concacaf'];
+  // menús de primer nivel; cada liga es un submenú de su región (una liga nueva va a «Otras»)
+  const REGIONES = [
+    ['Europa', ['LaLiga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1', 'Eredivisie', 'Primeira Liga',
+      'Champions League', 'Europa League', 'Conference League', 'Copa del Rey', 'Carabao Cup']],
+    ['Latam', ['Liga MX', 'MLS']],
+    ['Arabia Saudita', ['Saudi Pro League']],
+    ['Selecciones', ['Liga de Naciones UEFA', 'Liga de Naciones Concacaf']],
+  ];
+  const grupoDe = (liga) => (REGIONES.find(([, ls]) => ls.includes(liga)) || ['Otras'])[0];
+  const ultimaDe = {};  // última liga vista de cada región
+  let ultimaLiga = null, ultimoRes = null;  // última liga y último menú de resultados vistos
   const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   let LIGAS = [];
   const pct = d3.format('.0%');
   const pct1 = d3.format('.1%');
   const dec = d3.format('.1f');
   const dec2 = d3.format('.2f');
+  const dec1 = d3.format('.1f');
   const fmtFecha = (s) => new Intl.DateTimeFormat('es', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
     .format(new Date(String(s).slice(0, 10) + 'T12:00:00Z'));
   const state = { liga: 'Liga MX', id: null, linked: false };
   const COMBOS = '__pronosticos';
   const SEMANA = '__semana';
   const DIA = '__dia';
+  const POS = '__posiciones';
+  const CAL = '__calibracion';
+  const TAR = '__tarjetas';
+  const ANA = '__analisis';
 
   const el = (tag, cls, text) => {
     const n = document.createElement(tag);
@@ -301,18 +905,69 @@ dash.calc('por_liga', {
     if (where) n.dataset.where = where;
     return n;
   };
-  const colLocal = () => dash.colors[0];
-  const colVisita = () => dash.colors[1];
-  const colEmpate = 'var(--cds-chart-muted)';
+  const colLocal = () => 'var(--lx-c-local)';
+  const colVisita = () => 'var(--lx-c-visita)';
+  const colEmpate = 'var(--lx-c-empate)';
+
+  // escudos (dataset «logos»: imagen incrustada y color principal de cada club); sin escudo, iniciales
+  const LOGOS = { n: -1, map: new Map() };
+  const logoMap = () => {
+    const D = dash.data('logos');
+    if (D.status === 'ok' && Array.isArray(D.data) && D.data.length !== LOGOS.n) {
+      LOGOS.map = new Map(D.data.map((r) => [r.equipo, r]));
+      LOGOS.n = D.data.length;
+    }
+    return LOGOS.map;
+  };
+  const iniciales = (name) => String(name || '?').split(/\s+/).filter((w) => w.length > 2 || /^[A-Z]/.test(w))
+    .slice(0, 2).map((w) => w[0]).join('').toUpperCase() || '?';
+  const crest = (name, size) => {
+    const r = logoMap().get(name);
+    let n;
+    if (r && /^data:image\/(png|webp|jpeg);base64,/.test(String(r.logo))) {
+      n = mark(el('img', 'lx-crest'), 'logos', null, 'equipo=' + encodeURIComponent(name));
+      n.src = r.logo;
+      n.alt = '';
+      n.decoding = 'async';
+    } else {
+      n = el('span', 'lx-crest', iniciales(name));
+      n.setAttribute('aria-hidden', 'true');
+    }
+    n.style.setProperty('--sz', size + 'px');
+    return n;
+  };
+  const colorDe = (name) => {
+    const c = (logoMap().get(name) || {}).color;
+    return /^#[0-9a-fA-F]{6}$/.test(String(c)) ? c : null;
+  };
+  // ancho animado: el elemento nace en 0 y crece hasta su valor (sin animación si el usuario la reduce)
+  const quieto = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const grow = (node, w) => {
+    if (quieto.matches) { node.style.width = w; return node; }
+    node.style.width = '0%';
+    requestAnimationFrame(() => requestAnimationFrame(() => { node.style.width = w; }));
+    return node;
+  };
 
   const tabs = document.getElementById('lx-tabs');
+  // botón flotante «↑ Menú» en pantallas chicas, después de bajar un poco
+  const topBtn = document.getElementById('lx-top');
+  const chica = window.matchMedia('(max-width: 959px)');
+  const verTop = () => { topBtn.hidden = !(chica.matches && window.scrollY > 600); };
+  window.addEventListener('scroll', verTop, { passive: true });
+  topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: quieto.matches ? 'auto' : 'smooth' }));
+  // plegables: cerrados por defecto; se recuerda lo que el usuario abrió en este navegador
+  document.querySelectorAll('.lx-fold').forEach((d) => {
+    try { if (localStorage.getItem('lx-' + d.id) === '1') d.open = true; } catch (e) { /* sin almacenamiento */ }
+    d.addEventListener('toggle', () => { try { localStorage.setItem('lx-' + d.id, d.open ? '1' : '0'); } catch (e) { /* nada */ } });
+  });
   function drawTabs(nombres) {
     const rank = (n) => (ORDEN.indexOf(n) === -1 ? ORDEN.length : ORDEN.indexOf(n));
     const next = [...nombres].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b)).map((n) => ({ liga: n, id: slug(n) }));
     if (next.map((l) => l.id).join() === LIGAS.map((l) => l.id).join()) return;
     LIGAS = next;
     tabs.replaceChildren();
-    const extra = el('button', 'lx-tab lx-tab-combos', 'Pronósticos');
+    const extra = el('button', 'lx-tab lx-tab-combos', 'Recomendaciones');
     extra.type = 'button';
     extra.id = 'tab-pronosticos';
     extra.setAttribute('role', 'tab');
@@ -339,6 +994,69 @@ dash.calc('por_liga', {
       dash.setLink('dia');
       draw();
     });
+    const posT = el('button', 'lx-tab lx-tab-combos', 'Posiciones');
+    posT.type = 'button';
+    posT.id = 'tab-posiciones';
+    posT.setAttribute('role', 'tab');
+    posT.addEventListener('click', () => {
+      state.liga = POS;
+      dash.setLink('posiciones');
+      draw();
+    });
+    const calT = el('button', 'lx-tab lx-tab-combos', 'Calibración');
+    calT.type = 'button';
+    calT.id = 'tab-calibracion';
+    calT.setAttribute('role', 'tab');
+    calT.addEventListener('click', () => {
+      state.liga = CAL;
+      dash.setLink('calibracion');
+      draw();
+    });
+    const tarT = el('button', 'lx-tab lx-tab-combos', 'Tarjetas');
+    tarT.type = 'button';
+    tarT.id = 'tab-tarjetas';
+    tarT.setAttribute('role', 'tab');
+    tarT.addEventListener('click', () => {
+      state.liga = TAR;
+      dash.setLink('tarjetas');
+      draw();
+    });
+    const anaT = el('button', 'lx-tab lx-tab-combos', 'Análisis');
+    anaT.type = 'button';
+    anaT.id = 'tab-analisis';
+    anaT.setAttribute('role', 'tab');
+    anaT.addEventListener('click', () => {
+      state.liga = ANA;
+      dash.setLink('analisis');
+      draw();
+    });
+    // menú principal: Partidos (por región y liga), Recomendaciones, Tarjetas, Análisis, Resultados (ayer / semana), Posiciones, Calibración
+    const partT = el('button', 'lx-tab lx-tab-combos', 'Partidos');
+    partT.type = 'button';
+    partT.id = 'tab-partidos';
+    partT.setAttribute('role', 'tab');
+    partT.addEventListener('click', () => {
+      const l = LIGAS.find((x) => x.liga === ultimaLiga) || LIGAS[0];
+      state.liga = l.liga;
+      state.id = null;
+      dash.setLink(l.id);
+      draw();
+    });
+    const resT = el('button', 'lx-tab lx-tab-combos', 'Resultados');
+    resT.type = 'button';
+    resT.id = 'tab-resultados';
+    resT.setAttribute('role', 'tab');
+    resT.addEventListener('click', () => {
+      state.liga = ultimoRes || DIA;
+      dash.setLink(state.liga === SEMANA ? 'semana' : 'dia');
+      draw();
+    });
+    const regs = document.getElementById('lx-regiones');
+    regs.replaceChildren();
+    const resNav = document.getElementById('lx-resultados');
+    resNav.replaceChildren();
+    const sub = document.getElementById('lx-subtabs');
+    sub.replaceChildren();
     LIGAS.forEach((l) => {
       const b = mark(el('button', 'lx-tab', l.liga), 'por_liga', 'liga', 'liga=' + encodeURIComponent(l.liga));
       b.type = 'button';
@@ -350,9 +1068,26 @@ dash.calc('por_liga', {
         dash.setLink(l.id);
         draw();
       });
-      tabs.append(b);
+      sub.append(b);
     });
-    tabs.append(dia, sem, extra);
+    const regiones = [...REGIONES.map(([g]) => g), 'Otras'].filter((g) => LIGAS.some((l) => grupoDe(l.liga) === g));
+    regiones.forEach((g) => {
+      const b = el('button', 'lx-tab lx-tab-region', g);
+      b.type = 'button';
+      b.id = 'region-' + slug(g);
+      b.setAttribute('role', 'tab');
+      b.addEventListener('click', () => {
+        const ls = LIGAS.filter((l) => grupoDe(l.liga) === g);
+        const l = ls.find((x) => x.liga === ultimaDe[g]) || ls[0];
+        state.liga = l.liga;
+        state.id = null;
+        dash.setLink(l.id);
+        draw();
+      });
+      regs.append(b);
+    });
+    tabs.append(partT, extra, tarT, anaT, resT, posT, calT);
+    resNav.append(dia, sem);
   }
 
   function stack(p, cls, prefix) {
@@ -362,7 +1097,7 @@ dash.calc('por_liga', {
       : ['p_local' + prefix, 'p_empate' + prefix, 'p_visita' + prefix];
     [[keys[0], colLocal()], [keys[1], colEmpate], [keys[2], colVisita()]].forEach(([f, c]) => {
       const seg = mark(el('span'), 'partidos', f, where);
-      seg.style.width = (Number(p[f]) * 100) + '%';
+      grow(seg, (Number(p[f]) * 100) + '%');
       seg.style.background = c;
       s.append(seg);
     });
@@ -382,20 +1117,41 @@ dash.calc('por_liga', {
     }
     const sinMercado = f.rps_mercado == null || f.rps_mercado === '';
     const where = 'liga=' + encodeURIComponent(state.liga);
-    const kpi = (val, src, field, label) => {
+    const kpi = (val, src, field, label, ic) => {
       const k = el('div', 'lx-kpi');
-      k.append(mark(el('b', null, val), src, field, where), el('span', null, label));
+      k.append(el('span', 'ic', ic), mark(el('b', null, val), src, field, where), el('span', null, label));
       return k;
     };
     box.append(...[
-      kpi(dec(Number(c.mejora_base) * 100) + '%', 'mejora', 'mejora_base', 'mejor que la línea base'),
-      sinMercado ? null : kpi(dec(Number(c.brecha_mercado) * 100) + '%', 'mejora', 'brecha_mercado', 'peor que el mercado de apuestas'),
-      kpi(d3.format('.4f')(Number(f.rps_modelo)), 'fiabilidad', 'rps_modelo', 'RPS del modelo'),
-      kpi(d3.format('.4f')(Number(f.rps_base)), 'fiabilidad', 'rps_base', 'RPS línea base'),
-      sinMercado ? null : kpi(d3.format('.4f')(Number(f.rps_mercado)), 'fiabilidad', 'rps_mercado', 'RPS mercado'),
-      kpi(d3.format(',')(Number(f.partidos)), 'fiabilidad', 'partidos', 'partidos evaluados'),
+      kpi(dec(Number(c.mejora_base) * 100) + '%', 'mejora', 'mejora_base', 'mejor que la línea base', '↑'),
+      sinMercado ? null : kpi(dec(Number(c.brecha_mercado) * 100) + '%', 'mejora', 'brecha_mercado', 'peor que el mercado de apuestas', '↕'),
+      kpi(d3.format('.4f')(Number(f.rps_modelo)), 'fiabilidad', 'rps_modelo', 'RPS del modelo', 'M'),
+      kpi(d3.format('.4f')(Number(f.rps_base)), 'fiabilidad', 'rps_base', 'RPS línea base', 'B'),
+      sinMercado ? null : kpi(d3.format('.4f')(Number(f.rps_mercado)), 'fiabilidad', 'rps_mercado', 'RPS mercado', '$'),
+      kpi(d3.format(',')(Number(f.partidos)), 'fiabilidad', 'partidos', 'partidos evaluados', '#'),
     ].filter(Boolean));
     if (sinMercado) box.append(el('p', 'lx-note', 'Sin cuotas de apuestas en los datos de esta liga: no hay comparación con el mercado.'));
+  }
+
+  // medidor semicircular (0–100%) con el valor al centro
+  function gauge(v, label, box) {
+    const w = el('div', 'lx-gauge');
+    const svg = d3.create('svg').attr('viewBox', '-110 -104 220 120').attr('width', '100%').attr('role', 'img')
+      .attr('aria-label', label + ' ' + pct(v));
+    const arc = d3.arc().innerRadius(74).outerRadius(98).cornerRadius(12).startAngle(-Math.PI / 2);
+    const g = svg.append('defs').append('linearGradient').attr('id', 'lx-gauge-grad').attr('x1', 0).attr('x2', 1);
+    g.append('stop').attr('offset', 0).attr('stop-color', '#3f9a7f');
+    g.append('stop').attr('offset', 1).attr('stop-color', '#0f5747');
+    svg.append('path').attr('d', arc({ endAngle: Math.PI / 2 })).style('fill', '#ece8dc');
+    const fin = -Math.PI / 2 + Math.PI * Math.max(0, Math.min(1, v || 0));
+    const fill = svg.append('path').attr('d', arc({ endAngle: fin })).style('fill', 'url(#lx-gauge-grad)');
+    if (!quieto.matches) fill.transition().duration(900).ease(d3.easeCubicOut)
+      .attrTween('d', () => { const it = d3.interpolate(-Math.PI / 2, fin); return (t) => arc({ endAngle: it(t) }); });
+    svg.append('text').attr('class', 'g1').attr('text-anchor', 'middle').attr('y', -14).text(pct(v));
+    svg.append('text').attr('class', 'g2').attr('text-anchor', 'middle').attr('y', 8).text(label);
+    w.append(svg.node());
+    box.append(w);
+    return box;
   }
 
   function drawReal(R) {
@@ -409,53 +1165,95 @@ dash.calc('por_liga', {
       return;
     }
     const where = 'liga=' + encodeURIComponent(state.liga);
-    const kpi = (val, field, label) => {
+    const kpi = (val, field, label, ic) => {
       const k = el('div', 'lx-kpi');
-      k.append(mark(el('b', null, val), 'rendimiento', field, where), el('span', null, label));
+      k.append(el('span', 'ic', ic), mark(el('b', null, val), 'rendimiento', field, where), el('span', null, label));
       return k;
     };
     box.append(...[
-      kpi(d3.format(',')(Number(r.partidos)), 'partidos', 'partidos evaluados'),
-      kpi(pct(Number(r.acierto)), 'acierto', 'favorito acertado'),
-      kpi(d3.format('.4f')(Number(r.rps_final)), 'rps_final', 'RPS de lo publicado'),
-      kpi(d3.format('.4f')(Number(r.rps_base)), 'rps_base', 'RPS línea base'),
-      r.rps_mercado == null ? null : kpi(d3.format('.4f')(Number(r.rps_mercado)), 'rps_mercado', 'RPS mercado (cierre)'),
-      Number(r.rec_partidos) > 0 ? kpi(pct(Number(r.rec_acierto)), 'rec_acierto', 'recomendaciones cumplidas') : null,
-      r.cor_mae == null ? null : kpi(dec(Number(r.cor_mae)), 'cor_mae', 'error medio en córners'),
-      r.fal_mae == null ? null : kpi(dec(Number(r.fal_mae)), 'fal_mae', 'error medio en faltas'),
+      gauge(Number(r.acierto), 'favorito acertado', mark(el('div', 'lx-kpi gauge'), 'rendimiento')),
+      kpi(d3.format(',')(Number(r.partidos)), 'partidos', 'partidos evaluados', '#'),
+      kpi(d3.format('.4f')(Number(r.rps_final)), 'rps_final', 'RPS de lo publicado', 'P'),
+      kpi(d3.format('.4f')(Number(r.rps_base)), 'rps_base', 'RPS línea base', 'B'),
+      r.rps_mercado == null ? null : kpi(d3.format('.4f')(Number(r.rps_mercado)), 'rps_mercado', 'RPS mercado (cierre)', '$'),
+      Number(r.rec_partidos) > 0 ? kpi(pct(Number(r.rec_acierto)), 'rec_acierto', 'recomendaciones cumplidas', '✓') : null,
+      r.cor_mae == null ? null : kpi(dec(Number(r.cor_mae)), 'cor_mae', 'error medio en córners', '⚑'),
     ].filter(Boolean));
     if (Number(r.partidos) < 100) box.append(el('p', 'lx-note', 'Con menos de 100 partidos estas cifras todavía varían mucho por azar.'));
+  }
+
+  // filtros de la lista: día y orden (por hora o por lo claro que es el pronóstico)
+  const lista = { fecha: '', orden: 'hora', liga: null };
+  const claridad = (p) => Math.max(Number(p.p_local_aj), Number(p.p_empate_aj), Number(p.p_visita_aj));
+  function drawTools(ps) {
+    const box = document.getElementById('lx-list-tools');
+    box.replaceChildren();
+    const fechas = [...new Set(ps.map((p) => String(p.fecha).slice(0, 10)))].sort();
+    if (!fechas.includes(lista.fecha)) lista.fecha = '';
+    const chip = (txt, on, fn, cls) => {
+      const c = el('button', 'lx-chip' + (cls ? ' ' + cls : ''), txt);
+      c.type = 'button';
+      c.setAttribute('aria-pressed', String(on));
+      c.addEventListener('click', fn);
+      box.append(c);
+      return c;
+    };
+    if (fechas.length > 1) {
+      chip('Todos', lista.fecha === '', () => { lista.fecha = ''; draw(); });
+      fechas.forEach((f) => chip(fmtFecha(f), lista.fecha === f, () => { lista.fecha = f; draw(); }));
+    }
+    const s = chip(lista.orden === 'hora' ? 'Orden: por hora' : 'Orden: más claros primero', lista.orden !== 'hora',
+      () => { lista.orden = lista.orden === 'hora' ? 'claro' : 'hora'; draw(); }, 'sort');
+    s.title = 'Más claros primero: los partidos cuyo resultado más probable tiene mayor probabilidad.';
   }
 
   function drawList(ps) {
     const list = document.getElementById('lx-list');
     list.replaceChildren();
+    let dia = null;
     ps.forEach((p) => {
       const where = 'id=' + p.id;
+      if (lista.orden === 'hora' && !lista.fecha && String(p.fecha).slice(0, 10) !== dia) {
+        dia = String(p.fecha).slice(0, 10);
+        list.append(el('div', 'lx-day', fmtFecha(dia)));
+      }
       const b = el('button', 'lx-row');
       b.type = 'button';
       b.id = 'p-' + p.id;
       b.setAttribute('aria-pressed', String(p.id === state.id));
       const top = el('div', 'lx-row-top');
       const cuando = el('span');
-      cuando.append(mark(el('span', null, fmtFecha(p.fecha)), 'partidos', 'fecha', where));
-      if (p.hora) cuando.append(el('span', null, ' · '), mark(el('span', null, p.hora), 'partidos', 'hora', where));
+      if (lista.orden !== 'hora' || lista.fecha) cuando.append(mark(el('span', null, fmtFecha(p.fecha)), 'partidos', 'fecha', where), el('span', null, ' · '));
+      if (p.hora) cuando.append(mark(el('span', 'lx-time', p.hora), 'partidos', 'hora', where));
       if (Number(p.hum_notas) > 0) cuando.append(el('span', null, ' · '), el('span', 'lx-hum', 'Analista'));
       top.append(cuando);
-      const fav = [['p_local_aj', p.local], ['p_empate_aj', 'Empate'], ['p_visita_aj', p.visitante]]
-        .reduce((a, c) => (Number(p[c[0]]) > Number(p[a[0]]) ? c : a));
-      const favSpan = el('span');
-      favSpan.append(el('span', null, fav[1] + ' '), mark(el('span', null, pct(Number(p[fav[0]]))), 'partidos', fav[0], where));
-      top.append(favSpan);
-      const teams = el('div', 'lx-row-teams');
-      teams.append(mark(el('span', null, p.local), 'partidos', 'local', where), el('span', null, ' – '),
-        mark(el('span', null, p.visitante), 'partidos', 'visitante', where));
-      b.append(top, teams, stack(p, '', '_aj'));
+      const der = el('span');
+      if (p.fuente === 'mercado') der.append(el('span', 'lx-pill mkt', 'Con cuotas'), el('span', null, ' '));
+      else if (p.solo_modelo === true || p.solo_modelo === 'true') der.append(el('span', 'lx-pill solo', 'Solo modelo · sin cuotas'), el('span', null, ' '));
+      der.append(el('span', null, 'Empate '), mark(el('span', null, pct(Number(p.p_empate_aj))), 'partidos', 'p_empate_aj', where));
+      top.append(der);
+      const favK = [['p_local_aj', 0], ['p_empate_aj', 1], ['p_visita_aj', 2]].reduce((a, c) => (Number(p[c[0]]) > Number(p[a[0]]) ? c : a))[1];
+      const linea = (name, fName, fP, k, lado) => {
+        const t = el('div', 'lx-row-team' + (favK === k ? ' fav' : ''));
+        const nm = el('span', 'nm');
+        nm.append(mark(el('span', null, name), 'partidos', fName, where));
+        const sig = p['sig_' + lado];
+        if (sig) {
+          const tag = el('span', 'lx-sig ' + (p['sig_' + lado + '_tipo'] || ''));
+          tag.title = name + ' juega ' + sig;
+          tag.append(el('span', null, String(sig).split(' vs ')[0] + ' en '), mark(el('span', null, String(p['sig_' + lado + '_dias'])), 'partidos', 'sig_' + lado + '_dias', where), el('span', null, ' d'));
+          nm.append(tag);
+        }
+        t.append(crest(name, 32), nm, mark(el('span', 'pc', pct(Number(p[fP]))), 'partidos', fP, where));
+        return t;
+      };
+      b.append(top, linea(p.local, 'local', 'p_local_aj', 0, 'local'), linea(p.visitante, 'visitante', 'p_visita_aj', 2, 'visita'), stack(p, '', '_aj'));
       b.addEventListener('click', () => {
         state.id = p.id;
         dash.setLink(b.id);
         draw();
-        if (window.matchMedia('(max-width: 959px)').matches) document.getElementById('detalle').scrollIntoView();
+        if (window.matchMedia('(min-width: 641px) and (max-width: 959px)').matches) document.getElementById('detalle').scrollIntoView();
+        else if (window.matchMedia('(max-width: 640px)').matches) document.getElementById('detalle').scrollIntoView({ behavior: quieto.matches ? 'auto' : 'smooth', block: 'start' });
       });
       list.append(b);
     });
@@ -469,11 +1267,27 @@ dash.calc('por_liga', {
     return c;
   }
 
+  // tarjeta plegable: clic en el título para mostrar u ocultar; cerrada por defecto y se recuerda en este navegador
+  function plegar(c) {
+    if (!c || !c.id) return c;
+    const h = c.querySelector(':scope > h3');
+    if (!h) return c;
+    const d = el('details', 'lx-fold lx-fold-card');
+    const sm = el('summary');
+    sm.append(h);
+    d.append(sm, ...Array.from(c.childNodes));
+    const clave = 'lx-fold-' + c.id;
+    try { d.open = localStorage.getItem(clave) === '1'; } catch (e) { /* sin almacenamiento */ }
+    d.addEventListener('toggle', () => { try { localStorage.setItem(clave, d.open ? '1' : '0'); } catch (e) { /* nada */ } });
+    c.append(d);
+    return c;
+  }
+
   function bar(label, value, max, color, src, field, where, fmt) {
     const r = el('div', 'lx-bar');
     const t = el('div', 'lx-bar-track');
     const f = el('div', 'lx-bar-fill');
-    f.style.width = (max > 0 ? Number(value) / max * 100 : 0) + '%';
+    grow(f, (max > 0 ? Number(value) / max * 100 : 0) + '%');
     f.style.background = color;
     t.append(f);
     r.append(el('span', null, label), t, mark(el('span', 'lx-bar-v', (fmt || pct)(Number(value))), src, field, where));
@@ -531,63 +1345,188 @@ dash.calc('por_liga', {
     const where = 'id=' + p.id;
 
     // cabecera
-    const head = el('section', 'lx-card');
+    const head = el('section', 'lx-card lx-hero');
     head.id = 'partido';
-    const title = el('h2', 'lx-match-title');
-    title.append(mark(el('span', null, p.local), 'partidos', 'local', where), el('span', null, ' vs '),
-      mark(el('span', null, p.visitante), 'partidos', 'visitante', where));
-    const sub = el('p', 'lx-note');
-    sub.append(mark(el('span', null, p.liga), 'partidos', 'liga', where), el('span', null, ' · '),
-      mark(el('span', null, p.jornada), 'partidos', 'jornada', where), el('span', null, ' · '),
+    const cl = colorDe(p.local);
+    const cv = colorDe(p.visitante);
+    if (cl) head.style.setProperty('--c-local', cl);
+    if (cv) head.style.setProperty('--c-visita', cv);
+    const sub = el('p', 'lx-hero-meta');
+    sub.append(mark(el('span', null, p.liga), 'partidos', 'liga', where), el('span', null, '·'),
+      mark(el('span', null, p.jornada), 'partidos', 'jornada', where), el('span', null, '·'),
       mark(el('span', null, fmtFecha(p.fecha)), 'partidos', 'fecha', where));
-    if (p.hora) sub.append(el('span', null, ', '), mark(el('span', null, p.hora), 'partidos', 'hora', where), el('span', null, ' (tu hora local)'));
-    head.append(title, sub);
+    if (p.hora) sub.append(el('span', null, '·'), mark(el('span', null, p.hora), 'partidos', 'hora', where), el('span', null, '(tu hora local)'));
+    const board = el('div', 'lx-board');
+    const lado = (name, fName, fP, cap) => {
+      const s = el('div', 'lx-side');
+      const t = el('h2', 'lx-match-title');
+      t.append(mark(el('span', null, name), 'partidos', fName, where));
+      s.append(crest(name, 72), t, mark(el('b', null, pct(Number(p[fP]))), 'partidos', fP, where), el('small', null, cap));
+      return s;
+    };
+    const mid = el('div', 'lx-mid');
+    mid.append(el('span', 'vs', 'VS'), mark(el('b', null, pct(Number(p.p_empate_aj))), 'partidos', 'p_empate_aj', where), el('small', null, 'empate'));
+    board.append(lado(p.local, 'local', 'p_local_aj', 'gana en casa'), mid, lado(p.visitante, 'visitante', 'p_visita_aj', 'gana de visita'));
+    head.append(sub, board, stack(p, 'big', '_aj'));
     const badges = el('div', 'lx-badges');
     if (p.ajustado === true || p.ajustado === 'true') badges.append(el('span', 'lx-badge', 'Ajustado por noticias'));
+    if (p.solo_modelo === true || p.solo_modelo === 'true') badges.append(el('span', 'lx-badge warn', 'Solo modelo: sin cuotas todavía. Entre selecciones el modelo es menos fiable que el mercado; este partido no lleva recomendación'));
     if (p.ascendido) {
       const b = el('span', 'lx-badge warn');
       b.append(el('span', null, 'Pocos partidos en los datos, más incertidumbre: '), mark(el('span', null, p.ascendido), 'partidos', 'ascendido', where));
       badges.append(b);
     }
     if (p.clasico === true || p.clasico === 'true') {
-      badges.append(el('span', 'lx-badge', 'Clásico o derbi: más faltas y amarillas'));
+      badges.append(el('span', 'lx-badge', 'Clásico o derbi: más amarillas'));
     }
     [['nec_local', p.local], ['nec_visita', p.visitante]].forEach(([f, eq]) => {
       const v = Number(p[f]);
-      if (p[f] !== '' && p[f] != null && v === 0) badges.append(el('span', 'lx-badge', eq + ' ya no se juega nada: menos faltas y amarillas'));
+      if (p[f] !== '' && p[f] != null && v === 0) badges.append(el('span', 'lx-badge', eq + ' ya no se juega nada: menos amarillas'));
       if (v === 2) badges.append(el('span', 'lx-badge', eq + ' se juega un objetivo a 3 puntos o menos'));
+    });
+    if (p.cuotas_hora) {
+      const b = el('span', 'lx-badge lx-badge-cierre');
+      b.title = 'Probabilidad recalculada cerca del inicio con la cuota más reciente (ya incluye alineaciones y noticias de última hora).';
+      b.append(el('span', null, 'Cuotas de último momento ('), mark(el('span', null, p.cuotas_hora), 'partidos', 'cuotas_hora', where), el('span', null, ')'));
+      badges.append(b);
+    }
+    // siguiente partido de otra competición (posibles rotaciones); informativo
+    [['local', p.local], ['visita', p.visitante]].forEach(([lado, eq]) => {
+      const sig = p['sig_' + lado];
+      if (!sig) return;
+      const b = el('span', 'lx-badge lx-badge-sig ' + (p['sig_' + lado + '_tipo'] || ''));
+      b.title = 'Siguiente partido fuera de la liga. Puede haber rotaciones; en los datos de 2023–2026 las cuotas ya lo descuentan, por eso no cambia las probabilidades.';
+      b.append(el('span', null, eq + ' juega después: '), mark(el('span', null, sig), 'partidos', 'sig_' + lado, where), el('span', null, ' (en '),
+        mark(el('span', null, String(p['sig_' + lado + '_dias'])), 'partidos', 'sig_' + lado + '_dias', where), el('span', null, ' días)'));
+      badges.append(b);
+    });
+    // en las copas: siguiente partido de liga de cada equipo (contexto de prioridad); informativo
+    [['local', p.local], ['visita', p.visitante]].forEach(([lado, eq]) => {
+      const sl = p['sig_liga_' + lado];
+      if (!sl) return;
+      const b = el('span', 'lx-badge lx-badge-sig');
+      b.title = 'Siguiente partido de liga, por si el equipo rota en la copa. En 3,058 partidos de copa entre clubes (2023–2026), los equipos con liga a 3 días o menos rindieron igual o algo mejor de lo esperado, por eso no cambia las probabilidades.';
+      b.append(el('span', null, eq + ' juega liga después: '), mark(el('span', null, sl), 'partidos', 'sig_liga_' + lado, where), el('span', null, ' (en '),
+        mark(el('span', null, String(p['sig_liga_' + lado + '_dias'])), 'partidos', 'sig_liga_' + lado + '_dias', where), el('span', null, ' días)'));
+      badges.append(b);
+    });
+    // importancia por simulación: informativa, no cambia las probabilidades
+    const nivel = (v) => (v >= 0.25 ? 'mucho' : v >= 0.1 ? 'bastante' : v >= 0.02 ? 'poco' : 'casi nada');
+    [['imp_local', p.local], ['imp_visita', p.visitante]].forEach(([f, eq]) => {
+      if (p[f] == null || p[f] === '') return;
+      const b = el('span', 'lx-badge');
+      b.title = 'Cuánto cambia su probabilidad de lograr sus objetivos de la temporada si gana en vez de perder (simulación del resto de la temporada). Solo informativo: no cambia las probabilidades.';
+      b.append(el('span', null, eq + ' se juega ' + nivel(Number(p[f])) + ' ('), mark(el('span', null, d3.format('.2f')(Number(p[f]))), 'partidos', f, where), el('span', null, ')'));
+      badges.append(b);
     });
     if (p.arbitro) {
       const b = el('span', 'lx-badge');
       b.append(el('span', null, 'Árbitro: '), mark(el('span', null, p.arbitro), 'partidos', 'arbitro', where));
-      if (p.arbitro_faltas != null && p.arbitro_faltas !== '') {
-        b.append(el('span', null, ' · faltas ×'), mark(el('span', null, dec2(Number(p.arbitro_faltas))), 'partidos', 'arbitro_faltas', where));
-      }
-      b.title = 'Factor del árbitro sobre las faltas esperadas, según los partidos que ha dirigido (encogido hacia 1 cuando tiene pocos).';
       badges.append(b);
     }
     if (badges.children.length) head.append(badges);
 
+    // contexto: movimiento del mercado, descanso y actualización (informativo; no cambia las probabilidades)
+    const fuente0 = p.fuente || (p.ajustado === true || p.ajustado === 'true' ? 'modelo+noticias' : 'modelo');
+    const ctx = el('div', 'lx-ctx');
+    const item = (titulo, tip) => { const it = el('div', 'lx-ctx-item'); it.title = tip; it.append(el('h4', null, titulo)); ctx.append(it); return it; };
+    const fechaHora = (iso) => { const d = new Date(String(iso).replace(' ', 'T')); return isNaN(d) ? String(iso) : d3.timeFormat('%d %b, %H:%M')(d); };
+    if (p.mov_local != null && p.p_mercado_local != null) {
+      const it = item('Movimiento del mercado', 'Probabilidad sin margen de las cuotas cuando publicamos el partido por primera vez frente a la de ahora. Un movimiento grande suele reflejar noticias (bajas, alineaciones, rotaciones) que el modelo no ve.');
+      [['local', p.local], ['empate', 'Empate'], ['visita', p.visitante]].forEach(([k, nom]) => {
+        const a = Number(p['mov_' + k]), b = Number(p['p_mercado_' + k]), d = Math.round((b - a) * 100);
+        const fila = el('div', 'lx-ctx-row');
+        const val = el('b');
+        val.append(mark(el('span', null, pct(a)), 'partidos', 'mov_' + k, where), el('span', null, ' → '),
+          mark(el('span', null, pct(b)), 'partidos', 'p_mercado_' + k, where),
+          el('span', d > 0 ? 'up' : d < 0 ? 'down' : null, d === 0 ? '  =' : (d > 0 ? '  ▲' : '  ▼') + Math.abs(d)));
+        fila.append(el('span', null, nom), val);
+        it.append(fila);
+      });
+      const sm = el('small');
+      sm.append(el('span', null, 'Desde '), mark(el('span', null, fechaHora(p.mov_desde)), 'partidos', 'mov_desde', where));
+      it.append(sm);
+    }
+    if (p.desc_local != null || p.desc_visita != null) {
+      const it = item('Descanso y carga', 'Días desde su último partido y partidos jugados en los 14 días previos, en liga y copas europeas (no incluye copas nacionales). Contexto de rotaciones y cansancio; no cambia las probabilidades.');
+      [['local', p.local], ['visita', p.visitante]].forEach(([k, nom]) => {
+        if (p['desc_' + k] == null) return;
+        const fila = el('div', 'lx-ctx-row');
+        const val = el('b');
+        val.append(mark(el('span', null, String(p['desc_' + k])), 'partidos', 'desc_' + k, where), el('span', null, ' días · '),
+          mark(el('span', null, String(p['carga14_' + k])), 'partidos', 'carga14_' + k, where), el('span', null, ' en 14 d'));
+        fila.append(el('span', null, nom), val);
+        it.append(fila);
+      });
+    }
+    if (p.publicado || p.cuotas_hora) {
+      const it = item('Actualización', 'Cuándo se calculó esta probabilidad y con qué. Las cuotas más cercanas al inicio suelen ser las más precisas.');
+      if (p.publicado) {
+        const horas = (Date.now() - new Date(String(p.publicado))) / 36e5;
+        const hace = horas < 1 ? 'hace <1 h' : horas < 48 ? 'hace ' + Math.round(horas) + ' h' : 'hace ' + Math.round(horas / 24) + ' días';
+        const fila = el('div', 'lx-ctx-row');
+        fila.append(el('span', null, 'Publicada'), mark(el('b', null, fechaHora(p.publicado) + ' · ' + hace), 'partidos', 'publicado', where));
+        it.append(fila);
+      }
+      const f2 = el('div', 'lx-ctx-row');
+      const txt = p.cuotas_hora ? 'Cuota de último momento (' + p.cuotas_hora + ')'
+        : fuente0 === 'mercado' ? 'Cuotas de la actualización' : fuente0 === 'modelo+noticias' ? 'Solo modelo + noticias (sin cuotas)' : 'Solo modelo (sin cuotas)';
+      f2.append(el('span', null, 'Con'), mark(el('b', null, txt), 'partidos', p.cuotas_hora ? 'cuotas_hora' : 'fuente', where));
+      it.append(f2);
+    }
+    if (ctx.children.length) head.append(ctx);
+
     // 1X2
     const fuente = p.fuente || (p.ajustado === true || p.ajustado === 'true' ? 'modelo+noticias' : 'modelo');
     const notaFuente = {
-      'mercado': 'Probabilidad final: 80% cuotas del mercado + 20% modelo. Con cuotas disponibles, el mercado fue más preciso que el modelo en todos los backtests.',
-      'modelo+noticias': 'Probabilidad final del modelo (goles, tiros a puerta y Elo), ajustada por noticias. Sin cuotas para este partido.',
-      'modelo': 'Probabilidad final del modelo (goles, tiros a puerta y Elo). Sin cuotas para este partido.',
+      'mercado': 'Probabilidad final: 90% cuotas del mercado (sin margen, método de Shin) + 10% modelo (50/50 en la Saudi Pro League). Con cuotas disponibles, el mercado fue más preciso que el modelo en los backtests.',
+      'modelo+noticias': 'Probabilidad final del modelo (goles, tiros a puerta y Elo), recalibrada (el modelo solo subestima a los favoritos claros) y ajustada por noticias. Sin cuotas para este partido.',
+      'modelo': 'Probabilidad final del modelo (goles, tiros a puerta y Elo), recalibrada: el modelo solo subestima a los favoritos claros. Sin cuotas para este partido.',
     }[fuente];
     const r1 = card('Resultado a 90 minutos', notaFuente, 'resultado');
-    const outs = el('div', 'lx-outcomes');
-    [['p_local_aj', 'Gana ' + p.local, colLocal()], ['p_empate_aj', 'Empate', colEmpate], ['p_visita_aj', 'Gana ' + p.visitante, colVisita()]]
-      .forEach(([f, lab, c]) => {
-        const o = el('div', 'lx-outcome');
-        const v = mark(el('b', null, pct(Number(p[f]))), 'partidos', f, where);
-        v.style.color = c === colEmpate ? 'var(--color-fg)' : c;
-        o.append(v, el('span', null, lab));
-        outs.append(o);
-      });
-    r1.append(outs);
+    const OUT = [['p_local_aj', 'Gana ' + p.local, colLocal()], ['p_empate_aj', 'Empate', colEmpate], ['p_visita_aj', 'Gana ' + p.visitante, colVisita()]];
+    const wrap = el('div', 'lx-donut-wrap');
+    const dn = mark(el('div', 'lx-donut'), 'partidos');
+    const outs = el('div', 'lx-outcomes side');
+    const rowsO = OUT.map(([f, lab, c]) => {
+      const o = el('div', 'lx-outcome');
+      const dot = el('span', 'lx-dot');
+      dot.style.background = c;
+      o.append(dot, el('span', null, lab), mark(el('b', null, pct(Number(p[f]))), 'partidos', f, where));
+      outs.append(o);
+      return o;
+    });
+    // dona: un sector por resultado; pasar el cursor (o el foco) muestra ese resultado en el centro
+    const vals = OUT.map(([f]) => Math.max(Number(p[f]) || 0, 0));
+    const favI = vals.indexOf(Math.max(...vals));
+    const svg = d3.create('svg').attr('viewBox', '-80 -80 160 160').attr('width', '100%').attr('role', 'img')
+      .attr('aria-label', OUT.map(([, lab], i) => lab + ' ' + pct(vals[i])).join(', '));
+    const arc = d3.arc().innerRadius(52).outerRadius(76).cornerRadius(3).padAngle(0.025);
+    const arcs = d3.pie().sort(null)(vals);
+    const c1 = svg.append('text').attr('class', 'c1').attr('text-anchor', 'middle').attr('dy', '0.15em');
+    const c2 = svg.append('text').attr('class', 'c2').attr('text-anchor', 'middle').attr('dy', '2.3em');
+    const centro = (i) => {
+      c1.text(pct(vals[i]));
+      const lab = OUT[i][1];
+      c2.text(lab.length > 22 ? lab.slice(0, 21) + '…' : lab);
+      paths.classed('dim', (d, j) => j !== i).classed('on', (d, j) => j === i);
+      rowsO.forEach((o, j) => o.classList.toggle('on', j === i));
+    };
+    const reset = () => { centro(favI); paths.classed('dim', false).classed('on', false); rowsO.forEach((o) => o.classList.remove('on')); };
+    const paths = svg.selectAll('path').data(arcs).join('path')
+      .attr('d', arc).style('fill', (d, i) => OUT[i][2]).attr('tabindex', 0)
+      .on('mouseenter focus', (e, d) => centro(d.index)).on('mouseleave blur', reset);
+    rowsO.forEach((o, i) => { o.addEventListener('mouseenter', () => centro(i)); o.addEventListener('mouseleave', reset); });
+    if (!quieto.matches) {
+      paths.transition().duration(700).ease(d3.easeCubicOut)
+        .attrTween('d', (d) => { const it = d3.interpolate(d.startAngle, d.endAngle); return (t) => arc({ ...d, endAngle: it(t) }); });
+    }
+    reset();
+    dn.append(svg.node());
+    wrap.append(dn, outs);
+    r1.append(wrap);
     const etiqueta = { 'mercado': 'Final (mercado + modelo)', 'modelo+noticias': 'Final (con ajuste por noticias)', 'modelo': 'Final' }[fuente];
-    r1.append(el('div', 'lx-stack-label', etiqueta), stack(p, 'big', '_aj'));
+    if (fuente !== 'modelo') r1.append(el('div', 'lx-stack-label', etiqueta), stack(p, 'big', '_aj'));
     if (fuente === 'mercado' && p.p_mercado_local != null) {
       r1.append(el('div', 'lx-stack-label', 'Cuotas del mercado, sin margen'), stack(p, 'big', '_mercado'));
     }
@@ -617,9 +1556,9 @@ dash.calc('por_liga', {
     r3.append(tot);
     const gb = el('div', 'lx-bars');
     const maxT = Math.max(Number(p.tot_0_1), Number(p.tot_2_3), Number(p.tot_4_mas));
-    gb.append(bar('0–1 goles', p.tot_0_1, maxT, dash.colors[2], 'partidos', 'tot_0_1', where),
-      bar('2–3 goles', p.tot_2_3, maxT, dash.colors[2], 'partidos', 'tot_2_3', where),
-      bar('4 o más', p.tot_4_mas, maxT, dash.colors[2], 'partidos', 'tot_4_mas', where));
+    gb.append(bar('0–1 goles', p.tot_0_1, maxT, 'var(--lx-white)', 'partidos', 'tot_0_1', where),
+      bar('2–3 goles', p.tot_2_3, maxT, 'var(--lx-white)', 'partidos', 'tot_2_3', where),
+      bar('4 o más', p.tot_4_mas, maxT, 'var(--lx-white)', 'partidos', 'tot_4_mas', where));
     r3.append(gb);
     const mk = el('div', 'lx-mk');
     [['over_1_5', 'Más de 1.5'], ['over_2_5', 'Más de 2.5'], ['over_3_5', 'Más de 3.5'], ['ambos_marcan', 'Ambos marcan']].forEach(([f, lab]) => {
@@ -641,7 +1580,6 @@ dash.calc('por_liga', {
       ['Goles 2º tiempo', 'g2t_local', 'g2t_visita', 'totales', 'g2t_total'],
       ['Tiros a puerta', 'tap_local', 'tap_visita', 'totales', 'tap_total'],
       ['Córners', 'cor_local', 'cor_visita', 'totales', 'cor_total'],
-      ['Faltas', 'fal_local', 'fal_visita', 'totales', 'fal_total'],
       ['Amarillas', 'ama_local', 'ama_visita', 'totales', 'ama_total'],
     ].forEach(([lab, fl, fv, tsrc, tf]) => {
       const a = Number(p[fl]);
@@ -650,12 +1588,12 @@ dash.calc('por_liga', {
       const row = el('div', 'lx-fly');
       const left = el('div', 'left');
       const ls = el('span');
-      ls.style.width = (max ? a / max * 100 : 0) + '%';
+      grow(ls, (max ? a / max * 100 : 0) + '%');
       ls.style.background = colLocal();
       left.append(ls);
       const right = el('div', 'right');
       const rs = el('span');
-      rs.style.width = (max ? b / max * 100 : 0) + '%';
+      grow(rs, (max ? b / max * 100 : 0) + '%');
       rs.style.background = colVisita();
       right.append(rs);
       const mid = el('div', 'lab');
@@ -687,8 +1625,8 @@ dash.calc('por_liga', {
         const r = el('div', 'lx-bar');
         const t = el('div', 'lx-bar-track');
         const f = el('div', 'lx-bar-fill');
-        f.style.width = (maxM ? Number(m.prob) / maxM * 100 : 0) + '%';
-        f.style.background = dash.colors[3];
+        grow(f, (maxM ? Number(m.prob) / maxM * 100 : 0) + '%');
+        f.style.background = 'var(--lx-orange)';
         t.append(f);
         r.append(el('span', null, m.marcador), t, el('span', 'lx-bar-v', pct1(Number(m.prob))));
         mb.append(r);
@@ -701,7 +1639,7 @@ dash.calc('por_liga', {
     // análisis humano: se muestra aparte, nunca reemplaza la probabilidad publicada
     let rh = null;
     if (Number(p.hum_notas) > 0) {
-      rh = card('Análisis del analista', 'Notas del Cuaderno del analista. Se publican junto al pronóstico estadístico, sin reemplazarlo, y se evalúan cuando se juega el partido.', 'analista');
+      rh = card('Análisis del analista', 'Notas del analista. Se publican junto al pronóstico estadístico, sin reemplazarlo, y se evalúan cuando se juega el partido.', 'analista');
       const tb = el('div', 'lx-mk');
       const par = (lab, fBase, fHum, base, hum) => {
         if (hum == null || hum === '') return;
@@ -717,18 +1655,18 @@ dash.calc('por_liga', {
       par('Gana ' + p.visitante, 'p_visita_aj', 'hum_visita', p.p_visita_aj, p.hum_visita);
       par('Más de 2.5 goles', 'over_2_5', 'hum_over_2_5', p.over_2_5, p.hum_over_2_5);
       par('Más de ' + p.ama_linea + ' amarillas', 'ama_mas', 'hum_ama_mas', p.ama_mas, p.hum_ama_mas);
-      par('Más de ' + p.fal_linea + ' faltas', 'fal_mas', 'hum_fal_mas', p.fal_mas, p.hum_fal_mas);
       rh.append(tb);
       if (p.hum_texto) rh.append(mark(el('p', 'lx-news', p.hum_texto), 'partidos', 'hum_texto', where));
     }
 
+    [r1, r2, r3, r4].forEach(plegar);
     const grid1 = el('div', 'lx-grid');
     grid1.append(r1, r2);
     const grid2 = el('div', 'lx-grid');
     grid2.append(r3, r5);
     const grid3 = el('div', 'lx-grid');
     grid3.append(r6);
-    box.append(...[head, rh, grid1, r4, cardJugadores(p, Jg), grid2, grid3].filter(Boolean));
+    box.append(...[head, rh, grid1, r4, plegar(cardJugadores(p, Jg)), grid2, grid3].filter(Boolean));
 
     if (p.nota) {
       const n = card('Noticias consideradas', fuente === 'mercado'
@@ -744,7 +1682,8 @@ dash.calc('por_liga', {
     const d = new Date();
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   };
-  const GRUPOS = ['Resultado', 'Doble oportunidad', 'Goles', 'Ambos marcan', '1er tiempo', 'Tiros a puerta', 'Córners', 'Faltas', 'Amarillas', 'Jugadores'];
+  const GRUPOS = ['Resultado', 'Doble oportunidad', 'Empate no válido', 'Hándicap', 'Goles', 'Goles por equipo', 'Ambos marcan', 'Marcador exacto',
+    '1er tiempo', '2º tiempo', 'Descanso/final', 'Tiros a puerta', 'Córners', 'Amarillas', 'Jugadores'];
   const ui = { recLiga: '', recFecha: null, consLiga: null, consId: null };
   const esRec = (r) => r.recomendada === true || r.recomendada === 'true';
   const miLista = () => {
@@ -766,7 +1705,12 @@ dash.calc('por_liga', {
 
   function partidoCell(r) {
     const td = el('td');
-    td.append(el('span', null, r.partido));
+    const eq = String(r.partido).split(' – ');
+    const fila = el('div', 'lx-pc');
+    if (eq.length === 2) fila.append(el('span', 'crs', null));
+    if (eq.length === 2) fila.firstChild.append(crest(eq[0], 28), crest(eq[1], 28));
+    fila.append(el('span', 'nm', r.partido));
+    td.append(fila);
     const s = el('small', null, r.liga + ' · ' + fmtFecha(r.fecha) + (r.hora ? ' · ' + r.hora : ''));
     if (fechaCorta(r.fecha) === hoyLocal()) s.append(el('span', 'lx-badge lx-hoy', 'Hoy'));
     td.append(s);
@@ -852,6 +1796,20 @@ dash.calc('por_liga', {
     fillSelect(selLiga, ligas.map((l) => [l, l]), ui.consLiga);
     fillSelect(selPart, ps.map((p) => [p.id, p.local + ' – ' + p.visitante + ' · ' + fmtFecha(p.fecha) + (p.hora ? ' ' + p.hora : '')]), ui.consId || '');
     const lista = miLista();
+    const pSel = ps.find((p) => p.id === ui.consId);
+    if (pSel) {
+      const vs = el('div', 'lx-vs');
+      const lado = (name, fName) => {
+        const d = el('div', 'eq');
+        d.append(crest(name, 44), mark(el('b', null, name), 'partidos', fName, 'id=' + pSel.id));
+        return d;
+      };
+      const mid = el('div', 'mid');
+      mid.append(el('span', 'x', 'VS'), mark(el('small', null, fmtFecha(pSel.fecha)), 'partidos', 'fecha', 'id=' + pSel.id));
+      if (pSel.hora) mid.append(mark(el('small', null, pSel.hora), 'partidos', 'hora', 'id=' + pSel.id));
+      vs.append(lado(pSel.local, 'local'), mid, lado(pSel.visitante, 'visitante'));
+      box.append(vs);
+    }
     const ops = Mk.data.filter((r) => r.id === ui.consId);
     GRUPOS.filter((g) => ops.some((r) => r.grupo === g)).forEach((g) => {
       const grp = el('div', 'lx-grupo');
@@ -888,6 +1846,7 @@ dash.calc('por_liga', {
     nota.textContent = '';
     nota.classList.remove('lx-warn');
     document.getElementById('lx-vaciar').hidden = !miLista().length;
+    document.getElementById('lx-guardar').hidden = true;
     if (Mk.status !== 'ok') return;
     const bySel = new Map(Mk.data.map((r) => [r.sel, r]));
     const sels = miLista().map((s) => bySel.get(s)).filter(Boolean);
@@ -921,7 +1880,6 @@ dash.calc('por_liga', {
       kpi(pct1(prob), sels.length === 1 ? 'probabilidad' : 'probabilidad de acertar todas'),
       kpi(dec2(1 / prob), 'cuota justa'),
       cuota == null ? null : kpi(dec2(cuota), 'cuota del mercado'),
-      cuota == null ? null : kpi(d3.format('+.0%')(prob * cuota - 1), 'valor esperado por unidad'),
     ].filter(Boolean));
     const ids = sels.map((r) => r.id);
     const repetidos = ids.length !== new Set(ids).size;
@@ -929,11 +1887,43 @@ dash.calc('por_liga', {
       nota.textContent = 'Hay dos o más selecciones del mismo partido: no son independientes, así que el producto no es la probabilidad real de acertarlas todas (puede ser mayor o menor, o imposible si se contradicen).';
       nota.classList.add('lx-warn');
     } else if (sels.length > 1) {
-      nota.textContent = 'Acierta en promedio 1 de cada ' + d3.format(',')(Math.round(1 / prob)) + ' veces' + (cuota == null ? '. Solo el resultado 1X2 tiene cuota del mercado en los datos.' : '.');
+      nota.textContent = 'Acierta en promedio 1 de cada ' + d3.format(',')(Math.round(1 / prob)) + ' veces' + (cuota == null ? '. Solo el resultado 1X2 tiene cuota del mercado en los datos.' : '. Que la cuota pague más que la justa no es ventaja: cuando el modelo ve más que las casas, acierta menos de lo que ellas dicen.');
     }
     const faltan = miLista().length - sels.length;
     if (faltan > 0) nota.textContent += ' ' + faltan + (faltan === 1 ? ' selección ya no está' : ' selecciones ya no están') + ' en los pronósticos (partido jugado o actualizado).';
+    drawGuardar(sels);
   }
+
+  // Código de «Mi lista» para guardarla en el Cuaderno del analista (el dashboard no guarda
+  // datos): cada pick lleva la clave estable del partido y el código de la selección, que la
+  // tarea diaria liquida con el resultado. El enlace lleva el código en el #, pero claude.ai
+  // solo pasa anclas simples: lo seguro es copiarlo y pegarlo en «Mis picks» del Cuaderno.
+  const CUADERNO = 'https://claude.ai/artifact/W7eK5Q7ML7uqLdczuKktYo';
+  function drawGuardar(sels) {
+    const box = document.getElementById('lx-guardar');
+    const P = dash.data('partidos');
+    if (!sels.length || P.status !== 'ok') { box.hidden = true; return; }
+    const byId = new Map(P.data.map((p) => [p.id, p]));
+    const picks = sels.map((r) => {
+      const p = byId.get(r.id);
+      return p && p.clave ? { c: p.clave, f: r.fecha, h: r.hora || '', l: r.liga, p: r.partido,
+        s: String(r.sel).slice(String(r.sel).indexOf('|') + 1), m: r.mercado, q: Number(r.prob) } : null;
+    }).filter(Boolean);
+    if (!picks.length) { box.hidden = true; return; }
+    const bytes = new TextEncoder().encode(JSON.stringify(picks));
+    let bin = '';
+    bytes.forEach((b) => { bin += String.fromCharCode(b); });
+    const code = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    document.getElementById('lx-guardar-code').value = code;
+    document.getElementById('lx-guardar-link').href = CUADERNO + '#picks=' + code;
+    box.hidden = false;
+  }
+  document.getElementById('lx-guardar-copiar').addEventListener('click', (e) => {
+    const b = e.currentTarget, t = document.getElementById('lx-guardar-code');
+    const ok = () => { b.textContent = 'Copiado ✓'; setTimeout(() => { b.textContent = 'Copiar código'; }, 2000); };
+    const manual = () => { t.focus(); t.select(); b.textContent = 'Selecciónalo y cópialo'; };
+    try { navigator.clipboard.writeText(t.value).then(ok, manual); } catch (err) { manual(); }
+  });
 
   document.getElementById('lx-rec-liga').addEventListener('change', (e) => { ui.recLiga = e.target.value; draw(); });
   document.getElementById('lx-rec-fecha').addEventListener('change', (e) => { ui.recFecha = e.target.value; draw(); });
@@ -980,11 +1970,14 @@ dash.calc('por_liga', {
         kp.append(...[
           kpi(String(r.partidos), 'partidos', 'partidos'),
           kpi(pct(Number(r.ganador_acertado)), 'ganador_acertado', 'ganador acertado'),
+          r.recomendaciones_evaluadas == null ? null : kpi(r.recomendaciones_acertadas + ' de ' + r.recomendaciones_evaluadas, 'recomendaciones_acertadas', 'recomendaciones cumplidas'),
           r.error_goles == null ? null : kpi(dec(Number(r.error_goles)), 'error_goles', 'error medio en goles'),
           r.error_corners == null ? null : kpi(dec(Number(r.error_corners)), 'error_corners', 'error medio en córners'),
           r.error_amarillas == null ? null : kpi(dec(Number(r.error_amarillas)), 'error_amarillas', 'error medio en amarillas'),
           r.error_tiros_puerta == null ? null : kpi(dec(Number(r.error_tiros_puerta)), 'error_tiros_puerta', 'error medio en tiros a puerta'),
           r.anotadores_acertados == null ? null : kpi(String(r.anotadores_acertados), 'anotadores_acertados', 'anotadores previstos que marcaron'),
+          r.picks_liquidados == null ? null : kpi(String(r.picks_acertados), 'picks_acertados', 'picks personales acertados'),
+          r.picks_liquidados == null ? null : kpi(String(r.picks_liquidados), 'picks_liquidados', 'picks personales liquidados'),
         ].filter(Boolean));
       }
     }
@@ -996,7 +1989,11 @@ dash.calc('por_liga', {
         const c = el('article', 'lx-card lx-sem-card');
         const h = el('div', 'lx-sem-head');
         const t = el('div');
-        t.append(mark(el('b', null, r.partido), src, 'partido', where), el('small', null, r.liga + ' · ' + fmtFecha(r.fecha)));
+        const eq = String(r.partido).split(' – ');
+        const nombre = el('div', 'lx-sem-teams');
+        if (eq.length === 2) nombre.append(crest(eq[0], 24), crest(eq[1], 24));
+        nombre.append(mark(el('b', null, r.partido), src, 'partido', where));
+        t.append(nombre, el('small', null, r.liga + ' · ' + fmtFecha(r.fecha)));
         const score = mark(el('span', 'lx-sem-score', r.marcador), src, 'marcador', where);
         h.append(t, score);
         c.append(h);
@@ -1016,19 +2013,508 @@ dash.calc('por_liga', {
         gp.append(mark(el('span', null, r.ganador_previsto), src, 'ganador_previsto', where), el('span', null, ' ('),
           mark(el('span', null, pct(Number(r.prob_ganador_previsto))), src, 'prob_ganador_previsto', where), el('span', null, ')'));
         fila('Ganador', gp, mark(el('span', null, r.ganador_real), src, 'ganador_real', where), Number(r.acierto_ganador) === 1);
+        if (r.recomendacion) {
+          const rp = el('span', 'lx-sem-txt');
+          rp.append(mark(el('span', null, r.recomendacion), src, 'recomendacion', where));
+          if (r.prob_recomendacion != null) rp.append(el('span', null, ' ('), mark(el('span', null, pct(Number(r.prob_recomendacion))), src, 'prob_recomendacion', where), el('span', null, ')'));
+          const okR = r.recomendacion_acertada == null ? undefined : Number(r.recomendacion_acertada) === 1;
+          fila('Recomendación', rp, mark(el('span', okR === true ? 'lx-sem-ok' : okR === false ? 'lx-sem-no' : null,
+            okR === true ? 'Se cumplió' : okR === false ? 'Falló' : 'Sin datos'), src, 'recomendacion_acertada', where), okR);
+        }
         [['Goles', 'goles_previstos', 'goles_reales'], ['Córners', 'corners_previstos', 'corners_reales'],
           ['Amarillas', 'amarillas_previstas', 'amarillas_reales'], ['Tiros a puerta', 'tiros_puerta_previstos', 'tiros_puerta_reales']]
           .forEach(([lab, fp, fr]) => fila(lab, mark(el('span', null, fmt(r[fp], dec)), src, fp, where),
             mark(el('span', null, fmt(r[fr], d3.format('d'))), src, fr, where)));
         fila('Anotadores', mark(el('span', 'lx-sem-txt', r.anotadores_previstos || '—'), src, 'anotadores_previstos', where),
           mark(el('span', 'lx-sem-txt', r.anotadores_reales || '—'), src, 'anotadores_reales', where));
+        if (r.picks_personales) {
+          const real = el('span');
+          if (Number(r.picks_liquidados) > 0) {
+            real.append(mark(el('span', null, String(r.picks_acertados)), src, 'picks_acertados', where), el('span', null, ' de '),
+              mark(el('span', null, String(r.picks_liquidados)), src, 'picks_liquidados', where), el('span', null, ' acertados'));
+          } else real.textContent = '—';
+          const okP = Number(r.picks_liquidados) > 0 ? Number(r.picks_acertados) === Number(r.picks_liquidados) : undefined;
+          fila('Picks personales', mark(el('span', 'lx-sem-txt', r.picks_personales), src, 'picks_personales', where), real, okP);
+        }
         c.append(tb);
         if (r.reconstruido === true || r.reconstruido === 'true') c.append(el('p', 'lx-note', 'Estadísticas y anotadores reconstruidos con el modelo y solo datos anteriores al partido: esa semana todavía no se guardaban en el registro.'));
         box.append(c);
       });
   }
 
+  // ---- Calibración: curva de fiabilidad, métricas y ROI por origen, mercado y competición ----
+  const calUi = { origen: 'Histórico', mercado: '1X2', liga: 'Todas' };
+  function drawCalibracion() {
+    const C = dash.data('calibracion');
+    const Mt = dash.data('metricas');
+    const chart = document.getElementById('lx-cal-chart');
+    const kp = document.getElementById('lx-cal-kpis');
+    const tb = document.querySelector('#lx-cal-tabla tbody');
+    [chart, kp, tb].forEach((n) => n.replaceChildren());
+    if (C.status !== 'ok' || Mt.status !== 'ok') { chart.classList.add('dash-skeleton'); return; }
+    chart.classList.remove('dash-skeleton');
+    const cal = C.data;
+    const met = Mt.data;
+    const origenes = [...new Set(met.map((r) => r.origen))];
+    if (!origenes.includes(calUi.origen)) calUi.origen = origenes[0];
+    const mercados = [...new Set(met.filter((r) => r.origen === calUi.origen).map((r) => r.mercado))];
+    if (!mercados.includes(calUi.mercado)) calUi.mercado = mercados[0];
+    const rank = (n) => (n === 'Todas' ? -1 : ORDEN.indexOf(n) === -1 ? 99 : ORDEN.indexOf(n));
+    const ligas = [...new Set(met.filter((r) => r.origen === calUi.origen && r.mercado === calUi.mercado).map((r) => r.liga))]
+      .sort((a, b) => rank(a) - rank(b));
+    if (!ligas.includes(calUi.liga)) calUi.liga = 'Todas';
+    const og = document.getElementById('lx-cal-origen');
+    og.replaceChildren(...origenes.map((o) => {
+      const b = el('button', 'lx-tab', o);
+      b.type = 'button';
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', String(o === calUi.origen));
+      b.addEventListener('click', () => { calUi.origen = o; draw(); });
+      return b;
+    }));
+    const mg = document.getElementById('lx-cal-mercado');
+    mg.replaceChildren(...mercados.map((m) => {
+      const b = el('button', 'lx-chip', m);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(m === calUi.mercado));
+      b.addEventListener('click', () => { calUi.mercado = m; draw(); });
+      return b;
+    }));
+    const sel = document.getElementById('lx-cal-liga');
+    fillSelect(sel, ligas.map((l) => [l, l === 'Todas' ? 'Todas las competiciones' : l]), calUi.liga);
+    sel.onchange = (e) => { calUi.liga = e.target.value; draw(); };
+
+    // curva de calibración
+    const pts = cal.filter((r) => r.origen === calUi.origen && r.mercado === calUi.mercado && r.liga === calUi.liga)
+      .sort((a, b) => Number(a.prob_media) - Number(b.prob_media));
+    const W = 320;
+    const m = { l: 40, r: 12, t: 12, b: 36 };
+    const x = d3.scaleLinear([0, 1], [m.l, W - m.r]);
+    const y = d3.scaleLinear([0, 1], [W - m.b, m.t]);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${W}`).attr('width', '100%').attr('role', 'img')
+      .attr('aria-label', 'Curva de calibración: probabilidad publicada frente a frecuencia real');
+    const t = [0, 0.2, 0.4, 0.6, 0.8, 1];
+    svg.append('g').selectAll('line').data(t).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y)
+      .style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('line').data(t).join('line').attr('y1', m.t).attr('y2', W - m.b).attr('x1', x).attr('x2', x)
+      .style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(t).join('text').attr('x', m.l - 6).attr('y', (d) => y(d) + 4).attr('text-anchor', 'end')
+      .attr('class', 'lx-ax').text((d) => pct(d));
+    svg.append('g').selectAll('text').data(t).join('text').attr('x', x).attr('y', W - m.b + 16).attr('text-anchor', 'middle')
+      .attr('class', 'lx-ax').text((d) => pct(d));
+    svg.append('text').attr('x', (m.l + W - m.r) / 2).attr('y', W - 4).attr('text-anchor', 'middle').attr('class', 'lx-ax').text('Probabilidad publicada');
+    svg.append('text').attr('transform', `translate(11 ${(m.t + W - m.b) / 2}) rotate(-90)`).attr('text-anchor', 'middle')
+      .attr('class', 'lx-ax').text('Frecuencia real');
+    svg.append('line').attr('x1', x(0)).attr('y1', y(0)).attr('x2', x(1)).attr('y2', y(1))
+      .style('stroke', 'var(--lx-mute)').style('stroke-dasharray', '4 4');
+    const maxN = d3.max(pts, (d) => Number(d.n)) || 1;
+    const r = d3.scaleSqrt([0, maxN], [2.5, 11]);
+    svg.append('path').datum(pts).attr('d', d3.line((d) => x(Number(d.prob_media)), (d) => y(Number(d.frecuencia))))
+      .style('fill', 'none').style('stroke', 'var(--lx-lime)').style('stroke-width', 2);
+    const tip = el('div', 'lx-tip');
+    tip.hidden = true;
+    svg.append('g').selectAll('circle').data(pts).join('circle')
+      .attr('cx', (d) => x(Number(d.prob_media))).attr('cy', (d) => y(Number(d.frecuencia))).attr('r', (d) => r(Number(d.n)))
+      .style('fill', 'var(--lx-lime)').style('fill-opacity', 0.85).style('stroke', 'var(--lx-ink)').attr('tabindex', 0)
+      .on('mouseenter focus', (e, d) => {
+        tip.hidden = false;
+        tip.textContent = `${d.tramo}: publicado ${pct1(Number(d.prob_media))}, ocurrió ${pct1(Number(d.frecuencia))} (${d3.format(',')(Number(d.n))} casos)`;
+        const b = chart.getBoundingClientRect();
+        const c = e.target.getBoundingClientRect();
+        tip.style.left = Math.min(Math.max(c.left - b.left - 60, 0), b.width - 190) + 'px';
+        tip.style.top = (c.top - b.top - 44) + 'px';
+      })
+      .on('mouseleave blur', () => { tip.hidden = true; });
+    chart.append(svg.node(), tip);
+    if (!pts.length) chart.append(el('p', 'lx-note', 'Sin datos para esta combinación.'));
+
+    // fichas de métricas
+    const mt = met.find((r) => r.origen === calUi.origen && r.mercado === calUi.mercado && r.liga === calUi.liga);
+    if (mt) {
+      const w = 'clave=' + encodeURIComponent(mt.clave);
+      const k = (val, f, lab, ic) => {
+        const d = el('div', 'lx-kpi');
+        d.append(el('span', 'ic', ic), mark(el('b', null, val), 'metricas', f, w), el('span', null, lab));
+        return d;
+      };
+      const roiTxt = (v) => (v == null || v === '' ? null : d3.format('+.1%')(Number(v)));
+      kp.append(...[
+        k(d3.format(',')(Number(mt.n)), 'n', calUi.mercado.startsWith('1X2') ? 'partidos' : 'pronósticos', '#'),
+        k(d3.format('.4f')(Number(mt.brier)), 'brier', 'Brier', 'B'),
+        k(d3.format('.4f')(Number(mt.log_loss)), 'log_loss', 'log loss', 'L'),
+        mt.rps == null ? null : k(d3.format('.4f')(Number(mt.rps)), 'rps', 'RPS', 'R'),
+        mt.acierto == null ? null : k(pct(Number(mt.acierto)), 'acierto', 'acierto', '✓'),
+        roiTxt(mt.roi_favorito) ? k(roiTxt(mt.roi_favorito), 'roi_favorito', `ROI al favorito (${mt.n_roi})`, '$') : null,
+        roiTxt(mt.roi_valor) ? k(roiTxt(mt.roi_valor), 'roi_valor', `ROI valor del modelo (${mt.n_valor})`, '$') : null,
+      ].filter(Boolean));
+    }
+
+    // tabla por competición
+    const fmt = (v, f) => (v == null || v === '' ? '—' : f(Number(v)));
+    met.filter((r) => r.origen === calUi.origen && r.mercado === calUi.mercado)
+      .sort((a, b) => rank(a.liga) - rank(b.liga))
+      .forEach((r) => {
+        const tr = el('tr');
+        tr.dataset.key = r.clave;
+        [r.liga, fmt(r.n, d3.format(',')), fmt(r.brier, d3.format('.4f')), fmt(r.log_loss, d3.format('.4f')), fmt(r.rps, d3.format('.4f')),
+          fmt(r.acierto, pct), fmt(r.roi_favorito, d3.format('+.1%')), fmt(r.roi_valor, d3.format('+.1%'))]
+          .forEach((v, i) => tr.append(el('td', i ? 'num' : null, v)));
+        tb.append(tr);
+      });
+  }
+
+  // ---- Posiciones: tabla oficial de cada liga, con el mismo orden de regiones y ligas que los menús ----
+  const posUi = { region: null, liga: null };
+  function drawPosiciones() {
+    const D = dash.data('posiciones');
+    const box = document.getElementById('lx-pos');
+    const regs = document.getElementById('lx-pos-regiones');
+    const ligs = document.getElementById('lx-pos-ligas');
+    box.replaceChildren();
+    if (D.status !== 'ok') { box.classList.add('dash-skeleton'); return; }
+    box.classList.remove('dash-skeleton');
+    const rows = Array.isArray(D.data) ? D.data : [];
+    if (!rows.length) { box.append(el('p', 'lx-note', 'Todavía no hay tablas de posiciones.')); return; }
+    const rank = (n) => (ORDEN.indexOf(n) === -1 ? 99 : ORDEN.indexOf(n));
+    const ligas = [...new Set(rows.map((r) => r.liga))].sort((a, b) => rank(a) - rank(b));
+    const regiones = [...REGIONES.map(([g]) => g), 'Otras'].filter((g) => ligas.some((l) => grupoDe(l) === g));
+    if (!regiones.includes(posUi.region)) posUi.region = regiones[0];
+    const enReg = ligas.filter((l) => grupoDe(l) === posUi.region);
+    if (!enReg.includes(posUi.liga)) posUi.liga = enReg[0];
+    const pill = (txt, on, fn, id) => {
+      const b = el('button', 'lx-tab', txt);
+      b.type = 'button';
+      b.id = id;
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', String(on));
+      b.addEventListener('click', fn);
+      return b;
+    };
+    regs.replaceChildren(...regiones.map((g) => pill(g, g === posUi.region, () => { posUi.region = g; posUi.liga = null; draw(); }, 'pos-region-' + slug(g))));
+    ligs.replaceChildren(...enReg.map((l) => pill(l, l === posUi.liga, () => { posUi.liga = l; draw(); }, 'pos-' + slug(l))));
+    ligs.hidden = enReg.length < 2;
+    const tabla = rows.filter((r) => r.liga === posUi.liga);
+    const grupos = [...new Set(tabla.map((r) => r.grupo || ''))];
+    const COLS = [['pos', '#', 'num'], ['equipo', 'Equipo'], ['pj', 'PJ', 'num'], ['g', 'G', 'num'], ['e', 'E', 'num'], ['p', 'P', 'num'],
+      ['gf', 'GF', 'num opt'], ['gc', 'GC', 'num opt'], ['dg', 'DG', 'num'], ['pts', 'Pts', 'num pts'], ['forma', 'Racha', 'forma']];
+    grupos.forEach((gName) => {
+      if (gName) box.append(el('h3', 'lx-pos-grupo', gName));
+      const wrap = el('div', 'lx-table-wrap');
+      const t = el('table', 'lx-table lx-standings');
+      t.dataset.source = 'posiciones';
+      t.dataset.rowKey = 'clave';
+      const hr = el('tr');
+      COLS.forEach(([f, lab, cls]) => { const th = el('th', cls || null, lab); th.dataset.field = f; hr.append(th); });
+      const th = el('thead');
+      th.append(hr);
+      const tb = el('tbody');
+      tabla.filter((r) => (r.grupo || '') === gName).forEach((r) => {
+        const tr = el('tr');
+        tr.dataset.key = r.clave;
+        if (/^#[0-9a-fA-F]{6}$/.test(String(r.zona_color))) tr.style.setProperty('--zc', r.zona_color);
+        if (r.zona) tr.title = r.zona;
+        COLS.forEach(([f, , cls]) => {
+          const td = el('td', cls || null);
+          if (f === 'equipo') {
+            const d = el('div', 'lx-pos-eq');
+            d.append(crest(r.equipo, 26), el('span', null, r.equipo));
+            td.append(d);
+          } else if (f === 'forma') {
+            String(r.forma || '').split('').forEach((c) => td.append(el('span', 'lx-f lx-f-' + c, c)));
+          } else td.textContent = r[f] == null ? '—' : String(r[f]);
+          tr.append(td);
+        });
+        tb.append(tr);
+      });
+      t.append(th, tb);
+      wrap.append(t);
+      box.append(wrap);
+    });
+    // leyenda de zonas con su color, en el orden en que aparecen en la tabla
+    const zonas = [];
+    tabla.forEach((r) => { if (r.zona && !zonas.some((z) => z[0] === r.zona)) zonas.push([r.zona, r.zona_color]); });
+    if (zonas.length) {
+      const lg = el('div', 'lx-pos-leyenda');
+      zonas.forEach(([z, c]) => {
+        const i = el('span');
+        const dot = el('span', 'lx-dot');
+        if (/^#[0-9a-fA-F]{6}$/.test(String(c))) dot.style.background = c;
+        i.append(dot, el('span', null, z));
+        lg.append(i);
+      });
+      box.append(lg);
+    }
+  }
+
+  // ---- Tarjetas del día: una por competición, filas agrupadas por riesgo y claves del día;
+  //      los partidos ya empezados (hora del visor) se ocultan ----
+  const tarUi = { fecha: null, riesgo: '' };
+  const NIVELES = ['Bajo', 'Medio', 'Alto'];
+  function drawTarjetas() {
+    const D = dash.data('tarjetas');
+    const box = document.getElementById('lx-tar');
+    const tools = document.getElementById('lx-tar-tools');
+    box.replaceChildren();
+    tools.replaceChildren();
+    if (D.status !== 'ok') { box.classList.add('dash-skeleton'); return; }
+    box.classList.remove('dash-skeleton');
+    const ahora = new Date();
+    const empezo = (r) => r.hora && new Date(String(r.fecha).slice(0, 10) + 'T' + r.hora + ':00') <= ahora;
+    const tiene = (r) => r.prob != null && r.prob !== '';
+    const rows = (Array.isArray(D.data) ? D.data : []).filter((r) => !empezo(r));
+    if (!rows.length) { box.append(el('p', 'lx-note', 'No quedan partidos por jugar en las fechas de las tarjetas. Se renuevan con cada actualización.')); return; }
+    const fechas = [...new Set(rows.map((r) => String(r.fecha).slice(0, 10)))].sort();
+    if (!fechas.includes(tarUi.fecha)) tarUi.fecha = fechas[0];
+    const chip = (txt, on, fn) => { const c = el('button', 'lx-chip', txt); c.type = 'button'; c.setAttribute('aria-pressed', String(on)); c.addEventListener('click', fn); tools.append(c); };
+    fechas.forEach((f) => chip(fmtFecha(f) + (f === hoyLocal() ? ' (hoy)' : ''), f === tarUi.fecha, () => { tarUi.fecha = f; draw(); }));
+    chip('Todos los riesgos', tarUi.riesgo === '', () => { tarUi.riesgo = ''; draw(); });
+    NIVELES.forEach((r) => chip('Riesgo ' + r.toLowerCase(), tarUi.riesgo === r, () => { tarUi.riesgo = r; draw(); }));
+    const rank = (n) => (ORDEN.indexOf(n) === -1 ? 99 : ORDEN.indexOf(n));
+    const delDia = rows.filter((r) => String(r.fecha).slice(0, 10) === tarUi.fecha)
+      .sort((a, b) => String(a.hora).localeCompare(String(b.hora)));
+    const partido = (r) => r.local + ' – ' + r.visitante;
+
+    // claves del día: lo que hay que vigilar, sacado de las probabilidades
+    const con = delDia.filter(tiene);
+    if (con.length) {
+      const claves = el('section', 'lx-tar-claves');
+      claves.append(el('h3', null, 'Claves del día'));
+      const ul = el('ul');
+      const primero = delDia.find((r) => r.hora);
+      if (primero) ul.append(el('li', null, 'Arranca a las ' + primero.hora + ' con ' + partido(primero) + ' (' + primero.liga + ').'));
+      const fuerte = con.reduce((a, r) => (Number(r.prob) > Number(a.prob) ? r : a));
+      const fragil = con.reduce((a, r) => (Number(r.prob) < Number(a.prob) ? r : a));
+      ul.append(el('li', null, 'La más sólida: ' + (fuerte.etiqueta || fuerte.seleccion) + ' en ' + partido(fuerte) + ', ' + pct(Number(fuerte.prob)) + '.'));
+      if (fragil !== fuerte) ul.append(el('li', null, 'El mayor peligro: ' + (fragil.etiqueta || fragil.seleccion) + ' en ' + partido(fragil) + ' (' + pct(Number(fragil.prob)) + ')' + (fragil.peligro ? '; la tumba ' + fragil.peligro : '') + '.'));
+      const n = { Bajo: 0, Medio: 0, Alto: 0 }; con.forEach((r) => { n[r.riesgo] = (n[r.riesgo] || 0) + 1; });
+      ul.append(el('li', null, con.length + (con.length === 1 ? ' selección' : ' selecciones') + ': ' + n.Bajo + ' de riesgo bajo, ' + n.Medio + ' medio y ' + n.Alto + ' alto.'));
+      if (con.length > 1) {
+        const prod = con.reduce((a, r) => a * Number(r.prob), 1);
+        ul.append(el('li', null, 'Todas juntas salen ' + pct1(prod) + ' de las veces (1 de cada ' + d3.format(',')(Math.round(1 / prod)) + '): cada selección que se suma baja la probabilidad.'));
+      }
+      claves.append(ul);
+      box.append(claves);
+    }
+
+    [...new Set(delDia.map((r) => r.liga))].sort((a, b) => rank(a) - rank(b)).forEach((liga) => {
+      const todos = delDia.filter((r) => r.liga === liga);
+      const ps = todos.filter((r) => !tarUi.riesgo || r.riesgo === tarUi.riesgo);
+      if (!ps.length) return;
+      const cl = todos.filter(tiene);
+      const card = el('section', 'lx-card lx-tar-card');
+      const head = el('div', 'lx-tar-head');
+      const t = el('div');
+      t.append(el('h3', null, liga), el('small', null, fmtFecha(tarUi.fecha) + ' · ' + todos.length + (todos.length === 1 ? ' partido' : ' partidos')));
+      const res = el('div', 'lx-tar-res');
+      NIVELES.forEach((rg) => { const n = cl.filter((r) => r.riesgo === rg).length; if (n) res.append(el('span', 'lx-rg ' + rg, n + ' ' + rg.toLowerCase()), el('span', null, ' ')); });
+      head.append(t, res);
+      card.append(head);
+      const cols = el('div', 'lx-tar-cols');
+      ['Partido', 'Selección', 'Prob.', 'Análisis / factores clave'].forEach((x) => cols.append(el('span', null, x)));
+      card.append(cols);
+      const fila = (r) => {
+        const where = 'clave=' + encodeURIComponent(r.clave);
+        const f = el('article', 'lx-tar-row');
+        const eqs = el('div', 'eqs');
+        [r.local, r.visitante].forEach((n) => { const e = el('div', 'e'); e.append(crest(n, 24), el('span', null, n)); eqs.append(e); });
+        eqs.append(mark(el('small', null, (r.hora || '—') + (r.jornada ? ' · ' + r.jornada : '')), 'tarjetas', 'hora', where));
+        f.append(eqs);
+        if (!tiene(r)) {
+          f.append(el('div', 'sin', 'Sin una selección entre 55% y 85%: partido muy abierto o sin datos suficientes.'));
+          return f;
+        }
+        const sl = el('div', 'sl');
+        sl.append(mark(el('b', r.riesgo, r.etiqueta || r.seleccion), 'tarjetas', 'etiqueta', where));
+        const tags = el('div');
+        tags.append(el('span', 'lx-rg ' + r.riesgo, r.riesgo));
+        if (r.solo_modelo === true || r.solo_modelo === 'true') tags.append(el('span', null, ' '), el('span', 'lx-rg solo', 'Solo modelo'));
+        sl.append(tags);
+        const nm = el('div', 'nm');
+        nm.append(mark(el('span', 'p', pct(Number(r.prob))), 'tarjetas', 'prob', where),
+          mark(el('small', null, 'justa ' + dec2(Number(r.cuota_justa))), 'tarjetas', 'cuota_justa', where));
+        if (Number(r.cuota_mercado) > 1) nm.append(mark(el('small', null, 'casa ' + dec2(Number(r.cuota_mercado))), 'tarjetas', 'cuota_mercado', where));
+        const txt = r.analisis || String(r.factores || '').split(' || ').join(' ');
+        f.append(sl, nm, mark(el('p', 'an', txt), 'tarjetas', 'analisis', where));
+        return f;
+      };
+      NIVELES.forEach((rg) => {
+        const g = ps.filter((r) => r.riesgo === rg);
+        if (!g.length) return;
+        card.append(el('div', 'lx-tar-nivel ' + rg, 'Riesgo ' + rg.toLowerCase()));
+        g.forEach((r) => card.append(fila(r)));
+      });
+      ps.filter((r) => !tiene(r)).forEach((r) => card.append(fila(r)));
+      if (!tarUi.riesgo && cl.length > 1) {
+        const prod = cl.reduce((a, r) => a * Number(r.prob), 1);
+        const pie = el('div', 'lx-tar-pie');
+        const a = el('span'); a.append(el('span', null, 'Todas juntas (' + cl.length + '): '), el('b', null, pct1(prod)));
+        const b = el('span'); b.append(el('span', null, 'Sale completa 1 de cada '), el('b', null, d3.format(',')(Math.round(1 / prod))), el('span', null, ' veces · cuota justa ' + dec2(1 / prod)));
+        pie.append(a, b);
+        card.append(pie);
+      }
+      box.append(card);
+    });
+    if (box.children.length <= 1 && tarUi.riesgo) box.append(el('p', 'lx-note', 'Ninguna selección con ese nivel de riesgo en este día.'));
+  }
+
+  const anaUi = { liga: null, partido: '' };
+  function drawAnalisis() {
+    const D = dash.data('analisis');
+    const box = document.getElementById('lx-ana');
+    const tools = document.getElementById('lx-ana-tools');
+    box.replaceChildren();
+    tools.replaceChildren();
+    if (D.status !== 'ok') { box.classList.add('dash-skeleton'); return; }
+    box.classList.remove('dash-skeleton');
+    const rows = Array.isArray(D.data) ? D.data : [];
+    const ms = rows.filter((r) => r.tipo === 'partido' || r.tipo === 'previa')
+      .sort((a, b) => Number(a.orden_liga) - Number(b.orden_liga) || (a.tipo === b.tipo ? 0 : a.tipo === 'partido' ? -1 : 1)
+        || String(a.fecha).localeCompare(String(b.fecha)) || String(a.hora).localeCompare(String(b.hora)));
+    if (!ms.length) { box.append(el('p', 'lx-note', 'Todavía no hay análisis publicado.')); return; }
+    const ligas = [...new Set(ms.map((r) => r.liga))];
+    if (!ligas.includes(anaUi.liga)) { anaUi.liga = ligas[0]; anaUi.partido = ''; }
+    const key = (r) => r.tipo + '|' + r.local + '|' + r.visitante;
+    const deLiga = ms.filter((r) => r.liga === anaUi.liga);
+    if (anaUi.partido && !deLiga.some((r) => key(r) === anaUi.partido)) anaUi.partido = '';
+
+    // menús desplegables: liga y encuentro
+    const ctr = el('div', 'lx-controls');
+    const lab1 = el('label', null, 'Liga');
+    const sL = el('select', 'lx-select');
+    sL.id = 'lx-ana-liga';
+    sL.setAttribute('aria-label', 'Liga del análisis');
+    ligas.forEach((l) => {
+      const n = ms.filter((r) => r.liga === l && r.tipo === 'partido').length;
+      const o = el('option', null, l + (n ? ' (' + n + ')' : ''));
+      o.value = l;
+      o.selected = l === anaUi.liga;
+      sL.append(o);
+    });
+    sL.addEventListener('change', () => { anaUi.liga = sL.value; anaUi.partido = ''; draw(); });
+    lab1.append(sL);
+    const lab2 = el('label', null, 'Encuentro');
+    const sP = el('select', 'lx-select');
+    sP.id = 'lx-ana-partido';
+    sP.setAttribute('aria-label', 'Encuentro del análisis');
+    const o0 = el('option', null, 'Todos los encuentros (' + deLiga.length + ')');
+    o0.value = '';
+    sP.append(o0);
+    const nombre = (r) => fmtFecha(r.fecha) + ' · ' + r.local + ' vs ' + r.visitante;
+    [...new Set(deLiga.map((r) => r.jornada))].forEach((j) => {
+      const g = el('optgroup');
+      g.label = j;
+      deLiga.filter((r) => r.jornada === j).forEach((r) => {
+        const o = el('option', null, nombre(r));
+        o.value = key(r);
+        o.selected = key(r) === anaUi.partido;
+        g.append(o);
+      });
+      sP.append(g);
+    });
+    sP.addEventListener('change', () => { anaUi.partido = sP.value; draw(); });
+    lab2.append(sP);
+    ctr.append(lab1, lab2);
+    tools.append(ctr);
+
+    // claves: las generales y las de la liga elegida (solo con «Todos los encuentros»)
+    if (!anaUi.partido) {
+      const cl = rows.filter((r) => r.tipo === 'clave' && (!r.liga || r.liga === anaUi.liga))
+        .sort((a, b) => (a.liga ? 1 : 0) - (b.liga ? 1 : 0) || Number(a.orden) - Number(b.orden));
+      if (cl.length) {
+        const k = el('section', 'lx-tar-claves lx-ana-claves');
+        k.append(el('h3', null, 'Claves de la semana'));
+        const ul = el('ul');
+        cl.forEach((r) => { const li = el('li'); const t = el('span'); t.append(el('b', null, r.titulo), document.createTextNode(r.texto)); li.append(t); ul.append(li); });
+        k.append(ul);
+        box.append(k);
+      }
+    }
+    const barra = (r) => {
+      if (r.p_local == null || r.p_local === '') return [el('p', 'lx-note', 'Sin cuotas publicadas todavía.')];
+      const b = el('div', 'lx-ana-bar');
+      const where = 'local=' + encodeURIComponent(r.local) + '&visitante=' + encodeURIComponent(r.visitante);
+      [['p_local', colLocal()], ['p_empate', colEmpate], ['p_visita', colVisita()]].forEach(([f, c]) => {
+        const v = Number(r[f]);
+        const sg = mark(el('span', null, pct(v)), 'analisis', f, where);
+        sg.style.flexBasis = (v * 100).toFixed(1) + '%';
+        sg.style.background = c;
+        b.append(sg);
+      });
+      const lab = el('div', 'lx-ana-barlab');
+      lab.append(el('span', null, r.local), el('span', null, 'Empate'), el('span', null, r.visitante));
+      return [b, lab];
+    };
+    const cuando = (r) => fmtFecha(r.fecha) + (r.hora ? ' · ' + r.hora : '');
+    const ficha = (r) => {
+      const where = 'local=' + encodeURIComponent(r.local) + '&visitante=' + encodeURIComponent(r.visitante);
+      const c = el('article', 'lx-card lx-ana-card');
+      const hd = el('div');
+      hd.append(el('div', 'when', cuando(r) + ' · ' + r.jornada));
+      const h = el('h3');
+      const eq = (n) => { const e = el('span', 'e'); e.append(crest(n, 26), el('span', null, n)); return e; };
+      h.append(eq(r.local), el('span', 'vs', 'vs'), eq(r.visitante));
+      hd.append(h, mark(el('p', 'lx-ana-tag', r.titular), 'analisis', 'titular', where));
+      const ch = el('div', 'lx-ana-chips');
+      if (r.resultado) ch.append(el('span', 'fin', 'Final ' + r.resultado));
+      ch.append(el('span', r.rotacion_nivel, 'Rotación ' + r.rotacion));
+      if (r.parejo === true || r.parejo === 'true') ch.append(el('span', 'media', 'Sin favorito claro'));
+      if (r.clasico === true || r.clasico === 'true') ch.append(el('span', null, 'Clásico / derbi'));
+      if (r.fuente === 'modelo') ch.append(el('span', 'media', 'Solo modelo, sin cuotas'));
+      hd.append(ch);
+      c.append(hd, ...barra(r));
+      const st = el('div', 'lx-ana-stats');
+      [['Goles esperados', dec1(Number(r.goles_local)) + ' – ' + dec1(Number(r.goles_visita)), 'goles_local'],
+        ['Más de 2.5', pct(Number(r.over_2_5)), 'over_2_5'], ['Ambos marcan', pct(Number(r.ambos_marcan)), 'ambos_marcan'],
+        [r.favorito + ' gana por 2+', pct(Number(r.p_gana_2_mas)), 'p_gana_2_mas'], ['Marcador más probable', r.marcador_probable, 'marcador_probable']]
+        .forEach(([k, v, f]) => { const d = el('div'); d.append(el('small', null, k), mark(el('b', null, v), 'analisis', f, where)); st.append(d); });
+      c.append(st);
+      const dl = el('dl', 'lx-ana-txt');
+      const extra = [];
+      if (r.resultado_nota) extra.push(['Resultado', 'resultado_nota', 'fin']);
+      if (r.novedades) extra.push(['Última hora' + (r.actualizado ? ' · ' + r.actualizado : ''), 'novedades', 'new']);
+      [...extra, ['Contexto', 'contexto', ''], ['Bajas y dudas', 'bajas', ''], ['Lectura', 'lectura', 'lect'], ['Riesgo', 'riesgo', 'risk']].forEach(([k, f, cls]) => {
+        const d = el('div', cls || null);
+        d.append(el('dt', null, k), mark(el('dd', null, r[f] || ''), 'analisis', f, where));
+        dl.append(d);
+      });
+      c.append(dl);
+      return c;
+    };
+    const mini = (r) => {
+      const c = el('article', 'lx-card lx-ana-mini');
+      c.append(el('div', 'when', cuando(r)));
+      const h = el('h3'); h.append(el('span', null, r.local), el('span', 'vs', 'vs'), el('span', null, r.visitante));
+      c.append(h, ...barra(r), el('p', null, r.lectura || ''));
+      return c;
+    };
+    const sel = anaUi.partido ? deLiga.filter((r) => key(r) === anaUi.partido) : deLiga;
+    sel.filter((r) => r.tipo === 'partido').forEach((r) => box.append(ficha(r)));
+    const pv = sel.filter((r) => r.tipo === 'previa');
+    if (pv.length) {
+      box.append(el('h3', 'lx-ana-sec', 'Siguiente jornada · vista previa'));
+      box.append(el('p', 'lx-note', 'Probabilidades de las casas, sin su margen. El análisis completo llega cuando estos partidos entran en el horizonte del pronóstico.'));
+      const g = el('div', 'lx-ana-minis');
+      pv.forEach((r) => g.append(mini(r)));
+      box.append(g);
+    }
+  }
+
+  // en celular las tablas se muestran como tarjetas: cada celda toma el nombre de su columna
+  function etiquetarTablas() {
+    document.querySelectorAll('.lx .lx-table').forEach((t) => {
+      const hs = [...t.querySelectorAll('thead th')].map((th) => th.textContent.trim());
+      t.querySelectorAll('tbody tr').forEach((tr) => [...tr.children].forEach((td, i) => {
+        if (hs[i] && td.colSpan === 1) td.dataset.label = hs[i];
+      }));
+    });
+  }
+
   function draw() {
+    drawTodo();
+    etiquetarTablas();
+  }
+
+  function drawTodo() {
     const P = dash.data('partidos');
     const M = dash.data('marcadores');
     const F = dash.data('fiabilidad');
@@ -1040,19 +2526,55 @@ dash.calc('por_liga', {
     if (!state.linked && LIGAS.length && location.hash.slice(1) === 'pronosticos') { state.linked = true; state.liga = COMBOS; }
     if (!state.linked && LIGAS.length && location.hash.slice(1) === 'semana') { state.linked = true; state.liga = SEMANA; }
     if (!state.linked && LIGAS.length && location.hash.slice(1) === 'dia') { state.linked = true; state.liga = DIA; }
+    if (!state.linked && LIGAS.length && location.hash.slice(1) === 'posiciones') { state.linked = true; state.liga = POS; }
+    if (!state.linked && LIGAS.length && location.hash.slice(1) === 'calibracion') { state.linked = true; state.liga = CAL; }
+    if (!state.linked && LIGAS.length && location.hash.slice(1) === 'tarjetas') { state.linked = true; state.liga = TAR; }
+    if (!state.linked && LIGAS.length && location.hash.slice(1) === 'analisis') { state.linked = true; state.liga = ANA; }
     const combos = state.liga === COMBOS;
     const semana = state.liga === SEMANA;
     const diaAnt = state.liga === DIA;
-    if (LIGAS.length && !combos && !semana && !diaAnt && !LIGAS.find((l) => l.liga === state.liga)) state.liga = LIGAS[0].liga;
+    const posic = state.liga === POS;
+    const calib = state.liga === CAL;
+    const tarj = state.liga === TAR;
+    const anal = state.liga === ANA;
+    if (LIGAS.length && !combos && !semana && !diaAnt && !posic && !calib && !tarj && !anal && !LIGAS.find((l) => l.liga === state.liga)) state.liga = LIGAS[0].liga;
     LIGAS.forEach((l) => document.getElementById(l.id).setAttribute('aria-selected', String(l.liga === state.liga)));
+    // región activa y sus submenús (ocultos en Pronósticos, Día anterior y Semana anterior)
+    const enLiga = !combos && !semana && !diaAnt && !posic && !calib && !tarj && !anal;
+    const region = enLiga ? grupoDe(state.liga) : null;
+    if (region) ultimaDe[region] = state.liga;
+    document.querySelectorAll('.lx-tab-region').forEach((b) => b.setAttribute('aria-selected', String(b.textContent === region)));
+    const enRegion = LIGAS.filter((l) => grupoDe(l.liga) === region);
+    LIGAS.forEach((l) => { document.getElementById(l.id).hidden = grupoDe(l.liga) !== region; });
+    document.getElementById('lx-subtabs').hidden = !enLiga || enRegion.length < 2;
+    document.getElementById('lx-regiones').hidden = !enLiga;
+    document.getElementById('lx-resultados').hidden = !(diaAnt || semana);
+    if (enLiga) ultimaLiga = state.liga;
+    if (diaAnt || semana) ultimoRes = state.liga;
+    const tabPa = document.getElementById('tab-partidos');
+    if (tabPa) tabPa.setAttribute('aria-selected', String(enLiga));
+    const tabRe = document.getElementById('tab-resultados');
+    if (tabRe) tabRe.setAttribute('aria-selected', String(diaAnt || semana));
     const tabC = document.getElementById('tab-pronosticos');
     if (tabC) tabC.setAttribute('aria-selected', String(combos));
     const tabS = document.getElementById('tab-semana');
     if (tabS) tabS.setAttribute('aria-selected', String(semana));
     const tabD = document.getElementById('tab-dia');
     if (tabD) tabD.setAttribute('aria-selected', String(diaAnt));
-    document.getElementById('fiabilidad').hidden = combos || semana || diaAnt;
-    document.querySelector('.lx-main').hidden = combos || semana || diaAnt;
+    const tabP = document.getElementById('tab-posiciones');
+    if (tabP) tabP.setAttribute('aria-selected', String(posic));
+    document.getElementById('fiabilidad').hidden = !enLiga;
+    document.querySelector('.lx-main').hidden = !enLiga;
+    document.getElementById('posiciones').hidden = !posic;
+    document.getElementById('calibracion').hidden = !calib;
+    document.getElementById('tarjetas').hidden = !tarj;
+    document.getElementById('analisis').hidden = !anal;
+    const tabA = document.getElementById('tab-analisis');
+    if (tabA) tabA.setAttribute('aria-selected', String(anal));
+    const tabT = document.getElementById('tab-tarjetas');
+    if (tabT) tabT.setAttribute('aria-selected', String(tarj));
+    const tabK = document.getElementById('tab-calibracion');
+    if (tabK) tabK.setAttribute('aria-selected', String(calib));
     document.getElementById('pronosticos').hidden = !combos;
     document.getElementById('semana').hidden = !semana;
     document.getElementById('dia').hidden = !diaAnt;
@@ -1063,6 +2585,30 @@ dash.calc('por_liga', {
       take.classList.remove('dash-skeleton');
       take.textContent = 'Lo que pronosticamos y lo que pasó en los partidos de la semana anterior. Ilustrativo: se renueva cada lunes.';
       drawSemana('semana');
+      return;
+    }
+    if (anal) {
+      take.classList.remove('dash-skeleton');
+      take.textContent = 'Análisis partido a partido con contexto: bajas, rotaciones, lo que se juega cada equipo y los riesgos.';
+      drawAnalisis();
+      return;
+    }
+    if (tarj) {
+      take.classList.remove('dash-skeleton');
+      take.textContent = 'Una tarjeta por competición con una selección por partido y su probabilidad. Probabilidades, no certezas.';
+      drawTarjetas();
+      return;
+    }
+    if (calib) {
+      take.classList.remove('dash-skeleton');
+      take.textContent = 'Qué tan bien calibradas están las probabilidades y cuánto se equivocan, por mercado y competición.';
+      drawCalibracion();
+      return;
+    }
+    if (posic) {
+      take.classList.remove('dash-skeleton');
+      take.textContent = 'Clasificación de cada liga con los resultados más recientes. Solo de consulta.';
+      drawPosiciones();
       return;
     }
     if (diaAnt) {
@@ -1119,8 +2665,12 @@ dash.calc('por_liga', {
 
     const ps = P.data.filter((p) => p.liga === state.liga)
       .sort((a, b) => String(a.fecha).localeCompare(String(b.fecha)) || String(a.id).localeCompare(String(b.id)));
-    if (!ps.find((p) => p.id === state.id)) state.id = ps.length ? ps[0].id : null;
-    drawList(ps);
+    if (lista.liga !== state.liga) { lista.liga = state.liga; lista.fecha = ''; }
+    drawTools(ps);
+    const vis = ps.filter((p) => !lista.fecha || String(p.fecha).slice(0, 10) === lista.fecha);
+    if (lista.orden === 'claro') vis.sort((a, b) => claridad(b) - claridad(a));
+    if (!vis.find((p) => p.id === state.id)) state.id = vis.length ? vis[0].id : null;
+    drawList(vis);
     drawDetail(ps.find((p) => p.id === state.id), M, T, dash.data('jugadores'));
   }
 

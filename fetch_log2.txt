@@ -1,0 +1,203 @@
+﻿
+== MEX: México - Liga MX ==
+  completando tiros, córners y goles al descanso desde ESPN…
+  cobertura de estadísticas: 100%
+  1169 partidos jugados, 19 equipos, 2023-07-01 a 2026-11-23
+  temporadas: 2023/2024, 2024/2025, 2025/2026, 2026/2027
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 99% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\MEX.csv
+  +4 próximos partidos desde ESPN (0 con cuotas de ESPN)
+  partidos con cuotas: 4 de 8
+  próximos partidos: 8 (2026-11-25 a 2026-11-29)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\MEX_fixtures.csv
+
+== SP1: España - La Liga ==
+  1269 partidos jugados, 29 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SP1.csv
+  +22 próximos partidos desde ESPN (10 con cuotas de ESPN)
+  partidos con cuotas: 10 de 22
+  próximos partidos: 22 (2026-11-27 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SP1_fixtures.csv
+
+== E0: Inglaterra - Premier League ==
+  1250 partidos jugados, 27 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\E0.csv
+  +30 próximos partidos desde ESPN (20 con cuotas de ESPN)
+  partidos con cuotas: 20 de 30
+  próximos partidos: 30 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\E0_fixtures.csv
+
+== I1: Italia - Serie A ==
+  1260 partidos jugados, 25 equipos, 2023-08-19 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\I1.csv
+  +20 próximos partidos desde ESPN (20 con cuotas de ESPN)
+  partidos con cuotas: 20 de 20
+  próximos partidos: 20 (2026-11-27 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\I1_fixtures.csv
+
+== D1: Alemania - Bundesliga ==
+  1008 partidos jugados, 24 equipos, 2023-08-18 a 2026-11-22
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\D1.csv
+  +18 próximos partidos desde ESPN (16 con cuotas de ESPN)
+  partidos con cuotas: 16 de 18
+  próximos partidos: 18 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\D1_fixtures.csv
+
+== F1: Francia - Ligue 1 ==
+  1017 partidos jugados, 24 equipos, 2023-08-11 a 2026-11-22
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\F1.csv
+  +18 próximos partidos desde ESPN (16 con cuotas de ESPN)
+  partidos con cuotas: 16 de 18
+  próximos partidos: 18 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\F1_fixtures.csv
+
+== N1: Países Bajos - Eredivisie ==
+  1035 partidos jugados, 24 equipos, 2023-08-11 a 2026-11-22
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\N1.csv
+  +18 próximos partidos desde ESPN (9 con cuotas de ESPN)
+  partidos con cuotas: 9 de 18
+  próximos partidos: 18 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\N1_fixtures.csv
+
+== P1: Portugal - Primeira Liga ==
+  1016 partidos jugados, 25 equipos, 2023-08-11 a 2026-11-08
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\P1.csv
+  +18 próximos partidos desde ESPN (9 con cuotas de ESPN)
+  partidos con cuotas: 9 de 18
+  próximos partidos: 18 (2026-11-27 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\P1_fixtures.csv
+
+== T1: Turquía - Süper Lig ==
+  1136 partidos jugados, 28 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\T1.csv
+  +18 próximos partidos desde ESPN (7 con cuotas de ESPN)
+  partidos con cuotas: 7 de 18
+  próximos partidos: 18 (2026-11-27 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\T1_fixtures.csv
+
+== AUT: Austria - Bundesliga ==
+  completando tiros, córners y goles al descanso desde ESPN…
+  cobertura de estadísticas: 68%
+  657 partidos jugados, 14 equipos, 2023-07-28 a 2026-11-22
+  temporadas: 2023/2024, 2024/2025, 2025/2026, 2026/2027
+  con cuotas: 100% · tiros a puerta: 68% · córners: 68% · goles al descanso: 100% · faltas: 68% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\AUT.csv
+  +12 próximos partidos desde ESPN (6 con cuotas de ESPN)
+  partidos con cuotas: 6 de 12
+  próximos partidos: 12 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\AUT_fixtures.csv
+
+== B1: Bélgica - Pro League ==
+  1043 partidos jugados, 22 equipos, 2023-07-28 a 2026-11-22
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\B1.csv
+  +9 próximos partidos desde ESPN (9 con cuotas de ESPN)
+  partidos con cuotas: 9 de 9
+  próximos partidos: 9 (2026-11-27 a 2026-11-29)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\B1_fixtures.csv
+
+== USA: Estados Unidos - MLS ==
+  completando tiros, córners y goles al descanso desde ESPN…
+  cobertura de estadísticas: 100%
+  +1 resultados recientes desde ESPN (aún no en football-data, sin cuotas)
+  2103 partidos jugados, 30 equipos, 2023-02-25 a 2026-11-25
+  temporadas: 2023, 2024, 2025, 2026
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 99% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\USA.csv
+  +16 próximos partidos desde ESPN (8 con cuotas de ESPN)
+  partidos con cuotas: 8 de 16
+  próximos partidos: 16 (2026-11-27 a 2026-12-02)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\USA_fixtures.csv
+
+== BRA: Brasil - Serie A ==
+  completando tiros, córners y goles al descanso desde ESPN…
+  cobertura de estadísticas: 100%
+  +1 resultados recientes desde ESPN (aún no en football-data, sin cuotas)
+  1500 partidos jugados, 29 equipos, 2023-04-15 a 2026-11-24
+  temporadas: 2023, 2024, 2025, 2026
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\BRA.csv
+  +18 próximos partidos desde ESPN (6 con cuotas de ESPN)
+  partidos con cuotas: 8 de 20
+  próximos partidos: 20 (2026-11-25 a 2026-12-02)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\BRA_fixtures.csv
+
+== ARG: Argentina - Liga Profesional ==
+  completando tiros, córners y goles al descanso desde ESPN…
+  cobertura de estadísticas: 81%
+  2174 partidos jugados, 34 equipos, 2023-01-27 a 2026-11-23
+  temporadas: 2023, 2024, 2025, 2026
+  con cuotas: 100% · tiros a puerta: 81% · córners: 81% · goles al descanso: 81% · faltas: 81% · amarillas: 81%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\ARG.csv
+  +1 próximos partidos desde ESPN (1 con cuotas de ESPN)
+  partidos con cuotas: 2 de 2
+  próximos partidos: 2 (2026-11-25 a 2026-11-29)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\ARG_fixtures.csv
+
+== SAU: Arabia Saudita - Saudi Pro League ==
+  1023 partidos jugados, 25 equipos, 2023-08-11 a 2026-11-20
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 0% · tiros a puerta: 99% · córners: 99% · goles al descanso: 100% · faltas: 99% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SAU.csv
+  +19 próximos partidos desde ESPN (9 con cuotas de ESPN)
+  partidos con cuotas: 9 de 19
+  próximos partidos: 19 (2026-11-26 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SAU_fixtures.csv
+
+== UCL: Europa - UEFA Champions League ==
+  armando el conjunto europeo (ligas domésticas + Champions, Europa y Conference League)…
+  descargando SC0 para el conjunto europeo…
+  descargando G1 para el conjunto europeo…
+  descargando SWZ para el conjunto europeo…
+  descargando DNK para el conjunto europeo…
+  descargando NOR para el conjunto europeo…
+  16205 partidos jugados, 403 equipos, 2023-07-01 a 2026-11-24
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 90% · tiros a puerta: 93% · córners: 93% · goles al descanso: 98% · faltas: 93% · amarillas: 98%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UCL.csv
+  de ellos 584 de Champions; competiciones: AUT, B1, D1, DNK, E0, F1, G1, I1, N1, NOR, P1, SC0, SP1, SWZ, T1, UCL, UECL, UEL
+  equipos de Champions sin liga doméstica en los datos (10): Dinamo Zagreb, FK Qarabag, Kairat Almaty, Pafos, Red Star Belgrade, Sabah FK, Shakhtar Donetsk, Slavia Prague, Slovan Bratislava, Sparta Prague
+  +27 próximos partidos desde ESPN (9 con cuotas de ESPN)
+  partidos con cuotas: 9 de 27
+  próximos partidos: 27 (2026-11-25 a 2026-12-09)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UCL_fixtures.csv
+
+== UEL: Europa - UEFA Europa League ==
+  armando el conjunto de la copa (E0, SP1, I1, D1, F1, N1, P1, B1, T1, SC0, G1, AUT, SWZ, DNK, NOR + UCL, UEL, UECL)…
+  16205 partidos jugados, 403 equipos, 2023-07-01 a 2026-11-24
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 90% · tiros a puerta: 93% · córners: 93% · goles al descanso: 98% · faltas: 93% · amarillas: 98%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UEL.csv
+  +18 próximos partidos desde ESPN (18 con cuotas de ESPN)
+  partidos con cuotas: 18 de 18
+  próximos partidos: 18 (2026-11-26 a 2026-11-26)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UEL_fixtures.csv
+
+== UECL: Europa - UEFA Conference League ==
+  armando el conjunto de la copa (E0, SP1, I1, D1, F1, N1, P1, B1, T1, SC0, G1, AUT, SWZ, DNK, NOR + UCL, UEL, UECL)…
+  16205 partidos jugados, 403 equipos, 2023-07-01 a 2026-11-24
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 90% · tiros a puerta: 93% · córners: 93% · goles al descanso: 98% · faltas: 93% · amarillas: 98%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UECL.csv
+  +18 próximos partidos desde ESPN (17 con cuotas de ESPN)
+  partidos con cuotas: 17 de 18
+  próximos partidos: 18 (2026-11-26 a 2026-11-26)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UECL_fixtures.csv
+
+== CDR: España - Copa del Rey ==
+  armando el conjunto de la copa (SP1, SP2 + CDR)…
+  descargando SP2 para el conjunto europeo…
+  nombres unificados: FC Cartagena → Cartagena, Mirandés → Mirandes, Real Zaragoza → Zaragoza
+  3276 partidos jugados, 240 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 86% · tiros a puerta: 94% · córners: 94% · goles al descanso: 98% · faltas: 94% · amarillas: 95%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CDR.csv
+  de ellos 459 de copa; 206 equipos sin liga en los datos se modelan como «Categoría inferior»
+  +28 próximos partidos desde ESPN (0 con cuotas de ESPN)
+  partidos con cuotas: 0 de 28
+  próximos partidos: 28 (2026-12-01 a 2026-12-03)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CDR_fixtures.csv
+
+== CRB: Inglaterra - Carabao Cup ==
+  armando el conjunto de la copa (E0, E1, E2, E3 + CRB)…
+  descargando E1 para el conjunto europeo…
+  descargando E2 para el conjunto europeo…
+  descargando E3 para el conjunto europeo…
+  nombres unificados: Carlisle United → Carlisle, Sutton United → Sutton
+  7134 partidos jugados, 99 equipos, 2023-08-04 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 95% · tiros a puerta: 99% · córners: 99% · goles al descanso: 100% · faltas: 99% · amarillas: 99%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CRB.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CRB_fixtures.csv
+
+== UNL: Selecciones - UEFA Liga de Naciones ==
+  armando el conjunto de la copa ( + UNL, CNL, AMI, WCQE, WCQC, WCQS, EUR, EURQ, ORO, MUN, CAM)…
+  2530 partidos jugados, 204 equipos, 2023-07-01 a 2026-11-18
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 0% · tiros a puerta: 76% · córners: 76% · goles al descanso: 85% · faltas: 76% · amarillas: 82%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UNL.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UNL_fixtures.csv
+
+== CNL: Selecciones - Liga de Naciones de la Concacaf ==
+  armando el conjunto de la copa ( + UNL, CNL, AMI, WCQE, WCQC, WCQS, EUR, EURQ, ORO, MUN, CAM)…
+  2530 partidos jugados, 204 equipos, 2023-07-01 a 2026-11-18
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 0% · tiros a puerta: 76% · córners: 76% · goles al descanso: 85% · faltas: 76% · amarillas: 82%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CNL.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CNL_fixtures.csv

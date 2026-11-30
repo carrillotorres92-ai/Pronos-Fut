@@ -1,0 +1,6 @@
+﻿dataset del dashboard: 72 partidos -> C:\Users\cesar\.claude\skills\futbol-predictor\datos\dashboard\tarjetas.json
+2026-11-25 · Champions League: 9 partidos, 9 selecciones, riesgo {'Bajo': 4, 'Medio': 5, 'Alto': 0}, todas juntas 5.5%
+2026-11-25 · Liga MX: 2 partidos, 2 selecciones, riesgo {'Bajo': 0, 'Medio': 2, 'Alto': 0}, todas juntas 43.0%
+2026-11-25 · Brasileirão: 1 partidos, 1 selecciones, riesgo {'Bajo': 0, 'Medio': 0, 'Alto': 1}, todas juntas 59.7%
+2026-11-25 · Liga Profesional Argentina: 1 partidos, 1 selecciones, riesgo {'Bajo': 0, 'Medio': 0, 'Alto': 1}, todas juntas 59.4%
+-> C:\Users\cesar\.claude\skills\futbol-predictor\datos\tarjetas\tarjetas.html

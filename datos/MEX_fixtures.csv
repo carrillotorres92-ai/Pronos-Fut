@@ -1,20 +1,5 @@
-date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
-2026-10-28,Club America,Club Tijuana,,,,MEX,1.4,4.64,6.19,1.4,4.64,6.19,,,,,,,,,,,,,,21:00
-2026-10-30,Atl. San Luis,Atlas,,,,,,,,,,,,,,,,,,,,,,,,19:00
-2026-10-30,Juarez,Queretaro,,,,,,,,,,,,,,,,,,,,,,,,19:00
-2026-10-30,Puebla,UNAM Pumas,,,,,,,,,,,,,,,,,,,,,,,,21:00
-2026-10-31,Pachuca,Tigres UANL,,,,,,,,,,,,,,,,,,,,,,,,17:00
-2026-10-31,Monterrey,Club Tijuana,,,,,,,,,,,,,,,,,,,,,,,,19:05
-2026-10-31,Guadalajara Chivas,Atlante,,,,,,,,,,,,,,,,,,,,,,,,19:07
-2026-10-31,Club America,Toluca,,,,,,,,,,,,,,,,,,,,,,,,21:10
-2026-11-01,Santos Laguna,Necaxa,,,,,,,,,,,,,,,,,,,,,,,,17:00
-2026-11-01,Cruz Azul,Club Leon,,,,,,,,,,,,,,,,,,,,,,,,19:10
-2026-11-06,Atl. San Luis,Juarez,,,,,,,,,,,,,,,,,,,,,,,,19:00
-2026-11-06,Necaxa,Club Tijuana,,,,,,,,,,,,,,,,,,,,,,,,19:00
-2026-11-06,Atlante,Santos Laguna,,,,,,,,,,,,,,,,,,,,,,,,21:00
-2026-11-07,Atlas,Pachuca,,,,,,,,,,,,,,,,,,,,,,,,17:00
-2026-11-07,Tigres UANL,Cruz Azul,,,,,,,,,,,,,,,,,,,,,,,,17:00
-2026-11-07,Toluca,Monterrey,,,,,,,,,,,,,,,,,,,,,,,,19:00
-2026-11-07,UNAM Pumas,Club America,,,,,,,,,,,,,,,,,,,,,,,,21:00
-2026-11-08,Queretaro,Puebla,,,,,,,,,,,,,,,,,,,,,,,,18:00
-2026-11-08,Club Leon,Guadalajara Chivas,,,,,,,,,,,,,,,,,,,,,,,,20:00
+date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
+2026-12-02,Monterrey,Guadalajara Chivas,,,,,2.4,3.2,3.0,,,,2.060606060606062,1.9428571428571417,,,,,,,,,,,,,,,,14:00
+2026-12-02,Toluca,Cruz Azul,,,,,2.0,3.7,3.3,,,,1.5982683001030533,2.671490867605299,,,,,,,,,,,,,,,,14:00
+2026-12-05,Cruz Azul,Toluca,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:00
+2026-12-05,Guadalajara Chivas,Monterrey,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:00

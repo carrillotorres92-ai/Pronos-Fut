@@ -1,0 +1,265 @@
+﻿python.exe :   (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+En línea: 1 Carácter: 430
++ ... tor\datos'; & C:\Users\cesar\AppData\Local\Python\bin\python.exe scri ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  (sin datos pa...drinfo failed>):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+ERROR al obtener F1: No se pudo descargar ninguna temporada de F1
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+ERROR al obtener N1: No se pudo descargar ninguna temporada de N1
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+ERROR al obtener P1: No se pudo descargar ninguna temporada de P1
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+ERROR al obtener T1: No se pudo descargar ninguna temporada de T1
+ERROR al obtener AUT: <urlopen error [Errno 11001] getaddrinfo failed>
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+ERROR al obtener B1: No se pudo descargar ninguna temporada de B1
+ERROR al obtener USA: <urlopen error [Errno 11001] getaddrinfo failed>
+ERROR al obtener BRA: <urlopen error [Errno 11001] getaddrinfo failed>
+ERROR al obtener ARG: <urlopen error [Errno 11001] getaddrinfo failed>
+  (ESPN ksa.1 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin SC0: No se pudo descargar ninguna temporada de SC0)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin G1: No se pudo descargar ninguna temporada de G1)
+  (sin SWZ: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin DNK: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin NOR: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.champions 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.europa 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.europa.conf 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin SC0: No se pudo descargar ninguna temporada de SC0)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin G1: No se pudo descargar ninguna temporada de G1)
+  (sin SWZ: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin DNK: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin NOR: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.champions 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.europa 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.europa.conf 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin SC0: No se pudo descargar ninguna temporada de SC0)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin G1: No se pudo descargar ninguna temporada de G1)
+  (sin SWZ: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin DNK: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin NOR: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.champions 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.europa 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.europa.conf 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin SP2: No se pudo descargar ninguna temporada de SP2)
+  (ESPN esp.copa_del_rey 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin E1: No se pudo descargar ninguna temporada de E1)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin E2: No se pudo descargar ninguna temporada de E2)
+  (sin datos para 2324: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2425: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2526: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin datos para 2627: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (sin E3: No se pudo descargar ninguna temporada de E3)
+  (ESPN eng.league_cup 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.nations 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN concacaf.nations.league 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.friendly 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.worldq.uefa 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.worldq.concacaf 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.worldq.conmebol 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.euro 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.euroq 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN concacaf.gold 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.world 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN conmebol.america 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.nations 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN concacaf.nations.league 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.friendly 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.worldq.uefa 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.worldq.concacaf 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.worldq.conmebol 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.euro 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN uefa.euroq 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN concacaf.gold 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN fifa.world 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (ESPN conmebol.america 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+
+== MEX: México - Liga MX ==
+  completando tiros, córners y goles al descanso desde ESPN…
+  cobertura de estadísticas: 100%
+  1169 partidos jugados, 19 equipos, 2023-07-01 a 2026-11-23
+  temporadas: 2023/2024, 2024/2025, 2025/2026, 2026/2027
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 99% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\MEX.csv
+  +4 próximos partidos desde ESPN (0 con cuotas de ESPN)
+  partidos con cuotas: 4 de 8
+  próximos partidos: 8 (2026-11-25 a 2026-11-29)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\MEX_fixtures.csv
+
+== SP1: España - La Liga ==
+  1269 partidos jugados, 29 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SP1.csv
+  +22 próximos partidos desde ESPN (10 con cuotas de ESPN)
+  partidos con cuotas: 10 de 22
+  próximos partidos: 22 (2026-11-27 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SP1_fixtures.csv
+
+== E0: Inglaterra - Premier League ==
+  1250 partidos jugados, 27 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\E0.csv
+  +30 próximos partidos desde ESPN (20 con cuotas de ESPN)
+  partidos con cuotas: 20 de 30
+  próximos partidos: 30 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\E0_fixtures.csv
+
+== I1: Italia - Serie A ==
+  1260 partidos jugados, 25 equipos, 2023-08-19 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\I1.csv
+  +20 próximos partidos desde ESPN (20 con cuotas de ESPN)
+  partidos con cuotas: 20 de 20
+  próximos partidos: 20 (2026-11-27 a 2026-12-07)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\I1_fixtures.csv
+
+== D1: Alemania - Bundesliga ==
+  1008 partidos jugados, 24 equipos, 2023-08-18 a 2026-11-22
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 100% · tiros a puerta: 100% · córners: 100% · goles al descanso: 100% · faltas: 100% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\D1.csv
+  +18 próximos partidos desde ESPN (16 con cuotas de ESPN)
+  partidos con cuotas: 16 de 18
+  próximos partidos: 18 (2026-11-27 a 2026-12-06)  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\D1_fixtures.csv
+
+== F1: Francia - Ligue 1 ==
+
+== N1: Países Bajos - Eredivisie ==
+
+== P1: Portugal - Primeira Liga ==
+
+== T1: Turquía - Süper Lig ==
+
+== AUT: Austria - Bundesliga ==
+
+== B1: Bélgica - Pro League ==
+
+== USA: Estados Unidos - MLS ==
+
+== BRA: Brasil - Serie A ==
+
+== ARG: Argentina - Liga Profesional ==
+
+== SAU: Arabia Saudita - Saudi Pro League ==
+  1023 partidos jugados, 25 equipos, 2023-08-11 a 2026-11-20
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 0% · tiros a puerta: 99% · córners: 99% · goles al descanso: 100% · faltas: 99% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SAU.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\SAU_fixtures.csv
+
+== UCL: Europa - UEFA Champions League ==
+  armando el conjunto europeo (ligas domésticas + Champions, Europa y Conference League)…
+  descargando SC0 para el conjunto europeo…
+  descargando G1 para el conjunto europeo…
+  descargando SWZ para el conjunto europeo…
+  descargando DNK para el conjunto europeo…
+  descargando NOR para el conjunto europeo…
+  12367 partidos jugados, 341 equipos, 2023-07-28 a 2026-11-24
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 86% · tiros a puerta: 98% · córners: 98% · goles al descanso: 100% · faltas: 98% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UCL.csv
+  de ellos 584 de Champions; competiciones: AUT, B1, D1, E0, F1, I1, N1, P1, SP1, T1, UCL, UECL, UEL
+  equipos de Champions sin liga doméstica en los datos (17): AEK, Bodo/Glimt, Celtic, Dinamo Zagreb, FC Copenhagen, FK Qarabag, Kairat Almaty, Olympiakos, Pafos, Red Star Belgrade, Sabah FK, Shakhtar Donetsk, Slavia Prague, Slovan Bratislava, Sparta Prague, Viking, Young Boys
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UCL_fixtures.csv
+
+== UEL: Europa - UEFA Europa League ==
+  armando el conjunto de la copa (E0, SP1, I1, D1, F1, N1, P1, B1, T1, SC0, G1, AUT, SWZ, DNK, NOR + UCL, UEL, UECL)…
+  descargando SC0 para el conjunto europeo…
+  descargando G1 para el conjunto europeo…
+  descargando SWZ para el conjunto europeo…
+  descargando DNK para el conjunto europeo…
+  descargando NOR para el conjunto europeo…
+  12367 partidos jugados, 341 equipos, 2023-07-28 a 2026-11-24
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 86% · tiros a puerta: 98% · córners: 98% · goles al descanso: 100% · faltas: 98% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UEL.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UEL_fixtures.csv
+
+== UECL: Europa - UEFA Conference League ==
+  armando el conjunto de la copa (E0, SP1, I1, D1, F1, N1, P1, B1, T1, SC0, G1, AUT, SWZ, DNK, NOR + UCL, UEL, UECL)…
+  descargando SC0 para el conjunto europeo…
+  descargando G1 para el conjunto europeo…
+  descargando SWZ para el conjunto europeo…
+  descargando DNK para el conjunto europeo…
+  descargando NOR para el conjunto europeo…
+  12367 partidos jugados, 341 equipos, 2023-07-28 a 2026-11-24
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 86% · tiros a puerta: 98% · córners: 98% · goles al descanso: 100% · faltas: 98% · amarillas: 100%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UECL.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UECL_fixtures.csv
+
+== CDR: España - Copa del Rey ==
+  armando el conjunto de la copa (SP1, SP2 + CDR)…
+  descargando SP2 para el conjunto europeo…
+  1728 partidos jugados, 234 equipos, 2023-08-11 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 73% · tiros a puerta: 89% · córners: 89% · goles al descanso: 97% · faltas: 89% · amarillas: 91%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CDR.csv
+  de ellos 459 de copa; 223 equipos sin liga en los datos se modelan como «Categoría inferior»
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CDR_fixtures.csv
+
+== CRB: Inglaterra - Carabao Cup ==
+  armando el conjunto de la copa (E0, E1, E2, E3 + CRB)…
+  descargando E1 para el conjunto europeo…
+  descargando E2 para el conjunto europeo…
+  descargando E3 para el conjunto europeo…
+  1613 partidos jugados, 94 equipos, 2023-08-08 a 2026-11-23
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 77% · tiros a puerta: 95% · córners: 95% · goles al descanso: 100% · faltas: 95% · amarillas: 95%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CRB.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CRB_fixtures.csv
+
+== UNL: Selecciones - UEFA Liga de Naciones ==
+  armando el conjunto de la copa ( + UNL, CNL, AMI, WCQE, WCQC, WCQS, EUR, EURQ, ORO, MUN, CAM)…
+  2530 partidos jugados, 204 equipos, 2023-07-01 a 2026-11-18
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 0% · tiros a puerta: 76% · córners: 76% · goles al descanso: 85% · faltas: 76% · amarillas: 82%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UNL.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\UNL_fixtures.csv
+
+== CNL: Selecciones - Liga de Naciones de la Concacaf ==
+  armando el conjunto de la copa ( + UNL, CNL, AMI, WCQE, WCQC, WCQS, EUR, EURQ, ORO, MUN, CAM)…
+  2530 partidos jugados, 204 equipos, 2023-07-01 a 2026-11-18
+  temporadas: 2324, 2425, 2526, 2627
+  con cuotas: 0% · tiros a puerta: 76% · córners: 76% · goles al descanso: 85% · faltas: 76% · amarillas: 82%  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CNL.csv
+  próximos partidos: 0  ->  C:\Users\cesar\.claude\skills\futbol-predictor\datos\CNL_fixtures.csv

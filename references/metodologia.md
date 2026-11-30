@@ -5,8 +5,10 @@ football-data.co.uk publica gratis resultados y cuotas de más de 35 ligas, actu
 1–2 veces por semana. Las ligas principales europeas tienen un CSV por temporada; las
 "extra" (Liga MX, MLS, Brasil, etc.) un CSV único con todas las temporadas. Para las
 cuotas se toma, partido por partido, la primera fuente disponible en este orden: cierre
-Pinnacle, promedio de cierre, Pinnacle, promedio, Bet365. El margen se elimina por
-normalización proporcional.
+Pinnacle, promedio de cierre, Pinnacle, promedio, Bet365. En el 1X2 el margen se elimina con el
+método de Shin (desde el 2-nov-2026; antes, normalización proporcional). También se guardan las
+cuotas previas al cierre (`open_*`) y, desde el 9-nov-2026, las de más/menos 2.5 goles (`ou_o`,
+`ou_u`: cierre si existe, si no previas; `ou_open_*`: previas), solo en las ligas principales.
 
 Estadísticas de partido (tiros, tiros a puerta, córners, goles al descanso):
 - Ligas principales: columnas HS/AS, HST/AST, HC/AC, HTHG/HTAG de football-data.
@@ -79,6 +81,15 @@ oportunidad, más/menos, ambos marcan y marcador exacto.
   mitades. En los backtests, el modelo puro perdía contra esa frecuencia (las diferencias
   entre equipos en totales son sobre todo ruido); la mezcla queda igual o mejor. No se
   aplica al 1X2, donde el modelo sí le gana claramente a la base.
+- **Goles con las cuotas de más/menos** (9-nov-2026, `W_MARKET_OU = 0.9`): cuando el partido
+  tiene cuotas de más/menos 2.5, P(más 2.5) = 0.9·mercado sin margen + 0.1·lo anterior; los
+  goles esperados (λ, μ) se escalan con un mismo factor hasta que la matriz Dixon-Coles dé esa
+  probabilidad, y de la matriz escalada, sin mezclar con la frecuencia de la liga, salen más
+  1.5/3.5, ambos marcan, marcadores, escenarios, goles esperados y mitades. El 1X2 no cambia.
+  Walk-forward de 2,967 partidos de 7 ligas europeas, peso elegido en la 1ª mitad y Brier en la
+  2ª: más 2.5 −1.8% (IC −2.9% a −0.7%), más 1.5 −0.8% (−1.7% a +0.1%), más 3.5 −1.9% (−3.2% a
+  −0.6%), ambos marcan −0.4% (−1.2% a +0.4%). Factor típico 1.03 (90% entre 0.91 y 1.17). Liga
+  MX, MLS, Saudi y copas no tienen cuotas de goles: siguen como antes.
 - **Peso de los efectos de equipo en las estadísticas** (`TEAM_WEIGHT`): el promedio
   publicado = k·modelo + (1−k)·media ponderada de la liga (como local y como visitante).
   Walk-forward de 12 meses en 9 ligas (oct-2026), error absoluto del total frente a la
@@ -119,7 +130,11 @@ defecto. `backtest.py` reporta el w, α y el peso de totales óptimos; cambiarlo
   MX, 0.0019 está en el óptimo o a ≤0.0004 de RPS; más recencia empeora. Excepción: MLS,
   óptimo 0.006 (RPS 0.2201 → 0.2189), que queda como valor por liga (`LEAGUE_XI`).
 - **Mezcla con el mercado**: peso óptimo de las cuotas de cierre 0.7 (Premier) a 1.0 (resto).
-  Se usa 0.8 cuando hay cuotas (`W_MARKET`).
+  Se usó 0.8 hasta el 2-nov-2026; desde entonces 0.9 con cuotas previas y desmarginado de Shin
+  (`W_MARKET`; 0.5 en la Saudi Pro League, `W_MARKET_LIGA`). Sin cuotas se publica el modelo
+  recalibrado (p^1.2, `CALIB_SIN_CUOTAS`). Las apuestas de «valor del modelo» (≥5% sobre la
+  cuota) pierden −16% en el histórico y −15% en vivo: cuando el modelo discrepa del mercado,
+  suele tener razón el mercado.
 - **Ajuste por alineaciones** (oct-2026, `scripts/alineaciones.py`, planteles de ESPN):
   4,208 partidos de Premier, LaLiga y Liga MX (2023–2026), todos con titulares, posiciones y
   goles, asistencias y tiros a puerta por jugador. Índices por equipo y partido, solo con

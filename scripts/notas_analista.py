@@ -19,7 +19,7 @@ from pathlib import Path
 from fd_common import DATA_DIR
 
 DIRS = {"resultado": {"local", "empate", "visitante"}, "goles": {"mas", "menos"},
-        "amarillas": {"mas", "menos"}, "faltas": {"mas", "menos"}}
+        "amarillas": {"mas", "menos"}}  # faltas: retiradas de los pronósticos el 27-oct-2026
 CONF = {"baja", "media", "alta"}
 
 

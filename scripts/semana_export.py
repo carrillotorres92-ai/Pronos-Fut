@@ -13,6 +13,13 @@ anterior", se renueva a diario) y escribe dia.json. Ejemplo:
     python scripts/semana_export.py --hasta 2026-10-25
     python scripts/semana_export.py --dia           # ayer (fecha local)
     python scripts/semana_export.py --dia 2026-10-25
+    python scripts/semana_export.py --dia --picks <carpeta>   # con los picks personales
+
+Picks personales (solo con --dia): la lista que el usuario guardó desde «Mi lista» en el
+Cuaderno del analista (documentos pick-*.json de su espacio privado, bajados con
+ArtifactData). Cada pick se liquida con el resultado del partido: ✓ / ✗, o «anulado» en
+los de jugador si no fue titular. Son datos que escribe una persona: se validan y se
+muestran como texto, nunca se ejecutan.
 """
 import argparse
 import json
@@ -22,14 +29,63 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from registro_util import previas
+
 import alineaciones as al
 import jugadores as J
 from dashboard_export import COPAS, LABEL, NOMBRES
 from espn import LOCAL_TZ
 from europa import POOL
+from evaluar_registro import settle
 from fd_common import DATA_DIR, load_league, played
 
 LADO = {0: "Local", 1: "Empate", 2: "Visitante"}
+
+
+def cargar_picks(carpeta) -> list[dict]:
+    """Picks guardados (pick-*.json, de un list de ArtifactData con out_dir), validados."""
+    out = []
+    for f in sorted(Path(carpeta).rglob("pick-*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        d = d.get("data", d) if isinstance(d, dict) else {}
+        clave, cod = d.get("clave"), d.get("codigo")
+        if not (isinstance(clave, str) and clave.count("|") == 2 and isinstance(cod, str) and 0 < len(cod) < 60):
+            continue
+        try:
+            prob = float(d.get("prob"))
+        except (TypeError, ValueError):
+            prob = None
+        out.append({"clave": clave, "codigo": cod, "fecha": str(d.get("fecha", ""))[:10],
+                    "mercado": str(d.get("mercado", cod))[:120], "prob": prob})
+    return out
+
+
+def liquidar_pick(codigo: str, x, g):
+    """True/False si el pick se cumplió, "anulado" (jugador no titular) o None (sin datos)."""
+    if codigo.startswith("j:"):
+        partes = codigo.split(":", 2)
+        if g is None or len(partes) < 3:
+            return None
+        j = g[g.pid.astype(str) == partes[1]]
+        if j.empty or not bool(j.starter.iloc[0]):
+            return "anulado"
+        j, kind = j.iloc[0], partes[2]
+        if kind == "anota":
+            return bool(j.g > 0)
+        if kind in ("sot1", "sot2"):
+            return bool(j.sot >= int(kind[-1]))
+        if kind.startswith("sv_") and ":" in kind:
+            lado, ln = kind[3:].split(":")
+            return bool(j.sv > float(ln)) if lado == "mas" else bool(j.sv < float(ln))
+        return None
+    try:
+        v = settle(codigo, x)
+    except (KeyError, ValueError):
+        return None
+    return None if pd.isna(v) else bool(v)
 
 
 def semana(hasta: date | None) -> tuple[date, date]:
@@ -48,6 +104,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--hasta", help="domingo final de la semana (AAAA-MM-DD); por defecto, el anterior a hoy")
     ap.add_argument("--dia", nargs="?", const="ayer", help="solo un día (AAAA-MM-DD; sin valor, ayer) -> dia.json")
+    ap.add_argument("--picks", help="carpeta con los picks personales guardados (pick-*.json; solo con --dia)")
     ap.add_argument("--out", help="JSON de salida (def. futbol_data/dashboard/semana.json o dia.json)")
     a = ap.parse_args()
     if a.dia:
@@ -55,14 +112,17 @@ def main():
     else:
         lunes, domingo = semana(date.fromisoformat(a.hasta) if a.hasta else None)
     out = Path(a.out) if a.out else DATA_DIR / "dashboard" / ("dia.json" if a.dia else "semana.json")
+    picks = cargar_picks(a.picks) if a.dia and a.picks and Path(a.picks).exists() else []
     al.MAX_AGE_H = 1          # la lista de partidos del año, recién pedida: incluye los del domingo
 
     R = pd.read_csv(DATA_DIR / "registro_pronosticos.csv")
+    # BRA y ARG volvieron al dashboard el 22-nov-2026 (antes se filtraban aquí)
     R["fecha_partido"] = pd.to_datetime(R.fecha_partido)
     # ±1 día: los registros anteriores al 25-oct-2026 tienen la fecha del Reino Unido o UTC;
     # la fecha que cuenta es la local de la hora de inicio (ESPN), que se fija más abajo
     R = R[(R.fecha_partido.dt.date >= lunes - timedelta(days=1)) & (R.fecha_partido.dt.date <= domingo + timedelta(days=1))]
     R = R[pd.to_datetime(R.fecha_prediccion).dt.normalize() <= R.fecha_partido]
+    R = R[R.index.isin(previas(R.assign(fecha_partido=R.fecha_partido.dt.strftime("%Y-%m-%d"))).index)]  # antes del inicio
     R = R.sort_values("fecha_prediccion").groupby(["liga", "local", "visitante", "fecha_partido"]).tail(1)
     R = R.sort_values("fecha_prediccion")
     RJ = pd.DataFrame()
@@ -106,7 +166,7 @@ def main():
             st = estados[d]
             e_sot = p["tiros_puerta"]["exp"] if "tiros_puerta" in p else (p["xg"][0] * 3.2, p["xg"][1] * 3.2)
             for team, eg, es, opp in ((r.local, p["xg"][0], e_sot[0], e_sot[1]), (r.visitante, p["xg"][1], e_sot[1], e_sot[0])):
-                for x in J.team_players(st, to_es.get(team, team), eg, es, es * 2.9, opp):
+                for x in J.team_players(st, to_es.get(team, team), eg, es, es * 2.9, opp, liga=code):
                     if x["posicion"] != "Portero":
                         jug.append({"pid": str(x["pid"]), "jugador": x["jugador"], "p_anota": x["p_anota"]})
         return prev, jug
@@ -125,7 +185,7 @@ def main():
             loc, vis = NOMBRES.get(r.local, r.local), NOMBRES.get(r.visitante, r.visitante)
             nombre = lambda k: {0: loc, 1: "Empate", 2: vis}[k]
             # anotadores reales (ESPN) y previstos (registro de jugadores)
-            reales, pids_gol = [], set()
+            reales, pids_gol, g = [], set(), None
             fecha_local = r.fecha_partido.date()
             if len(L):
                 hes, aes = to_es.get(r.local, r.local), to_es.get(r.visitante, r.visitante)
@@ -162,6 +222,23 @@ def main():
                                      for t in top.itertuples())
                 aciertos = int(sum(t.pid in pids_gol for t in top.itertuples()))
             tot = lambda a, b: num(getattr(x, a) + getattr(x, b), 0) if pd.notna(getattr(x, a)) and pd.notna(getattr(x, b)) else None
+            mis = [k for k in picks if k["clave"] == f"{code}|{r.local}|{r.visitante}"
+                   and abs((pd.Timestamp(k["fecha"] or fecha_local) - pd.Timestamp(fecha_local)).days) <= 1]
+            txt_picks, pk_ok, pk_n = [], 0, 0
+            for k in mis:
+                res_k = liquidar_pick(k["codigo"], x, g)
+                marca = " ✓" if res_k is True else " ✗" if res_k is False else " (anulado)" if res_k == "anulado" else " (sin datos)"
+                txt_picks.append(k["mercado"] + (f" {round(100 * k['prob'])}%" if k["prob"] is not None else "") + marca)
+                if isinstance(res_k, bool):
+                    pk_n += 1
+                    pk_ok += int(res_k)
+            # recomendación publicada del partido (la «Recomendación por partido» del dashboard)
+            rec_cod, rec_txt, rec_p, rec_ok = getattr(r, "rec_codigo", None), getattr(r, "rec_mercado", None), getattr(r, "rec_prob", None), None
+            if isinstance(rec_cod, str) and rec_cod:
+                v = liquidar_pick(rec_cod, x, g)
+                rec_ok = int(v) if isinstance(v, bool) else None
+            else:
+                rec_txt = None
             rid = f"{code}|{r.local}|{r.visitante}|{x.date:%Y-%m-%d}"
             rows[:] = [z for z in rows if z["id"] != rid]   # mismo partido registrado con dos fechas: queda el último pronóstico
             rows.append({
@@ -177,13 +254,19 @@ def main():
                 "reconstruido": reconstruido,
                 "anotadores_previstos": prev_txt, "anotadores_reales": ", ".join(reales) if reales else ("Sin goles" if x.hg + x.ag == 0 else ""),
                 "anotadores_acertados": aciertos,
+                **({"recomendacion": str(rec_txt) if isinstance(rec_txt, str) else rec_cod,
+                    "prob_recomendacion": num(rec_p, 3), "recomendacion_acertada": rec_ok} if rec_txt or (isinstance(rec_cod, str) and rec_cod) else {}),
+                **({"picks_personales": " · ".join(txt_picks), "picks_acertados": pk_ok, "picks_liquidados": pk_n}
+                   if a.dia and mis else {}),
                 "semana": f"{lunes:%Y-%m-%d}" if lunes == domingo else f"{lunes:%Y-%m-%d} a {domingo:%Y-%m-%d}",
             })
     rows.sort(key=lambda z: (z["fecha"], z["liga"], z["partido"]))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     ok = sum(z["acierto_ganador"] for z in rows)
-    print(f"{'Día ' + str(lunes) if lunes == domingo else f'Semana {lunes} a {domingo}'}: {len(rows)} partidos comparados, ganador acertado en {ok}" + f" -> {out}")
+    rec = [z["recomendacion_acertada"] for z in rows if z.get("recomendacion_acertada") is not None]
+    print(f"{'Día ' + str(lunes) if lunes == domingo else f'Semana {lunes} a {domingo}'}: {len(rows)} partidos comparados, ganador acertado en {ok}"
+          + f", recomendación cumplida en {sum(rec)} de {len(rec)} -> {out}")
 
 
 if __name__ == "__main__":

@@ -23,15 +23,16 @@ from models import implied_probs
 from stat_models import ALPHA, W_TOTALS, MatchModel, xi_for
 
 
-def predict_match(mm, home, away, odds=None, referee=None, contexto=None):
-    r = mm.predict(home, away, referee, contexto)
+def predict_match(mm, home, away, odds=None, referee=None, contexto=None, ou_mercado=None):
+    """ou_mercado: probabilidad sin margen de más 2.5 según las cuotas (si la hay); ajusta los mercados de goles."""
+    r = mm.predict(home, away, referee, contexto, ou_mercado=ou_mercado)
     mk = r["goles"]
     out = {"local": home, "visitante": away, "dixon_coles": r["dixon_coles"], "goles_modelo": r["p_goles"],
            "elo": r["elo"], "final": r["final"], "xg": r["xg"], "usa_tiros": r["usa_tiros"],
            "over_1.5": mk["over_1.5"], "over_2.5": mk["over_2.5"], "over_3.5": mk["over_3.5"],
            "btts": mk["btts"], "marcadores": mk["top_scores"],
            "elo_rating": (mm.elo.rating(home), mm.elo.rating(away))}
-    for k in ("tiros_puerta", "corners", "faltas", "amarillas", "mitades", "escenarios"):
+    for k in ("tiros_puerta", "corners", "faltas", "amarillas", "mitades", "escenarios", "goles_mercado"):
         if k in r:
             out[k] = r[k]
     # goles totales: esperado y rangos (coherentes con las líneas de más/menos ya mezcladas)

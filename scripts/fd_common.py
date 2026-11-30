@@ -74,6 +74,19 @@ ESPN_LEAGUES = {
     "UCL": "Europa - UEFA Champions League",
     "UEL": "Europa - UEFA Europa League",
     "UECL": "Europa - UEFA Conference League",
+    "CDR": "España - Copa del Rey",
+    "CRB": "Inglaterra - Carabao Cup",
+    "UNL": "Selecciones - UEFA Liga de Naciones",
+    "CNL": "Selecciones - Liga de Naciones de la Concacaf",
+    "AMI": "Selecciones - Amistosos internacionales",
+    "WCQE": "Selecciones - Eliminatoria mundialista UEFA",
+    "WCQC": "Selecciones - Eliminatoria mundialista Concacaf",
+    "WCQS": "Selecciones - Eliminatoria mundialista Conmebol",
+    "EUR": "Selecciones - Eurocopa",
+    "EURQ": "Selecciones - Eliminatoria de la Eurocopa",
+    "ORO": "Selecciones - Copa Oro",
+    "MUN": "Selecciones - Copa del Mundo",
+    "CAM": "Selecciones - Copa América",
 }
 
 ALL_LEAGUES = {**MAIN_LEAGUES, **EXTRA_LEAGUES, **ESPN_LEAGUES}
@@ -147,6 +160,34 @@ ODDS_PRIORITY = [  # cierre Pinnacle > promedio cierre > Pinnacle > promedio > B
 # Cuotas previas al cierre (football-data las toma el viernes de la jornada): lo más
 # parecido a la cuota disponible cuando se publica el pronóstico. Solo ligas principales.
 OPEN_PRIORITY = [("PSH", "PSD", "PSA"), ("AvgH", "AvgD", "AvgA"), ("B365H", "B365D", "B365A")]
+# Más/menos 2.5 goles (solo ligas principales; en fixtures.csv solo existen las previas al cierre)
+OU_PRIORITY = [("PC>2.5", "PC<2.5"), ("AvgC>2.5", "AvgC<2.5"), ("B365C>2.5", "B365C<2.5"),
+               ("P>2.5", "P<2.5"), ("Avg>2.5", "Avg<2.5"), ("B365>2.5", "B365<2.5")]
+OU_OPEN_PRIORITY = [("P>2.5", "P<2.5"), ("Avg>2.5", "Avg<2.5"), ("B365>2.5", "B365<2.5")]
+
+
+def _first_pair(df: pd.DataFrame, groups: list[tuple[str, str]]):
+    """Como _first_available, para pares de cuotas (más / menos)."""
+    nan = pd.Series(np.nan, index=df.index)
+    o, u = nan.copy(), nan.copy()
+    for a, b in groups:
+        if not {a, b} <= set(df.columns):
+            continue
+        x, y = pd.to_numeric(df[a], errors="coerce"), pd.to_numeric(df[b], errors="coerce")
+        fill = o.isna() & (x > 1) & (y > 1)
+        o, u = o.where(~fill, x), u.where(~fill, y)
+    return o, u
+
+
+def p_over_mercado(o, u) -> float:
+    """Probabilidad sin margen de más 2.5 (normalización proporcional; con dos resultados es casi igual a Shin)."""
+    try:
+        o, u = float(o), float(u)
+    except (TypeError, ValueError):
+        return np.nan
+    if not (o > 1 and u > 1):
+        return np.nan
+    return (1 / o) / (1 / o + 1 / u)
 
 
 def normalize(df: pd.DataFrame, league: str, season: str | None = None) -> pd.DataFrame:
@@ -174,6 +215,8 @@ def normalize(df: pd.DataFrame, league: str, season: str | None = None) -> pd.Da
     out["league"] = league.upper()
     out["odds_h"], out["odds_d"], out["odds_a"] = _first_available(df, ODDS_PRIORITY)
     out["open_h"], out["open_d"], out["open_a"] = _first_available(df, OPEN_PRIORITY)
+    out["ou_o"], out["ou_u"] = _first_pair(df, OU_PRIORITY)
+    out["ou_open_o"], out["ou_open_u"] = _first_pair(df, OU_OPEN_PRIORITY)
     for src, dst in STAT_COLS.items():
         out[dst] = pd.to_numeric(df[src], errors="coerce") if src in cols else np.nan
     # árbitro: solo Inglaterra y Escocia en football-data (también en fixtures.csv)
@@ -249,6 +292,20 @@ def load_league(league: str) -> pd.DataFrame:
         if c not in df.columns:
             df[c] = np.nan
     df["referee"] = df["referee"].astype(object)
+    return sin_ceros_falsos(df)
+
+
+# ESPN devuelve a veces todas las estadísticas en 0 cuando no las tiene (oct-2026: 67 partidos en
+# Brasil, 57 en Liga MX, 40 en Europa). Tiros a puerta y córners en 0 para ambos equipos no
+# ocurre en un partido real: se tratan como faltantes. Amarillas y medio tiempo vienen de la
+# lista de eventos y no se tocan.
+_STAT_PLACEHOLDER = ["h_shots", "a_shots", "h_sot", "a_sot", "h_corners", "a_corners", "h_fouls", "a_fouls"]
+
+
+def sin_ceros_falsos(df: pd.DataFrame) -> pd.DataFrame:
+    falso = (df[["h_sot", "a_sot", "h_corners", "a_corners"]] == 0).all(axis=1)
+    if falso.any():
+        df.loc[falso, [c for c in _STAT_PLACEHOLDER if c in df]] = np.nan
     return df
 
 

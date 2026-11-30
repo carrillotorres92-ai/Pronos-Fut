@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-from scipy.optimize import minimize
+from scipy.optimize import brentq, minimize
 from scipy.stats import poisson
 
 MAX_GOALS = 10
@@ -248,8 +248,24 @@ def blend(dc_p, elo_p, w_dc: float = 0.65):
 
 
 def implied_probs(oh, od, oa):
-    """Probabilidades implícitas de cuotas decimales sin margen (normalización proporcional)."""
+    """Probabilidades implícitas de cuotas decimales sin margen, por el método de Shin (1993).
+
+    El margen de las casas no se reparte en proporción: recargan más a los resultados improbables
+    (sesgo favorito-longshot). Shin modela una fracción z de apostadores con información y resuelve
+    p_i = (sqrt(z² + 4(1−z)·q_i²/S) − z) / (2(1−z)), con q_i = 1/cuota_i y S = Σq_i, eligiendo z para
+    que Σp_i = 1. Frente a la normalización proporcional (2-nov-2026, 7 ligas europeas + MEX + USA):
+    RPS −0.08% con cuotas previas (IC −0.14%/−0.02%, 7,726 partidos) y −0.04% con cuotas de cierre
+    (10,568), y menos sobreestimación de los resultados de <10%."""
     if any(pd.isna(v) or v <= 1 for v in (oh, od, oa)):
         return None
-    inv = np.array([1 / oh, 1 / od, 1 / oa])
-    return tuple(float(v) for v in inv / inv.sum())
+    q = np.array([1 / oh, 1 / od, 1 / oa])
+    s = q.sum()
+    if s <= 1:  # sin margen (o cuotas atípicas): normalización simple
+        return tuple(float(v) for v in q / s)
+    f = lambda z: (np.sqrt(z * z + 4 * (1 - z) * q * q / s) - z).sum() / (2 * (1 - z)) - 1
+    try:
+        z = brentq(f, 0.0, 0.4)
+    except ValueError:
+        return tuple(float(v) for v in q / s)
+    p = (np.sqrt(z * z + 4 * (1 - z) * q * q / s) - z) / (2 * (1 - z))
+    return tuple(float(v) for v in p / p.sum())

@@ -1,0 +1,11 @@
+{
+ "liga": "BRA",
+ "fecha": "2026-11-30",
+ "partidos": 362,
+ "rps_base": 0.2197,
+ "rps_modelo": 0.2034,
+ "rps_mercado": 0.1928,
+ "sim_apuestas": 240,
+ "sim_rendimiento": -0.241,
+ "sim_peor_racha": -64.9
+}

@@ -69,6 +69,10 @@ def main():
             elif lg == "UCL":
                 print("  armando el conjunto europeo (ligas domésticas + Champions, Europa y Conference League)…")
                 df = europa.build(a.seasons, DATA_DIR)
+            elif lg in europa.COPAS_POOL:
+                pool, cups = europa.COPAS_POOL[lg]
+                print(f"  armando el conjunto de la copa ({', '.join(pool)} + {', '.join(cups)})…")
+                df = europa.build(a.seasons, DATA_DIR, pool, cups)
             elif lg in ESPN_ONLY:
                 df = fetch_espn_league(lg, a.seasons, DATA_DIR)
             else:
@@ -104,6 +108,11 @@ def main():
               f"córners: {cov(['h_corners', 'a_corners']):.0%} · goles al descanso: {cov(['hthg', 'htag']):.0%} · "
               f"faltas: {cov(['h_fouls', 'a_fouls']):.0%} · amarillas: {cov(['h_yellow', 'a_yellow']):.0%}"
               f"  ->  {data_path(lg)}")
+        if lg in europa.CON_INFERIOR:
+            dom = europa.equipos_liga(p, lg)
+            c = p[p.league == lg]
+            inf = (set(c.home) | set(c.away)) - dom
+            print(f"  de ellos {len(c)} de copa; {len(inf)} equipos sin liga en los datos se modelan como «{europa.INFERIOR}»")
         if lg == "UCL":
             ucl = p[p.league == "UCL"]
             print(f"  de ellos {len(ucl)} de Champions; competiciones: {', '.join(sorted(p.league.unique()))}")
@@ -125,18 +134,21 @@ def main():
                 try:
                     if lg in MAIN_SLUGS:  # sus estadísticas no pasan por ESPN: aprender los nombres
                         learn_names(df, lg, DATA_DIR)
-                    to_fd = names_to_fd(europa.POOL, DATA_DIR) if lg == "UCL" else None
+                    to_fd = names_to_fd(europa.COPAS_POOL[lg][0], DATA_DIR) if lg in europa.COPAS_POOL else None
                     sched = schedule(lg, set(p.home) | set(p.away), DATA_DIR, to_fd=to_fd)
                     # fecha y hora local de ESPN; fuera los partidos que ya empezaron
                     fx, started = apply_kickoffs(fx, sched)
                     if started:
                         print(f"  -{started} partidos ya empezados o terminados (se quitan del pronóstico)")
-                    es = drop_played(sched[sched.estado == "pre"][["date", "hora", "home", "away"]], p)
+                    es = drop_played(sched[sched.estado == "pre"][["date", "hora", "home", "away",
+                                                                     "odds_h", "odds_d", "odds_a", "ou_o", "ou_u"]], p)
                     known = set(zip(fx.home, fx.away))
                     es = es[[(h, w) not in known for h, w in zip(es.home, es.away)]]
                     if len(es):
                         fx = pd.concat([fx, es], ignore_index=True).sort_values("date")
-                        print(f"  +{len(es)} próximos partidos desde ESPN (sin cuotas)")
+                        print(f"  +{len(es)} próximos partidos desde ESPN ({es.odds_h.notna().sum()} con cuotas de ESPN)")
+                    if len(fx):
+                        print(f"  partidos con cuotas: {fx.odds_h.notna().sum()} de {len(fx)}")
                 except Exception as e:
                     print(f"  (ESPN sin próximos partidos: {e})", file=sys.stderr)
             if len(fx):

@@ -1,0 +1,20 @@
+﻿España - La Liga: 20 equipos
+Inglaterra - Premier League: 20 equipos
+Italia - Serie A: 20 equipos
+Alemania - Bundesliga: 18 equipos
+Francia - Ligue 1: 18 equipos
+Países Bajos - Eredivisie: 18 equipos
+Portugal - Primeira Liga: 18 equipos
+Turquía - Süper Lig: 18 equipos
+Austria - Bundesliga: 12 equipos
+Bélgica - Pro League: 18 equipos
+Europa - UEFA Champions League: 36 equipos
+Europa - UEFA Europa League: 36 equipos
+Europa - UEFA Conference League: 36 equipos
+México - Liga MX: 18 equipos
+Estados Unidos - MLS: 30 equipos
+Brasil - Serie A: 20 equipos
+Argentina - Liga Profesional: 30 equipos
+Arabia Saudita - Saudi Pro League: 18 equipos
+Selecciones - UEFA Liga de Naciones: 54 equipos
+458 filas -> C:\Users\cesar\.claude\skills\futbol-predictor\datos\dashboard\posiciones.json

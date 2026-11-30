@@ -1,0 +1,452 @@
+{
+ "Athletic Club|Espanyol": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Athletic Club 0-1 Espanyol",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Alavés|Deportivo La Coruña": {
+  "gl": 3,
+  "gv": 1,
+  "espn": "Alavés 3-1 Deportivo",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Rayo Vallecano|Valencia": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Rayo Vallecano 0-1 Valencia",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Sevilla|Betis": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Sevilla 1-1 Real Betis",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Real Madrid|Celta de Vigo": {
+  "gl": 2,
+  "gv": 1,
+  "espn": "Real Madrid 2-1 Celta Vigo",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Barcelona|Villarreal": {
+  "gl": 3,
+  "gv": 2,
+  "espn": "Barcelona 3-2 Villarreal",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Racing de Santander|Real Sociedad": {
+  "gl": 3,
+  "gv": 2,
+  "espn": "Racing Santander 3-2 Real Sociedad",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Osasuna|Málaga": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Osasuna 1-0 Málaga",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Getafe|Atlético de Madrid": {
+  "gl": 0,
+  "gv": 3,
+  "espn": "Getafe 0-3 Atlético Madrid",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Levante|Elche": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Levante 1-1 Elche",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Manchester City|Fulham": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Manchester City 1-1 Fulham",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Bournemouth|Nottingham Forest": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "AFC Bournemouth 2-0 Nottingham Forest",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Aston Villa|Sunderland": {
+  "gl": 0,
+  "gv": 0,
+  "espn": "Aston Villa 0-0 Sunderland",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Chelsea|Leeds": {
+  "gl": 1,
+  "gv": 4,
+  "espn": "Chelsea 1-4 Leeds United",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Coventry|Crystal Palace": {
+  "gl": 3,
+  "gv": 2,
+  "espn": "Coventry City 3-2 Crystal Palace",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Tottenham|Ipswich": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "Tottenham Hotspur 2-0 Ipswich Town",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Newcastle|Arsenal": {
+  "gl": 2,
+  "gv": 2,
+  "espn": "Newcastle United 2-2 Arsenal",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Hull|Brighton": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "Hull City 2-0 Brighton & Hove Albion",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Liverpool|Manchester United": {
+  "gl": 4,
+  "gv": 0,
+  "espn": "Liverpool 4-0 Manchester United",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Brentford|Everton": {
+  "gl": 4,
+  "gv": 0,
+  "espn": "Brentford 4-0 Everton",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Bodo/Glimt|LASK": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Bodo/Glimt 1-0 LASK Linz",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Galatasaray|Aston Villa": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Galatasaray 1-0 Aston Villa",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Arsenal|Borussia Dortmund": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Arsenal 1-1 Borussia Dortmund",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Como|AEK": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Como 1-0 AEK Athens",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Feyenoord|Porto": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Feyenoord Rotterdam 0-1 FC Porto",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Manchester City|Napoli": {
+  "gl": 2,
+  "gv": 2,
+  "espn": "Manchester City 2-2 Napoli",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "RB Leipzig|Lens": {
+  "gl": 3,
+  "gv": 1,
+  "espn": "RB Leipzig 3-1 Lens",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Real Madrid|PSV": {
+  "gl": 5,
+  "gv": 1,
+  "espn": "Real Madrid 5-1 PSV Eindhoven",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Slovan Bratislava|Betis": {
+  "gl": 0,
+  "gv": 2,
+  "espn": "Slovan Bratislava 0-2 Real Betis",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Sabah FK|Barcelona": {
+  "gl": 1,
+  "gv": 4,
+  "espn": "Sabah FK 1-4 Barcelona",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Slavia Prague|Villarreal": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Slavia Prague 0-1 Villarreal",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "PSG|Roma": {
+  "gl": 2,
+  "gv": 2,
+  "espn": "Paris Saint-Germain 2-2 AS Roma",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Shakhtar Donetsk|Fenerbahce": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Shakhtar Donetsk 0-1 Fenerbahce",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Atlético de Madrid|Viking": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "Atlético Madrid 2-0 Viking FK",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Brujas|Liverpool": {
+  "gl": 0,
+  "gv": 3,
+  "espn": "Club Brugge 0-3 Liverpool",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Inter de Milán|Stuttgart": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "Internazionale 2-0 VfB Stuttgart",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Lille|Bayern Múnich": {
+  "gl": 2,
+  "gv": 1,
+  "espn": "Lille 2-1 Bayern Munich",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Sporting de Lisboa|Manchester United": {
+  "gl": 2,
+  "gv": 2,
+  "espn": "Sporting CP 2-2 Manchester United",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Puebla|Atl. San Luis": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Puebla 1-1 Atlético de San Luis",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Juárez|Atlas": {
+  "gl": 3,
+  "gv": 3,
+  "espn": "FC Juárez 3-3 Atlas",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Tijuana|Atlante": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Tijuana 1-0 Atlante",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Pachuca|Toluca": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "Pachuca 2-0 Toluca",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Santos|León": {
+  "gl": 1,
+  "gv": 2,
+  "espn": "Santos 1-2 León",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Pumas|Monterrey": {
+  "gl": 0,
+  "gv": 2,
+  "espn": "Pumas UNAM 0-2 Monterrey",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Tigres|América": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Tigres UANL 1-0 América",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Chivas|Cruz Azul": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Guadalajara 1-0 Cruz Azul",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Querétaro|Necaxa": {
+  "gl": 2,
+  "gv": 2,
+  "espn": "Querétaro 2-2 Necaxa",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Como|Cagliari": {
+  "gl": 2,
+  "gv": 0,
+  "espn": "Como 2-0 Cagliari",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Lazio|Lecce": {
+  "gl": 3,
+  "gv": 0,
+  "espn": "Lazio 3-0 Lecce",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Parma|Roma": {
+  "gl": 1,
+  "gv": 5,
+  "espn": "Parma 1-5 AS Roma",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Napoli|Torino": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Napoli 1-0 Torino",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Juventus|Venezia": {
+  "gl": 4,
+  "gv": 0,
+  "espn": "Juventus 4-0 Venezia",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Bologna|Udinese": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Bologna 1-1 Udinese",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Sassuolo|Genoa": {
+  "gl": 0,
+  "gv": 2,
+  "espn": "Sassuolo 0-2 Genoa",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "AC Milan|Frosinone": {
+  "gl": 5,
+  "gv": 1,
+  "espn": "AC Milan 5-1 Frosinone",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Atalanta|Inter de Milán": {
+  "gl": 4,
+  "gv": 4,
+  "espn": "Atalanta 4-4 Internazionale",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Monza|Fiorentina": {
+  "gl": 3,
+  "gv": 0,
+  "espn": "Monza 3-0 Fiorentina",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Bayern Múnich|Colonia": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Bayern Munich 1-1 FC Cologne",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Union Berlin|RB Leipzig": {
+  "gl": 1,
+  "gv": 5,
+  "espn": "1. FC Union Berlin 1-5 RB Leipzig",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Bayer Leverkusen|Paderborn": {
+  "gl": 4,
+  "gv": 0,
+  "espn": "Bayer Leverkusen 4-0 SC Paderborn 07",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Borussia Mönchengladbach|Borussia Dortmund": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Borussia Mönchengladbach 0-1 Borussia Dortmund",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Eintracht Fráncfort|Hoffenheim": {
+  "gl": 1,
+  "gv": 0,
+  "espn": "Eintracht Frankfurt 1-0 TSG Hoffenheim",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Elversberg|Freiburg": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "SV Elversberg 0-1 SC Freiburg",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Schalke 04|Stuttgart": {
+  "gl": 0,
+  "gv": 0,
+  "espn": "Schalke 04 0-0 VfB Stuttgart",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Augsburg|Mainz": {
+  "gl": 3,
+  "gv": 1,
+  "espn": "FC Augsburg 3-1 Mainz",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Werder Bremen|Hamburg": {
+  "gl": 4,
+  "gv": 0,
+  "espn": "Werder Bremen 4-0 Hamburg SV",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Troyes|Le Havre": {
+  "gl": 3,
+  "gv": 1,
+  "espn": "Troyes 3-1 Le Havre AC",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Nice|PSG": {
+  "gl": 2,
+  "gv": 3,
+  "espn": "Nice 2-3 Paris Saint-Germain",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Monaco|Auxerre": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "AS Monaco 1-1 AJ Auxerre",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Lens|Toulouse": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Lens 1-1 Toulouse",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Lille|Lyon": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Lille 0-1 Lyon",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Strasbourg|Brest": {
+  "gl": 0,
+  "gv": 1,
+  "espn": "Strasbourg 0-1 Brest",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Paris FC|Angers": {
+  "gl": 4,
+  "gv": 0,
+  "espn": "Paris FC 4-0 Angers",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Lorient|Rennes": {
+  "gl": 1,
+  "gv": 1,
+  "espn": "Lorient 1-1 Stade Rennais",
+  "estado": "STATUS_FULL_TIME"
+ },
+ "Marseille|Le Mans": {
+  "gl": 2,
+  "gv": 3,
+  "espn": "Marseille 2-3 Le Mans",
+  "estado": "STATUS_FULL_TIME"
+ }
+}

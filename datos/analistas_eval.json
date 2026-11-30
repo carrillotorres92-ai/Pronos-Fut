@@ -1,0 +1,688 @@
+{
+ "actualizado": "2026-11-28T12:52",
+ "picks": 749,
+ "picks_originales": 746,
+ "pendientes": 111,
+ "resumen": {
+  "desde": "2026-10-28",
+  "hasta": "2026-11-28",
+  "partidos": 203,
+  "picks": 352,
+  "acierto": 0.5085,
+  "p_modelo_media": 0.5085,
+  "brier_analista": 0.2377,
+  "brier_modelo": 0.2094,
+  "coincide_con_modelo": 0.7358
+ },
+ "por_fuente": [
+  {
+   "fuente": "Sports Mole",
+   "picks": 361,
+   "acierto": 0.2992,
+   "p_modelo_media": 0.4944,
+   "brier_analista": 0.2276,
+   "brier_modelo": 0.1995,
+   "coincide_con_modelo": 0.3518
+  },
+  {
+   "fuente": "Sports Illustrated",
+   "picks": 82,
+   "acierto": 0.2439,
+   "p_modelo_media": 0.488,
+   "brier_analista": 0.2523,
+   "brier_modelo": 0.2075,
+   "coincide_con_modelo": 0.3049
+  },
+  {
+   "fuente": "Opta Analyst",
+   "picks": 43,
+   "acierto": 0.6744,
+   "p_modelo_media": 0.5851,
+   "brier_analista": 0.2248,
+   "brier_modelo": 0.2084,
+   "coincide_con_modelo": 0.9767
+  },
+  {
+   "fuente": "Stoccer (playstoccer.com)",
+   "picks": 28,
+   "acierto": 0.2857,
+   "p_modelo_media": 0.5372,
+   "brier_analista": 0.2194,
+   "brier_modelo": 0.2319,
+   "coincide_con_modelo": 0.4643
+  },
+  {
+   "fuente": "Last Word On Football",
+   "picks": 18,
+   "acierto": 0.2222,
+   "p_modelo_media": 0.5452,
+   "brier_analista": 0.2292,
+   "brier_modelo": 0.1501,
+   "coincide_con_modelo": 0.3333
+  },
+  {
+   "fuente": "LiveScore",
+   "picks": 14,
+   "acierto": 0.0714,
+   "p_modelo_media": 0.4257,
+   "brier_analista": 0.3025,
+   "brier_modelo": 0.2219,
+   "coincide_con_modelo": 0.3571
+  },
+  {
+   "fuente": "SI Fútbol",
+   "picks": 13,
+   "acierto": 0.3846,
+   "p_modelo_media": 0.5051,
+   "brier_analista": 0.2768,
+   "brier_modelo": 0.2109,
+   "coincide_con_modelo": 0.3077
+  },
+  {
+   "fuente": "Khel Now",
+   "picks": 10,
+   "acierto": 0.4,
+   "p_modelo_media": 0.4843,
+   "brier_analista": 0.2265,
+   "brier_modelo": 0.2277,
+   "coincide_con_modelo": 0.4
+  },
+  {
+   "fuente": "Trivela",
+   "picks": 10,
+   "acierto": 0.2,
+   "p_modelo_media": 0.5108,
+   "brier_analista": 0.3454,
+   "brier_modelo": 0.2532,
+   "coincide_con_modelo": 0.4
+  },
+  {
+   "fuente": "Forza Football",
+   "picks": 9,
+   "acierto": 0.2222,
+   "p_modelo_media": 0.6467,
+   "brier_analista": 0.3536,
+   "brier_modelo": 0.3335,
+   "coincide_con_modelo": 0.5556
+  },
+  {
+   "fuente": "Calciomercato.com",
+   "picks": 8,
+   "acierto": 0.25,
+   "p_modelo_media": 0.5974,
+   "brier_analista": 0.2525,
+   "brier_modelo": 0.2255,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "fuente": "Gemini (IA)",
+   "picks": 8,
+   "acierto": 0.375,
+   "p_modelo_media": 0.5811,
+   "brier_analista": 0.2115,
+   "brier_modelo": 0.2175,
+   "coincide_con_modelo": 0.75
+  },
+  {
+   "fuente": "The Hard Tackle",
+   "picks": 6,
+   "acierto": 0.5,
+   "p_modelo_media": 0.5208,
+   "brier_analista": 0.2075,
+   "brier_modelo": 0.1729,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "fuente": "Correio Braziliense",
+   "picks": 5,
+   "acierto": 0.6,
+   "p_modelo_media": 0.3938,
+   "brier_analista": 0.2425,
+   "brier_modelo": 0.2004,
+   "coincide_con_modelo": 0.6
+  },
+  {
+   "fuente": "BBC Sport",
+   "picks": 4,
+   "acierto": 0.75,
+   "p_modelo_media": 0.3609,
+   "brier_analista": 0.2025,
+   "brier_modelo": 0.4105,
+   "coincide_con_modelo": 0.25
+  },
+  {
+   "fuente": "Carta Capital",
+   "picks": 2,
+   "acierto": 0.0,
+   "p_modelo_media": 0.259,
+   "brier_analista": 0.2025,
+   "brier_modelo": 0.0671,
+   "coincide_con_modelo": 0.0
+  },
+  {
+   "fuente": "Covers",
+   "picks": 2,
+   "acierto": 0.0,
+   "p_modelo_media": 0.5424,
+   "brier_analista": 0.3625,
+   "brier_modelo": 0.2959,
+   "coincide_con_modelo": 1.0
+  },
+  {
+   "fuente": "El Intransigente",
+   "picks": 2,
+   "acierto": 0.5,
+   "p_modelo_media": 0.415,
+   "brier_analista": 0.1225,
+   "brier_modelo": 0.3422,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "fuente": "Football365",
+   "picks": 2,
+   "acierto": 1.0,
+   "p_modelo_media": 0.4497,
+   "brier_analista": 0.2525,
+   "brier_modelo": 0.3207,
+   "coincide_con_modelo": 0.0
+  },
+  {
+   "fuente": "Fox Sports MX",
+   "picks": 2,
+   "acierto": 0.0,
+   "p_modelo_media": 0.2823,
+   "brier_analista": 0.2025,
+   "brier_modelo": 0.0797,
+   "coincide_con_modelo": 0.0
+  },
+  {
+   "fuente": "Fox Sports México",
+   "picks": 2,
+   "acierto": 0.0,
+   "p_modelo_media": 0.6447,
+   "brier_analista": 0.3025,
+   "brier_modelo": 0.4157,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "fuente": "TNT Sports",
+   "picks": 2,
+   "acierto": 0.0,
+   "p_modelo_media": 0.5211,
+   "brier_analista": 0.3025,
+   "brier_modelo": 0.2716,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "fuente": "La Crónica de Hoy",
+   "picks": 1,
+   "acierto": 0.0,
+   "p_modelo_media": 0.3765,
+   "brier_analista": 0.2025,
+   "brier_modelo": 0.1418,
+   "coincide_con_modelo": 1.0
+  },
+  {
+   "fuente": "La Nación",
+   "picks": 1,
+   "acierto": 1.0,
+   "p_modelo_media": 0.415,
+   "brier_analista": 0.3025,
+   "brier_modelo": 0.3422,
+   "coincide_con_modelo": 1.0
+  }
+ ],
+ "por_tipo": [
+  {
+   "tipo_fuente": "analista",
+   "picks": 532,
+   "acierto": 0.2857,
+   "p_modelo_media": 0.4944,
+   "brier_analista": 0.2387,
+   "brier_modelo": 0.2021,
+   "coincide_con_modelo": 0.3534
+  },
+  {
+   "tipo_fuente": "modelo",
+   "picks": 77,
+   "acierto": 0.5065,
+   "p_modelo_media": 0.564,
+   "brier_analista": 0.2267,
+   "brier_modelo": 0.2206,
+   "coincide_con_modelo": 0.7403
+  },
+  {
+   "tipo_fuente": "medio",
+   "picks": 12,
+   "acierto": 0.25,
+   "p_modelo_media": 0.5692,
+   "brier_analista": 0.3284,
+   "brier_modelo": 0.3013,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "tipo_fuente": "ia",
+   "picks": 8,
+   "acierto": 0.375,
+   "p_modelo_media": 0.5811,
+   "brier_analista": 0.2115,
+   "brier_modelo": 0.2175,
+   "coincide_con_modelo": 0.75
+  },
+  {
+   "tipo_fuente": "exjugador",
+   "picks": 6,
+   "acierto": 0.6667,
+   "p_modelo_media": 0.3789,
+   "brier_analista": 0.1758,
+   "brier_modelo": 0.3877,
+   "coincide_con_modelo": 0.3333
+  }
+ ],
+ "por_mercado": [
+  {
+   "mercado": "resultado",
+   "picks": 336,
+   "acierto": 0.5119,
+   "p_modelo_media": 0.5046,
+   "brier_analista": 0.2349,
+   "brier_modelo": 0.2071,
+   "coincide_con_modelo": 0.7351
+  },
+  {
+   "mercado": "marcador",
+   "picks": 283,
+   "acierto": 0.0777,
+   "p_modelo_media": null,
+   "brier_analista": null,
+   "brier_modelo": null,
+   "coincide_con_modelo": null
+  },
+  {
+   "mercado": "btts",
+   "picks": 8,
+   "acierto": 0.5,
+   "p_modelo_media": 0.5724,
+   "brier_analista": 0.2843,
+   "brier_modelo": 0.2436,
+   "coincide_con_modelo": 0.875
+  },
+  {
+   "mercado": "goles",
+   "picks": 5,
+   "acierto": 0.2,
+   "p_modelo_media": 0.5803,
+   "brier_analista": 0.3573,
+   "brier_modelo": 0.2904,
+   "coincide_con_modelo": 1.0
+  },
+  {
+   "mercado": "doble",
+   "picks": 3,
+   "acierto": 0.6667,
+   "p_modelo_media": 0.6536,
+   "brier_analista": 0.2309,
+   "brier_modelo": 0.2327,
+   "coincide_con_modelo": 0.0
+  }
+ ],
+ "por_liga": [
+  {
+   "liga": "Liga Profesional Argentina",
+   "picks": 3,
+   "acierto": 0.6667,
+   "p_modelo_media": 0.415,
+   "brier_analista": 0.2125,
+   "brier_modelo": 0.3422,
+   "coincide_con_modelo": 0.6667
+  },
+  {
+   "liga": "Brasileirão",
+   "picks": 21,
+   "acierto": 0.3333,
+   "p_modelo_media": 0.4443,
+   "brier_analista": 0.2593,
+   "brier_modelo": 0.2027,
+   "coincide_con_modelo": 0.381
+  },
+  {
+   "liga": "Carabao Cup",
+   "picks": 64,
+   "acierto": 0.125,
+   "p_modelo_media": 0.4547,
+   "brier_analista": 0.2884,
+   "brier_modelo": 0.255,
+   "coincide_con_modelo": 0.4062
+  },
+  {
+   "liga": "Bundesliga",
+   "picks": 24,
+   "acierto": 0.125,
+   "p_modelo_media": 0.4647,
+   "brier_analista": 0.2625,
+   "brier_modelo": 0.2382,
+   "coincide_con_modelo": 0.3333
+  },
+  {
+   "liga": "Premier League",
+   "picks": 46,
+   "acierto": 0.3478,
+   "p_modelo_media": 0.4382,
+   "brier_analista": 0.2523,
+   "brier_modelo": 0.2292,
+   "coincide_con_modelo": 0.413
+  },
+  {
+   "liga": "Ligue 1",
+   "picks": 22,
+   "acierto": 0.3636,
+   "p_modelo_media": 0.4714,
+   "brier_analista": 0.2316,
+   "brier_modelo": 0.1955,
+   "coincide_con_modelo": 0.4091
+  },
+  {
+   "liga": "Serie A",
+   "picks": 57,
+   "acierto": 0.2456,
+   "p_modelo_media": 0.5198,
+   "brier_analista": 0.2303,
+   "brier_modelo": 0.1801,
+   "coincide_con_modelo": 0.386
+  },
+  {
+   "liga": "Liga MX",
+   "picks": 11,
+   "acierto": 0.3636,
+   "p_modelo_media": 0.4724,
+   "brier_analista": 0.2358,
+   "brier_modelo": 0.2409,
+   "coincide_con_modelo": 0.3636
+  },
+  {
+   "liga": "Eredivisie",
+   "picks": 22,
+   "acierto": 0.3182,
+   "p_modelo_media": 0.5477,
+   "brier_analista": 0.2425,
+   "brier_modelo": 0.2636,
+   "coincide_con_modelo": 0.4545
+  },
+  {
+   "liga": "Primeira Liga",
+   "picks": 22,
+   "acierto": 0.4545,
+   "p_modelo_media": 0.5221,
+   "brier_analista": 0.1916,
+   "brier_modelo": 0.1999,
+   "coincide_con_modelo": 0.3636
+  },
+  {
+   "liga": "Saudi Pro League",
+   "picks": 4,
+   "acierto": 0.5,
+   "p_modelo_media": 0.7874,
+   "brier_analista": 0.1225,
+   "brier_modelo": 0.0452,
+   "coincide_con_modelo": 0.5
+  },
+  {
+   "liga": "LaLiga",
+   "picks": 30,
+   "acierto": 0.2667,
+   "p_modelo_media": 0.4601,
+   "brier_analista": 0.2398,
+   "brier_modelo": 0.1796,
+   "coincide_con_modelo": 0.3
+  },
+  {
+   "liga": "Superliga de Turquía",
+   "picks": 9,
+   "acierto": 0.4444,
+   "p_modelo_media": 0.4236,
+   "brier_analista": 0.2225,
+   "brier_modelo": 0.1654,
+   "coincide_con_modelo": 0.3333
+  },
+  {
+   "liga": "Champions League",
+   "picks": 200,
+   "acierto": 0.4,
+   "p_modelo_media": 0.5588,
+   "brier_analista": 0.2279,
+   "brier_modelo": 0.204,
+   "coincide_con_modelo": 0.465
+  },
+  {
+   "liga": "Conference League",
+   "picks": 14,
+   "acierto": 0.5,
+   "p_modelo_media": 0.5248,
+   "brier_analista": 0.1796,
+   "brier_modelo": 0.119,
+   "coincide_con_modelo": 0.3571
+  },
+  {
+   "liga": "Europa League",
+   "picks": 36,
+   "acierto": 0.3056,
+   "p_modelo_media": 0.6,
+   "brier_analista": 0.2214,
+   "brier_modelo": 0.2418,
+   "coincide_con_modelo": 0.4167
+  },
+  {
+   "liga": "MLS",
+   "picks": 50,
+   "acierto": 0.2,
+   "p_modelo_media": 0.4299,
+   "brier_analista": 0.246,
+   "brier_modelo": 0.1854,
+   "coincide_con_modelo": 0.32
+  }
+ ],
+ "desacuerdos": {
+  "picks": 95,
+  "acierta_analista": 0.1895,
+  "acierta_modelo": 0.6
+ },
+ "consenso_1x2": {
+  "partidos": 204,
+  "votos_por_partido": 1.66,
+  "rps_consenso": 0.2273,
+  "rps_modelo": 0.1957,
+  "partidos_con_cuotas": 110,
+  "rps_mercado": 0.205
+ },
+ "categorias": [
+  {
+   "categoria": "forma_reciente",
+   "peso_medio": 0.2865,
+   "frecuencia": 0.7681,
+   "acierto_ponderado": 0.5166,
+   "esperado_modelo": 0.5,
+   "ventaja_sobre_modelo": 0.0166,
+   "picks_jugados": 251
+  },
+  {
+   "categoria": "bajas_lesiones",
+   "peso_medio": 0.0752,
+   "frecuencia": 0.3378,
+   "acierto_ponderado": 0.4101,
+   "esperado_modelo": 0.4819,
+   "ventaja_sobre_modelo": -0.0718,
+   "picks_jugados": 106
+  },
+  {
+   "categoria": "alineacion_rotaciones",
+   "peso_medio": 0.0137,
+   "frecuencia": 0.0509,
+   "acierto_ponderado": 0.2264,
+   "esperado_modelo": 0.4812,
+   "ventaja_sobre_modelo": -0.2548,
+   "picks_jugados": 19
+  },
+  {
+   "categoria": "localia",
+   "peso_medio": 0.1064,
+   "frecuencia": 0.3968,
+   "acierto_ponderado": 0.4751,
+   "esperado_modelo": 0.4957,
+   "ventaja_sobre_modelo": -0.0206,
+   "picks_jugados": 130
+  },
+  {
+   "categoria": "historial_h2h",
+   "peso_medio": 0.0857,
+   "frecuencia": 0.378,
+   "acierto_ponderado": 0.567,
+   "esperado_modelo": 0.4796,
+   "ventaja_sobre_modelo": 0.0874,
+   "picks_jugados": 112
+  },
+  {
+   "categoria": "motivacion_tabla",
+   "peso_medio": 0.0633,
+   "frecuencia": 0.2306,
+   "acierto_ponderado": 0.4559,
+   "esperado_modelo": 0.4897,
+   "ventaja_sobre_modelo": -0.0338,
+   "picks_jugados": 82
+  },
+  {
+   "categoria": "calendario_fatiga",
+   "peso_medio": 0.0083,
+   "frecuencia": 0.0429
+  },
+  {
+   "categoria": "tactica_estilo",
+   "peso_medio": 0.0479,
+   "frecuencia": 0.1716,
+   "acierto_ponderado": 0.4734,
+   "esperado_modelo": 0.454,
+   "ventaja_sobre_modelo": 0.0194,
+   "picks_jugados": 63
+  },
+  {
+   "categoria": "estadisticas_avanzadas",
+   "peso_medio": 0.1048,
+   "frecuencia": 0.3499,
+   "acierto_ponderado": 0.4425,
+   "esperado_modelo": 0.5042,
+   "ventaja_sobre_modelo": -0.0617,
+   "picks_jugados": 115
+  },
+  {
+   "categoria": "entrenador",
+   "peso_medio": 0.0196,
+   "frecuencia": 0.0912,
+   "acierto_ponderado": 0.418,
+   "esperado_modelo": 0.4843,
+   "ventaja_sobre_modelo": -0.0663,
+   "picks_jugados": 28
+  },
+  {
+   "categoria": "calidad_plantilla",
+   "peso_medio": 0.0954,
+   "frecuencia": 0.311,
+   "acierto_ponderado": 0.5815,
+   "esperado_modelo": 0.5837,
+   "ventaja_sobre_modelo": -0.0022,
+   "picks_jugados": 106
+  },
+  {
+   "categoria": "contexto_externo",
+   "peso_medio": 0.0031,
+   "frecuencia": 0.0121
+  },
+  {
+   "categoria": "arbitro",
+   "peso_medio": 0.0,
+   "frecuencia": 0.0
+  },
+  {
+   "categoria": "mercado_cuotas",
+   "peso_medio": 0.0021,
+   "frecuencia": 0.0094
+  },
+  {
+   "categoria": "modelo_estadistico",
+   "peso_medio": 0.0716,
+   "frecuencia": 0.1059,
+   "acierto_ponderado": 0.6499,
+   "esperado_modelo": 0.571,
+   "ventaja_sobre_modelo": 0.0789,
+   "picks_jugados": 60
+  },
+  {
+   "categoria": "intangibles",
+   "peso_medio": 0.0165,
+   "frecuencia": 0.0429,
+   "acierto_ponderado": 0.4063,
+   "esperado_modelo": 0.4044,
+   "ventaja_sobre_modelo": 0.0019,
+   "picks_jugados": 12
+  }
+ ],
+ "regresion": {
+  "picks": 352,
+  "coef_modelo": 1.135,
+  "categorias": [
+   {
+    "categoria": "forma_reciente",
+    "coef": 0.601,
+    "z": 1.1
+   },
+   {
+    "categoria": "bajas_lesiones",
+    "coef": -0.794,
+    "z": -1.07
+   },
+   {
+    "categoria": "alineacion_rotaciones",
+    "coef": -0.948,
+    "z": -1.06
+   },
+   {
+    "categoria": "localia",
+    "coef": -0.117,
+    "z": -0.18
+   },
+   {
+    "categoria": "historial_h2h",
+    "coef": 1.263,
+    "z": 1.75
+   },
+   {
+    "categoria": "motivacion_tabla",
+    "coef": -0.168,
+    "z": -0.25
+   },
+   {
+    "categoria": "tactica_estilo",
+    "coef": 0.407,
+    "z": 0.57
+   },
+   {
+    "categoria": "estadisticas_avanzadas",
+    "coef": -0.688,
+    "z": -1.06
+   },
+   {
+    "categoria": "entrenador",
+    "coef": -0.146,
+    "z": -0.17
+   },
+   {
+    "categoria": "calidad_plantilla",
+    "coef": 0.167,
+    "z": 0.25
+   },
+   {
+    "categoria": "modelo_estadistico",
+    "coef": 0.558,
+    "z": 1.21
+   }
+  ]
+ }
+}

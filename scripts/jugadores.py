@@ -11,7 +11,7 @@ cada uno ha tenido de la producción del equipo cuando es titular:
     atajadas del portero  = su tasa de atajada × tiros a puerta esperados del rival
 
 Cada parte se encoge hacia la media de su posición (delantero, medio, defensa) con una
-previa de A_* unidades del equipo, y cada tasa de atajada hacia la de la liga: con pocos
+previa de A_* unidades del equipo (la de goles, hacia lo que dicen sus tiros a puerta), y cada tasa de atajada hacia la de la liga: con pocos
 partidos el jugador queda cerca de lo típico de su puesto. Pesos con decaimiento temporal.
 Todo es "si es titular": la alineación se confirma ~60 min antes del partido, después de
 publicar. Se marca "duda" al titular habitual que no jugó el partido anterior del equipo.
@@ -30,7 +30,14 @@ XI_J = 0.003          # decaimiento por día (vida media ≈ 230 días)
 # Previas (en tiros / tiros a puerta / goles del equipo). Backtest oct-2026 (Premier y LaLiga,
 # ago-2025 a oct-2026, 10,971 titulares): A_G 5 → 20 calibra mejor P(anota) en los tramos
 # altos (log loss +2.3% → +3.0% sobre la media de la posición).
-A_SH, A_SOT, A_G = 30.0, 12.0, 20.0
+# 5-nov-2026: la parte de goles ya no se encoge hacia la media de la posición sino hacia lo que
+# predicen los tiros a puerta del propio jugador (su parte de tiros a puerta, ya encogida, × la
+# conversión de su posición), con A_G 20 → 40. La media de la posición subestimaba a los goleadores
+# (publicados: 19.5% previsto vs 20.6% real; medios 14.6% vs 16.0%; en vivo 18.9% vs 24.9%).
+# Walk-forward ago-2025 a oct-2026, 11 competiciones, 38,749 titulares (24,135 publicables):
+# log loss de los publicables −0.87% en la prueba feb–oct 2026 (IC −1.19% a −0.55%, bootstrap por
+# semana) y −0.49% en el entrenamiento; previsto 20.7% vs 21.4% real.
+A_SH, A_SOT, A_G = 30.0, 12.0, 40.0
 # La tasa de atajada de cada portero no predijo mejor que la de la liga (log loss −0.1%): se
 # usa la de la liga; las atajadas esperadas dependen de los tiros a puerta del rival.
 A_SV = 1e9
@@ -43,7 +50,18 @@ N_PRINCIPALES = 4
 P_TITULAR = {False: ((0.625, 0.62), (0.875, 0.76), (1.01, 0.85)), True: ((0.625, 0.15), (1.01, 0.27))}
 
 
-def p_titular(reg: float, duda: bool) -> float:
+# Copas (18-nov-2026): los equipos rotan y la regularidad sale de la liga. Registro en vivo oct–nov 2026,
+# titulares habituales sin duda: Copa del Rey 10% titulares (previsto 76%, 125 casos), Carabao 40% (81%, 60),
+# Europa League 67% (76%, 159), Champions 70% (78%, 212); en las ligas, previsto 77–80% y real 73–83%.
+# Factor encogido hacia 1 por lo pocos casos; solo cambia P(titular), no los mercados "si es titular".
+FACTOR_TITULAR = {"CDR": 0.2, "CRB": 0.55, "UEL": 0.92, "UCL": 0.92}
+
+
+def p_titular(reg: float, duda: bool, liga: str | None = None) -> float:
+    return _p_titular(reg, duda) * FACTOR_TITULAR.get(str(liga).upper(), 1.0)
+
+
+def _p_titular(reg: float, duda: bool) -> float:
     for tope, p in P_TITULAR[bool(duda)]:
         if reg < tope:
             return p
@@ -134,6 +152,9 @@ class PlayerState:
         out = {}
         for k, A in (("sh", A_SH), ("sot", A_SOT), ("g", A_G)):
             mu = self.prior(g, k)
+            if k == "g":  # previa de goles desde sus tiros a puerta (ver A_G)
+                p_sot = self.prior(g, "sot")
+                mu = out["sot"] * mu / p_sot if p_sot > 0 else mu
             S, T = (a[k], a["T_" + k]) if a else (0.0, 0.0)
             out[k] = (S + A * mu) / (T + A)
         return out
@@ -200,7 +221,7 @@ def fd_to_espn(code: str, cache_root, pool=()) -> dict:
 
 
 def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, exp_shots: float,
-                 opp_exp_sot: float, n: int = N_PRINCIPALES) -> list[dict]:
+                 opp_exp_sot: float, n: int = N_PRINCIPALES, liga: str | None = None) -> list[dict]:
     """Principales (delanteros y medios habituales) y portero habitual de un equipo, con sus
     esperados para un partido dados los esperados del equipo (y los tiros a puerta del rival)."""
     regs = st.regulars(team)
@@ -212,7 +233,7 @@ def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, e
         lam = s["g"] * exp_goals
         e_sot, e_sh = s["sot"] * exp_sot, s["sh"] * exp_shots
         out.append({"pid": pid, "jugador": name, "posicion": "Delantero" if g == "DEL" else "Medio",
-                    "regularidad": reg, "duda": not jugo, "p_titular": p_titular(reg, not jugo),
+                    "regularidad": reg, "duda": not jugo, "p_titular": p_titular(reg, not jugo, liga),
                     "tiros": e_sh, "tiros_puerta": e_sot,
                     "p_tiro_puerta": 1 - np.exp(-e_sot), "p_2_tiros_puerta": 1 - np.exp(-e_sot) * (1 + e_sot),
                     "p_anota": 1 - np.exp(-lam), "goles": lam})
@@ -232,7 +253,7 @@ def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, e
         e_sv = st.save_rate(pid) * opp_exp_sot
         from scipy.stats import poisson
         out.append({"pid": pid, "jugador": name, "posicion": "Portero", "regularidad": reg, "duda": not jugo,
-                    "p_titular": p_titular(reg, not jugo), "atajadas": e_sv,
+                    "p_titular": p_titular(reg, not jugo, liga), "atajadas": e_sv,
                     "p_atajadas_mas_2_5": float(1 - poisson.cdf(2, e_sv)),
                     "p_atajadas_mas_3_5": float(1 - poisson.cdf(3, e_sv))})
     return out

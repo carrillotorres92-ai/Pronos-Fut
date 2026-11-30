@@ -211,6 +211,60 @@ def team_indices(L: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+# ---------------------------------------------------------------------------------------------
+# Alineación confirmada (~60 min antes) → ajuste de los goles esperados (15-nov-2026).
+# Prueba fuera de muestra (7 ligas: Premier, LaLiga, Serie A, Bundesliga, Ligue 1, Liga MX, MLS;
+# entrena 1,540 partidos hasta mar-2026, prueba 1,589 después; scratchpad recal/alin_test.py):
+#   log λ_local  += A_PROPIO·d_ataque_local + D_PROPIO·d_defensa_local + A_RIVAL·d_ataque_visita + D_RIVAL·d_defensa_visita
+#   (y al revés para el visitante). Log loss del 1X2 del modelo −0.0026 por partido (IC95 −0.0051 a −0.0004).
+# Con bajas estimadas antes de la alineación no hubo efecto (−0.0002, IC incluye 0): solo se usa la confirmada.
+A_PROPIO, D_PROPIO, A_RIVAL, D_RIVAL = 0.224, 0.08, 0.087, -0.222
+LIGAS_ALINEACION = ("E0", "SP1", "I1", "D1", "F1", "MEX", "USA")   # donde se probó
+TOPE_FACTOR = 0.15   # el ajuste de cada λ queda entre −15% y +15%
+
+
+def alineacion_confirmada(slug: str, eid: str) -> dict | None:
+    """Titulares anunciados de un partido por jugar (resumen de ESPN, sin caché): {"home"/"away":
+    {"team": nombre ESPN, "titulares": [(pid, pos), ...]}}; None si aún no hay 10–11 titulares por lado."""
+    try:
+        j = _get_json(SUMMARY_URL.format(slug=slug, eid=eid))
+    except Exception:
+        return None
+    out = {}
+    for r in j.get("rosters", []):
+        st = [(str(pl.get("athlete", {}).get("id")), (pl.get("position") or {}).get("abbreviation", ""))
+              for pl in r.get("roster", []) if pl.get("starter")]
+        out[r.get("homeAway")] = {"team": r.get("team", {}).get("displayName"), "titulares": st}
+    if set(out) != {"home", "away"} or any(not 10 <= len(v["titulares"]) <= 11 for v in out.values()):
+        return None
+    return out
+
+
+def indices_partido(L: pd.DataFrame, team: str, titulares, fecha) -> dict | None:
+    """d_ataque y d_defensa de un equipo con sus titulares confirmados, calculados igual que en
+    team_indices (solo con sus partidos anteriores a `fecha`). None si el equipo tiene menos de 5."""
+    g = L[(L.team_es == team) & (pd.to_datetime(L.date) < pd.Timestamp(fecha))]
+    if g.eid.nunique() < 5:
+        return None
+    nuevo = pd.DataFrame([{"team_es": team, "side": "", "pid": pid, "name": "", "pos": pos, "starter": True,
+                           "sub_in": False, "sub_out": False, "g": 0.0, "a": 0.0, "sot": 0.0, "sh": 0.0, "sv": 0.0,
+                           "og": 0.0, "eid": "__nuevo__", "date": pd.Timestamp(fecha)} for pid, pos in titulares])
+    G = pd.concat([g.assign(date=pd.to_datetime(g.date)), nuevo], ignore_index=True)
+    I = team_indices(G)
+    r = I[I.eid == "__nuevo__"]
+    if r.empty:
+        return None
+    return {"d_ataque": float(r.d_ataque.iloc[0]), "d_defensa": float(r.d_defensa.iloc[0])}
+
+
+def factores_goles(ih: dict, ia: dict) -> tuple[float, float]:
+    """Factores multiplicativos para los goles esperados (local, visitante) según las alineaciones."""
+    lh = A_PROPIO * ih["d_ataque"] + D_PROPIO * ih["d_defensa"] + A_RIVAL * ia["d_ataque"] + D_RIVAL * ia["d_defensa"]
+    la = A_PROPIO * ia["d_ataque"] + D_PROPIO * ia["d_defensa"] + A_RIVAL * ih["d_ataque"] + D_RIVAL * ih["d_defensa"]
+    f = lambda x: float(np.clip(np.exp(x), 1 - TOPE_FACTOR, 1 + TOPE_FACTOR))
+    return f(lh), f(la)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--league", nargs="+", required=True)

@@ -1,0 +1,179 @@
+<title>Tarjetas del día</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Boleta de jornada: una tarjeta por competición, como la hoja de una casa de apuestas, pero con la probabilidad al frente */
+:root {
+  --bg: #eef2ef; --surface: #ffffff; --ink: #13201a; --muted: #5a6b62; --line: #dbe3dd;
+  --accent: #0b6e4f; --accent-soft: #e2f1ea;
+  --bajo: #1d7f52; --bajo-soft: #e1f3e9; --medio: #a86a12; --medio-soft: #fbefd9; --alto: #b93a2c; --alto-soft: #f9e3df;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1411; --surface: #151e19; --ink: #e6eee8; --muted: #97a99f; --line: #26332c;
+  --accent: #46c48f; --accent-soft: #173327;
+  --bajo: #4fca8d; --bajo-soft: #173327; --medio: #e4a640; --medio-soft: #33280f; --alto: #f07a6b; --alto-soft: #3a1c18;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e1411; --surface: #151e19; --ink: #e6eee8; --muted: #97a99f; --line: #26332c;
+  --accent: #46c48f; --accent-soft: #173327;
+  --bajo: #4fca8d; --bajo-soft: #173327; --medio: #e4a640; --medio-soft: #33280f; --alto: #f07a6b; --alto-soft: #3a1c18;
+  color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.45; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 24px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); line-height: 1; text-transform: uppercase; }
+.lead { color: var(--muted); margin: 6px 0 0; max-width: 65ch; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 600 .9rem var(--body); padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.chip:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sep { width: 1px; height: 24px; background: var(--line); }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: .9rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.card-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: end; padding: 16px 18px 12px; border-bottom: 2px solid var(--ink); }
+.card-head h2 { font-size: 1.7rem; text-transform: uppercase; line-height: 1.05; }
+.card-head .sub { color: var(--muted); font-size: .92rem; }
+.resumen { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pill { display: inline-block; font: 700 .78rem var(--body); letter-spacing: .05em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill.Bajo { color: var(--bajo); background: var(--bajo-soft); }
+.pill.Medio { color: var(--medio); background: var(--medio-soft); }
+.pill.Alto { color: var(--alto); background: var(--alto-soft); }
+.pill.solo { color: var(--muted); background: var(--bg); border: 1px dashed var(--line); }
+.fila { display: grid; grid-template-columns: 4.2rem minmax(0, 1.25fr) minmax(0, 1.35fr) 9.5rem; gap: 6px 16px; padding: 14px 18px; border-top: 1px solid var(--line); align-items: start; }
+.fila:first-of-type { border-top: 0; }
+.hora { font: 600 1.25rem var(--display); font-variant-numeric: tabular-nums; }
+.eq { display: grid; gap: 2px; min-width: 0; }
+.eq b { font-weight: 700; overflow-wrap: anywhere; }
+.eq span { color: var(--muted); font-size: .88rem; }
+.sel { display: grid; gap: 6px; min-width: 0; }
+.sel .que { font-weight: 700; color: var(--accent); overflow-wrap: anywhere; }
+.sel .grupo { color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .05em; }
+.barra { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.barra i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.nums { display: grid; gap: 4px; justify-items: end; text-align: right; font-variant-numeric: tabular-nums; }
+.nums .p { font: 700 1.9rem/1 var(--display); }
+.nums small { color: var(--muted); font-size: .84rem; }
+.fact { grid-column: 2 / -1; margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; color: var(--muted); font-size: .9rem; max-width: 80ch; }
+.fact li::before { content: "·"; margin-right: 6px; color: var(--accent); font-weight: 700; }
+.sin { grid-column: 2 / -1; color: var(--muted); font-style: italic; }
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: 12px 18px; background: var(--accent-soft); font-size: .92rem; }
+.pie b { font-variant-numeric: tabular-nums; }
+.aviso { color: var(--muted); font-size: .88rem; max-width: 75ch; margin: 0; }
+.vacio { color: var(--muted); padding: 24px 18px; }
+@media (max-width: 720px) {
+  .fila { grid-template-columns: 3.4rem minmax(0, 1fr) auto; }
+  .sel { grid-column: 2 / -1; grid-row: 2; }
+  .nums { grid-column: 3; grid-row: 1; }
+  .fact, .sin { grid-column: 1 / -1; }
+  .card-head h2 { font-size: 1.45rem; }
+}
+@media (prefers-reduced-motion: no-preference) { .barra i { transition: width .5s ease; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Tarjetas del día</h1>
+    <p class="lead" id="lead">Una selección por partido, con su probabilidad según el modelo y las cuotas.</p>
+  </header>
+  <div class="tools" id="tools" aria-label="Filtros"></div>
+  <div class="leyenda" id="leyenda"></div>
+  <main id="tarjetas" style="display:grid; gap:20px"></main>
+  <p class="aviso">Probabilidades del modelo de pronósticos (Dixon-Coles, tiros a puerta y Elo; con cuotas, 90% mercado). El riesgo sale solo de la probabilidad: Bajo 70% o más, Medio 60–70%, Alto menos de 60%. Un 70% falla 3 de cada 10 veces. «Todas juntas» multiplica las probabilidades: solo vale para partidos distintos. Son estimaciones, no consejos de apuesta; si apuestas, hazlo con montos que puedas perder.</p>
+</div>
+
+<script>
+const DATOS = /*__DATOS__*/null;
+(() => {
+  const $ = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const pct = (v) => Math.round(v * 100) + '%';
+  const fmtFecha = (s) => new Intl.DateTimeFormat('es', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(s + 'T12:00:00Z'));
+  const box = document.getElementById('tarjetas');
+  const tools = document.getElementById('tools');
+  const ui = { dia: 0, riesgo: '' };
+  if (!DATOS || !DATOS.dias || !DATOS.dias.length) {
+    box.append($('p', 'vacio', 'No hay partidos por jugar en las fechas de esta tarjeta.'));
+    return;
+  }
+  const gen = new Date(DATOS.generado);
+  document.getElementById('lead').textContent = 'Una selección por partido, con su probabilidad según el modelo y las cuotas. Actualizada el ' +
+    new Intl.DateTimeFormat('es', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(gen) + '.';
+  const ley = document.getElementById('leyenda');
+  [['Bajo', '70% o más'], ['Medio', '60–70%'], ['Alto', 'menos de 60%']].forEach(([n, t]) => {
+    const s = $('span'); s.append($('span', 'pill ' + n, n), document.createTextNode(' ' + t)); ley.append(s);
+  });
+
+  function chips() {
+    tools.replaceChildren();
+    const chip = (txt, on, fn) => { const b = $('button', 'chip', txt); b.type = 'button'; b.setAttribute('aria-pressed', String(on)); b.addEventListener('click', fn); tools.append(b); };
+    if (DATOS.dias.length > 1) {
+      DATOS.dias.forEach((d, i) => chip(fmtFecha(d.fecha), ui.dia === i, () => { ui.dia = i; draw(); }));
+      tools.append($('span', 'sep'));
+    }
+    chip('Todos los riesgos', ui.riesgo === '', () => { ui.riesgo = ''; draw(); });
+    ['Bajo', 'Medio', 'Alto'].forEach((r) => chip('Riesgo ' + r.toLowerCase(), ui.riesgo === r, () => { ui.riesgo = r; draw(); }));
+  }
+
+  function draw() {
+    chips();
+    box.replaceChildren();
+    const dia = DATOS.dias[ui.dia];
+    dia.ligas.forEach((b) => {
+      const ps = b.partidos.filter((p) => !ui.riesgo || p.riesgo === ui.riesgo);
+      if (!ps.length) return;
+      const card = $('section', 'card');
+      const head = $('div', 'card-head');
+      const t = $('div');
+      t.append($('h2', null, b.liga), $('div', 'sub', fmtFecha(dia.fecha) + ' · ' + b.partidos.length + (b.partidos.length === 1 ? ' partido' : ' partidos')));
+      const res = $('div', 'resumen');
+      ['Bajo', 'Medio', 'Alto'].forEach((r) => { if (b.riesgos[r]) res.append($('span', 'pill ' + r, b.riesgos[r] + ' ' + r.toLowerCase())); });
+      head.append(t, res);
+      card.append(head);
+      const list = $('div');
+      ps.forEach((p) => {
+        const f = $('article', 'fila');
+        const eq = $('div', 'eq');
+        eq.append($('b', null, p.local), $('b', null, p.visitante));
+        if (p.jornada) eq.append($('span', null, p.jornada));
+        f.append($('div', 'hora', p.hora || '—'), eq);
+        if (p.prob == null) {
+          f.append($('div', 'sin', 'Sin una selección entre 55% y 85%: partido muy abierto o sin datos suficientes.'));
+          list.append(f);
+          return;
+        }
+        const sel = $('div', 'sel');
+        sel.append($('span', 'grupo', p.grupo), $('span', 'que', p.seleccion));
+        const bar = $('div', 'barra'); const fill = $('i'); fill.style.width = (p.prob * 100) + '%'; bar.append(fill);
+        sel.append(bar);
+        const tags = $('div'); tags.append($('span', 'pill ' + p.riesgo, 'Riesgo ' + p.riesgo.toLowerCase()));
+        if (p.solo_modelo) { tags.append(document.createTextNode(' ')); tags.append($('span', 'pill solo', 'Solo modelo')); }
+        sel.append(tags);
+        const nums = $('div', 'nums');
+        nums.append($('span', 'p', pct(p.prob)), $('small', null, 'cuota justa ' + p.cuota_justa.toFixed(2)));
+        if (p.cuota_mercado) nums.append($('small', null, 'mercado ' + Number(p.cuota_mercado).toFixed(2)));
+        f.append(sel, nums);
+        if (p.factores && p.factores.length) {
+          const ul = $('ul', 'fact');
+          p.factores.forEach((x) => ul.append($('li', null, x)));
+          f.append(ul);
+        }
+        list.append(f);
+      });
+      card.append(list);
+      if (!ui.riesgo && b.prob_todas && b.n_selecciones > 1) {
+        const pie = $('div', 'pie');
+        const a = $('span'); a.append(document.createTextNode('Todas juntas (' + b.n_selecciones + '): '), $('b', null, (b.prob_todas * 100).toFixed(1) + '%'));
+        const c = $('span'); c.append(document.createTextNode('Sale completa 1 de cada '), $('b', null, String(Math.round(1 / b.prob_todas))), document.createTextNode(' veces · cuota justa ' + (1 / b.prob_todas).toFixed(2)));
+        pie.append(a, c);
+        card.append(pie);
+      }
+      box.append(card);
+    });
+    if (!box.children.length) box.append($('p', 'vacio', 'Ninguna selección con ese nivel de riesgo en este día.'));
+  }
+  draw();
+})();
+</script>

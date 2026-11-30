@@ -1,0 +1,17 @@
+﻿python.exe : C:\Users\cesar\.claude\skills\futbol-predictor\scripts\calibracion.py:172: DtypeWarning: Columns (29: 
+arbitro, 31: clasico) have mixed types. Specify dtype option on import or set low_memory=False.
+En línea: 1 Carácter: 822
++ ... $LASTEXITCODE"; & $py scripts\calibracion.py *> calib_log.txt; "calib ...
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\cesar\...w_memory=False.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  R = pd.read_csv(DATA_DIR / "registro_pronosticos.csv")
+Histórico 1X2                  n= 8374 Brier 0.1901 log loss 0.5627 RPS 0.1965 · ROI favorito -4.4% (5694) · ROI valor -16.1% (3264)
+Histórico 1X2 (modelo solo)    n= 8374 Brier 0.1935 log loss 0.5712 RPS 0.2010
+Histórico Más de 2.5 goles     n= 8374 Brier 0.2421 log loss 0.6772
+Histórico Ambos marcan         n= 8374 Brier 0.2465 log loss 0.6863
+En vivo   1X2                  n=  597 Brier 0.1781 log loss 0.5350 RPS 0.1897 · ROI favorito +1.2% (530) · ROI valor -13.1% (296)
+En vivo   Más de 2.5 goles     n=  597 Brier 0.2415 log loss 0.6759
+En vivo   Ambos marcan         n=  597 Brier 0.2472 log loss 0.6876
+En vivo   Selección destacada  n=  506 Brier 0.1964 log loss 0.5783

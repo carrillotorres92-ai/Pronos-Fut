@@ -1,0 +1,54 @@
+﻿python.exe : C:\Users\cesar\.claude\skills\futbol-predictor\scripts\dashboard_export.py:727: DtypeWarning: Columns 
+(29: arbitro, 31: clasico) have mixed types. Specify dtype option on import or set low_memory=False.
+En línea: 1 Carácter: 446
++ ... ython.exe'; & $py scripts\dashboard_export.py --league MEX SP1 E0 I1  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\cesar\...w_memory=False.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  new = pd.concat([pd.read_csv(reg_path), new], ignore_index=True)
+  (ESPN ger.1 2026: <urlopen error [Errno 11001] getaddrinfo failed>)
+  (recalibración: E0 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: SP1 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: I1 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: D1 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: F1 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: N1 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: T1 sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: MEX sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: USA sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: BRA sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: SAU sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: UCL sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: UNL sin actualizar: can only concatenate str (not "Timedelta") to str)
+  (recalibración: CNL sin actualizar: can only concatenate str (not "Timedelta") to str)
+(recalibración no actualizada: '<' not supported between instances of 'str' and 'Timestamp')
+Recalibración tap: global +0.217 (logit)
+Recalibración ama: global -0.121 (logit)
+  (importancia no disponible en MEX: 'DataFrame' object has no attribute 'date')
+MEX: 4 partidos (Jornada 18)
+SP1: 10 partidos (Jornada 14)
+E0: 10 partidos (Jornada 12)
+I1: 10 partidos (Jornada 13)
+D1: 9 partidos (Jornada 11)
+F1: 9 partidos (Jornada 12)
+N1: 9 partidos (Jornada 14)
+P1: 9 partidos (Jornada 12)
+T1: 9 partidos (Jornada 13)
+AUT: 6 partidos (Jornada 14)
+B1: 9 partidos (Jornada 13)
+  (importancia no disponible en USA: 'DataFrame' object has no attribute 'date')
+USA: 8 partidos (Jornada 36)
+BRA: 8 partidos (Jornada 37)
+ARG: 2 partidos (Jornada 34)
+SAU: 9 partidos (Jornada 13)
+UCL: 13 partidos (Jornada 5)
+UEL: 18 partidos (Jornada 5)
+UECL: 18 partidos (Jornada 4)
+CDR: 28 partidos (Jornada 2)
+CRB: sin partidos en los próximos 14 días
+UNL: sin partidos en los próximos 14 días
+CNL: sin partidos en los próximos 14 días
+46 equipos con un partido de otra competición en los 7 días siguientes
+198 pronósticos añadidos a C:\Users\cesar\.claude\skills\futbol-predictor\datos\registro_pronosticos.csv
+Listo: 198 partidos -> C:\Users\cesar\.claude\skills\futbol-predictor\datos\dashboard
