@@ -1,19 +1,19 @@
 [
  {
   "liga": "Liga MX",
-  "rps_base": 0.2406,
-  "rps_modelo": 0.234,
-  "rps_mercado": 0.2221,
-  "partidos": 150,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2384,
+  "rps_modelo": 0.2318,
+  "rps_mercado": 0.2207,
+  "partidos": 160,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "LaLiga",
-  "rps_base": 0.2258,
-  "rps_modelo": 0.1977,
-  "rps_mercado": 0.1919,
-  "partidos": 499,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2277,
+  "rps_modelo": 0.1994,
+  "rps_mercado": 0.1941,
+  "partidos": 512,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Premier League",
@@ -25,35 +25,35 @@
  },
  {
   "liga": "Serie A",
-  "rps_base": 0.2359,
-  "rps_modelo": 0.1969,
-  "rps_mercado": 0.1934,
-  "partidos": 494,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2353,
+  "rps_modelo": 0.1967,
+  "rps_mercado": 0.1924,
+  "partidos": 503,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Bundesliga",
-  "rps_base": 0.2324,
-  "rps_modelo": 0.1978,
-  "rps_mercado": 0.1919,
-  "partidos": 391,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2313,
+  "rps_modelo": 0.1977,
+  "rps_mercado": 0.1917,
+  "partidos": 399,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Ligue 1",
-  "rps_base": 0.2306,
-  "rps_modelo": 0.2043,
-  "rps_mercado": 0.1995,
-  "partidos": 400,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2312,
+  "rps_modelo": 0.2049,
+  "rps_mercado": 0.2002,
+  "partidos": 409,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Eredivisie",
-  "rps_base": 0.2315,
-  "rps_modelo": 0.1984,
-  "rps_mercado": 0.1975,
-  "partidos": 419,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2312,
+  "rps_modelo": 0.1983,
+  "rps_mercado": 0.1991,
+  "partidos": 428,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Primeira Liga",
@@ -65,51 +65,51 @@
  },
  {
   "liga": "Superliga de Turquía",
-  "rps_base": 0.2308,
+  "rps_base": 0.2316,
   "rps_modelo": 0.1986,
-  "rps_mercado": 0.1886,
-  "partidos": 409,
-  "fecha": "2026-11-22"
+  "rps_mercado": 0.1883,
+  "partidos": 417,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Bundesliga de Austria",
-  "rps_base": 0.2329,
-  "rps_modelo": 0.226,
-  "rps_mercado": 0.2144,
-  "partidos": 269,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2331,
+  "rps_modelo": 0.2263,
+  "rps_mercado": 0.2154,
+  "partidos": 275,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Primera División de Bélgica",
   "rps_base": 0.2348,
-  "rps_modelo": 0.2087,
-  "rps_mercado": 0.2045,
-  "partidos": 415,
-  "fecha": "2026-11-22"
+  "rps_modelo": 0.2094,
+  "rps_mercado": 0.2032,
+  "partidos": 422,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "MLS",
-  "rps_base": 0.2267,
-  "rps_modelo": 0.2192,
-  "rps_mercado": 0.2102,
-  "partidos": 515,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2266,
+  "rps_modelo": 0.2196,
+  "rps_mercado": 0.2119,
+  "partidos": 528,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Brasileirão",
-  "rps_base": 0.2187,
-  "rps_modelo": 0.2007,
-  "rps_mercado": 0.1909,
-  "partidos": 352,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2197,
+  "rps_modelo": 0.2034,
+  "rps_mercado": 0.1928,
+  "partidos": 362,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Liga Profesional Argentina",
-  "rps_base": 0.2223,
-  "rps_modelo": 0.2103,
-  "rps_mercado": 0.2044,
-  "partidos": 495,
-  "fecha": "2026-11-22"
+  "rps_base": 0.2222,
+  "rps_modelo": 0.2099,
+  "rps_mercado": 0.2042,
+  "partidos": 501,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Saudi Pro League",
@@ -122,26 +122,26 @@
  {
   "liga": "Champions League",
   "rps_base": 0.2377,
-  "rps_modelo": 0.1968,
+  "rps_modelo": 0.1961,
   "rps_mercado": null,
-  "partidos": 448,
-  "fecha": "2026-11-22"
+  "partidos": 466,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Europa League",
-  "rps_base": 0.2336,
-  "rps_modelo": 0.2122,
+  "rps_base": 0.2337,
+  "rps_modelo": 0.2112,
   "rps_mercado": null,
-  "partidos": 437,
-  "fecha": "2026-11-22"
+  "partidos": 455,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Conference League",
-  "rps_base": 0.2305,
-  "rps_modelo": 0.2083,
+  "rps_base": 0.2311,
+  "rps_modelo": 0.2105,
   "rps_mercado": null,
-  "partidos": 323,
-  "fecha": "2026-11-22"
+  "partidos": 340,
+  "fecha": "2026-11-30"
  },
  {
   "liga": "Copa del Rey",
@@ -149,6 +149,14 @@
   "rps_modelo": 0.1804,
   "rps_mercado": null,
   "partidos": 241,
+  "fecha": "2026-11-28"
+ },
+ {
+  "liga": "Carabao Cup",
+  "rps_base": 0.2423,
+  "rps_modelo": 0.2033,
+  "rps_mercado": null,
+  "partidos": 265,
   "fecha": "2026-11-28"
  }
 ]
