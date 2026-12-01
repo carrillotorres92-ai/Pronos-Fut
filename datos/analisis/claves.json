@@ -1,183 +1,69 @@
 {
  "general": [
   [
-   "Semana europea en las piernas",
-   "Muchos equipos jugaron Champions, Europa o Conference entre martes y jueves: Barcelona, Roma, Napoli, Dortmund, Leipzig, Arsenal, City, Liverpool, Porto, Ajax y Galatasaray, entre otros. En los partidos de domingo y lunes, la rotación es un factor a vigilar."
+   "Semana de partidos entre semana",
+   "Premier, LaLiga, Brasileirão y la Liguilla de la Liga MX concentran la jornada del martes y el miércoles."
   ],
   [
-   "Domingo de clásicos",
-   "Se juegan el derbi de Merseyside, Arsenal contra City, Dortmund contra Leverkusen, el Klassieker Feyenoord contra Ajax, Porto contra Sporting y, el lunes, Beşiktaş contra Galatasaray."
+   "Sin bajas confirmadas nuevas",
+   "Las fuentes consultadas hoy no dieron partes oficiales recientes; las probabilidades salen del modelo y el mercado."
   ],
   [
-   "Liguilla de la Liga MX",
-   "Toluca llega con 2-0 y Cruz Azul con 4-0 a sus vueltas. América y Monterrey empataron 0-0, y Chivas debe remontar el 2-1 de Pachuca."
-  ],
-  [
-   "Partidos sin favorito claro",
-   "Fulham contra Bournemouth, Celta contra Villarreal, Toulouse contra Rennes, Göztepe contra Trabzonspor y Atlético Mineiro contra Vasco tienen probabilidades casi iguales para los dos equipos."
-  ],
-  [
-   "Brasil entra en su penúltima jornada",
-   "Flamengo ya no puede ser alcanzado en la cima, y abajo Corinthians, Grêmio y Mirassol empatan a 41 puntos con Internacional tres por debajo."
+   "Copa del Rey en marcha",
+   "La segunda ronda reparte favoritos de Primera contra equipos de categorías inferiores."
   ]
  ],
  "ligas": {
-  "Premier League": [
-   [
-    "Arsenal pone a prueba su ventaja",
-    "El líder tiene seis puntos sobre Brighton y City. Recibir a City sin Saka es su partido más exigente del mes."
-   ],
-   [
-    "Derbi con Liverpool en forma",
-    "Liverpool ganó 4-0 al United y 3-0 en Brujas. Everton viene de perder 0-4 en Brentford."
-   ],
-   [
-    "Palace toca fondo",
-    "Crystal Palace perdió sus últimos cinco de liga y es último con 7 puntos, aunque ganó el jueves en la Europa League."
-   ]
-  ],
   "LaLiga": [
    [
-    "El Barça defiende la cima en Riazor",
-    "Barcelona suma 36 puntos y el Madrid 33. El modelo da 80% al Barça en La Coruña."
+    "Barcelona contra Atlético",
+    "Primero contra segundo, separados por cinco puntos."
    ],
    [
-    "Abajo aprieta",
-    "Valencia (17º) y Getafe (18º, en descenso) tienen 12 puntos y juegan contra rivales que les sacan tres."
-   ],
-   [
-    "Semana europea para cuatro equipos",
-    "Barcelona, Villarreal, Real Sociedad y Celta jugaron en Europa a mitad de semana."
+    "Madrid en Anoeta",
+    "El Madrid llega con 33 puntos y pleno en la fase de liga de Champions."
    ]
   ],
-  "Serie A": [
+  "Premier League": [
    [
-    "Lazio, Roma e Inter en tres puntos",
-    "Lazio lidera con 32, Roma tiene 30 e Inter 29. Roma recibe a Monza con 80% de victoria para el modelo."
+    "Arsenal manda",
+    "El líder suma 29 puntos y visita a Brentford."
    ],
    [
-    "Duelo de abajo en Udine",
-    "Udinese, último con 6 puntos, recibe a Fiorentina, 16ª con 9."
-   ],
-   [
-    "Como contra Juventus",
-    "Como es quinto con solo 10 goles recibidos y recibe a una Juventus que viene de golear dos veces."
-   ]
-  ],
-  "Bundesliga": [
-   [
-    "Dortmund contra Leverkusen",
-    "El líder Dortmund recibe al quinto. El modelo da 46% al local y 31% a Leverkusen."
-   ],
-   [
-    "Freiburg contra Leipzig",
-    "Tercero contra cuarto, separados por un punto y los dos en racha."
-   ]
-  ],
-  "Ligue 1": [
-   [
-    "PSG recibe a Lorient",
-    "El líder recibe a Lorient el sábado con 80% para el modelo."
-   ],
-   [
-    "Marsella busca reaccionar",
-    "Tras perder 2-3 en casa con Le Mans, visita Auxerre con 52% para el modelo."
-   ],
-   [
-    "Lyon contra Mónaco",
-    "Lyon ganó en Lille y Mónaco no gana en liga en cinco partidos."
+    "Fondo apretado",
+    "Crystal Palace, United y Sunderland ocupan el descenso."
    ]
   ],
   "Liga MX": [
    [
-    "Vueltas con ventaja",
-    "Toluca defiende un 2-0 en el Jalisco y Cruz Azul un 4-0 ante León."
+    "Liguilla",
+    "Toluca recibe a Cruz Azul y Monterrey a Chivas, el líder de la fase regular."
    ],
    [
-    "Series abiertas",
-    "América y Monterrey van 0-0; Pachuca gana 2-1 a Chivas, pero no tendrá a Idrissi, expulsado en la ida."
-   ]
-  ],
-  "MLS": [
-   [
-    "Revanchas inmediatas",
-    "Los cinco partidos repiten rivales de hace una semana o menos. San Jose, New England, Cincinnati, St. Louis y Dallas ganaron el primer duelo."
-   ],
-   [
-    "Nashville, el más fuerte, de visita",
-    "Pese a perder 0-1 en casa con Cincinnati, el modelo le da 46% en la revancha."
-   ]
-  ],
-  "Eredivisie": [
-   [
-    "Klassieker en De Kuip",
-    "Feyenoord no gana en cuatro partidos y recibe a un Ajax segundo y en racha."
-   ],
-   [
-    "Heerenveen en racha",
-    "Lleva cinco victorias seguidas y visita a un Fortuna Sittard invicto en cinco."
-   ]
-  ],
-  "Primeira Liga": [
-   [
-    "Clásico en el Dragão",
-    "Porto es líder invicto con 33 puntos y recibe al Sporting, tercero con 24."
-   ],
-   [
-    "Benfica tras el golpe europeo",
-    "Perdió 0-4 en Pilsen, pero recibe a Famalicão con 82% para el modelo."
-   ]
-  ],
-  "Superliga de Turquía": [
-   [
-    "Derbi de Estambul el lunes",
-    "Galatasaray, líder con 31 y cinco victorias seguidas, visita al Beşiktaş, cuarto con 25."
-   ],
-   [
-    "Trabzonspor a Göztepe",
-    "El segundo visita a un rival que ganó cuatro de sus últimos cinco; partido sin favorito claro."
-   ]
-  ],
-  "Primera División de Bélgica": [
-   [
-    "Union contra Gent",
-    "El líder, con solo 7 goles recibidos, recibe al cuarto, que tampoco concede mucho."
-   ],
-   [
-    "Brujas a Sclessin",
-    "El segundo visita a un Standard que ganó sus dos últimos."
-   ]
-  ],
-  "Bundesliga de Austria": [
-   [
-    "Salzburgo contra LASK",
-    "Segundo contra tercero, separados por dos puntos."
-   ],
-   [
-    "Sturm necesita reaccionar",
-    "Perdió sus dos últimos de liga y el jueves en Hoffenheim."
+    "Ataques en forma",
+    "Cruz Azul y Toluca fueron dos de los equipos más goleadores del torneo."
    ]
   ],
   "Brasileirão": [
    [
-    "Cuatro equipos para dos lugares de descenso",
-    "Corinthians, Grêmio y Mirassol tienen 41 puntos e Internacional 38; Corinthians y Grêmio se enfrentan entre sí."
+    "Última jornada",
+    "Flamengo, líder con 81 puntos, cierra ante el colista Chapecoense."
    ],
    [
-    "Flamengo ya sin presión",
-    "Con la cima asegurada, visita Coritiba; la rotación es posible."
+    "Palmeiras segundo",
+    "Palmeiras suma 74 puntos y recibe a Coritiba."
    ]
   ],
-  "Liga Profesional Argentina": [
+  "Saudi Pro League": [
    [
-    "Rosario Central y Boca en racha",
-    "Los dos llegan con cinco victorias seguidas y el modelo los ve favoritos en casa."
+    "Al Hilal dominante",
+    "El líder suma 11 victorias en 12 partidos."
    ],
    [
-    "Instituto contra River, sin favorito",
-    "El modelo reparte casi en tercios: 33% Instituto, 32% empate y 35% River."
+    "Jornada repartida",
+    "Al Nassr y Al Ahli juegan en casa en la misma jornada."
    ]
   ]
  },
- "escrito": "2026-11-28"
+ "escrito": "2026-12-01"
 }
