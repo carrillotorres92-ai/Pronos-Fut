@@ -150,13 +150,5 @@
   "rps_mercado": null,
   "partidos": 241,
   "fecha": "2026-11-28"
- },
- {
-  "liga": "Carabao Cup",
-  "rps_base": 0.2423,
-  "rps_modelo": 0.2033,
-  "rps_mercado": null,
-  "partidos": 265,
-  "fecha": "2026-11-28"
  }
 ]

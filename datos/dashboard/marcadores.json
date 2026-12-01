@@ -39,37 +39,37 @@
   "partido": "MEX-02",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.13
+  "prob": 0.1289
  },
  {
   "partido": "MEX-02",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.0952
+  "prob": 0.093
  },
  {
   "partido": "MEX-02",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0876
+  "prob": 0.088
  },
  {
   "partido": "MEX-02",
   "orden": 4,
   "marcador": "0-1",
-  "prob": 0.0811
+  "prob": 0.0793
  },
  {
   "partido": "MEX-02",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0779
+  "marcador": "1-2",
+  "prob": 0.0759
  },
  {
   "partido": "MEX-02",
   "orden": 6,
-  "marcador": "1-2",
-  "prob": 0.0755
+  "marcador": "0-0",
+  "prob": 0.0753
  },
  {
   "partido": "SP1-01",
@@ -398,38 +398,38 @@
  {
   "partido": "E0-02",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1011
+  "marcador": "2-0",
+  "prob": 0.102
  },
  {
   "partido": "E0-02",
   "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0961
+  "marcador": "1-1",
+  "prob": 0.0997
  },
  {
   "partido": "E0-02",
   "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0744
+  "marcador": "2-1",
+  "prob": 0.0991
  },
  {
   "partido": "E0-02",
   "orden": 4,
   "marcador": "1-0",
-  "prob": 0.0666
+  "prob": 0.0894
  },
  {
   "partido": "E0-02",
   "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0651
+  "marcador": "3-0",
+  "prob": 0.0724
  },
  {
   "partido": "E0-02",
   "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.062
+  "marcador": "3-1",
+  "prob": 0.0703
  },
  {
   "partido": "E0-03",
@@ -470,38 +470,38 @@
  {
   "partido": "E0-04",
   "orden": 1,
-  "marcador": "2-0",
-  "prob": 0.102
+  "marcador": "1-1",
+  "prob": 0.1011
  },
  {
   "partido": "E0-04",
   "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0997
+  "marcador": "2-1",
+  "prob": 0.0961
  },
  {
   "partido": "E0-04",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0991
+  "marcador": "2-0",
+  "prob": 0.0744
  },
  {
   "partido": "E0-04",
   "orden": 4,
   "marcador": "1-0",
-  "prob": 0.0894
+  "prob": 0.0666
  },
  {
   "partido": "E0-04",
   "orden": 5,
-  "marcador": "3-0",
-  "prob": 0.0724
+  "marcador": "3-1",
+  "prob": 0.0651
  },
  {
   "partido": "E0-04",
   "orden": 6,
-  "marcador": "3-1",
-  "prob": 0.0703
+  "marcador": "2-2",
+  "prob": 0.062
  },
  {
   "partido": "E0-05",
@@ -543,145 +543,145 @@
   "partido": "E0-06",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1224
- },
- {
-  "partido": "E0-06",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0872
- },
- {
-  "partido": "E0-06",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0804
- },
- {
-  "partido": "E0-06",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0735
- },
- {
-  "partido": "E0-06",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0671
- },
- {
-  "partido": "E0-06",
-  "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0621
- },
- {
-  "partido": "E0-07",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1212
- },
- {
-  "partido": "E0-07",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0935
- },
- {
-  "partido": "E0-07",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.0822
- },
- {
-  "partido": "E0-07",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0743
- },
- {
-  "partido": "E0-07",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0713
- },
- {
-  "partido": "E0-07",
-  "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.0625
- },
- {
-  "partido": "E0-08",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1204
- },
- {
-  "partido": "E0-08",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.0996
- },
- {
-  "partido": "E0-08",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0976
- },
- {
-  "partido": "E0-08",
-  "orden": 4,
-  "marcador": "0-2",
-  "prob": 0.0931
- },
- {
-  "partido": "E0-08",
-  "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0698
- },
- {
-  "partido": "E0-08",
-  "orden": 6,
-  "marcador": "2-1",
-  "prob": 0.0589
- },
- {
-  "partido": "E0-09",
-  "orden": 1,
-  "marcador": "1-1",
   "prob": 0.1056
  },
  {
-  "partido": "E0-09",
+  "partido": "E0-06",
   "orden": 2,
   "marcador": "2-1",
   "prob": 0.0849
  },
  {
-  "partido": "E0-09",
+  "partido": "E0-06",
   "orden": 3,
   "marcador": "1-2",
   "prob": 0.08
  },
  {
-  "partido": "E0-09",
+  "partido": "E0-06",
   "orden": 4,
   "marcador": "2-2",
   "prob": 0.0688
  },
  {
-  "partido": "E0-09",
+  "partido": "E0-06",
   "orden": 5,
   "marcador": "1-0",
   "prob": 0.054
  },
  {
-  "partido": "E0-09",
+  "partido": "E0-06",
   "orden": 6,
   "marcador": "2-0",
   "prob": 0.0524
+ },
+ {
+  "partido": "E0-07",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1204
+ },
+ {
+  "partido": "E0-07",
+  "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.0996
+ },
+ {
+  "partido": "E0-07",
+  "orden": 3,
+  "marcador": "1-2",
+  "prob": 0.0976
+ },
+ {
+  "partido": "E0-07",
+  "orden": 4,
+  "marcador": "0-2",
+  "prob": 0.0931
+ },
+ {
+  "partido": "E0-07",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.0698
+ },
+ {
+  "partido": "E0-07",
+  "orden": 6,
+  "marcador": "2-1",
+  "prob": 0.0589
+ },
+ {
+  "partido": "E0-08",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1212
+ },
+ {
+  "partido": "E0-08",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0935
+ },
+ {
+  "partido": "E0-08",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0822
+ },
+ {
+  "partido": "E0-08",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0743
+ },
+ {
+  "partido": "E0-08",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0713
+ },
+ {
+  "partido": "E0-08",
+  "orden": 6,
+  "marcador": "0-0",
+  "prob": 0.0625
+ },
+ {
+  "partido": "E0-09",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1224
+ },
+ {
+  "partido": "E0-09",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0872
+ },
+ {
+  "partido": "E0-09",
+  "orden": 3,
+  "marcador": "1-2",
+  "prob": 0.0804
+ },
+ {
+  "partido": "E0-09",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.0735
+ },
+ {
+  "partido": "E0-09",
+  "orden": 5,
+  "marcador": "0-1",
+  "prob": 0.0671
+ },
+ {
+  "partido": "E0-09",
+  "orden": 6,
+  "marcador": "2-0",
+  "prob": 0.0621
  },
  {
   "partido": "E0-10",
@@ -795,37 +795,37 @@
   "partido": "I1-03",
   "orden": 1,
   "marcador": "1-2",
-  "prob": 0.0873
+  "prob": 0.0865
  },
  {
   "partido": "I1-03",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.0747
+  "prob": 0.0734
  },
  {
   "partido": "I1-03",
   "orden": 3,
   "marcador": "1-3",
-  "prob": 0.0688
+  "prob": 0.0689
  },
  {
   "partido": "I1-03",
   "orden": 4,
   "marcador": "2-2",
-  "prob": 0.0664
+  "prob": 0.0665
  },
  {
   "partido": "I1-03",
   "orden": 5,
   "marcador": "0-2",
-  "prob": 0.0574
+  "prob": 0.0563
  },
  {
   "partido": "I1-03",
   "orden": 6,
   "marcador": "2-1",
-  "prob": 0.0561
+  "prob": 0.0556
  },
  {
   "partido": "I1-04",
@@ -903,37 +903,37 @@
   "partido": "I1-06",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1029
+  "prob": 0.1016
  },
  {
   "partido": "I1-06",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0883
+  "prob": 0.088
  },
  {
   "partido": "I1-06",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0773
+  "prob": 0.077
  },
  {
   "partido": "I1-06",
   "orden": 4,
   "marcador": "2-2",
-  "prob": 0.0671
+  "prob": 0.0676
  },
  {
   "partido": "I1-06",
   "orden": 5,
   "marcador": "1-0",
-  "prob": 0.0654
+  "prob": 0.0639
  },
  {
   "partido": "I1-06",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.058
+  "prob": 0.0573
  },
  {
   "partido": "I1-07",
@@ -1299,37 +1299,37 @@
   "partido": "D1-07",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.0941
+  "prob": 0.0959
  },
  {
   "partido": "D1-07",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.091
+  "prob": 0.0916
  },
  {
   "partido": "D1-07",
   "orden": 3,
   "marcador": "2-2",
-  "prob": 0.0675
+  "prob": 0.0671
  },
  {
   "partido": "D1-07",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0655
+  "prob": 0.0659
  },
  {
   "partido": "D1-07",
   "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0626
+  "marcador": "2-0",
+  "prob": 0.0625
  },
  {
   "partido": "D1-07",
   "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0613
+  "marcador": "3-1",
+  "prob": 0.0622
  },
  {
   "partido": "D1-08",
@@ -7054,41 +7054,5 @@
   "orden": 6,
   "marcador": "1-2",
   "prob": 0.0736
- },
- {
-  "partido": "CRB-01",
-  "orden": 1,
-  "marcador": "3-0",
-  "prob": 0.1214
- },
- {
-  "partido": "CRB-01",
-  "orden": 2,
-  "marcador": "2-0",
-  "prob": 0.1104
- },
- {
-  "partido": "CRB-01",
-  "orden": 3,
-  "marcador": "4-0",
-  "prob": 0.1001
- },
- {
-  "partido": "CRB-01",
-  "orden": 4,
-  "marcador": "3-1",
-  "prob": 0.0728
- },
- {
-  "partido": "CRB-01",
-  "orden": 5,
-  "marcador": "2-1",
-  "prob": 0.0662
- },
- {
-  "partido": "CRB-01",
-  "orden": 6,
-  "marcador": "5-0",
-  "prob": 0.066
  }
 ]

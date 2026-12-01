@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T00:55",
+ "generado": "2026-11-30T21:04",
  "dias": [
   {
    "fecha": "2026-12-01",
@@ -9,7 +9,7 @@
      "partidos": [
       {
        "id": "E0-01",
-       "hora": "20:00",
+       "hora": "14:00",
        "local": "Coventry",
        "visitante": "Ipswich",
        "jornada": "Jornada 13",
@@ -45,7 +45,7 @@
      "partidos": [
       {
        "id": "CDR-01",
-       "hora": "18:00",
+       "hora": "12:00",
        "local": "Antequera CF",
        "visitante": "Levante",
        "jornada": "Jornada 2",
@@ -67,7 +67,7 @@
       },
       {
        "id": "CDR-02",
-       "hora": "18:00",
+       "hora": "12:00",
        "local": "Reus FC Reddis",
        "visitante": "Racing de Santander",
        "jornada": "Jornada 2",
@@ -75,21 +75,21 @@
        "seleccion": "Gana Racing de Santander",
        "etiqueta": "GANA RACING DE SANTANDER",
        "grupo": "Resultado",
-       "prob": 0.6872,
-       "cuota_justa": 1.46,
-       "cuota_mercado": 1.4081632653061225,
+       "prob": 0.6942,
+       "cuota_justa": 1.44,
+       "cuota_mercado": 1.4,
        "riesgo": "Medio",
-       "analisis": "Racing de Santander genera más: 2.5 goles esperados contra 0.7. Racing de Santander gana 69% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (17%).",
-       "peligro": "el empate (17%)",
+       "analisis": "Racing de Santander genera más: 2.5 goles esperados contra 0.7. Racing de Santander gana 69% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (18%).",
+       "peligro": "el empate (18%)",
        "factores": [
         "Goles esperados 0.7–2.5.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 69% (+14 pts).",
+        "En esta competición pasa 55% de las veces; aquí el modelo da 69% (+15 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
        "id": "CDR-03",
-       "hora": "18:30",
+       "hora": "12:30",
        "local": "Huesca",
        "visitante": "Girona",
        "jornada": "Jornada 2",
@@ -111,7 +111,7 @@
       },
       {
        "id": "CDR-04",
-       "hora": "19:00",
+       "hora": "13:00",
        "local": "Albacete",
        "visitante": "Las Palmas",
        "jornada": "Jornada 2",
@@ -133,7 +133,7 @@
       },
       {
        "id": "CDR-05",
-       "hora": "19:00",
+       "hora": "13:00",
        "local": "Ponferradina",
        "visitante": "Andorra",
        "jornada": "Jornada 2",
@@ -154,7 +154,7 @@
       },
       {
        "id": "CDR-06",
-       "hora": "20:00",
+       "hora": "14:00",
        "local": "CD Extremadura",
        "visitante": "Betis",
        "jornada": "Jornada 2",
@@ -176,7 +176,7 @@
       },
       {
        "id": "CDR-07",
-       "hora": "20:00",
+       "hora": "14:00",
        "local": "CE Europa",
        "visitante": "Rayo Vallecano",
        "jornada": "Jornada 2",
@@ -197,7 +197,7 @@
       },
       {
        "id": "CDR-08",
-       "hora": "20:00",
+       "hora": "14:00",
        "local": "Cartagena",
        "visitante": "Elche",
        "jornada": "Jornada 2",
@@ -219,7 +219,7 @@
       },
       {
        "id": "CDR-09",
-       "hora": "20:00",
+       "hora": "14:00",
        "local": "Gimnástica Torrelavega",
        "visitante": "Alavés",
        "jornada": "Jornada 2",
@@ -241,7 +241,7 @@
       },
       {
        "id": "CDR-10",
-       "hora": "20:00",
+       "hora": "14:00",
        "local": "Numancia",
        "visitante": "Athletic Club",
        "jornada": "Jornada 2",
@@ -263,7 +263,7 @@
       }
      ],
      "n_selecciones": 10,
-     "prob_todas": 0.0292,
+     "prob_todas": 0.0295,
      "riesgos": {
       "Bajo": 6,
       "Medio": 4,
