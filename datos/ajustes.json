@@ -71,20 +71,6 @@
  },
  {
   "liga": "E0",
-  "local": "Coventry",
-  "visitante": "Ipswich",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "confirmada",
-  "fuente": "Ipswich Town (web oficial) https://www.itfc.co.uk/news/2026/november/30/Early-Ipswich-Town-team-news-Coventry-City-Premier-League/; The False 9",
-  "publicado": "2026-11-30",
-  "nota": "Coventry sin Awoniyi (tobillo, resto de 2026), Woolfenden, Amenda, Eccles ni Haji Wright; Yirenkyi en duda. Ipswich sin bajas, con posible rotación."
- },
- {
-  "liga": "E0",
   "local": "Chelsea",
   "visitante": "Crystal Palace",
   "delta": [
