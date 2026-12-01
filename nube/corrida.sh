@@ -99,7 +99,10 @@ import json; p=json.load(open('$TMP/pendientes.json', encoding='utf-8-sig')); pr
     PYTHONPATH="$FUT/scripts" python3 herramientas/publicar_web.py --demo > "$TMP/demo.log" 2>&1 || { tail -5 "$TMP/demo.log"; exit 1; }
     XDIARIO_CHROME="$NUBE/chrome.sh" XDIARIO_PYTHON=python3 timeout 900 python3 herramientas/x_diario.py --sin-refrescar > "$TMP/x_diario.log" 2>&1 \
       || { tail -10 "$TMP/x_diario.log"; exit 1; }
-    ls herramientas/x_diario/"$HOY"/*.png && echo "posts: herramientas/x_diario/$HOY/posts.json"
+    # historias de Instagram: guarda el parlay de riesgo bajo de hoy y califica el de ayer (fútbol y otros deportes)
+    XDIARIO_CHROME="$NUBE/chrome.sh" PYTHONPATH="$FUT/scripts" python3 herramientas/parlay_historia.py guardar
+    XDIARIO_CHROME="$NUBE/chrome.sh" PYTHONPATH="$FUT/scripts" python3 herramientas/parlay_historia.py historia --fecha "$AYER"
+    ls herramientas/x_diario/"$HOY"/*.png && echo "posts: herramientas/x_diario/$HOY/posts.json e historias.json"
     ;;
   analisis_armar)
     cd "$FUT/datos/analisis"; python3 diario.py armar

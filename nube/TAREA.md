@@ -106,9 +106,14 @@ una entrada por partido):
 2. `bash nube/corrida.sh x_diario` arma en `pronos/herramientas/x_diario/<hoy>/` las imágenes `resultados.png`,
    `futbol.png` y `otros.png` y `posts.json` (`[{clave, hora_publicar, texto, imagen, alt}]`). Antes en la PC:
    `x-diario`. Mira las tres imágenes (Read) y revisa que el texto de cada post coincida con su imagen.
+   La misma fase guarda el parlay de **riesgo bajo** de hoy (fútbol y otros deportes) en
+   `pronos/herramientas/historial_parlays/<hoy>.json` y califica el de ayer: `historia_futbol.png` y
+   `historia_otros.png` (historias de Instagram, 1080×1920) con su texto en `historias.json`. Si ayer no se guardó
+   parlay, no hay historia: dilo en el resumen. Mira también esas imágenes.
 3. No publiques nada: el usuario sube las imágenes a mano a X y a historias de Instagram (decidido el 30-nov-2026;
-   no se usa Typefully). Escribe junto a las imágenes `descripciones.md`: por cada post, el nombre de la imagen, la
-   hora sugerida, el texto exacto de `posts.json` y su texto alternativo. Copia también esos textos, tal cual, al final
+   no se usa Typefully). Escribe junto a las imágenes `descripciones.md` con dos secciones: «X» (por cada post de
+   `posts.json`: imagen, hora sugerida, texto exacto y texto alternativo) e «Historias de Instagram» (por cada una de
+   `historias.json`: imagen, texto exacto y texto alternativo). Copia también esos textos, tal cual, al final
    de tu resumen, para que el usuario los pegue.
 
 ## 6. Publicar en claude.ai
