@@ -3031,5 +3031,70 @@
   "visitante": "Paderborn",
   "fecha": "2026-12-04",
   "escrito": "1 dic 2026"
+ },
+ "Hull|Nottingham Forest|2026-12-02": {
+  "tag": "Hull recibe a Forest con media defensa y medio en la enfermería",
+  "ctx": "Hull es 9.º con 17 puntos (2 victorias, 2 empates y 1 derrotas en sus últimos 5). Nottingham Forest es 14.º con 12 puntos (2 victorias, 1 empates y 2 derrotas en sus últimos 5).",
+  "bajas": "Hull: Iroegbunam (operado, unos tres meses), Targett, Morita, Matazo y Gelhardt (fuera); Coyle podría volver, Hughes en duda. Nottingham Forest: Domínguez y Savona (fuera).",
+  "lectura": "El modelo da 24% al local, 27% al empate y 49% a la visita, con 1.3 y 1.4 goles esperados. El resultado más probable favorece a Nottingham Forest.",
+  "riesgo": "Si Coyle vuelve, Hull recupera a su capitán en defensa; Forest llega con el once que le ganó a Chelsea.",
+  "rot": "baja",
+  "liga": "Premier League",
+  "local": "Hull",
+  "visitante": "Nottingham Forest",
+  "fecha": "2026-12-02",
+  "escrito": "1 dic 2026"
+ },
+ "Manchester City|Leeds|2026-12-02": {
+  "tag": "City recupera a Semenyo ante un Leeds sin Bogle",
+  "ctx": "Manchester City es 2.º con 23 puntos (0 victorias, 2 empates y 3 derrotas en sus últimos 5). Leeds es 7.º con 20 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5).",
+  "bajas": "Manchester City: Semenyo de vuelta tras su lesión de rodilla; Cherki fuera de la convocatoria. Leeds: Bogle (sancionado); Rodon disponible.",
+  "lectura": "El modelo da 59% al local, 22% al empate y 19% a la visita, con 2.0 y 1.1 goles esperados. El resultado más probable favorece a Manchester City.",
+  "riesgo": "Leeds llega sin lesiones nuevas tras golear 3-0 a Coventry; un gol temprano visitante complicaría el partido.",
+  "rot": "baja",
+  "liga": "Premier League",
+  "local": "Manchester City",
+  "visitante": "Leeds",
+  "fecha": "2026-12-02",
+  "escrito": "1 dic 2026"
+ },
+ "Aston Villa|Everton|2026-12-02": {
+  "tag": "Villa sin Onana recibe a un Everton sin Tarkowski",
+  "ctx": "Aston Villa es 13.º con 15 puntos (1 victorias, 4 empates y 0 derrotas en sus últimos 5). Everton es 10.º con 17 puntos (2 victorias, 1 empates y 2 derrotas en sus últimos 5).",
+  "bajas": "Aston Villa: Onana (rodilla) y Ruggeri (isquiotibial), fuera; Wan-Bissaka en duda; vuelve Matty Cash. Everton: Tarkowski (sancionado) y Nørgaard (Aquiles).",
+  "lectura": "El modelo da 49% al local, 25% al empate y 26% a la visita, con 1.6 y 1.3 goles esperados. El resultado más probable favorece a Aston Villa.",
+  "riesgo": "Moyes podría rotar tras el derbi; sin Tarkowski, Everton pierde a su central más firme.",
+  "rot": "media (Everton)",
+  "liga": "Premier League",
+  "local": "Aston Villa",
+  "visitante": "Everton",
+  "fecha": "2026-12-02",
+  "escrito": "1 dic 2026"
+ },
+ "New England Revolution|Philadelphia Union|2026-12-02": {
+  "tag": "Final de conferencia con bajas sensibles en los dos lados",
+  "ctx": "New England Revolution es 3.º con 58 puntos (2 victorias, 0 empates y 3 derrotas en sus últimos 5). Philadelphia Union es 6.º con 50 puntos (2 victorias, 1 empates y 2 derrotas en sus últimos 5).",
+  "bajas": "New England: Panayotou, Yow y Campana (lesionados). Philadelphia: Sery Larsen, Andre Blake y Bedoya (lesionados).",
+  "lectura": "El modelo da 34% al local, 26% al empate y 40% a la visita, con 1.3 y 1.6 goles esperados. El resultado más probable favorece a Philadelphia Union.",
+  "riesgo": "Es eliminatoria: el modelo da 90 minutos y no considera prórroga ni penales. La baja de Blake pesa en el arco visitante.",
+  "rot": "baja",
+  "liga": "MLS",
+  "local": "New England Revolution",
+  "visitante": "Philadelphia Union",
+  "fecha": "2026-12-02",
+  "escrito": "1 dic 2026"
+ },
+ "Toluca|Cruz Azul|2026-12-02": {
+  "tag": "Ida de semifinal con Toluca completo antes de su viaje a Qatar",
+  "ctx": "Toluca es 5.º con 27 puntos (2 victorias, 2 empates y 1 derrotas en sus últimos 5). Cruz Azul es 2.º con 32 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5).",
+  "bajas": "Toluca: plantel completo para la ida; ocho jugadores viajan a Qatar después de este partido. Cruz Azul: Amaury García en duda.",
+  "lectura": "El modelo da 45% al local, 25% al empate y 30% a la visita, con 1.7 y 1.5 goles esperados. El resultado más probable favorece a Toluca.",
+  "riesgo": "Es partido de ida: el modelo da 90 minutos y no considera el marcador global ni la vuelta con Toluca mermado.",
+  "rot": "baja",
+  "liga": "Liga MX",
+  "local": "Toluca",
+  "visitante": "Cruz Azul",
+  "fecha": "2026-12-02",
+  "escrito": "1 dic 2026"
  }
 }

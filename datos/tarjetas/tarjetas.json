@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T09:48",
+ "generado": "2026-12-01T12:52",
  "dias": [
   {
    "fecha": "2026-12-01",
@@ -46,73 +46,6 @@
      "partidos": [
       {
        "id": "CDR-01",
-       "hora": "12:00",
-       "local": "Antequera CF",
-       "visitante": "Levante",
-       "jornada": "Jornada 2",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6465,
-       "cuota_justa": 1.55,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Levante parte con ventaja, sin ser aplastante. Se esperan 9.2 tiros a puerta en total; la línea se cumple 65%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Goles esperados 0.7–2.2.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 65% (+8 pts).",
-        "Las casas movieron la cuota en contra de Levante (56% → 53%).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "CDR-02",
-       "hora": "12:00",
-       "local": "Reus FC Reddis",
-       "visitante": "Racing de Santander",
-       "jornada": "Jornada 2",
-       "solo_modelo": false,
-       "seleccion": "Gana Racing de Santander",
-       "etiqueta": "GANA RACING DE SANTANDER",
-       "grupo": "Resultado",
-       "prob": 0.6797,
-       "cuota_justa": 1.47,
-       "cuota_mercado": 1.434782608695652,
-       "riesgo": "Medio",
-       "analisis": "Racing de Santander genera más: 2.5 goles esperados contra 0.7. Racing de Santander gana 68% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (18%).",
-       "peligro": "el empate (18%)",
-       "factores": [
-        "Goles esperados 0.7–2.5.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 68% (+13 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "CDR-03",
-       "hora": "12:30",
-       "local": "Huesca",
-       "visitante": "Girona",
-       "jornada": "Jornada 2",
-       "solo_modelo": false,
-       "seleccion": "Menos de 3.5 goles",
-       "etiqueta": "MENOS DE 3.5 GOLES",
-       "grupo": "Goles",
-       "prob": 0.7321,
-       "cuota_justa": 1.37,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Girona parte con ventaja, sin ser aplastante. Se esperan 2.6 goles; la línea se cumple 73%. Ventaja clara.",
-       "peligro": "un gol tempranero que abra el partido",
-       "factores": [
-        "Goles esperados 1.1–1.5.",
-        "En esta competición pasa 65% de las veces; aquí el modelo da 73% (+8 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "CDR-04",
        "hora": "13:00",
        "local": "Albacete",
        "visitante": "Las Palmas",
@@ -121,20 +54,20 @@
        "seleccion": "Albacete o empate",
        "etiqueta": "ALBACETE O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7159,
-       "cuota_justa": 1.4,
+       "prob": 0.7476,
+       "cuota_justa": 1.34,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Albacete parte con ventaja, sin ser aplastante. Con el empate a favor, Albacete solo pierde 28% de las veces. Muy por encima de lo típico en la competición (45%).",
-       "peligro": "una derrota de Albacete (28%)",
+       "analisis": "Albacete parte con ventaja, sin ser aplastante. Con el empate a favor, Albacete solo pierde 25% de las veces. Muy por encima de lo típico en la competición (45%).",
+       "peligro": "una derrota de Albacete (25%)",
        "factores": [
-        "Goles esperados 1.6–1.5.",
-        "En esta competición pasa 45% de las veces; aquí el modelo da 72% (+26 pts).",
+        "Goles esperados 1.5–1.5.",
+        "En esta competición pasa 45% de las veces; aquí el modelo da 75% (+29 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "CDR-05",
+       "id": "CDR-02",
        "hora": "13:00",
        "local": "Ponferradina",
        "visitante": "Andorra",
@@ -143,20 +76,20 @@
        "seleccion": "Ponferradina o empate",
        "etiqueta": "PONFERRADINA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6709,
-       "cuota_justa": 1.49,
+       "prob": 0.6866,
+       "cuota_justa": 1.46,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Partido muy parejo según el modelo. Con el empate a favor, Ponferradina solo pierde 33% de las veces. Riesgo medio: lo que la tumba es una derrota de Ponferradina (33%).",
-       "peligro": "una derrota de Ponferradina (33%)",
+       "analisis": "Partido muy parejo según el modelo. Con el empate a favor, Ponferradina solo pierde 31% de las veces. Riesgo medio: lo que la tumba es una derrota de Ponferradina (31%).",
+       "peligro": "una derrota de Ponferradina (31%)",
        "factores": [
-        "Goles esperados 0.5–1.6.",
-        "En esta competición pasa 45% de las veces; aquí el modelo da 67% (+22 pts).",
+        "Goles esperados 0.5–1.5.",
+        "En esta competición pasa 45% de las veces; aquí el modelo da 69% (+23 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "CDR-06",
+       "id": "CDR-03",
        "hora": "14:00",
        "local": "CD Extremadura",
        "visitante": "Betis",
@@ -178,7 +111,7 @@
        ]
       },
       {
-       "id": "CDR-07",
+       "id": "CDR-04",
        "hora": "14:00",
        "local": "CE Europa",
        "visitante": "Rayo Vallecano",
@@ -200,7 +133,7 @@
        ]
       },
       {
-       "id": "CDR-08",
+       "id": "CDR-05",
        "hora": "14:00",
        "local": "Cartagena",
        "visitante": "Elche",
@@ -209,8 +142,8 @@
        "seleccion": "Cartagena o empate",
        "etiqueta": "CARTAGENA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.5708,
-       "cuota_justa": 1.75,
+       "prob": 0.5747,
+       "cuota_justa": 1.74,
        "cuota_mercado": null,
        "riesgo": "Alto",
        "analisis": "Partido muy parejo según el modelo. Con el empate a favor, Cartagena solo pierde 43% de las veces. Selección frágil: la tumba una derrota de Cartagena (43%).",
@@ -218,12 +151,12 @@
        "factores": [
         "Goles esperados 1.0–2.0.",
         "En esta competición pasa 45% de las veces; aquí el modelo da 57% (+12 pts).",
-        "Las casas movieron la cuota en contra de Elche (47% → 43%).",
+        "Las casas movieron la cuota hacia Cartagena (27% → 32%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "CDR-09",
+       "id": "CDR-06",
        "hora": "14:00",
        "local": "Gimnástica Torrelavega",
        "visitante": "Alavés",
@@ -232,20 +165,21 @@
        "seleccion": "Gana Alavés",
        "etiqueta": "GANA ALAVÉS",
        "grupo": "Resultado",
-       "prob": 0.7145,
-       "cuota_justa": 1.4,
-       "cuota_mercado": 1.3571428571428572,
+       "prob": 0.7583,
+       "cuota_justa": 1.32,
+       "cuota_mercado": 1.2857142857142856,
        "riesgo": "Bajo",
-       "analisis": "Alavés genera más: 2.6 goles esperados contra 0.6. Alavés gana 71% de las veces según modelo y casas; partido de goles (se esperan 3.2). Muy por encima de lo típico en la competición (55%).",
-       "peligro": "el empate (18%)",
+       "analisis": "Alavés genera más: 2.6 goles esperados contra 0.6. Alavés gana 76% de las veces según modelo y casas; partido de goles (se esperan 3.2). Las casas la reforzaron (71% → 76%).",
+       "peligro": "el empate (15%)",
        "factores": [
         "Goles esperados 0.6–2.6.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 71% (+17 pts).",
+        "En esta competición pasa 55% de las veces; aquí el modelo da 76% (+21 pts).",
+        "Las casas movieron la cuota hacia Alavés (71% → 76%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "CDR-10",
+       "id": "CDR-07",
        "hora": "14:00",
        "local": "Numancia",
        "visitante": "Athletic Club",
@@ -254,24 +188,24 @@
        "seleccion": "Gana Athletic Club",
        "etiqueta": "GANA ATHLETIC CLUB",
        "grupo": "Resultado",
-       "prob": 0.7116,
-       "cuota_justa": 1.41,
-       "cuota_mercado": 1.3636363636363638,
+       "prob": 0.7374,
+       "cuota_justa": 1.36,
+       "cuota_mercado": 1.3225806451612905,
        "riesgo": "Bajo",
-       "analisis": "Athletic Club genera más: 2.3 goles esperados contra 0.5. Athletic Club gana 71% de las veces según modelo y casas; se esperan 2.8 goles. Muy por encima de lo típico en la competición (55%).",
-       "peligro": "el empate (18%)",
+       "analisis": "Athletic Club genera más: 2.4 goles esperados contra 0.5. Athletic Club gana 74% de las veces según modelo y casas; se esperan 2.9 goles. Muy por encima de lo típico en la competición (55%).",
+       "peligro": "el empate (17%)",
        "factores": [
-        "Goles esperados 0.5–2.3.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 71% (+16 pts).",
+        "Goles esperados 0.5–2.4.",
+        "En esta competición pasa 55% de las veces; aquí el modelo da 74% (+19 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
-     "n_selecciones": 10,
-     "prob_todas": 0.0227,
+     "n_selecciones": 7,
+     "prob_todas": 0.0837,
      "riesgos": {
-      "Bajo": 5,
-      "Medio": 4,
+      "Bajo": 4,
+      "Medio": 2,
       "Alto": 1
      }
     }
