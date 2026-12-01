@@ -97,15 +97,17 @@ import json; p=json.load(open('$TMP/pendientes.json', encoding='utf-8-sig')); pr
   informe)           # informe diario en Markdown (antes tarea de la PC informe-diario-pronosticos)
     cd "$FUT"; mkdir -p informes; python3 scripts/informe_md.py --fecha "$HOY" --out "$FUT/informes"
     ;;
-  x_diario)          # 3 imágenes y textos para X (antes tarea de la PC x-diario) -> pronos/herramientas/x_diario/HOY/
+  x_diario)          # imágenes para X e Instagram -> pronos/herramientas/x_diario/HOY/
+    # 1-dic-2026 (a pedido del usuario): solo se publican los picks del parlay de riesgo bajo del día, no todos;
+    # al día siguiente se califican esos mismos y se dice cuántos aciertos hubo en el resto de la jornada.
+    # x_diario.py (imágenes con todos los picks) ya no se usa en la tarea.
     cd "$WEB"
     PYTHONPATH="$FUT/scripts" python3 herramientas/publicar_web.py --demo > "$TMP/demo.log" 2>&1 || { tail -5 "$TMP/demo.log"; exit 1; }
-    XDIARIO_CHROME="$NUBE/chrome.sh" XDIARIO_PYTHON=python3 timeout 900 python3 herramientas/x_diario.py --sin-refrescar > "$TMP/x_diario.log" 2>&1 \
-      || { tail -10 "$TMP/x_diario.log"; exit 1; }
-    # historias de Instagram: guarda el parlay de riesgo bajo de hoy y califica el de ayer (fútbol y otros deportes)
-    XDIARIO_CHROME="$NUBE/chrome.sh" PYTHONPATH="$FUT/scripts" python3 herramientas/parlay_historia.py guardar
-    XDIARIO_CHROME="$NUBE/chrome.sh" PYTHONPATH="$FUT/scripts" python3 herramientas/parlay_historia.py historia --fecha "$AYER"
-    ls herramientas/x_diario/"$HOY"/*.png && echo "posts: herramientas/x_diario/$HOY/posts.json e historias.json"
+    X="XDIARIO_CHROME=$NUBE/chrome.sh PYTHONPATH=$FUT/scripts"
+    env $X python3 herramientas/parlay_historia.py guardar
+    env $X python3 herramientas/parlay_historia.py picks
+    env $X python3 herramientas/parlay_historia.py historia --fecha "$AYER"
+    ls herramientas/x_diario/"$HOY"/*.png 2>/dev/null; echo "textos: herramientas/x_diario/$HOY/picks.json e historias.json"
     ;;
   analisis_armar)
     cd "$FUT/datos/analisis"; python3 diario.py armar

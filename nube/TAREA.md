@@ -108,20 +108,21 @@ una entrada por partido):
 1. `bash nube/corrida.sh informe` escribe `informes/pronosticos_<hoy>.md` en este repositorio (recomendación por
    partido, justificación estadística, factores registrados y listado de selecciones). Antes en la PC:
    `informe-diario-pronosticos`.
-2. `bash nube/corrida.sh x_diario` arma en `pronos/herramientas/x_diario/<hoy>/` las imágenes `resultados.png`,
-   `futbol.png` y `otros.png` y `posts.json` (`[{clave, hora_publicar, texto, imagen, alt}]`). Antes en la PC:
-   `x-diario`. Mira las tres imágenes (Read) y revisa que el texto de cada post coincida con su imagen.
-   La misma fase guarda el parlay de **riesgo bajo** de hoy (fútbol y otros deportes) en
-   `pronos/herramientas/historial_parlays/<hoy>.json` y califica el de ayer: `historia_futbol.png` y
-   `historia_otros.png` (historias de Instagram, 1080×1920) con su texto en `historias.json`. Si ayer no se guardó
-   parlay, no hay historia: dilo en el resumen. Mira también esas imágenes.
+2. `bash nube/corrida.sh x_diario` arma en `pronos/herramientas/x_diario/<hoy>/` las imágenes del día (1080×1920,
+   las mismas para X y para historias de Instagram). Desde el 1-dic-2026 **solo se publican los picks del parlay de
+   riesgo bajo**, para no regalar todos los picks:
+   - `picks_futbol.png` y `picks_otros.png`: el parlay de riesgo bajo de hoy (se guarda en
+     `pronos/herramientas/historial_parlays/<hoy>.json`), con texto en `picks.json`.
+   - `historia_futbol.png` y `historia_otros.png`: ese mismo parlay de ayer, calificado selección por selección, y
+     abajo cuántos aciertos tuvo el mejor pronóstico en el resto de partidos de la jornada (solo el total), con texto
+     en `historias.json`. Si ayer no se guardó parlay, no hay imagen de resultados: dilo en el resumen.
+   Mira todas las imágenes (Read) y revisa que el texto coincida con cada una. Ya no se generan `resultados.png`,
+   `futbol.png` ni `otros.png` (tenían todos los picks).
 3. No publiques nada: el usuario sube las imágenes a mano a X y a historias de Instagram (decidido el 30-nov-2026;
-   no se usa Typefully). Escribe junto a las imágenes `descripciones.md` con dos secciones: «X» (por cada post de
-   `posts.json`: imagen, hora sugerida, texto exacto y texto alternativo) e «Historias de Instagram» (por cada una de
-   `historias.json`: imagen, texto exacto y texto alternativo). Copia también esos textos, tal cual, al final
-   de tu resumen, para que el usuario los pegue.
-4. Envía al usuario las imágenes del día con `SendUserFile` (`display: attach`): las tres de X y, si existen, las dos
-   historias de Instagram, en un solo envío.
+   no se usa Typefully). Escribe junto a las imágenes `descripciones.md` con dos secciones: «Picks del día» (por cada
+   entrada de `picks.json`: imagen, texto exacto y texto alternativo) y «Resultados de ayer» (por cada una de
+   `historias.json`). Copia también esos textos, tal cual, al final de tu resumen, para que el usuario los pegue.
+4. Envía al usuario las imágenes del día con `SendUserFile` (`display: attach`), todas en un solo envío.
 
 ## 6. Publicar en claude.ai
 
