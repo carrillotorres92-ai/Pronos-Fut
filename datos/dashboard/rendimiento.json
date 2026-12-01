@@ -9,7 +9,7 @@
   "rps_base": 0.2309,
   "logloss_final": 0.9237,
   "acierto": 0.5882,
-  "rps_mercado": 0.1929,
+  "rps_mercado": 0.196,
   "rps_final_con_cuotas": 0.2055,
   "partidos_con_cuotas": 34,
   "rec_partidos": 34,
@@ -51,7 +51,7 @@
   "rps_base": 0.241,
   "logloss_final": 1.0459,
   "acierto": 0.5,
-  "rps_mercado": 0.1959,
+  "rps_mercado": 0.1948,
   "rps_final_con_cuotas": 0.1959,
   "partidos_con_cuotas": 6,
   "rec_partidos": 6,
@@ -219,7 +219,7 @@
   "rps_base": 0.2352,
   "logloss_final": 1.0711,
   "acierto": 0.3696,
-  "rps_mercado": 0.2157,
+  "rps_mercado": 0.2167,
   "rps_final_con_cuotas": 0.2163,
   "partidos_con_cuotas": 46,
   "rec_partidos": 38,
@@ -240,7 +240,7 @@
   "rps_base": 0.2082,
   "logloss_final": 0.9641,
   "acierto": 0.5385,
-  "rps_mercado": 0.16,
+  "rps_mercado": 0.1594,
   "rps_final_con_cuotas": 0.1665,
   "partidos_con_cuotas": 26,
   "rec_partidos": 25,
@@ -324,7 +324,7 @@
   "rps_base": 0.2369,
   "logloss_final": 0.9961,
   "acierto": 0.5584,
-  "rps_mercado": 0.223,
+  "rps_mercado": 0.224,
   "rps_final_con_cuotas": 0.2252,
   "partidos_con_cuotas": 77,
   "rec_partidos": 60,
@@ -375,7 +375,7 @@
   "tap_mae": 2.02,
   "cor_mae": 2.06,
   "fal_mae": 4.26,
-  "ama_mae": 2.14
+  "ama_mae": 2.08
  },
  {
   "liga": "Primera División de Bélgica",
@@ -429,7 +429,7 @@
   "rps_base": 0.2391,
   "logloss_final": 0.8245,
   "acierto": 0.7,
-  "rps_mercado": 0.1632,
+  "rps_mercado": 0.1629,
   "rps_final_con_cuotas": 0.162,
   "partidos_con_cuotas": 60,
   "rec_partidos": 50,
@@ -450,7 +450,7 @@
   "rps_base": 0.2685,
   "logloss_final": 0.8116,
   "acierto": 0.8,
-  "rps_mercado": 0.1734,
+  "rps_mercado": 0.1738,
   "rps_final_con_cuotas": 0.1744,
   "partidos_con_cuotas": 10,
   "rec_partidos": 10,
@@ -471,7 +471,7 @@
   "rps_base": 0.2388,
   "logloss_final": 0.9258,
   "acierto": 0.587,
-  "rps_mercado": 0.1925,
+  "rps_mercado": 0.1928,
   "rps_final_con_cuotas": 0.1943,
   "partidos_con_cuotas": 726,
   "rec_partidos": 678,
@@ -480,6 +480,6 @@
   "tap_mae": 2.46,
   "cor_mae": 2.58,
   "fal_mae": 4.16,
-  "ama_mae": 1.66
+  "ama_mae": 1.65
  }
 ]
