@@ -11,6 +11,9 @@ TMP="${TAREA_TMP:-/tmp/tarea}"
 mkdir -p "$TMP"
 export FUTBOL_DATA_DIR="$FUT/datos" DEPORTES_DATA_DIR="$DEP/_datos" DEPORTES_DIR="$DEP/dashboard_datos"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8
+# 30-nov-2026: el contenedor está en UTC y los scripts de fútbol usan la hora de la máquina para fecha y hora de
+# cada partido y para fecha_prediccion; sin esto las horas salían 6 h adelantadas.
+export TZ=America/Mexico_City
 HOY=$(TZ=America/Mexico_City date +%F)
 AYER=$(TZ=America/Mexico_City date -d "$HOY -1 day" +%F)
 HORA=$(TZ=America/Mexico_City date +%H)
