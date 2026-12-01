@@ -117,3 +117,16 @@
 2026-12-01T15:03:00Z	deportes	79249d45-e866-4a94-8f27-f5ee6f068b06	2e45004fbc1577d87ad8973a9ab30f26	dia.json
 2026-12-01T15:03:00Z	deportes	79249d45-e866-4a94-8f27-f5ee6f068b06	612721d607acc6d5b3796878fc63af52	semana.json
 2026-12-01T15:03:24Z	evaluacion	240ea61c-0998-4c8f-bffd-c9a1e7a66130	5c1ab8d35fa43cd1d991510f63a621a8	evaluados.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	60834c6e6c57bbcc6f0dade9a52ac795	partidos.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	c6fd4b5bea5efe729cb8087ebd758ef3	mercados_1.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	585ab378645b9a8a69b472283c38d237	mercados_2.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	bb717b0db04bca8a27b5d62cb94f912d	mercados_3.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	75db6080658bd2c21798a4fcf5047159	mercados_4.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	184d3dae3199deb9b8e30bfd4b8f8020	mercados_5.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	01a9b303cc597a20289af617f8fb5c3d	mercados_6.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	0a41a7e24350537c68b321d53906da96	mercados_7.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	0eae263c78251177eff5ac796d66d19a	mercados_8.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	ed3cd553802cc2f707db1fa0451fa559	jugadores.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	8f0ec89a9e6137882eef945cc3d09533	tarjetas.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	9a65afed2bbf19548ed0797cc3624f2e	recomendaciones.json
+2026-12-01T15:54:24Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	4fc31e54a7fb47d36412d85159029668	analisis.json
