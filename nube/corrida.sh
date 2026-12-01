@@ -91,6 +91,16 @@ import json; p=json.load(open('$TMP/pendientes.json', encoding='utf-8-sig')); pr
   analisis_guardar)  # $1 = fichas.json, $2 = claves.json (opcional)
     cd "$FUT/datos/analisis"; python3 diario.py guardar "$1"; [ -n "${2:-}" ] && python3 diario.py claves "$2"; true
     ;;
+  informe)           # informe diario en Markdown (antes tarea de la PC informe-diario-pronosticos)
+    cd "$FUT"; mkdir -p informes; python3 scripts/informe_md.py --fecha "$HOY" --out "$FUT/informes"
+    ;;
+  x_diario)          # 3 imágenes y textos para X (antes tarea de la PC x-diario) -> pronos/herramientas/x_diario/HOY/
+    cd "$WEB"
+    PYTHONPATH="$FUT/scripts" python3 herramientas/publicar_web.py --demo > "$TMP/demo.log" 2>&1 || { tail -5 "$TMP/demo.log"; exit 1; }
+    XDIARIO_CHROME="$NUBE/chrome.sh" XDIARIO_PYTHON=python3 timeout 900 python3 herramientas/x_diario.py --sin-refrescar > "$TMP/x_diario.log" 2>&1 \
+      || { tail -10 "$TMP/x_diario.log"; exit 1; }
+    ls herramientas/x_diario/"$HOY"/*.png && echo "posts: herramientas/x_diario/$HOY/posts.json"
+    ;;
   analisis_armar)
     cd "$FUT/datos/analisis"; python3 diario.py armar
     ;;

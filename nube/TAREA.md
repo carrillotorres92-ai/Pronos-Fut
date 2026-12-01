@@ -1,7 +1,8 @@
 # Tarea diaria en la nube: pronósticos de fútbol y otros deportes
 
 Acordada con el usuario el 30-nov-2026. Reemplaza en la nube a las tareas de la PC `pronosticos-futbol`,
-`dia-anterior-futbol`, `semana-anterior-futbol`, `analisis-diario-sitio` y la actualización de deportes.
+`dia-anterior-futbol`, `semana-anterior-futbol`, `analisis-diario-sitio`, `informe-diario-pronosticos`, `x-diario` y
+la actualización de deportes.
 Escribe en español. Trabaja solo con los repositorios, artefactos y archivos de aquí; no cambies las páginas de los
 artefactos (`files/index.html`, `dash/meta`), las tareas programadas ni ninguna configuración.
 
@@ -9,7 +10,7 @@ artefactos (`files/index.html`, `dash/meta`), las tareas programadas ni ninguna 
 
 | Corrida | Hora | Qué hace |
 |---|---|---|
-| `manana` | ~9:00 | Resultados del día anterior (fútbol y deportes), pronósticos del día, noticias y análisis. **Lunes:** además la semana anterior |
+| `manana` | ~9:00 | Resultados del día anterior (fútbol y deportes), pronósticos del día, noticias y análisis, informe diario y serie para X. **Lunes:** además la semana anterior |
 | `mediodia` | ~13:00 | Pronósticos y noticias otra vez, por si algo cambió |
 | `tarde` | ~18:00 | Última actualización de pronósticos, **sin noticias** |
 
@@ -97,6 +98,18 @@ una entrada por partido):
 
 `bash nube/corrida.sh deportes` (NBA, NFL, NHL, MLB, LMP, LMB, NCAA; incluye bajas de ESPN, Día anterior y Semana).
 
+## 5b. Informe diario y serie para X (solo `manana`, después de los pasos 3, 4 y 5)
+
+1. `bash nube/corrida.sh informe` escribe `informes/pronosticos_<hoy>.md` en este repositorio (recomendación por
+   partido, justificación estadística, factores registrados y listado de selecciones). Antes en la PC:
+   `informe-diario-pronosticos`.
+2. `bash nube/corrida.sh x_diario` arma en `pronos/herramientas/x_diario/<hoy>/` las imágenes `resultados.png`,
+   `futbol.png` y `otros.png` y `posts.json` (`[{clave, hora_publicar, texto, imagen, alt}]`). Antes en la PC:
+   `x-diario`. Mira las tres imágenes (Read) y revisa que el texto de cada post coincida con su imagen.
+3. Typefully: busca sus herramientas con `ToolSearch` (`typefully`). Si están, programa cada post de `posts.json`
+   en la cuenta @PixelPicksMX a su `hora_publicar`, con su imagen y su `alt`, sin cambiar el texto. Si no están, no
+   publiques por otro medio: dilo en el resumen (las imágenes quedan en el repositorio `pronos`).
+
 ## 6. Publicar en claude.ai
 
 Para cada dashboard:
@@ -135,5 +148,6 @@ Cuaderno: `ArtifactData` list de la colección `datos` (versiones de `partidos` 
 
 Corrida y hora; partidos de fútbol por liga y cuántos con cuotas; juegos de otros deportes por liga; ajustes por
 noticias (partido, motivo, estado, medio); fichas de análisis nuevas y actualizadas; Día anterior y Semana (si
-tocó): partidos comparados y ganador acertado; archivos subidos y omitidos por dashboard; borrados y los que quedaron
+tocó): partidos comparados y ganador acertado; informe y serie para X (si tocó: partidos del informe, posts armados
+y si se programaron en Typefully); archivos subidos y omitidos por dashboard; borrados y los que quedaron
 anotados; si el sitio terminó en `ok`; ligas o fases con error y cualquier ALTO aplicado; si el push funcionó.
