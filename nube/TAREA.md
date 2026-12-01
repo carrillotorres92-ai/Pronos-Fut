@@ -120,6 +120,8 @@ una entrada por partido):
    `posts.json`: imagen, hora sugerida, texto exacto y texto alternativo) e «Historias de Instagram» (por cada una de
    `historias.json`: imagen, texto exacto y texto alternativo). Copia también esos textos, tal cual, al final
    de tu resumen, para que el usuario los pegue.
+4. Envía al usuario las imágenes del día con `SendUserFile` (`display: attach`): las tres de X y, si existen, las dos
+   historias de Instagram, en un solo envío.
 
 ## 6. Publicar en claude.ai
 
