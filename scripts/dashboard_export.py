@@ -635,19 +635,24 @@ def main():
                               "lado": "Local" if lado == 0 else "Visitante", "jugador": x["jugador"],
                               "posicion": x["posicion"], "duda": bool(x["duda"]), "p_titular": x["p_titular"],
                               **{k: x.get(k) for k in ("tiros", "tiros_puerta", "p_tiro_puerta", "p_2_tiros_puerta",
-                                                       "p_anota", "atajadas", "p_atajadas_mas_2_5", "p_atajadas_mas_3_5")}}
+                                                       "p_anota", "atajadas", "p_atajadas_mas_2_5", "p_atajadas_mas_3_5",
+                                                       "p_2_tiros", "p_3_tiros")}}
                         jugadores.append({k: (round(v, 4) if isinstance(v, float) else v) for k, v in jr.items()})
                         registro_jug.append({"fecha_prediccion": now, "liga": code, "fecha_partido": row["fecha"],
                                              "local": r.home, "visitante": r.away, "equipo": team,
                                              "equipo_es": to_es.get(team, team), "pid": x["pid"], "jugador": x["jugador"],
                                              "posicion": x["posicion"], "duda": x["duda"], "p_titular": x["p_titular"],
                                              **{k: x.get(k) for k in ("tiros", "tiros_puerta", "p_tiro_puerta", "p_anota",
-                                                                      "atajadas", "p_atajadas_mas_2_5")}})
+                                                                      "atajadas", "p_atajadas_mas_2_5", "p_2_tiros",
+                                                                      "p_3_tiros")}})
                         # selecciones por jugador para "Arma tu lista" (si es titular)
                         nm = x["jugador"]
                         opts = ([("anota", f"{nm} anota (si es titular)", x["p_anota"]),
                                  ("sot1", f"{nm}: 1 o más tiros a puerta (si es titular)", x["p_tiro_puerta"]),
-                                 ("sot2", f"{nm}: 2 o más tiros a puerta (si es titular)", x["p_2_tiros_puerta"])]
+                                 ("sot2", f"{nm}: 2 o más tiros a puerta (si es titular)", x["p_2_tiros_puerta"]),
+                                 # 30-nov-2026: tiros totales (binomial negativa, ver jugadores.ESCALA_TIROS)
+                                 ("sh2", f"{nm}: 2 o más tiros (si es titular)", x["p_2_tiros"]),
+                                 ("sh3", f"{nm}: 3 o más tiros (si es titular)", x["p_3_tiros"])]
                                 if x["posicion"] != "Portero" else
                                 [("sv_mas:2.5", f"{nm}: más de 2.5 atajadas (si es titular)", x["p_atajadas_mas_2_5"]),
                                  ("sv_menos:2.5", f"{nm}: menos de 2.5 atajadas (si es titular)", 1 - x["p_atajadas_mas_2_5"]),

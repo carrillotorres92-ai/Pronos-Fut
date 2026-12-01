@@ -215,6 +215,18 @@ Titularidad: de los principales previstos fue titular el 65% (73% sin duda, 19% 
 por jugador entran en "Arma tu lista", no en la recomendación del día, y se evalúan con
 `registro_jugadores.csv` → `evaluacion_jugadores.json`.
 
+### Ajuste 30-nov-2026 (registro en vivo oct–nov 2026)
+- **Tiros totales**: el modelo esperaba 1.75 por titular y hubo 1.89, con más dispersión que Poisson. Escala ×1.08
+  (`ESCALA_TIROS`) y binomial negativa con r = 13 (`R_TIROS`), validación cruzada por semanas en 4,844 titulares:
+  4+ tiros 15.5% previsto y real (antes 12.4%); log loss +1.0% (3+), +1.5% (4+), +2.3% (5+), −0.3% en 1+.
+  Se publican «2 o más tiros» y «3 o más tiros» (si es titular) en Arma tu lista; el sitio los liquida con `sh`.
+- **Tiros a puerta**: binomial negativa y escala no mejoran (±0.2%): siguen con Poisson.
+- **Titularidad** (delanteros y medios; los porteros conservan su tabla, 80% previsto y 82% real): 62/76/85% → 53/67.5/81.5%
+  por regularidad. Factores de copa sobre la nueva base: Copa del Rey 0.15, Carabao 0.55, Champions 0.89, Europa League
+  0.80, Conference 0.92 (antes sin factor).
+- Comparación con BookieBreaker (30-nov): ellos publican frecuencias de los últimos 10 partidos frente a la cuota de la
+  casa, no un modelo; sirvió para detectar que las líneas altas de tiros salían bajas.
+
 ## Árbitro (oct-2026)
 Fuente: columna `Referee` de football-data, solo en Inglaterra y Escocia, también en
 `fixtures.csv` (designación 2–3 días antes). ESPN no publica árbitros, ni en el marcador

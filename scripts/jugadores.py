@@ -47,25 +47,45 @@ N_PRINCIPALES = 4
 # partido anterior. Frecuencias del backtest oct-2026 (Premier, LaLiga, Liga MX; 12,622
 # casos): sin duda 62% / 76% / 85% para regularidad 50–62% / 63–87% / 88–100%; con duda
 # (no jugó el anterior) 15% / 27%.
-P_TITULAR = {False: ((0.625, 0.62), (0.875, 0.76), (1.01, 0.85)), True: ((0.625, 0.15), (1.01, 0.27))}
+P_TITULAR_POR = {False: ((0.625, 0.62), (0.875, 0.76), (1.01, 0.85)), True: ((0.625, 0.15), (1.01, 0.27))}
+# 30-nov-2026: recalibrada con el registro en vivo (oct–nov 2026, ligas, 5,531 delanteros y medios principales sin
+# duda): previsto 62/76/85% → real 53/68/82% (952 / 1,750 / 2,813 casos). Los porteros siguen con la tabla anterior
+# (en vivo 80% previsto, 82% real). Con duda hay pocos casos (16): 27% → 23%.
+P_TITULAR = {False: ((0.625, 0.53), (0.875, 0.675), (1.01, 0.815)), True: ((0.625, 0.15), (1.01, 0.23))}
 
 
 # Copas (18-nov-2026): los equipos rotan y la regularidad sale de la liga. Registro en vivo oct–nov 2026,
 # titulares habituales sin duda: Copa del Rey 10% titulares (previsto 76%, 125 casos), Carabao 40% (81%, 60),
 # Europa League 67% (76%, 159), Champions 70% (78%, 212); en las ligas, previsto 77–80% y real 73–83%.
 # Factor encogido hacia 1 por lo pocos casos; solo cambia P(titular), no los mercados "si es titular".
-FACTOR_TITULAR = {"CDR": 0.2, "CRB": 0.55, "UEL": 0.92, "UCL": 0.92}
+# 30-nov-2026: recalculado sobre la nueva tabla de liga con todo el registro de copas (oct–nov 2026): real / previsto
+# Copa del Rey 0.11/0.71, Carabao 0.40/0.76, Champions 0.59/0.67, Europa League 0.52/0.65, Conference 0.61/0.66
+# (la Conference no tenía factor).
+FACTOR_TITULAR = {"CDR": 0.15, "CRB": 0.55, "UCL": 0.89, "UEL": 0.80, "UECL": 0.92}
+
+# Tiros por jugador (30-nov-2026): en el registro en vivo (4,844 titulares, oct–nov 2026) el modelo esperaba 1.75 tiros
+# y hubo 1.89, y la dispersión es mayor que la de Poisson. Validación cruzada por semanas: escala ×1.08 y binomial
+# negativa con r = 13 calibran las líneas (4+ tiros: 15.5% previsto y real; antes 12.4%) y mejoran el log loss
+# +1.0% (3+), +1.5% (4+) y +2.3% (5+). En tiros a puerta el cambio no mejora (±0.2%): siguen con Poisson.
+ESCALA_TIROS, R_TIROS = 1.08, 13.0
 
 
-def p_titular(reg: float, duda: bool, liga: str | None = None) -> float:
-    return _p_titular(reg, duda) * FACTOR_TITULAR.get(str(liga).upper(), 1.0)
+def p_tiros(media: float, k: int) -> float:
+    """P(k o más tiros) con binomial negativa de dispersión R_TIROS."""
+    from scipy.stats import nbinom
+    mu = max(float(media), 1e-6)
+    return float(1 - nbinom.cdf(k - 1, R_TIROS, R_TIROS / (R_TIROS + mu)))
 
 
-def _p_titular(reg: float, duda: bool) -> float:
-    for tope, p in P_TITULAR[bool(duda)]:
+def p_titular(reg: float, duda: bool, liga: str | None = None, portero: bool = False) -> float:
+    return _p_titular(reg, duda, P_TITULAR_POR if portero else P_TITULAR) * FACTOR_TITULAR.get(str(liga).upper(), 1.0)
+
+
+def _p_titular(reg: float, duda: bool, tabla=P_TITULAR) -> float:
+    for tope, p in tabla[bool(duda)]:
         if reg < tope:
             return p
-    return P_TITULAR[bool(duda)][-1][1]
+    return tabla[bool(duda)][-1][1]
 
 DEF = {"LB", "RB", "LWB", "RWB", "SW", "D"}
 DEL = {"F", "LF", "RF", "ST", "FW", "LW", "RW", "RCF", "LCF"}
@@ -231,10 +251,10 @@ def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, e
             continue
         s = st.shares(pid, g)
         lam = s["g"] * exp_goals
-        e_sot, e_sh = s["sot"] * exp_sot, s["sh"] * exp_shots
+        e_sot, e_sh = s["sot"] * exp_sot, s["sh"] * exp_shots * ESCALA_TIROS
         out.append({"pid": pid, "jugador": name, "posicion": "Delantero" if g == "DEL" else "Medio",
                     "regularidad": reg, "duda": not jugo, "p_titular": p_titular(reg, not jugo, liga),
-                    "tiros": e_sh, "tiros_puerta": e_sot,
+                    "tiros": e_sh, "tiros_puerta": e_sot, "p_2_tiros": p_tiros(e_sh, 2), "p_3_tiros": p_tiros(e_sh, 3),
                     "p_tiro_puerta": 1 - np.exp(-e_sot), "p_2_tiros_puerta": 1 - np.exp(-e_sot) * (1 + e_sot),
                     "p_anota": 1 - np.exp(-lam), "goles": lam})
     # primero los que jugaron el partido anterior; una "duda" solo entra si faltan principales
@@ -253,7 +273,7 @@ def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, e
         e_sv = st.save_rate(pid) * opp_exp_sot
         from scipy.stats import poisson
         out.append({"pid": pid, "jugador": name, "posicion": "Portero", "regularidad": reg, "duda": not jugo,
-                    "p_titular": p_titular(reg, not jugo, liga), "atajadas": e_sv,
+                    "p_titular": p_titular(reg, not jugo, liga, portero=True), "atajadas": e_sv,
                     "p_atajadas_mas_2_5": float(1 - poisson.cdf(2, e_sv)),
                     "p_atajadas_mas_3_5": float(1 - poisson.cdf(3, e_sv))})
     return out
