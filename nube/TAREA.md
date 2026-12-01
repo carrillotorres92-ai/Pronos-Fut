@@ -106,9 +106,10 @@ una entrada por partido):
 2. `bash nube/corrida.sh x_diario` arma en `pronos/herramientas/x_diario/<hoy>/` las imágenes `resultados.png`,
    `futbol.png` y `otros.png` y `posts.json` (`[{clave, hora_publicar, texto, imagen, alt}]`). Antes en la PC:
    `x-diario`. Mira las tres imágenes (Read) y revisa que el texto de cada post coincida con su imagen.
-3. Typefully: busca sus herramientas con `ToolSearch` (`typefully`). Si están, programa cada post de `posts.json`
-   en la cuenta @PixelPicksMX a su `hora_publicar`, con su imagen y su `alt`, sin cambiar el texto. Si no están, no
-   publiques por otro medio: dilo en el resumen (las imágenes quedan en el repositorio `pronos`).
+3. No publiques nada: el usuario sube las imágenes a mano a X y a historias de Instagram (decidido el 30-nov-2026;
+   no se usa Typefully). Escribe junto a las imágenes `descripciones.md`: por cada post, el nombre de la imagen, la
+   hora sugerida, el texto exacto de `posts.json` y su texto alternativo. Copia también esos textos, tal cual, al final
+   de tu resumen, para que el usuario los pegue.
 
 ## 6. Publicar en claude.ai
 
@@ -148,6 +149,6 @@ Cuaderno: `ArtifactData` list de la colección `datos` (versiones de `partidos` 
 
 Corrida y hora; partidos de fútbol por liga y cuántos con cuotas; juegos de otros deportes por liga; ajustes por
 noticias (partido, motivo, estado, medio); fichas de análisis nuevas y actualizadas; Día anterior y Semana (si
-tocó): partidos comparados y ganador acertado; informe y serie para X (si tocó: partidos del informe, posts armados
-y si se programaron en Typefully); archivos subidos y omitidos por dashboard; borrados y los que quedaron
+tocó): partidos comparados y ganador acertado; informe y serie para X (si tocó: partidos del informe y posts armados,
+con sus textos al final); archivos subidos y omitidos por dashboard; borrados y los que quedaron
 anotados; si el sitio terminó en `ok`; ligas o fases con error y cualquier ALTO aplicado; si el push funcionó.
