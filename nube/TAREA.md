@@ -14,6 +14,9 @@ artefactos (`files/index.html`, `dash/meta`), las tareas programadas ni ninguna 
 | `mediodia` | ~13:00 | Pronósticos y noticias otra vez, por si algo cambió |
 | `tarde` | ~18:00 | Última actualización de pronósticos, **sin noticias** |
 
+Desde el 2-dic-2026 la tarea programada solo corre a las 8:40 (`manana`), para ahorrar tokens; `mediodia` y `tarde`
+quedan disponibles si se corre a mano.
+
 `bash nube/corrida.sh info` dice cuál toca (`corrida`), `hoy`, `ayer` y si es `lunes`.
 
 ## Destinos
