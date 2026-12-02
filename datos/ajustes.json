@@ -88,14 +88,14 @@
   "local": "Liverpool",
   "visitante": "Sunderland",
   "delta": [
+   -1,
    0,
-   0,
-   0
+   1
   ],
-  "estado": "duda",
-  "fuente": "3 Added Minutes (2026-12-01)",
+  "estado": "confirmada",
+  "fuente": "Yahoo Sports; Brit Brief (2026-12-01)",
   "publicado": "2026-12-01",
-  "nota": "Liverpool: Gakpo y Gravenberch en duda, Ekitiké fuera. Sunderland sin Xhaka, Brobbey ni Le Fée; Meunier sancionado."
+  "nota": "Slot confirmó que Gakpo y Gravenberch no juegan; también fuera Ekitiké, Leoni y Bradley. Sunderland sin Meunier (sanción), Xhaka, Brobbey ni Le Fée."
  },
  {
   "liga": "E0",
@@ -162,10 +162,10 @@
    0,
    0
   ],
-  "estado": "probable",
-  "fuente": "beIN Sports (2026-12-01); FútbolFantasy",
-  "publicado": "2026-12-01",
-  "nota": "Barça sin De Jong (gemelo), Bernal ni Fermín (sanción). Atlético sin Cuti Romero, Pubill, Sorloth ni Lookman."
+  "estado": "confirmada",
+  "fuente": "COPE https://www.cope.es/programas/tiempo-de-juego/noticias/atletico-viaja-barcelona-pubill-cuti-romero-sorloth-lookman-20261202_3486497.html; VAVEL (2026-12-02)",
+  "publicado": "2026-12-02",
+  "nota": "Convocatorias oficiales: Barça sin Fermín (sanción), De Jong ni Bernal; Balde disponible. Atlético sin Pubill (sanción), Cuti Romero, Sorloth ni Lookman. Se compensan."
  },
  {
   "liga": "MEX",
@@ -221,7 +221,7 @@
   "estado": "probable",
   "fuente": "SoyFútbol; Informador (2026-12-01)",
   "publicado": "2026-12-01",
-  "nota": "Partido de ida. Ocho jugadores de Toluca viajan a Qatar después de este partido: afecta a la vuelta, no a la ida. En Cruz Azul, Amaury García en duda."
+  "nota": "Partido de ida. Ocho jugadores de Toluca viajan a Qatar después de este partido: afecta a la vuelta, no a la ida. En Cruz Azul, Amaury García en duda. Cruz Azul también sin Mateo Levy, Cristian Jiménez ni Amaury Morales."
  },
  {
   "liga": "E0",
@@ -264,5 +264,75 @@
   "fuente": "Express & Star; Sports Mole (2026-12-01)",
   "publicado": "2026-12-01",
   "nota": "Villa sin Onana ni Ruggeri (confirmado por Emery); Wan-Bissaka en duda. Everton sin Tarkowski (sancionado) ni Nørgaard."
+ },
+ {
+  "liga": "E0",
+  "local": "Tottenham",
+  "visitante": "Fulham",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "probable",
+  "publicado": "2026-12-02",
+  "fuente": "Football365; LiveScore; Spurs Web (2026-12-02)",
+  "nota": "Tottenham sin Savio, Mudryk, Tel, Xavi Simons ni Odobert; Bergvall y Adarabioyo en duda. Fulham sin Andersen, Smith Rowe, Bobb, Antonee Robinson ni Muniz."
+ },
+ {
+  "liga": "BRA",
+  "local": "Flamengo RJ",
+  "visitante": "Chapecoense-SC",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "probable",
+  "publicado": "2026-12-02",
+  "fuente": "Coluna do Fla https://colunadofla.com/2026/12/escalacoes-desfalques-e-onde-assistir-saiba-tudo-sobre-jogo-do-flamengo-x-chapecoense-pelo-brasileirao",
+  "nota": "Flamengo ya campeón, sin Gonzalo Plata; Léo Pereira y Bruno Henrique en duda. Chapecoense, descendido, sin Bruno Pacheco ni Camilo (sanción) y con cuatro lesionados."
+ },
+ {
+  "liga": "CDR",
+  "local": "Amorebieta",
+  "visitante": "Osasuna",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "probable",
+  "publicado": "2026-12-02",
+  "fuente": "FútbolFantasy; Infobae (EFE) 2026-12-02",
+  "nota": "Arrasate rotará: Rafa Fernández en la portería y Arguibide por Rosier; 20 convocados."
+ },
+ {
+  "liga": "CDR",
+  "local": "Real Jaen CF",
+  "visitante": "Valencia",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "confirmada",
+  "publicado": "2026-12-02",
+  "fuente": "ElDesmarque https://www.eldesmarque.com/futbol/copa-del-rey/20261202/titulares-valencia-cf-jaen-copa_18_020873700.html",
+  "nota": "Aguirre deja en Valencia a Guido Rodríguez, Copete y Dimitrievski y anuncia rotaciones; Sato será titular."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Nassr",
+  "visitante": "Al Qadsiah",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "probable",
+  "publicado": "2026-12-01",
+  "fuente": "africasoccer.com; Goal",
+  "nota": "Al Nassr sin Coman (isquiotibial) y con Iñigo Martínez tocado. En Al Qadsiah vuelve Retegui."
  }
 ]

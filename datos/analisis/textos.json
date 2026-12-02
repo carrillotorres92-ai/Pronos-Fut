@@ -2918,7 +2918,7 @@
  "Liverpool|Sunderland|2026-12-02": {
   "tag": "Liverpool con dudas en ataque ante un Sunderland diezmado",
   "ctx": "Liverpool es 4.º con 22 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5). Sunderland es 18.º con 9 puntos (1 victorias, 2 empates y 2 derrotas en sus últimos 5).",
-  "bajas": "Liverpool: Ekitiké (fuera); Gakpo y Gravenberch (duda). Sunderland: Xhaka, Brobbey y Le Fée (lesionados), Meunier (sancionado).",
+  "bajas": "Liverpool: Gakpo (gemelo), Gravenberch (talón), Ekitiké, Leoni y Bradley (lesiones). Sunderland: Meunier (sanción), Xhaka, Brobbey y Le Fée.",
   "lectura": "El modelo da 74% al local, 16% al empate y 9% a la visita, con 2.1 y 1.0 goles esperados. El resultado más probable favorece a Liverpool.",
   "riesgo": "Si Gakpo y Gravenberch no juegan, Liverpool pierde profundidad en ataque y medio.",
   "rot": "media",
@@ -2926,7 +2926,8 @@
   "local": "Liverpool",
   "visitante": "Sunderland",
   "fecha": "2026-12-02",
-  "escrito": "1 dic 2026"
+  "escrito": "2 dic 2026",
+  "nov": "Slot confirmó en conferencia que Gakpo y Gravenberch no estarán ante Sunderland."
  },
  "Bournemouth|Brighton|2026-12-02": {
   "tag": "Bournemouth sin Kluivert recibe a un Brighton sin Dunk",
@@ -2978,7 +2979,8 @@
   "local": "Barcelona",
   "visitante": "Atlético de Madrid",
   "fecha": "2026-12-02",
-  "escrito": "1 dic 2026"
+  "escrito": "2 dic 2026",
+  "nov": "Convocatorias oficiales: Balde vuelve con el Barça tras su esguince; el Atlético viaja sin Pubill, Cuti Romero, Sorloth ni Lookman."
  },
  "Al Hilal|Al Diriyah|2026-12-03": {
   "tag": "El líder recupera a Al-Dawsari pero pierde a Summerville",
@@ -3095,6 +3097,46 @@
   "local": "Toluca",
   "visitante": "Cruz Azul",
   "fecha": "2026-12-02",
-  "escrito": "1 dic 2026"
+  "escrito": "2 dic 2026",
+  "nov": "Cruz Azul llega con cuatro bajas: Amaury García (molestia muscular), Mateo Levy, Cristian Jiménez y Amaury Morales."
+ },
+ "Flamengo RJ|Chapecoense-SC|2026-12-02": {
+  "tag": "El campeón despide la liga ante un Chapecoense ya descendido",
+  "ctx": "Última jornada del Brasileirão en el Maracaná. Flamengo ya aseguró el título y es la despedida de Leonardo Jardim. Chapecoense juega sin nada en juego tras perder la categoría.",
+  "bajas": "Flamengo: Gonzalo Plata (codo); Léo Pereira y Bruno Henrique en duda. Chapecoense: Bruno Pacheco y Camilo (sanción); Rafael Carvalheira, Robert, Maurício Garcez y Dylan Borrero (lesiones).",
+  "lectura": "El modelo da 90% al Flamengo, 7% al empate y 3% a la visita. Espera unos 3.4 goles del local contra 0.8 del visitante.",
+  "riesgo": "Con el título asegurado, Flamengo podría rotar o bajar la intensidad en un partido de fiesta.",
+  "rot": "media: título asegurado y despedida del entrenador; podría haber cambios en el once.",
+  "liga": "Brasileirão",
+  "local": "Flamengo RJ",
+  "visitante": "Chapecoense-SC",
+  "fecha": "2026-12-02",
+  "escrito": "2 dic 2026"
+ },
+ "Tottenham|Fulham|2026-12-03": {
+  "tag": "Tottenham con la enfermería llena recibe a un Fulham también mermado",
+  "ctx": "Derbi londinense entre semana. Los dos equipos llegan con muchas bajas en ataque y en la banda.",
+  "bajas": "Tottenham: Savio (isquiotibial), Mudryk (tobillo), Tel, Xavi Simons y Odobert; Bergvall y Adarabioyo en duda. Fulham: Andersen (rodilla), Smith Rowe (ingle), Bobb (operado), Antonee Robinson (rodilla) y Rodrigo Muniz (muslo).",
+  "lectura": "El modelo da 56% al Tottenham, 24% al empate y 20% al Fulham. Los goles esperados son 1.6 contra 1.2.",
+  "riesgo": "Las dudas de última hora en el medio del Tottenham pueden cambiar el equilibrio del partido.",
+  "rot": "baja: los dos llegan con plantillas cortas por lesiones.",
+  "liga": "Premier League",
+  "local": "Tottenham",
+  "visitante": "Fulham",
+  "fecha": "2026-12-03",
+  "escrito": "2 dic 2026"
+ },
+ "Al Nassr|Al Qadsiah|2026-12-04": {
+  "tag": "Al Nassr sin Coman ante un Al Qadsiah que recupera a Retegui",
+  "ctx": "Duelo de la parte alta de la Saudi Pro League. Al Qadsiah suma de vuelta a su goleador.",
+  "bajas": "Al Nassr: Coman (isquiotibial, unas cuatro semanas) y Al-Buainain (larga duración); Iñigo Martínez tocado. Al Qadsiah: Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 42% al Al Nassr, 25% al empate y 33% al Al Qadsiah. Espera un partido abierto, con 1.9 contra 1.6 goles.",
+  "riesgo": "La vuelta de Retegui le da más gol al visitante; la probabilidad de la visita es alta para un partido fuera de casa.",
+  "rot": "baja: partido de liga sin competición cercana.",
+  "liga": "Saudi Pro League",
+  "local": "Al Nassr",
+  "visitante": "Al Qadsiah",
+  "fecha": "2026-12-04",
+  "escrito": "2 dic 2026"
  }
 }
