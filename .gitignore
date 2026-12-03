@@ -4,3 +4,4 @@ datos/notas_tmp/
 __pycache__/
 *.pyc
 .venv/
+datos/estilo/cache/
