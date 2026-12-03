@@ -3,182 +3,302 @@
   "liga": "CDR",
   "local": "Atlético Paso",
   "visitante": "Sevilla",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Futeros; Diario de Sevilla (2026-12-02)",
-  "publicado": "2026-12-02",
-  "nota": "García Plaza convoca a 24 con siete canteranos y rotaciones; ocho bajas del primer equipo, entre ellas Carmona, Marcão, Alfon y Miguel Sierra, y Castrín descansa."
- },
- {
-  "liga": "SAU",
-  "local": "Al Hilal",
-  "visitante": "Al Diriyah",
-  "delta": [
-   0,
-   0,
-   0
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "equipo B",
+    "rol": "rotacion"
+   }
   ],
   "estado": "confirmada",
-  "fuente": "Goal (comunicado de Al Hilal); africasoccer.com",
-  "publicado": "2026-11-30",
-  "nota": "Al Hilal sin Summerville (isquiotibial, 10 a 21 días), Bouabri ni Al Habshi; regresa el capitán Salem Al-Dawsari. Se compensan."
- },
- {
-  "liga": "SAU",
-  "local": "Al Khaleej",
-  "visitante": "Al Ittihad",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Goal https://www.goal.com/en/news/major-injury-crisis-hits-al-ittihad-ahead-of-al-khaleej-clash-in-the-roshn-saudi-league/bltfe0ecee22156e62f",
-  "publicado": "2026-11-30",
-  "nota": "Al Ittihad con seis bajas o en recuperación; Bergwijn y Mokhtar Ali, lesionados el 30-nov, en duda."
- },
- {
-  "liga": "MEX",
-  "local": "Monterrey",
-  "visitante": "Guadalajara Chivas",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Infobae (TUDN) 2026-12-01; La Razón https://www.razon.com.mx/deportes/2026/12/02/chivas-pierde-a-un-elemento-clave-a-horas-de-enfrentar-a-rayados-no-viaja-a-monterrey/",
+  "fuente": "Sevilla FC https://sevillafc.es/actualidad/noticias/convocatoria-copa-rey-atletico-paso-sevilla-fc-2026-2027",
   "publicado": "2026-12-02",
-  "nota": "Monterrey sin Andrada, Orbelín Pineda, Erick Aguirre, Víctor Guzmán ni Cuypers; Orellano, Ocampos y Rossi en duda. En Chivas, Bryan González no viajó por una sobrecarga muscular."
- },
- {
-  "liga": "D1",
-  "local": "Bayern Munich",
-  "visitante": "Paderborn",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "bundesliga.com; Spox; ran.de (2026-12-02)",
-  "publicado": "2026-12-02",
-  "nota": "Bayern sin Kimmich (sanción), Kane, Musiala, Laimer, Saibari ni Neuer; Urbig fuera tras un golpe, jugaría Ulreich. Upamecano sin lesión grave. En Paderborn, Hoffmeier, Klaas y Batista Meier en duda."
- },
- {
-  "liga": "E0",
-  "local": "Tottenham",
-  "visitante": "Fulham",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "publicado": "2026-12-02",
-  "fuente": "Football365; LiveScore; Spurs Web (2026-12-02)",
-  "nota": "Tottenham sin Savio, Mudryk, Tel, Xavi Simons ni Odobert; Bergvall y Adarabioyo en duda. Fulham sin Andersen, Smith Rowe, Bobb, Antonee Robinson ni Muniz."
+  "nota": "Lista oficial de 24 con siete canteranos; fuera Fofana, Guridi, Rubén Vargas (precaución), Castrín (descanso) y los lesionados largos."
  },
  {
   "liga": "CDR",
-  "local": "Amorebieta",
-  "visitante": "Osasuna",
-  "delta": [
-   0,
-   0,
-   0
+  "local": "Real Ávila",
+  "visitante": "Getafe",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "rotaciones",
+    "rol": "rotacion"
+   }
   ],
   "estado": "probable",
+  "fuente": "FútbolFantasy https://www.futbolfantasy.com/copa-del-rey/noticias/156115-bordalas-habla-de-la-copa-las-rotaciones-carvajal-andres-garcia-boselli-zaid-romero-uche-y-el",
   "publicado": "2026-12-02",
-  "fuente": "FútbolFantasy; Infobae (EFE) 2026-12-02",
-  "nota": "Arrasate rotará: Rafa Fernández en la portería y Arguibide por Rosier; 20 convocados."
+  "nota": "Bordalás anuncia minutos para los menos habituales; Carvajal, Juanmi y Uche lesionados, Abqar disponible."
  },
  {
   "liga": "CDR",
   "local": "Real Jaen CF",
   "visitante": "Valencia",
-  "delta": [
-   0,
-   0,
-   0
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Guido Rodríguez",
+    "rol": "clave"
+   }
   ],
   "estado": "confirmada",
-  "publicado": "2026-12-02",
   "fuente": "ElDesmarque https://www.eldesmarque.com/futbol/copa-del-rey/20261202/titulares-valencia-cf-jaen-copa_18_020873700.html",
-  "nota": "Aguirre deja en Valencia a Guido Rodríguez, Copete y Dimitrievski y anuncia rotaciones; Sato será titular."
+  "publicado": "2026-12-02",
+  "nota": "Aguirre cita a 25 sin Guido Rodríguez (sancionado), Copete ni Dimitrievski; vuelven Sadiq y Foulquier."
  },
  {
-  "liga": "SAU",
-  "local": "Al Nassr",
-  "visitante": "Al Qadsiah",
-  "delta": [
-   0,
-   0,
-   0
+  "liga": "CDR",
+  "local": "Amorebieta",
+  "visitante": "Osasuna",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "rotaciones",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Osasuna https://www.osasuna.es/convocatoria-amorebietaosasuna-2026/27",
+  "publicado": "2026-12-02",
+  "nota": "Lista de 20: descansan Diego Rico, Rosier y Boyomo; lesionados Aitor Fernández, Bretones y Yeboah. Arrasate rota."
+ },
+ {
+  "liga": "CDR",
+  "local": "Coria",
+  "visitante": "Malaga",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "rotaciones",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "FútbolFantasy https://www.futbolfantasy.com/copa-del-rey/noticias/156188-alfonso-herrero-murillo-cajuste-y-joaquin-se-quedan-fuera-de-la-lista-del-malaga-para-coria",
+  "publicado": "2026-12-03",
+  "nota": "Funes deja fuera a Alfonso Herrero, Murillo, Cajuste y Joaquín; siguen lesionados Rafita, Ochoa y Lobete."
+ },
+ {
+  "liga": "CDR",
+  "local": "Zaragoza",
+  "visitante": "Burgos",
+  "bajas": [],
+  "estado": "confirmada",
+  "fuente": "SportAragón https://www.sportaragon.com/futbol-aragon/real-zaragoza/ibai-gomez-antes-real-zaragoza-burgos/20261202170521164053.html",
+  "publicado": "2026-12-02",
+  "nota": "Zaragoza sin Tachi ni Vadillo; Burgos sin David González y con duda de Brais Martínez. Se compensan."
+ },
+ {
+  "liga": "MEX",
+  "local": "Monterrey",
+  "visitante": "Guadalajara Chivas",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Esteban Andrada",
+    "rol": "portero"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Orbelín Pineda",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Bryan González",
+    "rol": "clave"
+   }
   ],
   "estado": "probable",
+  "fuente": "TUDN https://www.tudn.com/futbol/liga-mx/monterrey-puede-tener-ocho-bajas-para-juego-de-ida-de-las-semifinales-ante-chivas",
   "publicado": "2026-12-01",
-  "fuente": "africasoccer.com; Goal",
-  "nota": "Al Nassr sin Coman (isquiotibial) y con Iñigo Martínez tocado. En Al Qadsiah vuelve Retegui."
+  "nota": "Rayados sin Andrada, Pineda, Erick Aguirre y Guzmán; Cuypers en duda y Orellano, Ocampos y Rossi por pruebas. Chivas sin Bryan González."
  },
  {
-  "liga": "F1",
-  "local": "Toulouse",
-  "visitante": "Paris SG",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
+  "liga": "E0",
+  "local": "Tottenham",
+  "visitante": "Fulham",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Tottenham Hotspur https://www.tottenhamhotspur.com/news/1269721/team-news-bergvall-tosin-available-maddison-latest-ahead-of-fulham",
   "publicado": "2026-12-02",
-  "fuente": "Yahoo Sports; foot-sur7.fr (2026-12-02)",
-  "nota": "PSG sin Doué (lesión seria); Kvaratskhelia y Nuno Mendes vuelven a entrenar, en duda. Toulouse sin Messali ni Vossah; Nicolaisen en duda."
+  "nota": "De Zerbi recupera a Bergvall y Tosin; Maddison por valorar. Las bajas de Fulham varían según la fuente."
  },
  {
-  "liga": "SP1",
-  "local": "Alaves",
-  "visitante": "Espanol",
-  "delta": [
-   0,
-   0,
-   0
+  "liga": "D1",
+  "local": "Bayern Munich",
+  "visitante": "Paderborn",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Joshua Kimmich",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Jonas Urbig",
+    "rol": "portero"
+   }
   ],
-  "estado": "probable",
-  "publicado": "2026-12-02",
-  "fuente": "FútbolFantasy https://www.futbolfantasy.com/laliga/noticias/156129-el-alaves-inicia-la-preparacion-del-espanyol-con-las-mismas-cuatro-bajas",
-  "nota": "Alavés sin Hugo Novoa, Facundo Garcés ni Mikel Rodríguez; Benavídez y Protesoni en duda. Espanyol sin Kike García ni Calatrava."
- },
- {
-  "liga": "T1",
-  "local": "Galatasaray",
-  "visitante": "Rizespor",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "rumor",
-  "publicado": "2026-12-02",
-  "fuente": "sakat-ve-cezali.com y prensa turca (2026-12-02)",
-  "nota": "Galatasaray con Sallai, Osimhen y Torreira lesionados según listas no oficiales; Rizespor sin Mihaila, Bozdoğan ni Alikulov."
+  "estado": "confirmada",
+  "fuente": "ran.de https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-kompany-klaert-die-torwartfrage-pressekonferenz-vor-paderborn-spiel-zum-nachlesen-226315",
+  "publicado": "2026-12-03",
+  "nota": "Kompany: sin Kimmich (sanción) ni Urbig (contusión); juega Ulreich. Gnabry y Davies siguen fuera; Upamecano en duda."
  },
  {
   "liga": "I1",
   "local": "Bologna",
   "visitante": "Roma",
-  "delta": [
-   0,
-   0,
-   0
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Diretta https://www.diretta.it/news/calcio-serie-a-bologna-roma-dove-vedere-la-partita-probabili-formazioni-e-quote/x2wf6aLj/",
+  "publicado": "2026-12-03",
+  "nota": "Malen en duda por un golpe en el tobillo; Pellegrini y Holm, bajas largas. Miranda y De Silvestri por valorar."
+ },
+ {
+  "liga": "F1",
+  "local": "Toulouse",
+  "visitante": "Paris SG",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Khvicha Kvaratskhelia",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Désiré Doué",
+    "rol": "clave"
+   }
   ],
-  "estado": "rumor",
+  "estado": "probable",
+  "fuente": "But! Football Club https://butfootballclub.fr/1718438-psg-une-excellente-nouvelle-se-confirme-pour-luis-enrique-avant-toulouse",
+  "publicado": "2026-12-03",
+  "nota": "PSG sin Kvaratskhelia, Doué ni Longoni; vuelve Nuno Mendes. Toulouse sin Messali ni Nicolaisen."
+ },
+ {
+  "liga": "T1",
+  "local": "Galatasaray",
+  "visitante": "Rizespor",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Rafael Leão",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "GZT https://www.gzt.com/spor/okan-buruk-galatasaray-rizespor-macinda-kulubede-olacak-samsunspor-macinda-cezali-duruma-dusmustu-4285628",
+  "publicado": "2026-12-03",
+  "nota": "Leão lesionado; Osimhen sigue fuera; Torreira descansaría. Okan Buruk vuelve al banquillo."
+ },
+ {
+  "liga": "T1",
+  "local": "Besiktas",
+  "visitante": "Samsunspor",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Türkiye Gazetesi https://www.turkiyegazetesi.com.tr/spor/samsunsporun-konugu-besiktas-3-sakat-var-6-oyuncu-da-ceza-sinirinda-1784908",
+  "publicado": "2026-12-03",
+  "nota": "Samsunspor sin Celil Yüksel; Fatih Kaya estaría listo. Del lado de Beşiktaş no hay parte reciente confiable."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Shabab",
+  "visitante": "Al Ettifaq",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "africasoccer.com https://africasoccer.com/yannick-carrasco-returns-to-al-shabab-squad-for-al-ettifaq-clash/",
+  "publicado": "2026-12-03",
+  "nota": "Regresa Carrasco con Al Shabab; el parte de Al Ettifaq (Dembélé, Larsson, Al-Otaibi) se contradice."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Taawoun",
+  "visitante": "Abha",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "ysscores https://www.ysscores.com/en/news/14111699/abha-receive-strong-boost-ahead-of-clash-with-al-taawoun",
   "publicado": "2026-12-02",
-  "fuente": "Sisal (previa fantacalcio, jornada 14)",
-  "nota": "Bologna sin Happonen, De Silvestri, Holm, El Azzouzi ni Enem; Roma sin bajas reportadas."
+  "nota": "Abha recupera a Fekir y N'Koudou; Al Taawoun sin Saif Rajab (hombro)."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Hilal",
+  "visitante": "Al Diriyah",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Yassine Bounou",
+    "rol": "portero"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Crysencio Summerville",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Al Hilal https://alhilal.com/en/news/comments-from-head-coach-simone-inzaghi-ahead-of-al-diriyah-match",
+  "publicado": "2026-12-02",
+  "nota": "Al Hilal sin Bounou (Premios CAF), Summerville, Al Habshi ni Bouabré; vuelven Salem Al-Dawsari y Rúben Neves."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Khaleej",
+  "visitante": "Al Ittihad",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Steven Bergwijn",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Richard Rios",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Mukhtar Ali",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Goal https://www.goal.com/en/news/major-injury-crisis-hits-al-ittihad-ahead-of-al-khaleej-clash-in-the-roshn-saudi-league/bltfe0ecee22156e62f",
+  "publicado": "2026-12-01",
+  "nota": "Al Ittihad sin Bergwijn, Mukhtar Ali, Rios, Al-Ghamdi ni Kadesh. Al Khaleej con duda de Fahad Al-Rashidi."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Nassr",
+  "visitante": "Al Qadsiah",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Íñigo Martínez",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Kingsley Coman",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "World Soccer Talk https://worldsoccertalk.com/news/cristiano-ronaldos-al-nassr-receive-positive-inigo-martinez-injury-update-ahead-of-al-qadsiah-clash/",
+  "publicado": "2026-12-03",
+  "nota": "Parte médico de Al Nassr: Íñigo Martínez se pierde el partido; Coman sigue fuera."
+ },
+ {
+  "liga": "SP1",
+  "local": "Alaves",
+  "visitante": "Espanol",
+  "bajas": [],
+  "estado": "rumor",
+  "fuente": "Legalbet https://legalbet.es/centro-apuestas/alaves-espanyol-06-12-2026",
+  "publicado": "2026-12-03",
+  "nota": "Previa de apuestas: Alavés con varias bajas y Boyé en duda; Espanyol sin Urko González, Kike García ni Calatrava."
  }
 ]

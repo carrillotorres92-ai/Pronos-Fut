@@ -2985,7 +2985,7 @@
  "Al Hilal|Al Diriyah|2026-12-03": {
   "tag": "El líder recupera a Al-Dawsari pero pierde a Summerville",
   "ctx": "Al Hilal es 1.º con 33 puntos (5 victorias, 0 empates y 0 derrotas en sus últimos 5). Al Diriyah es 9.º con 16 puntos (1 victorias, 2 empates y 2 derrotas en sus últimos 5).",
-  "bajas": "Al Hilal: Summerville (isquiotibial, 10 a 21 días), Bouabri y Al Habshi (fuera); regresa Salem Al-Dawsari. Al Diriyah: sin reporte.",
+  "bajas": "Al Hilal: Bounou (Premios CAF), Summerville (isquiotibial), Al Habshi y Bouabré (lesión). Vuelven Salem Al-Dawsari y Rúben Neves.",
   "lectura": "El modelo da 84% al local, 11% al empate y 5% a la visita, con 2.5 y 0.8 goles esperados. El resultado más probable favorece a Al Hilal.",
   "riesgo": "La diferencia es amplia; solo un mal día en la definición acerca el empate.",
   "rot": "baja",
@@ -2993,12 +2993,13 @@
   "local": "Al Hilal",
   "visitante": "Al Diriyah",
   "fecha": "2026-12-03",
-  "escrito": "1 dic 2026"
+  "escrito": "3 dic 2026",
+  "nov": "Bounou viaja a los Premios CAF y no juega; Al-Dawsari y Neves regresan."
  },
  "Monterrey|Chivas|2026-12-03": {
   "tag": "Rayados llega a la semifinal con varias bajas; Chivas, completo",
   "ctx": "Monterrey es 6.º con 27 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5). Chivas es 1.º con 33 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5).",
-  "bajas": "Monterrey: Andrada, Orbelín Pineda, Erick Aguirre, Víctor Guzmán y Cuypers (lesiones); Orellano, Ocampos y Rossi en duda. Chivas: Bryan González (sobrecarga muscular).",
+  "bajas": "Monterrey: Andrada, Orbelín Pineda, Erick Aguirre y Víctor Guzmán; Cuypers en duda; Orellano, Ocampos y Rossi por pruebas. Chivas: Bryan González.",
   "lectura": "El modelo da 41% al local, 28% al empate y 31% a la visita, con 1.4 y 1.2 goles esperados. El resultado más probable favorece a Monterrey.",
   "riesgo": "Es partido de ida de eliminatoria: el modelo da 90 minutos y no considera el marcador global.",
   "rot": "baja",
@@ -3006,13 +3007,13 @@
   "local": "Monterrey",
   "visitante": "Chivas",
   "fecha": "2026-12-03",
-  "escrito": "2 dic 2026",
-  "nov": "Bryan González no viajó a Monterrey por una sobrecarga muscular y se pierde la ida."
+  "escrito": "3 dic 2026",
+  "nov": "Rayados podría tener hasta ocho bajas para la ida; Chivas pierde a Bryan González."
  },
  "Al Khaleej|Al Ittihad|2026-12-04": {
   "tag": "Al Ittihad llega con seis jugadores entre bajas y recuperación",
   "ctx": "Al Khaleej es 10.º con 15 puntos (3 victorias, 0 empates y 2 derrotas en sus últimos 5). Al Ittihad es 5.º con 27 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5).",
-  "bajas": "Al Ittihad: seis bajas o en recuperación; Bergwijn y Mokhtar Ali en duda tras lesionarse el 30-nov. Al Khaleej: sin bajas reportadas.",
+  "bajas": "Al Ittihad: Bergwijn (gemelo), Mukhtar Ali (isquiotibial), Rios, Hamed Al-Ghamdi, Kadesh y Doumbia en recuperación. Al Khaleej: Fahad Al-Rashidi en duda (pie).",
   "lectura": "El modelo da 22% al local, 23% al empate y 55% a la visita, con 1.3 y 1.9 goles esperados. El resultado más probable favorece a Al Ittihad.",
   "riesgo": "Si Bergwijn no juega, el ataque visitante pierde desborde.",
   "rot": "media",
@@ -3020,12 +3021,13 @@
   "local": "Al Khaleej",
   "visitante": "Al Ittihad",
   "fecha": "2026-12-04",
-  "escrito": "1 dic 2026"
+  "escrito": "3 dic 2026",
+  "nov": "Al Ittihad suma a Bergwijn y Mukhtar Ali a su lista de lesionados."
  },
  "Bayern Múnich|Paderborn|2026-12-04": {
   "tag": "Bayern recibe a Paderborn sin Kimmich y con una larga lista de bajas",
   "ctx": "Bayern Múnich es 2.º con 23 puntos (2 victorias, 3 empates y 0 derrotas en sus últimos 5). Paderborn es 11.º con 13 puntos (2 victorias, 2 empates y 1 derrotas en sus últimos 5).",
-  "bajas": "Bayern: Kimmich (sanción), Kane, Musiala, Laimer, Saibari, Neuer y Urbig (lesiones). Paderborn: Hoffmeier, Klaas y Batista Meier en duda.",
+  "bajas": "Bayern: Kimmich (sanción), Urbig (contusión craneal), Gnabry y Davies (recuperación); Upamecano en duda.",
   "lectura": "El modelo da 79% al local, 12% al empate y 9% a la visita, con 3.1 y 0.8 goles esperados. El resultado más probable favorece a Bayern Múnich.",
   "riesgo": "Kompany dijo que le faltan \"130 goles\" del plantel; la falta de gol es el mayor riesgo local.",
   "rot": "baja",
@@ -3033,8 +3035,8 @@
   "local": "Bayern Múnich",
   "visitante": "Paderborn",
   "fecha": "2026-12-04",
-  "escrito": "2 dic 2026",
-  "nov": "Urbig salió golpeado en la Copa y se espera a Ulreich en la portería; Upamecano no tiene una lesión grave."
+  "escrito": "3 dic 2026",
+  "nov": "Kompany confirmó que Ulreich ataja y que Kimmich cumple sanción."
  },
  "Hull|Nottingham Forest|2026-12-02": {
   "tag": "Hull recibe a Forest con media defensa y medio en la enfermería",
@@ -3126,12 +3128,13 @@
   "local": "Tottenham",
   "visitante": "Fulham",
   "fecha": "2026-12-03",
-  "escrito": "2 dic 2026"
+  "escrito": "3 dic 2026",
+  "nov": "De Zerbi confirmó a Bergvall y Tosin disponibles; Maddison se valora tras el último partido."
  },
  "Al Nassr|Al Qadsiah|2026-12-04": {
   "tag": "Al Nassr sin Coman ante un Al Qadsiah que recupera a Retegui",
   "ctx": "Duelo de la parte alta de la Saudi Pro League. Al Qadsiah suma de vuelta a su goleador.",
-  "bajas": "Al Nassr: Coman (isquiotibial, unas cuatro semanas) y Al-Buainain (larga duración); Iñigo Martínez tocado. Al Qadsiah: Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Al Nassr: Íñigo Martínez (descartada rotura de cruzado, una o dos semanas), Coman, Al-Ghannam, Al-Buainain y Al-Najjar.",
   "lectura": "El modelo da 42% al Al Nassr, 25% al empate y 33% al Al Qadsiah. Espera un partido abierto, con 1.9 contra 1.6 goles.",
   "riesgo": "La vuelta de Retegui le da más gol al visitante; la probabilidad de la visita es alta para un partido fuera de casa.",
   "rot": "baja: partido de liga sin competición cercana.",
@@ -3139,12 +3142,13 @@
   "local": "Al Nassr",
   "visitante": "Al Qadsiah",
   "fecha": "2026-12-04",
-  "escrito": "2 dic 2026"
+  "escrito": "3 dic 2026",
+  "nov": "El parte médico de Al Nassr descarta una lesión grave de Íñigo Martínez, pero no jugará."
  },
  "Toulouse|PSG|2026-12-04": {
   "tag": "El PSG visita Toulouse con Doué fuera y dos regresos por confirmar",
   "ctx": "Partido de viernes en la Ligue 1. El campeón llega con varias piezas de ataque tocadas, y Toulouse también tiene bajas.",
-  "bajas": "PSG: Doué (lesión); Kvaratskhelia y Nuno Mendes en duda tras volver a entrenar. Toulouse: Messali y Vossah (lesiones); Nicolaisen en duda (rodilla).",
+  "bajas": "PSG: Kvaratskhelia, Doué y Longoni (lesión); Nuno Mendes vuelve. Toulouse: Messali y Nicolaisen (lesión).",
   "lectura": "El modelo da 65% al PSG, 19% al empate y 16% al Toulouse. Espera 2.1 goles de la visita contra 1.3 del local.",
   "riesgo": "Si Kvaratskhelia y Mendes no llegan, el PSG pierde profundidad por la izquierda.",
   "rot": "media: el PSG administra cargas entre liga y torneos internacionales.",
@@ -3152,7 +3156,8 @@
   "local": "Toulouse",
   "visitante": "PSG",
   "fecha": "2026-12-04",
-  "escrito": "2 dic 2026"
+  "escrito": "3 dic 2026",
+  "nov": "Nuno Mendes regresa al grupo del PSG."
  },
  "Alavés|Espanyol|2026-12-04": {
   "tag": "Alavés recibe al Espanyol con cuatro bajas y dos dudas",
@@ -3166,5 +3171,74 @@
   "visitante": "Espanyol",
   "fecha": "2026-12-04",
   "escrito": "2 dic 2026"
+ },
+ "Al Shabab|Al Ettifaq|2026-12-03": {
+  "tag": "Carrasco vuelve para un duelo entre vecinos de tabla",
+  "ctx": "Al Shabab es octavo con 17 puntos y Al Ettifaq séptimo con 19. Al Shabab viene de ganar 1 a 0 a Abha.",
+  "bajas": "Al Ettifaq: Dembélé, Jordan Larsson y Al-Otaibi con parte contradictorio (dudas). Al Shabab: Carrasco recuperado.",
+  "lectura": "El local parte con 48 % de victoria, 25 % de empate y 28 % de la visita. Se esperan 1.84 goles de Al Shabab y 1.37 de Al Ettifaq.",
+  "riesgo": "El estado real de los atacantes de Al Ettifaq no está claro y puede mover el partido.",
+  "rot": "baja: los dos llegan con su plantel habitual salvo las dudas citadas.",
+  "nov": "Carrasco está disponible tras superar su molestia.",
+  "liga": "Saudi Pro League",
+  "local": "Al Shabab",
+  "visitante": "Al Ettifaq",
+  "fecha": "2026-12-03",
+  "escrito": "3 dic 2026"
+ },
+ "Al Taawoun|Abha|2026-12-03": {
+  "tag": "Abha recupera a Fekir para visitar a Al Taawoun",
+  "ctx": "Abha llega con la vuelta de Nabil Fekir y N'Koudou a los entrenamientos. Al Taawoun pierde a Saif Rajab, que necesita cirugía de hombro.",
+  "bajas": "Al Taawoun: Saif Rajab (hombro, cirugía, sin plazo). Abha: Fekir y N'Koudou de regreso gradual.",
+  "lectura": "Al Taawoun tiene 51 % de victoria, 26 % de empate y 23 % de Abha. Se esperan 1.61 goles locales y 1.03 visitantes.",
+  "riesgo": "Si Fekir juega de inicio, Abha gana creación y el empate gana peso.",
+  "rot": "baja: sin rotaciones anunciadas.",
+  "nov": "Fekir volvió a entrenar con el grupo.",
+  "liga": "Saudi Pro League",
+  "local": "Al Taawoun",
+  "visitante": "Abha",
+  "fecha": "2026-12-03",
+  "escrito": "3 dic 2026"
+ },
+ "Galatasaray|Rizespor|2026-12-04": {
+  "tag": "Galatasaray sin Leão ni Osimhen, con Buruk de vuelta",
+  "ctx": "Galatasaray recibe a Rizespor en el RAMS Park y Okan Buruk regresa al banquillo tras su sanción. El local defiende una larga racha sin perder en casa.",
+  "bajas": "Galatasaray: Rafael Leão (lesión muscular en la espalda), Osimhen (recuperación de rodilla). Torreira podría descansar.",
+  "lectura": "Galatasaray tiene 70 % de victoria, 16 % de empate y 13 % de Rizespor. Se esperan 2.63 goles locales y 1.01 visitantes.",
+  "riesgo": "Sin Leão ni Osimhen el ataque pierde gol, y cuatro titulares están a una amarilla de la suspensión.",
+  "rot": "media: Buruk dosificaría a Torreira y a los apercibidos.",
+  "nov": "Leão quedó descartado tras el partido ante Amed.",
+  "liga": "Superliga de Turquía",
+  "local": "Galatasaray",
+  "visitante": "Rizespor",
+  "fecha": "2026-12-04",
+  "escrito": "3 dic 2026"
+ },
+ "Bologna|Roma|2026-12-04": {
+  "tag": "Roma visita Bologna con Malen en duda",
+  "ctx": "Palladino dirige al Bologna y Gasperini a la Roma. Bologna tiene bajas largas en la banda derecha.",
+  "bajas": "Bologna: Holm (operado, marzo o abril), Happonen, Enem; Miranda y De Silvestri en duda. Roma: Pellegrini (semitendinoso, fin de diciembre o enero); Malen en duda por un golpe en el tobillo.",
+  "lectura": "La Roma parte con 57 % de victoria, 23 % de empate y 20 % del Bologna. Se esperan 1.37 goles del Bologna y 1.52 de la Roma.",
+  "riesgo": "Si Malen no llega, la Roma pierde a su referencia y el partido se cierra.",
+  "rot": "baja: los dos con su once habitual salvo las dudas.",
+  "nov": "Malen salió con un golpe ante el Monza y es duda.",
+  "liga": "Serie A",
+  "local": "Bologna",
+  "visitante": "Roma",
+  "fecha": "2026-12-04",
+  "escrito": "3 dic 2026"
+ },
+ "Besiktas|Samsunspor|2026-12-06": {
+  "tag": "Samsunspor visita Estambul sin Celil Yüksel",
+  "ctx": "Beşiktaş recibe a Samsunspor en la jornada del fin de semana. Este partido no tiene cuotas y la probabilidad es solo del modelo.",
+  "bajas": "Samsunspor: Celil Yüksel (lesión, en tratamiento); Fatih Kaya con un golpe leve, estaría listo. Beşiktaş: sin parte reciente confiable.",
+  "lectura": "Beşiktaş tiene 69 % de victoria según el modelo, 18 % de empate y 12 % de Samsunspor. Se esperan 2.0 goles locales y 1.01 visitantes.",
+  "riesgo": "Sin cuotas, la cifra depende solo del modelo y puede exagerar la ventaja local.",
+  "rot": "baja: sin rotaciones anunciadas.",
+  "liga": "Superliga de Turquía",
+  "local": "Besiktas",
+  "visitante": "Samsunspor",
+  "fecha": "2026-12-06",
+  "escrito": "3 dic 2026"
  }
 }

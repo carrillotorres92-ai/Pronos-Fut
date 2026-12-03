@@ -1,59 +1,81 @@
 {
  "general": [
   [
-   "Miércoles de doble jornada",
-   "Premier League y LaLiga juegan entre semana, con Barcelona contra Atlético y Real Sociedad contra Real Madrid como platos fuertes."
+   "Nuevo nivel Alta confianza",
+   "Cada partido muestra, cuando existe, una selección de 80 % a 90 % que supera lo típico de su liga. En la prueba fuera de muestra cumplió 84.6 % prometiendo 84.1 %."
   ],
   [
-   "Copa del Rey con rotaciones",
-   "Los equipos de Primera visitan a rivales de categorías inferiores y varios entrenadores ya anunciaron cambios en el once."
+   "Pagan poco",
+   "Un acierto de 85 % tiene cuota justa cercana a 1.19. Es un nivel de certeza, no de ganancia."
   ],
   [
-   "Cierre del Brasileirão",
-   "Última jornada en Brasil, con Flamengo ya campeón y todos los partidos a la misma hora."
+   "Copa del Rey fuera",
+   "La copa queda fuera de Alta confianza: sus selecciones altas cumplían bastante menos de lo prometido."
+  ],
+  [
+   "Bajas con cuotas",
+   "Con cuotas, las bajas solo se anotan: el mercado ya las refleja. En los partidos sin cuotas sí ajustan la probabilidad."
   ]
  ],
  "ligas": {
-  "Premier League": [
-   [
-    "Liverpool sin dos titulares",
-    "Gakpo y Gravenberch se pierden la visita de Sunderland."
-   ],
-   [
-    "Spurs con muchas bajas",
-    "Tottenham recibe al Fulham el jueves con cinco lesionados."
-   ]
-  ],
-  "LaLiga": [
-   [
-    "Clásico de la parte alta",
-    "Barcelona y Atlético llegan con cuatro bajas cada uno."
-   ],
-   [
-    "Madrid en Anoeta",
-    "El Real Madrid visita a la Real sin Bellingham, sancionado."
-   ]
-  ],
   "Liga MX": [
    [
-    "Semifinales de ida",
-    "Toluca recibe a Cruz Azul el miércoles y Monterrey a Chivas el jueves."
+    "Semifinal con bajas",
+    "Monterrey llega a la ida con varias bajas, entre ellas Andrada y Orbelín Pineda."
    ],
    [
-    "Cruz Azul mermado",
-    "La visita llega a Toluca con cuatro bajas."
+    "Liga pareja",
+    "En Liga MX el resultado y la doble oportunidad necesitan 85 % para entrar en Alta confianza."
    ]
   ],
-  "Brasileirão": [
+  "Saudi Pro League": [
    [
-    "Fiesta en el Maracaná",
-    "Flamengo despide la temporada y al técnico Leonardo Jardim ante Chapecoense."
+    "Al Hilal sin Bounou",
+    "El líder recibe a Al Diriyah sin su portero titular ni Summerville."
    ],
    [
-    "Diez partidos a la vez",
-    "La última fecha se juega toda a las 18:30 de México."
+    "Enfermería en Al Ittihad",
+    "Al Ittihad visita a Al Khaleej con media docena de lesionados, sobre todo en el medio campo."
+   ]
+  ],
+  "Premier League": [
+   [
+    "Liga pareja",
+    "En la Premier el resultado y la doble oportunidad necesitan 85 % para entrar en Alta confianza."
+   ],
+   [
+    "Spurs recupera piezas",
+    "Bergvall y Tosin vuelven para recibir a Fulham."
+   ]
+  ],
+  "Superliga de Turquía": [
+   [
+    "Galatasaray sin delanteros",
+    "Leão y Osimhen no estarán ante Rizespor."
+   ],
+   [
+    "Beşiktaş sin cuotas",
+    "El partido ante Samsunspor aún no tiene cuotas y va solo con el modelo."
+   ]
+  ],
+  "Bundesliga": [
+   [
+    "Bayern sin Kimmich",
+    "Kimmich cumple sanción y Ulreich ocupa la portería ante Paderborn."
+   ]
+  ],
+  "Ligue 1": [
+   [
+    "PSG sin dos extremos",
+    "Kvaratskhelia y Doué no viajan a Toulouse."
+   ]
+  ],
+  "Serie A": [
+   [
+    "Malen en duda",
+    "La Roma espera hasta el final por su delantero ante el Bologna."
    ]
   ]
  },
- "escrito": "2026-12-02"
+ "escrito": "2026-12-03"
 }

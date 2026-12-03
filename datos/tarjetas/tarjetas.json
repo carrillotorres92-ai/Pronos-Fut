@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T23:01",
+ "generado": "2026-12-03T06:04",
  "dias": [
   {
    "fecha": "2026-12-03",
@@ -29,7 +29,7 @@
         "Goles esperados 1.6–1.2.",
         "En esta competición pasa 43% de las veces; aquí el modelo da 56% (+13 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Tottenham sin Savio, Mudryk, Tel, Xavi Simons ni Odobert; Bergvall y Adarabioyo en duda. Fulham sin Andersen, Smith Rowe, Bobb, Antonee Robinson ni Muniz. (sin confirmar: probable)"
+        "Noticias: De Zerbi recupera a Bergvall y Tosin; Maddison por valorar. Las bajas de Fulham varían según la fuente. (sin confirmar: duda)"
        ]
       }
      ],
@@ -54,16 +54,16 @@
        "seleccion": "Gana Sevilla",
        "etiqueta": "GANA SEVILLA",
        "grupo": "Resultado",
-       "prob": 0.7839,
-       "cuota_justa": 1.28,
+       "prob": 0.7439,
+       "cuota_justa": 1.34,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Sevilla genera más: 2.4 goles esperados contra 0.7. Sevilla gana 78% de las veces según modelo; partido de goles (se esperan 3.0). Muy por encima de lo típico en la competición (54%).",
-       "peligro": "el empate (14%)",
+       "analisis": "Sevilla genera más: 2.4 goles esperados contra 0.7. Sevilla gana 74% de las veces según modelo; partido de goles (se esperan 3.0). Muy por encima de lo típico en la competición (54%).",
+       "peligro": "el empate (16%)",
        "factores": [
         "Goles esperados 0.7–2.4.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 78% (+24 pts).",
-        "Noticias: García Plaza convoca a 24 con siete canteranos y rotaciones; ocho bajas del primer equipo, entre ellas Carmona, Marcão, Alfon y Miguel Sierra, y Castrín descansa. (sin confirmar: probable)"
+        "En esta competición pasa 54% de las veces; aquí el modelo da 74% (+20 pts).",
+        "Noticias: Lista oficial de 24 con siete canteranos; fuera Fofana, Guridi, Rubén Vargas (precaución), Castrín (descanso) y los lesionados largos."
        ]
       },
       {
@@ -73,20 +73,20 @@
        "visitante": "Getafe",
        "jornada": "Jornada 3",
        "solo_modelo": false,
-       "seleccion": "Menos de 3.5 goles",
-       "etiqueta": "MENOS DE 3.5 GOLES",
-       "grupo": "Goles",
-       "prob": 0.7324,
-       "cuota_justa": 1.37,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Getafe es clara favorita: 61% de ganar. Se esperan 2.6 goles; la línea se cumple 73%. Ventaja clara.",
-       "peligro": "un gol tempranero que abra el partido",
+       "seleccion": "Gana Getafe",
+       "etiqueta": "GANA GETAFE",
+       "grupo": "Resultado",
+       "prob": 0.6258,
+       "cuota_justa": 1.6,
+       "cuota_mercado": 1.5555555555555556,
+       "riesgo": "Medio",
+       "analisis": "Getafe genera más: 2.0 goles esperados contra 0.7. Getafe gana 63% de las veces según modelo y casas; se esperan 2.7 goles. Riesgo medio: lo que la tumba es el empate (22%).",
+       "peligro": "el empate (22%)",
        "factores": [
-        "Goles esperados 0.7–1.9.",
-        "En esta competición pasa 65% de las veces; aquí el modelo da 73% (+8 pts).",
-        "Las casas movieron la cuota en contra de Getafe (65% → 61%).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Goles esperados 0.7–2.0.",
+        "En esta competición pasa 54% de las veces; aquí el modelo da 63% (+8 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Bordalás anuncia minutos para los menos habituales; Carvajal, Juanmi y Uche lesionados, Abqar disponible. (sin confirmar: probable)"
        ]
       },
       {
@@ -110,7 +110,7 @@
         "En esta competición pasa 57% de las veces; aquí el modelo da 64% (+7 pts).",
         "Las casas movieron la cuota en contra de Valencia (65% → 56%).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Aguirre deja en Valencia a Guido Rodríguez, Copete y Dimitrievski y anuncia rotaciones; Sato será titular."
+        "Noticias: Aguirre cita a 25 sin Guido Rodríguez (sancionado), Copete ni Dimitrievski; vuelven Sadiq y Foulquier."
        ]
       },
       {
@@ -123,9 +123,9 @@
        "seleccion": "Gana Osasuna",
        "etiqueta": "GANA OSASUNA",
        "grupo": "Resultado",
-       "prob": 0.665,
-       "cuota_justa": 1.5,
-       "cuota_mercado": 1.4545454545454546,
+       "prob": 0.6592,
+       "cuota_justa": 1.52,
+       "cuota_mercado": 1.4761904761904765,
        "riesgo": "Medio",
        "analisis": "Osasuna genera más: 1.9 goles esperados contra 1.1. Osasuna gana 66% de las veces según modelo y casas; se esperan 3.0 goles. Riesgo medio: lo que la tumba es el empate (20%).",
        "peligro": "el empate (20%)",
@@ -133,7 +133,7 @@
         "Goles esperados 1.1–1.9.",
         "En esta competición pasa 54% de las veces; aquí el modelo da 66% (+12 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Arrasate rotará: Rafa Fernández en la portería y Arguibide por Rosier; 20 convocados. (sin confirmar: probable)"
+        "Noticias: Lista de 20: descansan Diego Rico, Rosier y Boyomo; lesionados Aitor Fernández, Bretones y Yeboah. Arrasate rota."
        ]
       },
       {
@@ -156,7 +156,8 @@
         "Goles esperados 0.8–2.0.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 68% (+10 pts).",
         "Las casas movieron la cuota en contra de Málaga (55% → 50%).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Funes deja fuera a Alfonso Herrero, Murillo, Cajuste y Joaquín; siguen lesionados Rafita, Ochoa y Lobete."
        ]
       },
       {
@@ -169,24 +170,26 @@
        "seleccion": "Zaragoza o empate",
        "etiqueta": "ZARAGOZA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6696,
-       "cuota_justa": 1.49,
+       "prob": 0.6941,
+       "cuota_justa": 1.44,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Partido muy parejo según el modelo. Con el empate a favor, Zaragoza solo pierde 33% de las veces. Riesgo medio: lo que la tumba es una derrota de Zaragoza (33%).",
-       "peligro": "una derrota de Zaragoza (33%)",
+       "analisis": "Partido muy parejo según el modelo. Con el empate a favor, Zaragoza solo pierde 31% de las veces. Riesgo medio: lo que la tumba es una derrota de Zaragoza (31%).",
+       "peligro": "una derrota de Zaragoza (31%)",
        "factores": [
         "Goles esperados 1.3–1.2.",
-        "En esta competición pasa 46% de las veces; aquí el modelo da 67% (+21 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 46% de las veces; aquí el modelo da 69% (+24 pts).",
+        "Las casas movieron la cuota hacia Zaragoza (37% → 41%).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Zaragoza sin Tachi ni Vadillo; Burgos sin David González y con duda de Brais Martínez. Se compensan."
        ]
       }
      ],
      "n_selecciones": 6,
-     "prob_todas": 0.1108,
+     "prob_todas": 0.0923,
      "riesgos": {
-      "Bajo": 2,
-      "Medio": 4,
+      "Bajo": 1,
+      "Medio": 5,
       "Alto": 0
      }
     },
@@ -203,7 +206,7 @@
        "seleccion": "Más de 8.5 tiros a puerta",
        "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.646,
+       "prob": 0.6458,
        "cuota_justa": 1.55,
        "cuota_mercado": null,
        "riesgo": "Medio",
@@ -215,12 +218,12 @@
         "Goles esperados 1.4–1.2.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 65% (+9 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Monterrey sin Andrada, Orbelín Pineda, Erick Aguirre, Víctor Guzmán ni Cuypers; Orellano, Ocampos y Rossi en duda. En Chivas, Bryan González no viajó por una sobrecarga muscular. (sin confirmar: probable)"
+        "Noticias: Rayados sin Andrada, Pineda, Erick Aguirre y Guzmán; Cuypers en duda y Orellano, Ocampos y Rossi por pruebas. Chivas sin Bryan González. (sin confirmar: probable)"
        ]
       }
      ],
      "n_selecciones": 1,
-     "prob_todas": 0.646,
+     "prob_todas": 0.6458,
      "riesgos": {
       "Bajo": 0,
       "Medio": 1,
@@ -249,10 +252,11 @@
        "factores": [
         "Al Shabab va 8.º (17 pts, DG +6) y Al Ettifaq 7.º (19 pts, DG -1).",
         "Racha reciente: Al Shabab GEGGG, Al Ettifaq GPGEP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.8–1.3.",
+        "Goles esperados 1.8–1.4.",
         "En esta competición pasa 54% de las veces; aquí el modelo da 63% (+9 pts).",
-        "Las casas movieron la cuota en contra de Al Shabab (56% → 52%).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Las casas movieron la cuota en contra de Al Shabab (56% → 50%).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Regresa Carrasco con Al Shabab; el parte de Al Ettifaq (Dembélé, Larsson, Al-Otaibi) se contradice. (sin confirmar: duda)"
        ]
       },
       {
@@ -265,18 +269,19 @@
        "seleccion": "Al Taawoun o empate",
        "etiqueta": "AL TAAWOUN O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7786,
-       "cuota_justa": 1.28,
+       "prob": 0.774,
+       "cuota_justa": 1.29,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Al Taawoun sigue sin victorias; Abha sigue sin victorias. Con el empate a favor, Al Taawoun solo pierde 22% de las veces. Muy por encima de lo típico en la competición (66%).",
-       "peligro": "una derrota de Al Taawoun (22%)",
+       "analisis": "Al Taawoun sigue sin victorias; Abha sigue sin victorias. Con el empate a favor, Al Taawoun solo pierde 23% de las veces. Muy por encima de lo típico en la competición (66%).",
+       "peligro": "una derrota de Al Taawoun (23%)",
        "factores": [
         "Al Taawoun va 17.º (5 pts, DG -16) y Abha 18.º (3 pts, DG -13).",
         "Racha reciente: Al Taawoun EPPEP, Abha PPPEP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.0.",
-        "En esta competición pasa 66% de las veces; aquí el modelo da 78% (+12 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 66% de las veces; aquí el modelo da 77% (+12 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Abha recupera a Fekir y N'Koudou; Al Taawoun sin Saif Rajab (hombro). (sin confirmar: duda)"
        ]
       },
       {
@@ -289,23 +294,24 @@
        "seleccion": "Gana Al Hilal",
        "etiqueta": "GANA AL HILAL",
        "grupo": "Resultado",
-       "prob": 0.8427,
-       "cuota_justa": 1.19,
-       "cuota_mercado": null,
+       "prob": 0.794,
+       "cuota_justa": 1.26,
+       "cuota_mercado": 1.2105263157894737,
        "riesgo": "Bajo",
-       "analisis": "Al Hilal lidera la tabla (33 pts, +25 DG). Al Hilal gana 84% de las veces según modelo; partido de goles (se esperan 3.3). Muy por encima de lo típico en la competición (43%).",
-       "peligro": "el empate (11%)",
+       "analisis": "Al Hilal lidera la tabla (33 pts, +25 DG). Al Hilal gana 79% de las veces según modelo y casas; partido de goles (se esperan 3.6). Muy por encima de lo típico en la competición (43%).",
+       "peligro": "el empate (13%)",
        "factores": [
         "Al Hilal va 1.º (33 pts, DG +25) y Al Diriyah 9.º (16 pts, DG -3).",
         "Racha reciente: Al Hilal GGGGG, Al Diriyah EGPPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.5–0.8.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 84% (+41 pts).",
-        "Noticias: Al Hilal sin Summerville (isquiotibial, 10 a 21 días), Bouabri ni Al Habshi; regresa el capitán Salem Al-Dawsari. Se compensan."
+        "Goles esperados 2.7–0.9.",
+        "En esta competición pasa 43% de las veces; aquí el modelo da 79% (+36 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Al Hilal sin Bounou (Premios CAF), Summerville, Al Habshi ni Bouabré; vuelven Salem Al-Dawsari y Rúben Neves."
        ]
       }
      ],
      "n_selecciones": 3,
-     "prob_todas": 0.4124,
+     "prob_todas": 0.3862,
      "riesgos": {
       "Bajo": 2,
       "Medio": 1,
