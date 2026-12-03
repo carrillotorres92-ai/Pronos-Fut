@@ -2998,7 +2998,7 @@
  "Monterrey|Chivas|2026-12-03": {
   "tag": "Rayados llega a la semifinal con varias bajas; Chivas, completo",
   "ctx": "Monterrey es 6.º con 27 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5). Chivas es 1.º con 33 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5).",
-  "bajas": "Monterrey: Andrada, Orbelín Pineda, Erick Aguirre y Víctor Guzmán (fuera); Cuypers (duda). Chivas: plantel completo.",
+  "bajas": "Monterrey: Andrada, Orbelín Pineda, Erick Aguirre, Víctor Guzmán y Cuypers (lesiones); Orellano, Ocampos y Rossi en duda. Chivas: Bryan González (sobrecarga muscular).",
   "lectura": "El modelo da 41% al local, 28% al empate y 31% a la visita, con 1.4 y 1.2 goles esperados. El resultado más probable favorece a Monterrey.",
   "riesgo": "Es partido de ida de eliminatoria: el modelo da 90 minutos y no considera el marcador global.",
   "rot": "baja",
@@ -3006,7 +3006,8 @@
   "local": "Monterrey",
   "visitante": "Chivas",
   "fecha": "2026-12-03",
-  "escrito": "1 dic 2026"
+  "escrito": "2 dic 2026",
+  "nov": "Bryan González no viajó a Monterrey por una sobrecarga muscular y se pierde la ida."
  },
  "Al Khaleej|Al Ittihad|2026-12-04": {
   "tag": "Al Ittihad llega con seis jugadores entre bajas y recuperación",
@@ -3024,7 +3025,7 @@
  "Bayern Múnich|Paderborn|2026-12-04": {
   "tag": "Bayern recibe a Paderborn sin Kimmich y con una larga lista de bajas",
   "ctx": "Bayern Múnich es 2.º con 23 puntos (2 victorias, 3 empates y 0 derrotas en sus últimos 5). Paderborn es 11.º con 13 puntos (2 victorias, 2 empates y 1 derrotas en sus últimos 5).",
-  "bajas": "Bayern: Kimmich (expulsado) y Laimer (operado); siguen fuera Neuer, Musiala, Kane, Olise y Saibari. Davies podría volver a la convocatoria.",
+  "bajas": "Bayern: Kimmich (sanción), Kane, Musiala, Laimer, Saibari, Neuer y Urbig (lesiones). Paderborn: Hoffmeier, Klaas y Batista Meier en duda.",
   "lectura": "El modelo da 79% al local, 12% al empate y 9% a la visita, con 3.1 y 0.8 goles esperados. El resultado más probable favorece a Bayern Múnich.",
   "riesgo": "Kompany dijo que le faltan \"130 goles\" del plantel; la falta de gol es el mayor riesgo local.",
   "rot": "baja",
@@ -3032,7 +3033,8 @@
   "local": "Bayern Múnich",
   "visitante": "Paderborn",
   "fecha": "2026-12-04",
-  "escrito": "1 dic 2026"
+  "escrito": "2 dic 2026",
+  "nov": "Urbig salió golpeado en la Copa y se espera a Ulreich en la portería; Upamecano no tiene una lesión grave."
  },
  "Hull|Nottingham Forest|2026-12-02": {
   "tag": "Hull recibe a Forest con media defensa y medio en la enfermería",
@@ -3136,6 +3138,32 @@
   "liga": "Saudi Pro League",
   "local": "Al Nassr",
   "visitante": "Al Qadsiah",
+  "fecha": "2026-12-04",
+  "escrito": "2 dic 2026"
+ },
+ "Toulouse|PSG|2026-12-04": {
+  "tag": "El PSG visita Toulouse con Doué fuera y dos regresos por confirmar",
+  "ctx": "Partido de viernes en la Ligue 1. El campeón llega con varias piezas de ataque tocadas, y Toulouse también tiene bajas.",
+  "bajas": "PSG: Doué (lesión); Kvaratskhelia y Nuno Mendes en duda tras volver a entrenar. Toulouse: Messali y Vossah (lesiones); Nicolaisen en duda (rodilla).",
+  "lectura": "El modelo da 65% al PSG, 19% al empate y 16% al Toulouse. Espera 2.1 goles de la visita contra 1.3 del local.",
+  "riesgo": "Si Kvaratskhelia y Mendes no llegan, el PSG pierde profundidad por la izquierda.",
+  "rot": "media: el PSG administra cargas entre liga y torneos internacionales.",
+  "liga": "Ligue 1",
+  "local": "Toulouse",
+  "visitante": "PSG",
+  "fecha": "2026-12-04",
+  "escrito": "2 dic 2026"
+ },
+ "Alavés|Espanyol|2026-12-04": {
+  "tag": "Alavés recibe al Espanyol con cuatro bajas y dos dudas",
+  "ctx": "Partido de viernes en Mendizorroza que abre la jornada 15 de LaLiga.",
+  "bajas": "Alavés: Hugo Novoa (isquiotibiales), Facundo Garcés y Mikel Rodríguez (ligamento cruzado); Benavídez y Protesoni en duda. Espanyol: Kike García (lesión muscular) y Calatrava (ligamento cruzado).",
+  "lectura": "El modelo da 49% al Alavés, 28% al empate y 23% al Espanyol. Espera un partido cerrado, con 1.6 contra 0.9 goles.",
+  "riesgo": "Las dudas de Benavídez y Protesoni en el medio pueden cambiar el plan del local.",
+  "rot": "baja: partido de liga sin competición cercana para ninguno.",
+  "liga": "LaLiga",
+  "local": "Alavés",
+  "visitante": "Espanyol",
   "fecha": "2026-12-04",
   "escrito": "2 dic 2026"
  }

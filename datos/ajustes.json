@@ -1,34 +1,6 @@
 [
  {
   "liga": "CDR",
-  "local": "Sestao",
-  "visitante": "Villarreal",
-  "delta": [
-   1,
-   0,
-   -1
-  ],
-  "estado": "confirmada",
-  "fuente": "El Gol Digital; Vila-real Informació; Infobae (EFE), 2026-12-01",
-  "publicado": "2026-12-01",
-  "nota": "Íñigo Pérez confirmó las bajas de Foyth y Akhomach; el resto está disponible, pero viaja con canteranos (Albert, Sergio Barrera, Thiam, Bonafé, El Jmili) y no descarta que alguno sea titular."
- },
- {
-  "liga": "CDR",
-  "local": "Portugalete",
-  "visitante": "La Coruna",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Diario de Santiago; bet365 Noticias (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Deportivo sin Bright Ede (lesionado); Eddahchouri volvió a entrenar con normalidad."
- },
- {
-  "liga": "CDR",
   "local": "Atlético Paso",
   "visitante": "Sevilla",
   "delta": [
@@ -37,9 +9,9 @@
    0
   ],
   "estado": "probable",
-  "fuente": "El Mira https://www.elmira.es/articulo/futbol/posible-alineacion-sevilla-fc-atletico-paso-copa-rey-momento-segunda-unidad/20261201100018632007.html",
-  "publicado": "2026-12-01",
-  "nota": "Sevilla sin Carmona, Alfon y Miguel Sierra (lesiones largas); Marcão en duda. Se espera la segunda unidad."
+  "fuente": "Futeros; Diario de Sevilla (2026-12-02)",
+  "publicado": "2026-12-02",
+  "nota": "García Plaza convoca a 24 con siete canteranos y rotaciones; ocho bajas del primer equipo, entre ellas Carmona, Marcão, Alfon y Miguel Sierra, y Castrín descansa."
  },
  {
   "liga": "SAU",
@@ -70,104 +42,6 @@
   "nota": "Al Ittihad con seis bajas o en recuperación; Bergwijn y Mokhtar Ali, lesionados el 30-nov, en duda."
  },
  {
-  "liga": "E0",
-  "local": "Chelsea",
-  "visitante": "Crystal Palace",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Nation Press; thehawk.in (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Chelsea sigue sin Reece James ni João Pedro; en Palace vuelven Mateta y Yeremy Pino tras sanción."
- },
- {
-  "liga": "E0",
-  "local": "Liverpool",
-  "visitante": "Sunderland",
-  "delta": [
-   -1,
-   0,
-   1
-  ],
-  "estado": "confirmada",
-  "fuente": "Yahoo Sports; Brit Brief (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Slot confirmó que Gakpo y Gravenberch no juegan; también fuera Ekitiké, Leoni y Bradley. Sunderland sin Meunier (sanción), Xhaka, Brobbey ni Le Fée."
- },
- {
-  "liga": "E0",
-  "local": "Brentford",
-  "visitante": "Arsenal",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Arsenal Insider; Sports Mole (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Arsenal sin Saka; Rice en duda; Arteta sancionado en la banda. Brentford sin Igor Thiago (sanción) ni Callum Wilson."
- },
- {
-  "liga": "E0",
-  "local": "Newcastle",
-  "visitante": "Man United",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "The Hard Tackle https://thehardtackle.com/round-up/2026/12/01/newcastle-united-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats-3",
-  "publicado": "2026-12-01",
-  "nota": "Newcastle sin Joelinton ni Jaouen; Willock en duda. United sin Maguire (sanción), Sesko, Ugarte ni Baleba; Rashford en duda."
- },
- {
-  "liga": "E0",
-  "local": "Bournemouth",
-  "visitante": "Brighton",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Sussex Express; Squawka (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Bournemouth sin Kluivert (expulsado). Brighton sin Dunk; Vuskovic y Wieffer en duda."
- },
- {
-  "liga": "SP1",
-  "local": "Sociedad",
-  "visitante": "Real Madrid",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/01/real-sociedad-y-real-madrid-miden-sus-urgencias-en-anoeta/",
-  "publicado": "2026-12-01",
-  "nota": "Real Madrid sin Bellingham (sanción), Rodrygo, Asencio ni Endrick. Real Sociedad sin Aramburu (sanción), Barrenetxea, Yangel Herrera ni Odriozola; vuelve Zubeldia."
- },
- {
-  "liga": "SP1",
-  "local": "Barcelona",
-  "visitante": "Ath Madrid",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "confirmada",
-  "fuente": "COPE https://www.cope.es/programas/tiempo-de-juego/noticias/atletico-viaja-barcelona-pubill-cuti-romero-sorloth-lookman-20261202_3486497.html; VAVEL (2026-12-02)",
-  "publicado": "2026-12-02",
-  "nota": "Convocatorias oficiales: Barça sin Fermín (sanción), De Jong ni Bernal; Balde disponible. Atlético sin Pubill (sanción), Cuti Romero, Sorloth ni Lookman. Se compensan."
- },
- {
   "liga": "MEX",
   "local": "Monterrey",
   "visitante": "Guadalajara Chivas",
@@ -177,9 +51,9 @@
    0
   ],
   "estado": "probable",
-  "fuente": "Infobae México https://www.infobae.com/mexico/deportes/2026/12/01/hospital-rayado-los-jugadores-lesionados-para-las-semifinales-ante-chivas/",
-  "publicado": "2026-12-01",
-  "nota": "Monterrey sin Andrada, Orbelín Pineda, Erick Aguirre ni Víctor Guzmán; Cuypers en duda. Chivas con el plantel completo."
+  "fuente": "Infobae (TUDN) 2026-12-01; La Razón https://www.razon.com.mx/deportes/2026/12/02/chivas-pierde-a-un-elemento-clave-a-horas-de-enfrentar-a-rayados-no-viaja-a-monterrey/",
+  "publicado": "2026-12-02",
+  "nota": "Monterrey sin Andrada, Orbelín Pineda, Erick Aguirre, Víctor Guzmán ni Cuypers; Orellano, Ocampos y Rossi en duda. En Chivas, Bryan González no viajó por una sobrecarga muscular."
  },
  {
   "liga": "D1",
@@ -191,79 +65,9 @@
    0
   ],
   "estado": "probable",
-  "fuente": "web.de (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Bayern sin Kimmich (expulsado) ni Laimer (operado), además de Neuer, Musiala, Kane y Olise; Davies podría volver."
- },
- {
-  "liga": "USA",
-  "local": "New England Revolution",
-  "visitante": "Philadelphia Union",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "Greenwich Time (AP), 2026-12-01",
-  "publicado": "2026-12-01",
-  "nota": "New England sin Panayotou, Yow ni Campana; Philadelphia sin Sery Larsen, Andre Blake ni Bedoya (lesionados)."
- },
- {
-  "liga": "MEX",
-  "local": "Toluca",
-  "visitante": "Cruz Azul",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "SoyFútbol; Informador (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Partido de ida. Ocho jugadores de Toluca viajan a Qatar después de este partido: afecta a la vuelta, no a la ida. En Cruz Azul, Amaury García en duda. Cruz Azul también sin Mateo Levy, Cristian Jiménez ni Amaury Morales."
- },
- {
-  "liga": "E0",
-  "local": "Man City",
-  "visitante": "Leeds",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "fuente": "The False 9; Yorkshire Evening Post (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Leeds sin Bogle (sancionado); Rodon disponible. En City vuelve Semenyo y Cherki quedó fuera de la convocatoria."
- },
- {
-  "liga": "E0",
-  "local": "Hull",
-  "visitante": "Nott'm Forest",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "confirmada",
-  "fuente": "Premier League News Now; The False 9 (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Hull sin Iroegbunam (operado), Targett, Morita, Matazo ni Gelhardt; Coyle podría volver. Forest sin Domínguez ni Savona, según Glasner."
- },
- {
-  "liga": "E0",
-  "local": "Aston Villa",
-  "visitante": "Everton",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "confirmada",
-  "fuente": "Express & Star; Sports Mole (2026-12-01)",
-  "publicado": "2026-12-01",
-  "nota": "Villa sin Onana ni Ruggeri (confirmado por Emery); Wan-Bissaka en duda. Everton sin Tarkowski (sancionado) ni Nørgaard."
+  "fuente": "bundesliga.com; Spox; ran.de (2026-12-02)",
+  "publicado": "2026-12-02",
+  "nota": "Bayern sin Kimmich (sanción), Kane, Musiala, Laimer, Saibari ni Neuer; Urbig fuera tras un golpe, jugaría Ulreich. Upamecano sin lesión grave. En Paderborn, Hoffmeier, Klaas y Batista Meier en duda."
  },
  {
   "liga": "E0",
@@ -278,20 +82,6 @@
   "publicado": "2026-12-02",
   "fuente": "Football365; LiveScore; Spurs Web (2026-12-02)",
   "nota": "Tottenham sin Savio, Mudryk, Tel, Xavi Simons ni Odobert; Bergvall y Adarabioyo en duda. Fulham sin Andersen, Smith Rowe, Bobb, Antonee Robinson ni Muniz."
- },
- {
-  "liga": "BRA",
-  "local": "Flamengo RJ",
-  "visitante": "Chapecoense-SC",
-  "delta": [
-   0,
-   0,
-   0
-  ],
-  "estado": "probable",
-  "publicado": "2026-12-02",
-  "fuente": "Coluna do Fla https://colunadofla.com/2026/12/escalacoes-desfalques-e-onde-assistir-saiba-tudo-sobre-jogo-do-flamengo-x-chapecoense-pelo-brasileirao",
-  "nota": "Flamengo ya campeón, sin Gonzalo Plata; Léo Pereira y Bruno Henrique en duda. Chapecoense, descendido, sin Bruno Pacheco ni Camilo (sanción) y con cuatro lesionados."
  },
  {
   "liga": "CDR",
@@ -334,5 +124,61 @@
   "publicado": "2026-12-01",
   "fuente": "africasoccer.com; Goal",
   "nota": "Al Nassr sin Coman (isquiotibial) y con Iñigo Martínez tocado. En Al Qadsiah vuelve Retegui."
+ },
+ {
+  "liga": "F1",
+  "local": "Toulouse",
+  "visitante": "Paris SG",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "probable",
+  "publicado": "2026-12-02",
+  "fuente": "Yahoo Sports; foot-sur7.fr (2026-12-02)",
+  "nota": "PSG sin Doué (lesión seria); Kvaratskhelia y Nuno Mendes vuelven a entrenar, en duda. Toulouse sin Messali ni Vossah; Nicolaisen en duda."
+ },
+ {
+  "liga": "SP1",
+  "local": "Alaves",
+  "visitante": "Espanol",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "probable",
+  "publicado": "2026-12-02",
+  "fuente": "FútbolFantasy https://www.futbolfantasy.com/laliga/noticias/156129-el-alaves-inicia-la-preparacion-del-espanyol-con-las-mismas-cuatro-bajas",
+  "nota": "Alavés sin Hugo Novoa, Facundo Garcés ni Mikel Rodríguez; Benavídez y Protesoni en duda. Espanyol sin Kike García ni Calatrava."
+ },
+ {
+  "liga": "T1",
+  "local": "Galatasaray",
+  "visitante": "Rizespor",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "rumor",
+  "publicado": "2026-12-02",
+  "fuente": "sakat-ve-cezali.com y prensa turca (2026-12-02)",
+  "nota": "Galatasaray con Sallai, Osimhen y Torreira lesionados según listas no oficiales; Rizespor sin Mihaila, Bozdoğan ni Alikulov."
+ },
+ {
+  "liga": "I1",
+  "local": "Bologna",
+  "visitante": "Roma",
+  "delta": [
+   0,
+   0,
+   0
+  ],
+  "estado": "rumor",
+  "publicado": "2026-12-02",
+  "fuente": "Sisal (previa fantacalcio, jornada 14)",
+  "nota": "Bologna sin Happonen, De Silvestri, Holm, El Azzouzi ni Enem; Roma sin bajas reportadas."
  }
 ]
