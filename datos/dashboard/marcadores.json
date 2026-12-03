@@ -3279,70 +3279,34 @@
   "partido": "USA-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1207
- },
- {
-  "partido": "USA-01",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1042
- },
- {
-  "partido": "USA-01",
-  "orden": 3,
-  "marcador": "0-1",
-  "prob": 0.0897
- },
- {
-  "partido": "USA-01",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0879
- },
- {
-  "partido": "USA-01",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0753
- },
- {
-  "partido": "USA-01",
-  "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0721
- },
- {
-  "partido": "USA-02",
-  "orden": 1,
-  "marcador": "1-1",
   "prob": 0.0847
  },
  {
-  "partido": "USA-02",
+  "partido": "USA-01",
   "orden": 2,
   "marcador": "2-1",
   "prob": 0.0834
  },
  {
-  "partido": "USA-02",
+  "partido": "USA-01",
   "orden": 3,
   "marcador": "1-2",
   "prob": 0.0744
  },
  {
-  "partido": "USA-02",
+  "partido": "USA-01",
   "orden": 4,
   "marcador": "2-2",
   "prob": 0.0715
  },
  {
-  "partido": "USA-02",
+  "partido": "USA-01",
   "orden": 5,
   "marcador": "3-1",
   "prob": 0.0535
  },
  {
-  "partido": "USA-02",
+  "partido": "USA-01",
   "orden": 6,
   "marcador": "1-0",
   "prob": 0.0526
