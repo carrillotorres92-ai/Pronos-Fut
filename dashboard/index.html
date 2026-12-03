@@ -614,6 +614,46 @@ span.lx-crest { border-radius: 50%; background: var(--color-bg); border: 1px sol
 .lx-ana-mini { display: grid; gap: 8px; align-content: start; }
 .lx-ana-mini p { margin: 0; color: var(--lx-mute); font-size: var(--lx-fs-cap); }
 @media (max-width: 560px) { .lx-ana-txt div { grid-template-columns: 1fr; gap: 2px; } }
+/* 24-nov-2026: tarjetas de recomendación (círculo de confianza, cuota y evidencia) y generador de parlays */
+.lx-rcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); }
+.lx-rc { display: grid; gap: 10px; align-content: start; padding: 14px 16px; border-radius: 20px; background: var(--lx-card); border: 1px solid var(--lx-line); min-width: 0; }
+.lx-rc.borde { box-shadow: inset 3px 0 0 var(--lx-orange); }
+.lx-rc-top { display: flex; align-items: center; gap: 8px; font-size: var(--lx-fs-cap); color: var(--lx-mute); }
+.lx-rc-top .liga { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lx-rc-ico { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--lx-line); background: transparent; color: var(--lx-white); cursor: pointer; font: inherit; font-size: 15px; line-height: 1; display: grid; place-items: center; padding: 0; }
+.lx-rc-ico[aria-pressed="true"] { background: var(--lx-lime); color: var(--lx-lime-ink); border-color: transparent; }
+.lx-rc-eq { display: flex; align-items: center; gap: 6px; font-weight: 700; min-width: 0; flex-wrap: wrap; }
+.lx-rc-eq .vs { color: var(--lx-mute); font-weight: 400; font-size: var(--lx-fs-cap); }
+.lx-rc-mid { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.lx-rc-mid small { display: block; color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .9); }
+.lx-rc-sel { font-weight: 700; line-height: 1.25; }
+.lx-rc-odds { text-align: right; font-variant-numeric: tabular-nums; }
+.lx-rc-odds b { display: block; font-size: 1.1em; }
+.lx-rc-ev { display: inline-block; margin-top: 3px; padding: 1px 7px; border-radius: 999px; font-size: calc(var(--lx-fs-cap) * .85); border: 1px solid var(--lx-line); }
+.lx-rc-ev.pos { color: var(--lx-lime); border-color: var(--lx-lime); }
+.lx-rc-ev.neg { color: var(--lx-orange); border-color: var(--lx-orange); }
+.lx-ring { width: 54px; height: 54px; position: relative; flex: none; }
+.lx-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.lx-ring span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.lx-rc-box { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.lx-rc-box > div { border: 1px solid var(--lx-line); border-radius: 12px; padding: 6px 4px; display: grid; gap: 3px; justify-items: center; text-align: center; min-width: 0; }
+.lx-rc-box small { font-size: calc(var(--lx-fs-cap) * .8); color: var(--lx-mute); line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.lx-rc-box b { font-variant-numeric: tabular-nums; font-size: calc(var(--lx-fs-cap) * 1.05); padding: 1px 6px; border-radius: 6px; }
+.lx-rc-box b.alto { background: color-mix(in srgb, var(--lx-lime) 22%, transparent); }
+.lx-rc-box b.medio { background: color-mix(in srgb, var(--lx-orange) 22%, transparent); }
+.lx-rc-box b.bajo { background: color-mix(in srgb, var(--lx-red) 22%, transparent); }
+.lx-rc-pie { font-size: calc(var(--lx-fs-cap) * .85); color: var(--lx-mute); margin: 0; }
+.lx-gen-ligas { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: var(--cds-gap-sm); }
+.lx-gen-ligas label { display: inline-flex; gap: 6px; align-items: center; font-size: var(--lx-fs-cap); cursor: pointer; }
+.lx-gen-out { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); }
+.lx-gen-p { display: grid; gap: 8px; align-content: start; padding: 14px 16px; border-radius: 20px; border: 1px solid var(--lx-line); background: var(--lx-card); }
+.lx-gen-p.bajo { box-shadow: inset 3px 0 0 var(--lx-lime); }
+.lx-gen-p.medio { box-shadow: inset 3px 0 0 var(--lx-orange); }
+.lx-gen-p.alto { box-shadow: inset 3px 0 0 var(--lx-red); }
+.lx-gen-p h3 { margin: 0; }
+.lx-gen-p ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.lx-gen-p li small { display: block; color: var(--lx-mute); font-size: calc(var(--lx-fs-cap) * .9); }
+@media (max-width: 560px) { .lx-rc-box { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 
 <div class="lx">
@@ -725,19 +765,27 @@ span.lx-crest { border-radius: 50%; background: var(--color-bg); border: 1px sol
 
   <section id="pronosticos" class="lx-combos" hidden>
     <section class="lx-card" id="recomendaciones">
-      <h2>Recomendación por partido</h2>
-      <p class="lx-note lx-wide">Una selección por partido: entre las que tienen de 55% a 85% de probabilidad, la que más se aparta de lo típico en su liga (columna «Típico»). Mercados considerados: resultado, doble oportunidad, goles, ambos marcan y tiros a puerta. Córners y amarillas quedan fuera porque su pronóstico por partido casi no mejora la media de la liga. Las probabilidades no le ganan al mercado en los backtests: es una referencia, no una invitación a apostar. Si apuestas, hazlo con montos que puedas perder.</p>
+      <h2>Recomendaciones</h2>
+      <p class="lx-note lx-wide">Hasta dos selecciones por partido, con la misma regla del «Mejor pronóstico» del sitio: de 55% a 85% de probabilidad, primero las que superan por 3 puntos o más a lo típico de su liga. El círculo es la confianza (probabilidad del modelo y el mercado). Abajo, la evidencia: el promedio del dato que decide la selección, en cuántos de sus últimos 10 partidos se cumplió para cada equipo (visto desde ese equipo: para «Barcelona: más de 1.5 goles», el rival cuenta cuántas veces recibió 2 o más) y en sus enfrentamientos directos. Verde 70% o más, naranja 50–70%, rojo menos de 50%. Cuota justa = 1 ÷ probabilidad; la de la casa y el valor esperado (EV) solo existen en el resultado 1X2. «+» la suma a «Mi lista»; ▦ abre el partido. Son probabilidades, no consejos de apuesta.</p>
       <div class="lx-controls">
         <label>Liga<select class="lx-select" id="lx-rec-liga" aria-label="Liga de las recomendaciones"></select></label>
         <label>Fecha<select class="lx-select" id="lx-rec-fecha" aria-label="Fecha de las recomendaciones"></select></label>
       </div>
       <div class="lx-combo-kpis" id="lx-rec-real" data-source="rendimiento"></div>
-      <div class="lx-table-wrap" style="margin-top: var(--cds-gap-md)">
-        <table class="lx-table" id="lx-rec" data-source="mercados" data-row-key="sel">
-          <thead><tr><th data-field="partido">Partido</th><th data-field="mercado">Selección</th><th class="num" data-field="prob">Prob.</th><th class="num" data-field="base">Típico</th><th class="num" data-field="cuota_justa">Cuota justa</th><th class="num" data-field="cuota">Cuota mercado</th><th><span class="lx-sr">Mi lista</span></th></tr></thead>
-          <tbody></tbody>
-        </table>
+      <div class="lx-rcards" id="lx-rcards" data-source="recomendaciones"></div>
+    </section>
+
+    <section class="lx-card" id="generador">
+      <h2>Generador de parlays</h2>
+      <p class="lx-note lx-wide">Elige las ligas y toca «Generar»: arma tres combinaciones de hasta 5 selecciones, una por partido de los próximos 4 días, por nivel de riesgo (bajo: cada selección de 78% a 93%; medio: 62–78%; alto: 48–62%), con más peso a las que más superan lo típico de su liga y como máximo dos del mismo tipo. Cada clic sale distinto. Las de jugador cuentan solo si es titular (se usan jugadores con 75% o más de ser titulares).</p>
+      <div class="lx-gen-ligas" id="lx-gen-ligas" data-source="partidos"></div>
+      <div class="lx-controls">
+        <button type="button" class="lx-btn" id="lx-gen-btn">Generar</button>
+        <button type="button" class="lx-btn" id="lx-gen-todas">Todas las ligas</button>
+        <button type="button" class="lx-btn" id="lx-gen-limpiar">Limpiar</button>
       </div>
+      <p class="lx-note" id="lx-gen-ayuda" aria-live="polite"></p>
+      <div class="lx-gen-out" id="lx-gen-out" data-source="mercados"></div>
     </section>
 
     <section class="lx-card" id="constructor">
@@ -1675,6 +1723,13 @@ dash.calc('por_liga', {
       n.append(mark(el('p', 'lx-news', p.nota), 'partidos', 'nota', where));
       box.append(n);
     }
+    if (p.eliminatoria) {
+      const n = card('Eliminatoria', fuente === 'mercado'
+        ? 'Partido de vuelta. Las cuotas ya reflejan el marcador global.'
+        : 'Partido de vuelta: la probabilidad considera el marcador global (menos empates si alguien debe remontar).', 'eliminatoria');
+      n.append(mark(el('p', 'lx-news', p.eliminatoria), 'partidos', 'eliminatoria', where));
+      box.append(n);
+    }
   }
 
   // ---- Pronósticos: recomendación por partido, constructor y mi lista ----
@@ -1683,7 +1738,7 @@ dash.calc('por_liga', {
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   };
   const GRUPOS = ['Resultado', 'Doble oportunidad', 'Empate no válido', 'Hándicap', 'Goles', 'Goles por equipo', 'Ambos marcan', 'Marcador exacto',
-    '1er tiempo', '2º tiempo', 'Descanso/final', 'Tiros a puerta', 'Córners', 'Amarillas', 'Jugadores'];
+    '1er tiempo', '2º tiempo', 'Descanso/final', 'Tiros a puerta', 'Córners', 'Córners por equipo', 'Amarillas', 'Jugadores'];
   const ui = { recLiga: '', recFecha: null, consLiga: null, consId: null };
   const esRec = (r) => r.recomendada === true || r.recomendada === 'true';
   const miLista = () => {
@@ -1725,40 +1780,129 @@ dash.calc('por_liga', {
     return b;
   }
 
+  const anillo = (prob) => {
+    const r = 23, c = 2 * Math.PI * r, v = Math.max(0, Math.min(1, prob));
+    const w = el('div', 'lx-ring');
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 54 54');
+    svg.setAttribute('aria-hidden', 'true');
+    const circ = (color, dash) => {
+      const k = document.createElementNS(ns, 'circle');
+      k.setAttribute('cx', '27'); k.setAttribute('cy', '27'); k.setAttribute('r', String(r));
+      k.setAttribute('fill', 'none'); k.setAttribute('stroke', color); k.setAttribute('stroke-width', '5');
+      if (dash != null) { k.setAttribute('stroke-dasharray', dash + ' ' + c); k.setAttribute('stroke-linecap', 'round'); }
+      return k;
+    };
+    svg.append(circ('var(--lx-line)'), circ(v >= 0.7 ? 'var(--lx-lime)' : v >= 0.6 ? 'var(--lx-orange)' : 'var(--lx-red)', (v * c).toFixed(1)));
+    w.append(svg);
+    return w;
+  };
+  const nivel = (h, n) => (!n ? '' : h / n >= 0.7 ? 'alto' : h / n >= 0.5 ? 'medio' : 'bajo');
+  const corto = (t) => { const w = String(t).split(/\s+/); return w.length > 1 && w[0].length <= 3 ? w.slice(0, 2).join(' ') : w[0]; };
+  function cajaRc(label, valor, cls, title, where, field) {
+    const d = el('div');
+    if (title) d.title = title;
+    const b = el('b', cls || null, valor);
+    if (field) mark(b, 'recomendaciones', field, where);
+    d.append(el('small', null, label), b);
+    return d;
+  }
+  function verPartido(r) {
+    state.liga = r.liga;
+    state.id = r.id;
+    dash.setLink('p-' + r.id);
+    draw();
+    window.scrollTo({ top: 0, behavior: quieto.matches ? 'auto' : 'smooth' });
+  }
+
   function drawRec(Mk, R) {
-    const tb = document.querySelector('#lx-rec tbody');
-    tb.replaceChildren();
+    const cajaR = document.getElementById('lx-rcards');
+    const RC = dash.data('recomendaciones');
     const selLiga = document.getElementById('lx-rec-liga');
     const selFecha = document.getElementById('lx-rec-fecha');
-    if (Mk.status !== 'ok') { tb.classList.add('dash-skeleton'); return; }
-    tb.classList.remove('dash-skeleton');
-    const recs = Mk.data.filter(esRec);
-    const rank = (n) => (ORDEN.indexOf(n) === -1 ? 99 : ORDEN.indexOf(n));
-    const ligas = [...new Set(recs.map((r) => r.liga))].sort((a, b) => rank(a) - rank(b));
-    const fechas = [...new Set(recs.map((r) => fechaCorta(r.fecha)))].sort();
-    if (ui.recFecha === null) ui.recFecha = fechas.includes(hoyLocal()) ? hoyLocal() : '';
-    if (ui.recLiga && !ligas.includes(ui.recLiga)) ui.recLiga = '';
-    if (ui.recFecha && !fechas.includes(ui.recFecha)) ui.recFecha = '';
-    fillSelect(selLiga, [['', 'Todas las ligas'], ...ligas.map((l) => [l, l])], ui.recLiga);
-    fillSelect(selFecha, [['', 'Todas las fechas'], ...fechas.map((f) => [f, fmtFecha(f) + (f === hoyLocal() ? ' (hoy)' : '')])], ui.recFecha);
-    const lista = miLista();
-    recs.filter((r) => (!ui.recLiga || r.liga === ui.recLiga) && (!ui.recFecha || fechaCorta(r.fecha) === ui.recFecha))
-      .sort((a, b) => fechaCorta(a.fecha).localeCompare(fechaCorta(b.fecha)) || rank(a.liga) - rank(b.liga) || String(a.id).localeCompare(String(b.id)))
-      .forEach((r) => {
-        const tr = el('tr');
-        tr.dataset.key = r.sel;
-        const act = el('td');
-        act.append(addBtn(r.sel, lista.includes(r.sel), 'En mi lista ✓', '+ Añadir'));
-        tr.append(partidoCell(r), el('td', null, r.mercado), el('td', 'num', pct(Number(r.prob))), el('td', 'num', pct(Number(r.base))),
-          el('td', 'num', dec2(Number(r.cuota_justa))), el('td', 'num', cuotaTxt(r.cuota)), act);
-        tb.append(tr);
+    cajaR.replaceChildren();
+    if (RC.status !== 'ok') { cajaR.classList.add('dash-skeleton'); }
+    else {
+      cajaR.classList.remove('dash-skeleton');
+      const recs = RC.data;
+      const rank = (n) => (ORDEN.indexOf(n) === -1 ? 99 : ORDEN.indexOf(n));
+      const ligas = [...new Set(recs.map((r) => r.liga))].sort((a, b) => rank(a) - rank(b));
+      const fechas = [...new Set(recs.map((r) => fechaCorta(r.fecha)))].sort();
+      if (ui.recFecha === null) ui.recFecha = fechas.includes(hoyLocal()) ? hoyLocal() : (fechas[0] || '');
+      if (ui.recLiga && !ligas.includes(ui.recLiga)) ui.recLiga = '';
+      if (ui.recFecha && !fechas.includes(ui.recFecha)) ui.recFecha = '';
+      fillSelect(selLiga, [['', 'Todas las ligas'], ...ligas.map((l) => [l, l])], ui.recLiga);
+      fillSelect(selFecha, [['', 'Todas las fechas'], ...fechas.map((f) => [f, fmtFecha(f) + (f === hoyLocal() ? ' (hoy)' : '')])], ui.recFecha);
+      const lista = miLista();
+      const vis = recs.filter((r) => (!ui.recLiga || r.liga === ui.recLiga) && (!ui.recFecha || fechaCorta(r.fecha) === ui.recFecha))
+        .sort((a, b) => fechaCorta(a.fecha).localeCompare(fechaCorta(b.fecha)) || String(a.hora || '').localeCompare(String(b.hora || '')) || Number(b.confianza) - Number(a.confianza));
+      vis.forEach((r) => {
+        const w = 'rid=' + encodeURIComponent(r.rid);
+        const c = el('article', 'lx-rc' + (Number(r.ventaja) >= 0.15 ? ' borde' : ''));
+        c.id = 'rc-' + slug(r.rid);
+        const top = el('div', 'lx-rc-top');
+        top.append(el('span', null, r.hora || fmtFecha(r.fecha)), el('span', 'liga', r.liga + ' · ' + fmtFecha(r.fecha)));
+        const en = lista.includes(r.rid);
+        const mas = el('button', 'lx-rc-ico', en ? '✓' : '+');
+        mas.type = 'button';
+        mas.setAttribute('aria-pressed', String(en));
+        mas.setAttribute('aria-label', en ? 'Quitar de mi lista' : 'Añadir a mi lista');
+        mas.title = en ? 'En mi lista (toca para quitar)' : 'Añadir a mi lista';
+        mas.addEventListener('click', () => toggleSel(r.rid));
+        const ver = el('button', 'lx-rc-ico', '▦');
+        ver.type = 'button';
+        ver.setAttribute('aria-label', 'Ver el pronóstico completo del partido');
+        ver.title = 'Ver el pronóstico completo';
+        ver.addEventListener('click', () => verPartido(r));
+        top.append(mas, ver);
+        const eq = el('div', 'lx-rc-eq');
+        eq.append(crest(r.local, 22), el('span', null, r.local), el('span', 'vs', 'vs'), crest(r.visitante, 22), el('span', null, r.visitante));
+        const mid = el('div', 'lx-rc-mid');
+        const ring = anillo(Number(r.prob));
+        ring.append(mark(el('span', null, String(r.confianza)), 'recomendaciones', 'confianza', w));
+        const sel = el('div');
+        sel.append(el('small', null, 'Pronóstico'), mark(el('div', 'lx-rc-sel', r.mercado), 'recomendaciones', 'mercado', w),
+          el('small', null, 'Típico en la liga ' + pct(Number(r.base))));
+        const odds = el('div', 'lx-rc-odds');
+        odds.append(el('small', null, r.cuota ? 'Cuota casa' : 'Cuota justa'),
+          mark(el('b', null, dec2(Number(r.cuota || r.cuota_justa))), 'recomendaciones', r.cuota ? 'cuota' : 'cuota_justa', w));
+        if (r.ev != null && r.ev !== '') {
+          const ev = Number(r.ev);
+          odds.append(mark(el('span', 'lx-rc-ev ' + (ev >= 0 ? 'pos' : 'neg'), (ev >= 0 ? '+' : '') + pct1(ev) + ' EV'), 'recomendaciones', 'ev', w));
+        } else {
+          odds.append(el('span', 'lx-rc-ev', 'sin cuota de casa'));
+        }
+        mid.append(ring, sel, odds);
+        const bx = el('div', 'lx-rc-box');
+        const num = (v, d) => (v == null || v === '' ? '—' : d3.format(d)(Number(v)));
+        const frac = (h, n) => (n > 0 && h != null && h !== '' ? h + '/' + n : '—');
+        const lab = r.a_favor === 'visitante' ? corto(r.visitante) : r.a_favor === 'local' ? corto(r.local) : 'Partido';
+        bx.append(cajaRc('Prom. ' + lab, num(r.promedio, '.2~f'), null, r.dato + ': promedio en los últimos 10' + (r.a_favor === 'partido' ? ' de ambos equipos' : ''), w, 'promedio'));
+        const tl = r.a_favor === 'visitante' ? 'rival de ' + r.visitante : 'a favor de la selección';
+        const tv = r.a_favor === 'local' ? 'rival de ' + r.local : 'a favor de la selección';
+        bx.append(cajaRc(corto(r.local) + ' L10', frac(r.l10_local, Number(r.n_local)), nivel(Number(r.l10_local), Number(r.n_local)),
+          r.local + ': partidos (de sus últimos ' + r.n_local + ') que cumplen la condición, ' + (r.a_favor === 'partido' ? 'en su partido' : tl), w, 'l10_local'));
+        if (r.rival_concede != null && r.rival_concede !== '') {
+          const quien = r.a_favor === 'local' ? r.visitante : r.local;
+          const rv = el('div');
+          rv.title = quien + ': goles que recibe por partido y partidos (de sus últimos 10) en que cumplió la condición como rival';
+          const hh = r.a_favor === 'local' ? r.l10_visita : r.l10_local, nn = r.a_favor === 'local' ? Number(r.n_visita) : Number(r.n_local);
+          rv.append(el('small', null, 'Rival permite / L10'),
+            el('b', null, num(r.rival_concede, '.1f')),
+            mark(el('b', nivel(Number(hh), nn) || null, frac(hh, nn)), 'recomendaciones', r.a_favor === 'local' ? 'l10_visita' : 'l10_local', w));
+          // con «rival permite», la caja del rival reemplaza a la de su L10 simple
+          if (r.a_favor === 'local') bx.append(rv);
+          else { bx.lastChild.replaceWith(rv); bx.append(cajaRc(corto(r.visitante) + ' L10', frac(r.l10_visita, Number(r.n_visita)), nivel(Number(r.l10_visita), Number(r.n_visita)), r.visitante + ': partidos (de sus últimos ' + r.n_visita + ') que cumplen la condición', w, 'l10_visita')); }
+        } else {
+          bx.append(cajaRc(corto(r.visitante) + ' L10', frac(r.l10_visita, Number(r.n_visita)), nivel(Number(r.l10_visita), Number(r.n_visita)),
+            r.visitante + ': partidos (de sus últimos ' + r.n_visita + ') que cumplen la condición, ' + (r.a_favor === 'partido' ? 'en su partido' : tv), w, 'l10_visita'));
+        }
+        bx.append(cajaRc('H2H', frac(r.h2h, Number(r.n_h2h)), nivel(Number(r.h2h), Number(r.n_h2h)), 'Enfrentamientos directos en los datos (hasta 10, cualquier sede)', w, 'h2h'));
+        c.append(top, eq, mid, bx);
+        cajaR.append(c);
       });
-    if (!tb.children.length) {
-      const tr = el('tr');
-      const td = el('td', 'lx-note', 'No hay recomendaciones con estos filtros.');
-      td.colSpan = 7;
-      tr.append(td);
-      tb.append(tr);
+      if (!vis.length) cajaR.append(el('p', 'lx-note', 'No hay recomendaciones con estos filtros.'));
     }
     // rendimiento real de las recomendaciones ya jugadas
     const box = document.getElementById('lx-rec-real');
@@ -1852,7 +1996,7 @@ dash.calc('por_liga', {
     const sels = miLista().map((s) => bySel.get(s)).filter(Boolean);
     if (!sels.length) {
       const tr = el('tr');
-      const td = el('td', 'lx-note', 'Tu lista está vacía: añade selecciones desde la recomendación por partido o desde «Arma tu lista».');
+      const td = el('td', 'lx-note', 'Tu lista está vacía: añade selecciones desde las recomendaciones, el generador de parlays o «Arma tu lista».');
       td.colSpan = 6;
       tr.append(td);
       tb.append(tr);
@@ -1923,6 +2067,119 @@ dash.calc('por_liga', {
     const ok = () => { b.textContent = 'Copiado ✓'; setTimeout(() => { b.textContent = 'Copiar código'; }, 2000); };
     const manual = () => { t.focus(); t.select(); b.textContent = 'Selecciónalo y cópialo'; };
     try { navigator.clipboard.writeText(t.value).then(ok, manual); } catch (err) { manual(); }
+  });
+
+  // ---- Generador de parlays (24-nov-2026; misma lógica que el generador del sitio) ----
+  const BANDAS = [['Riesgo bajo', 'bajo', 0.78, 0.93], ['Riesgo medio', 'medio', 0.62, 0.78], ['Riesgo alto', 'alto', 0.48, 0.62]];
+  const GRUPOS_GEN = new Set(['Resultado', 'Doble oportunidad', 'Goles', 'Ambos marcan', 'Goles por equipo', 'Hándicap', 'Córners', 'Tiros a puerta', 'Amarillas', '1er tiempo', '2º tiempo', 'Córners por equipo']);
+  const gen = { ligas: null, anteriores: {}, res: [] };
+  const inicio = (p) => new Date(String(p.fecha).slice(0, 10) + 'T' + (p.hora || '23:59') + ':00-06:00').getTime();
+  function genCandidatos(ligas) {
+    const P = dash.data('partidos'), Mk = dash.data('mercados'), J = dash.data('jugadores');
+    if (P.status !== 'ok' || Mk.status !== 'ok') return null;
+    const ahora = Date.now(), hasta = ahora + 4 * 864e5;
+    const porId = new Map(P.data.filter((p) => ligas.has(p.liga) && inicio(p) > ahora && inicio(p) <= hasta).map((p) => [p.id, p]));
+    const tit = new Map(J.status === 'ok' ? J.data.map((j) => [String(j.jid), Number(j.p_titular)]) : []);
+    const out = [];
+    for (const m of Mk.data) {
+      const p = porId.get(m.id);
+      if (!p || m.base == null || m.base === '') continue;
+      if (m.grupo === 'Jugadores') {
+        if (!/anota \(si es titular\)$|1 o más tiros a puerta \(si es titular\)$/.test(String(m.mercado))) continue;
+        const pid = String(m.sel).split('|j:')[1]?.split(':')[0];
+        if (!((tit.get(m.id + '|' + pid) || 0) >= 0.75)) continue;
+      } else if (!GRUPOS_GEN.has(m.grupo)) continue;
+      out.push({ sel: m.sel, id: m.id, liga: p.liga, fecha: p.fecha, hora: p.hora, partido: p.local + ' – ' + p.visitante, grupo: m.grupo, mercado: m.mercado, prob: Number(m.prob), base: Number(m.base) });
+    }
+    return out;
+  }
+  function genArmar(cands, lo, hi, riesgo) {
+    const porPartido = new Map();
+    for (const c of cands) if (c.prob >= lo && c.prob < hi) porPartido.set(c.id, [...(porPartido.get(c.id) || []), c]);
+    const ventaja = (c) => Math.max(0.005, c.prob - c.base + 0.03);
+    const sorteo = (c) => -Math.log(Math.random()) / ventaja(c);
+    const intento = () => {
+      const conClave = (v) => v.map((c) => ({ c, k: sorteo(c) })).sort((a, b) => a.k - b.k);
+      const partidos = [...porPartido.values()].map(conClave).sort((a, b) => a[0].k - b[0].k).map((v) => v.map((x) => x.c));
+      const elegidas = [], porGrupo = {};
+      for (const v of partidos) {
+        const c = v.find((x) => (porGrupo[x.grupo] || 0) < 2);
+        if (!c) continue;
+        elegidas.push(c); porGrupo[c.grupo] = (porGrupo[c.grupo] || 0) + 1;
+        if (elegidas.length === 5) break;
+      }
+      return elegidas;
+    };
+    const firma = (v) => v.map((x) => x.sel).sort().join('#');
+    let mejor = intento();
+    for (let i = 0; i < 12 && firma(mejor) === gen.anteriores[riesgo]; i++) mejor = intento();
+    gen.anteriores[riesgo] = firma(mejor);
+    return mejor;
+  }
+  function genElegidas() { return new Set([...document.querySelectorAll('#lx-gen-ligas input:checked')].map((i) => i.value)); }
+  function drawGenerador() {
+    const caja = document.getElementById('lx-gen-ligas');
+    const P = dash.data('partidos');
+    if (P.status !== 'ok') { caja.classList.add('dash-skeleton'); return; }
+    caja.classList.remove('dash-skeleton');
+    const rank = (n) => (ORDEN.indexOf(n) === -1 ? 99 : ORDEN.indexOf(n));
+    const ligas = [...new Set(P.data.map((p) => p.liga))].sort((a, b) => rank(a) - rank(b));
+    if (gen.ligas !== ligas.join('|')) {
+      const antes = genElegidas();
+      gen.ligas = ligas.join('|');
+      caja.replaceChildren(...ligas.map((l) => {
+        const lab = el('label');
+        const i = el('input');
+        i.type = 'checkbox';
+        i.value = l;
+        i.checked = antes.has(l);
+        lab.append(i, document.createTextNode(l));
+        return lab;
+      }));
+    }
+    const out = document.getElementById('lx-gen-out');
+    out.replaceChildren();
+    const lista = miLista();
+    gen.res.forEach((p) => {
+      const c = el('article', 'lx-gen-p ' + p.riesgo);
+      const pr = p.sels.reduce((a, x) => a * x.prob, 1);
+      c.append(el('h3', null, p.nombre), el('p', 'lx-note', pct1(pr) + ' de acertar las ' + p.sels.length + ' · cuota justa ' + dec2(1 / pr)));
+      const ol = el('ol');
+      p.sels.forEach((x) => {
+        const li = el('li');
+        li.append(mark(el('span', null, x.mercado + ', ' + pct(x.prob)), 'mercados', 'prob', 'sel=' + encodeURIComponent(x.sel)),
+          el('small', null, x.partido + ' · ' + x.liga + ' · ' + fmtFecha(x.fecha) + (x.hora ? ' ' + x.hora : '') + ' · justa ' + dec2(1 / x.prob)));
+        ol.append(li);
+      });
+      const todas = p.sels.every((x) => lista.includes(x.sel));
+      const b = el('button', 'lx-btn', todas ? 'En mi lista ✓' : 'Pasar a mi lista');
+      b.type = 'button';
+      b.addEventListener('click', () => {
+        const l = miLista();
+        dash.setParams({ mi_lista: todas ? l.filter((s) => !p.sels.some((x) => x.sel === s)) : [...l, ...p.sels.map((x) => x.sel).filter((s) => !l.includes(s))] });
+      });
+      c.append(ol, b);
+      out.append(c);
+    });
+  }
+  document.getElementById('lx-gen-btn').addEventListener('click', () => {
+    const ayuda = document.getElementById('lx-gen-ayuda');
+    const ligas = genElegidas();
+    if (!ligas.size) { ayuda.textContent = 'Elige al menos una liga.'; return; }
+    const cands = genCandidatos(ligas);
+    if (!cands) { ayuda.textContent = 'Los pronósticos todavía están cargando.'; return; }
+    gen.res = BANDAS.map(([nombre, riesgo, lo, hi]) => ({ nombre, riesgo, sels: genArmar(cands, lo, hi, riesgo) })).filter((p) => p.sels.length >= 2);
+    ayuda.textContent = !gen.res.length ? 'Con esas ligas no hay partidos suficientes en los próximos 4 días. Agrega otra liga.'
+      : gen.res.some((p) => p.sels.length < 5) ? 'Algunas combinaciones tienen menos de 5 selecciones: no hay más partidos en esas ligas para ese nivel de riesgo.'
+      : 'Cada clic en «Generar» arma combinaciones nuevas. Probabilidades, no consejos de apuesta.';
+    drawGenerador();
+  });
+  document.getElementById('lx-gen-todas').addEventListener('click', () => { document.querySelectorAll('#lx-gen-ligas input').forEach((i) => { i.checked = true; }); });
+  document.getElementById('lx-gen-limpiar').addEventListener('click', () => {
+    document.querySelectorAll('#lx-gen-ligas input').forEach((i) => { i.checked = false; });
+    gen.res = []; gen.anteriores = {};
+    document.getElementById('lx-gen-ayuda').textContent = '';
+    drawGenerador();
   });
 
   document.getElementById('lx-rec-liga').addEventListener('change', (e) => { ui.recLiga = e.target.value; draw(); });
@@ -2146,6 +2403,7 @@ dash.calc('por_liga', {
         mt.acierto == null ? null : k(pct(Number(mt.acierto)), 'acierto', 'acierto', '✓'),
         roiTxt(mt.roi_favorito) ? k(roiTxt(mt.roi_favorito), 'roi_favorito', `ROI al favorito (${mt.n_roi})`, '$') : null,
         roiTxt(mt.roi_valor) ? k(roiTxt(mt.roi_valor), 'roi_valor', `ROI valor del modelo (${mt.n_valor})`, '$') : null,
+        roiTxt(mt.clv_valor) ? k(roiTxt(mt.clv_valor), 'clv_valor', `CLV del valor: ${pct(Number(mt.clv_positivo))} a favor (${mt.n_clv})`, '↗') : null,
       ].filter(Boolean));
     }
 
@@ -2619,9 +2877,10 @@ dash.calc('por_liga', {
     }
     if (combos) {
       take.classList.remove('dash-skeleton');
-      take.textContent = 'Una recomendación por partido de la próxima jornada de todas las ligas y tu propia lista con cualquier estimación del modelo. Probabilidades, no certezas.';
+      take.textContent = 'Recomendaciones con su evidencia, generador de parlays y tu propia lista con cualquier estimación del modelo. Probabilidades, no certezas.';
       const Mk = dash.data('mercados');
       drawRec(Mk, dash.data('rendimiento'));
+      drawGenerador();
       drawConstructor(P, Mk);
       drawLista(Mk);
       return;

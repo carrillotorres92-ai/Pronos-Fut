@@ -58,6 +58,14 @@ def _intercepto(x, y, w, lam) -> float:
     return float(np.clip(minimize_scalar(f, bounds=(-TOPE, TOPE), method="bounded").x, -TOPE, TOPE))
 
 
+def _leer(path) -> pd.DataFrame:
+    """CSV del walk-forward con la fecha como Timestamp. Hay filas con «2026-11-16» y otras con «2025-08-15 00:00:00»;
+    con pandas 3 parse_dates las dejaba como texto y la actualización fallaba desde el 16-nov-2026 (arreglado 3-dic)."""
+    d = pd.read_csv(path)
+    d["fecha"] = pd.to_datetime(d.fecha, format="mixed").dt.normalize()
+    return d
+
+
 def actualizar_liga(code: str) -> int:
     """Agrega al walk-forward de la liga los partidos jugados después del último guardado."""
     from dashboard_export import COPAS, market_rows
@@ -67,7 +75,7 @@ def actualizar_liga(code: str) -> int:
     from stat_models import MatchModel, xi_for
 
     path = DATA_DIR / "backtest_dump" / f"mercados_{code}.csv"
-    prev = pd.read_csv(path, parse_dates=["fecha"]) if path.exists() else None
+    prev = _leer(path) if path.exists() else None
     df = played(load_league(code)).sort_values("date").reset_index(drop=True)
     cup = code in COPAS
     pool = df[df.league == code] if cup else df
@@ -110,7 +118,7 @@ def ajustar(hoy: pd.Timestamp | None = None) -> dict:
     """Desplazamientos actuales por mercado (global + liga) con los datos del walk-forward."""
     hoy = hoy or pd.Timestamp.now().normalize()
     fs = sorted((DATA_DIR / "backtest_dump").glob("mercados_*.csv"))
-    D = pd.concat([pd.read_csv(f, parse_dates=["fecha"]) for f in fs], ignore_index=True) if fs else pd.DataFrame()
+    D = pd.concat([_leer(f) for f in fs], ignore_index=True) if fs else pd.DataFrame()
     out = {"generado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "vida_media_dias": VIDA_MEDIA,
            "familias": {}}
     if D.empty:

@@ -24,6 +24,7 @@ DASH = DATA_DIR / "dashboard"
 GRUPOS = {"Resultado", "Doble oportunidad", "Goles", "Goles por equipo", "Ambos marcan", "Tiros a puerta",
           "Córners", "Amarillas", "1er tiempo", "2º tiempo", "Hándicap", "Córners por equipo"}  # 25-nov-2026: + hándicap y 2º tiempo
 P_MIN, P_MAX, VENTAJA, POR_PARTIDO = 0.55, 0.85, 0.03, 2
+P_MIN_GRUPO = {"Goles": 0.70}  # 3-dic-2026: de 65 a 70% los picks de goles acertaban 56% (ver dashboard_export.REC_MIN_GRUPO)
 ULTIMOS = 10
 
 
@@ -119,7 +120,7 @@ def main():
     hoy = pd.Timestamp(date.today())
     por_id = {}
     for m in M:
-        if m["grupo"] in GRUPOS and m.get("base") is not None and P_MIN <= m["prob"] <= P_MAX:
+        if m["grupo"] in GRUPOS and m.get("base") is not None and max(P_MIN, P_MIN_GRUPO.get(m["grupo"], 0)) <= m["prob"] <= P_MAX:
             por_id.setdefault(m["id"], []).append(m)
     hist = {}
     out = []

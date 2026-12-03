@@ -20515,623 +20515,1403 @@ USA,2026-11-08 00:00:00,Seattle Sounders,Los Angeles FC,ama_mas:4.5,Amarillas,0.
 USA,2026-11-08 00:00:00,Seattle Sounders,Los Angeles FC,ama_menos:4.5,Amarillas,0.64392,0.57357,1,0
 USA,2026-11-08 00:00:00,Seattle Sounders,Los Angeles FC,ama_mas:5.5,Amarillas,0.19963,0.24879,0,0
 USA,2026-11-08 00:00:00,Seattle Sounders,Los Angeles FC,ama_menos:5.5,Amarillas,0.80037,0.75121,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,goles_mas:1.5,Goles,0.84874,0.79742,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,goles_menos:1.5,Goles,0.15126,0.20258,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,goles_mas:2.5,Goles,0.67649,0.59723,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,goles_menos:2.5,Goles,0.32351,0.40277,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,goles_mas:3.5,Goles,0.46287,0.36312,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,goles_menos:3.5,Goles,0.53713,0.63688,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,btts_si,Ambos marcan,0.67316,0.60535,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,btts_no,Ambos marcan,0.32684,0.39465,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_mas:0.5,1er tiempo,0.76575,0.74577,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_menos:0.5,1er tiempo,0.23425,0.25423,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_mas:1.5,1er tiempo,0.42485,0.39391,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_menos:1.5,1er tiempo,0.57515,0.60609,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,tap_mas:8.5,Tiros a puerta,0.65163,0.58225,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,tap_menos:8.5,Tiros a puerta,0.34837,0.41775,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,tap_mas:9.5,Tiros a puerta,0.52949,0.44911,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,tap_menos:9.5,Tiros a puerta,0.47051,0.55089,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,tap_mas:10.5,Tiros a puerta,0.41228,0.32996,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,tap_menos:10.5,Tiros a puerta,0.58772,0.67004,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,cor_mas:9.5,Córners,0.54126,0.51761,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,cor_menos:9.5,Córners,0.45874,0.48239,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,cor_mas:10.5,Córners,0.42719,0.3999,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,cor_menos:10.5,Córners,0.57281,0.6001,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,cor_mas:11.5,Córners,0.32663,0.30053,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,cor_menos:11.5,Córners,0.67337,0.69947,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ama_mas:3.5,Amarillas,0.59942,0.61638,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ama_menos:3.5,Amarillas,0.40058,0.38362,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ama_mas:4.5,Amarillas,0.40692,0.42577,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ama_menos:4.5,Amarillas,0.59308,0.57423,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ama_mas:5.5,Amarillas,0.23749,0.24856,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ama_menos:5.5,Amarillas,0.76251,0.75144,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_l:-1.5,Hándicap,0.25521,0.24176,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_v:+1.5,Hándicap,0.74479,0.75824,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_l:+1.5,Hándicap,0.81578,0.88724,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_v:-1.5,Hándicap,0.18422,0.11276,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_l:-2.5,Hándicap,0.12523,0.11371,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_v:+2.5,Hándicap,0.87477,0.88629,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_l:+2.5,Hándicap,0.91536,0.96082,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,hc_v:-2.5,Hándicap,0.08464,0.03918,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,dnb_1,Empate no válido,0.56616,0.62031,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,dnb_2,Empate no válido,0.43384,0.37969,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gl_mas:0.5,Goles por equipo,0.89607,0.81749,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gl_menos:0.5,Goles por equipo,0.10393,0.18251,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gl_mas:1.5,Goles por equipo,0.65757,0.52031,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gl_menos:1.5,Goles por equipo,0.34243,0.47969,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gl_mas:2.5,Goles por equipo,0.38695,0.25131,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gl_menos:2.5,Goles por equipo,0.61305,0.74869,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gv_mas:0.5,Goles por equipo,0.86565,0.72193,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gv_menos:0.5,Goles por equipo,0.13435,0.27807,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gv_mas:1.5,Goles por equipo,0.59177,0.37793,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gv_menos:1.5,Goles por equipo,0.40823,0.62207,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gv_mas:2.5,Goles por equipo,0.31922,0.14907,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gv_menos:2.5,Goles por equipo,0.68078,0.85093,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gana_cero_1,Goles por equipo,0.1173,0.21214,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,gana_cero_2,Goles por equipo,0.08687,0.11658,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,par,Goles,0.51614,0.50167,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,impar,Goles,0.48386,0.49833,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:2-2,Marcador exacto,0.08041,0.06785,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:1-1,Marcador exacto,0.0727,0.10416,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:2-1,Marcador exacto,0.07269,0.09986,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:1-2,Marcador exacto,0.06021,0.07167,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:3-2,Marcador exacto,0.05445,0.03392,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:3-1,Marcador exacto,0.05341,0.04539,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:2-3,Marcador exacto,0.0451,0.02771,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,ms:1-3,Marcador exacto,0.04092,0.03106,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_1,1er tiempo,0.35323,0.38521,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_X,1er tiempo,0.35413,0.37458,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,1t_2,1er tiempo,0.29263,0.24021,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,2t_mas:0.5,2º tiempo,0.85646,0.80764,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,2t_menos:0.5,2º tiempo,0.14354,0.19236,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,2t_mas:1.5,2º tiempo,0.60344,0.51039,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,2t_menos:1.5,2º tiempo,0.39656,0.48961,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:1/1,Descanso/final,0.25473,0.30449,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:2/2,Descanso/final,0.20113,0.15611,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:X/1,Descanso/final,0.13585,0.1276,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:X/2,Descanso/final,0.126,0.10536,1,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:X/X,Descanso/final,0.09228,0.14161,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:1/X,Descanso/final,0.05663,0.05848,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:2/X,Descanso/final,0.05099,0.05317,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:1/2,Descanso/final,0.04187,0.02223,0,0
-USA,2026-11-20,Orlando City,FC Cincinnati,htft:2/1,Descanso/final,0.04051,0.03093,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,goles_mas:1.5,Goles,0.80301,0.79742,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,goles_menos:1.5,Goles,0.19699,0.20258,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,goles_mas:2.5,Goles,0.59439,0.59723,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,goles_menos:2.5,Goles,0.40561,0.40277,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,goles_mas:3.5,Goles,0.36436,0.36312,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,goles_menos:3.5,Goles,0.63564,0.63688,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,btts_si,Ambos marcan,0.60936,0.60535,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,btts_no,Ambos marcan,0.39064,0.39465,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_mas:0.5,1er tiempo,0.73573,0.74577,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_menos:0.5,1er tiempo,0.26427,0.25423,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_mas:1.5,1er tiempo,0.38211,0.39391,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_menos:1.5,1er tiempo,0.61789,0.60609,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_l:-1.5,Hándicap,0.19308,0.24176,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_v:+1.5,Hándicap,0.80692,0.75824,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_l:+1.5,Hándicap,0.8281,0.88724,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_v:-1.5,Hándicap,0.1719,0.11276,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_l:-2.5,Hándicap,0.07399,0.11371,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_v:+2.5,Hándicap,0.92601,0.88629,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_l:+2.5,Hándicap,0.93185,0.96082,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,hc_v:-2.5,Hándicap,0.06815,0.03918,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gl_mas:0.5,Goles por equipo,0.79516,0.81749,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gl_menos:0.5,Goles por equipo,0.20484,0.18251,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gl_mas:1.5,Goles por equipo,0.46786,0.52031,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gl_menos:1.5,Goles por equipo,0.53214,0.47969,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gl_mas:2.5,Goles por equipo,0.20711,0.25131,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gl_menos:2.5,Goles por equipo,0.79289,0.74869,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gv_mas:0.5,Goles por equipo,0.77203,0.72193,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gv_menos:0.5,Goles por equipo,0.22797,0.27807,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gv_mas:1.5,Goles por equipo,0.43445,0.37793,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gv_menos:1.5,Goles por equipo,0.56555,0.62207,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gv_mas:2.5,Goles por equipo,0.18804,0.14907,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gv_menos:2.5,Goles por equipo,0.81196,0.85093,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gana_cero_1,Goles por equipo,0.1781,0.21214,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,gana_cero_2,Goles por equipo,0.15497,0.11658,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,par,Goles,0.50838,0.50167,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,impar,Goles,0.49162,0.49833,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:1-1,Marcador exacto,0.11432,0.10416,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:2-1,Marcador exacto,0.09073,0.09986,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:1-2,Marcador exacto,0.07601,0.07167,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:1-0,Marcador exacto,0.07563,0.07453,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:2-2,Marcador exacto,0.06584,0.06785,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:0-1,Marcador exacto,0.06342,0.06211,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:2-0,Marcador exacto,0.05817,0.0645,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,ms:0-2,Marcador exacto,0.05067,0.03153,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_1,1er tiempo,0.25121,0.38521,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_X,1er tiempo,0.40303,0.37458,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,1t_2,1er tiempo,0.34576,0.24021,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,2t_mas:0.5,2º tiempo,0.81745,0.80764,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,2t_menos:0.5,2º tiempo,0.18255,0.19236,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,2t_mas:1.5,2º tiempo,0.51928,0.51039,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,2t_menos:1.5,2º tiempo,0.48072,0.48961,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:2/2,Descanso/final,0.24716,0.15611,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:1/1,Descanso/final,0.18682,0.30449,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:X/1,Descanso/final,0.14523,0.1276,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:X/X,Descanso/final,0.13302,0.14161,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:X/2,Descanso/final,0.12478,0.10536,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:2/X,Descanso/final,0.06373,0.05317,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:1/X,Descanso/final,0.0434,0.05848,1,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:2/1,Descanso/final,0.03487,0.03093,0,0
-USA,2026-11-20,Seattle Sounders,Real Salt Lake,htft:1/2,Descanso/final,0.02099,0.02223,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,goles_mas:1.5,Goles,0.80482,0.79742,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,goles_menos:1.5,Goles,0.19518,0.20258,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,goles_mas:2.5,Goles,0.59721,0.59723,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,goles_menos:2.5,Goles,0.40279,0.40277,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,goles_mas:3.5,Goles,0.36724,0.36312,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,goles_menos:3.5,Goles,0.63276,0.63688,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,btts_si,Ambos marcan,0.60847,0.60535,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,btts_no,Ambos marcan,0.39153,0.39465,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_mas:0.5,1er tiempo,0.74076,0.74577,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_menos:0.5,1er tiempo,0.25924,0.25423,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_mas:1.5,1er tiempo,0.38864,0.39391,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_menos:1.5,1er tiempo,0.61136,0.60609,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,tap_mas:8.5,Tiros a puerta,0.59258,0.58225,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,tap_menos:8.5,Tiros a puerta,0.40742,0.41775,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,tap_mas:9.5,Tiros a puerta,0.46327,0.44911,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,tap_menos:9.5,Tiros a puerta,0.53673,0.55089,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,tap_mas:10.5,Tiros a puerta,0.34473,0.32996,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,tap_menos:10.5,Tiros a puerta,0.65527,0.67004,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,cor_mas:9.5,Córners,0.53011,0.51761,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,cor_menos:9.5,Córners,0.46989,0.48239,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,cor_mas:10.5,Córners,0.41588,0.3999,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,cor_menos:10.5,Córners,0.58412,0.6001,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,cor_mas:11.5,Córners,0.31596,0.30053,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,cor_menos:11.5,Córners,0.68404,0.69947,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ama_mas:3.5,Amarillas,0.58489,0.61638,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ama_menos:3.5,Amarillas,0.41511,0.38362,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ama_mas:4.5,Amarillas,0.39259,0.42577,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ama_menos:4.5,Amarillas,0.60741,0.57423,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ama_mas:5.5,Amarillas,0.22618,0.24856,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ama_menos:5.5,Amarillas,0.77382,0.75144,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_l:-1.5,Hándicap,0.1418,0.24176,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_v:+1.5,Hándicap,0.8582,0.75824,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_l:+1.5,Hándicap,0.76989,0.88724,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_v:-1.5,Hándicap,0.23011,0.11276,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_l:-2.5,Hándicap,0.04962,0.11371,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_v:+2.5,Hándicap,0.95038,0.88629,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_l:+2.5,Hándicap,0.89995,0.96082,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,hc_v:-2.5,Hándicap,0.10005,0.03918,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,dnb_1,Empate no válido,0.42877,0.62031,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,dnb_2,Empate no válido,0.57123,0.37969,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gl_mas:0.5,Goles por equipo,0.75565,0.81749,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gl_menos:0.5,Goles por equipo,0.24435,0.18251,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gl_mas:1.5,Goles por equipo,0.40962,0.52031,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gl_menos:1.5,Goles por equipo,0.59038,0.47969,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gl_mas:2.5,Goles por equipo,0.16535,0.25131,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gl_menos:2.5,Goles por equipo,0.83465,0.74869,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gv_mas:0.5,Goles por equipo,0.81168,0.72193,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gv_menos:0.5,Goles por equipo,0.18832,0.27807,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gv_mas:1.5,Goles por equipo,0.49688,0.37793,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gv_menos:1.5,Goles por equipo,0.50312,0.62207,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gv_mas:2.5,Goles por equipo,0.2371,0.14907,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gv_menos:2.5,Goles por equipo,0.7629,0.85093,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gana_cero_1,Goles por equipo,0.13871,0.21214,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,gana_cero_2,Goles por equipo,0.19474,0.11658,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,par,Goles,0.51143,0.50167,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,impar,Goles,0.48857,0.49833,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:1-1,Marcador exacto,0.11438,0.10416,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:1-2,Marcador exacto,0.08573,0.07167,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:2-1,Marcador exacto,0.07791,0.09986,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:0-1,Marcador exacto,0.07128,0.06211,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:2-2,Marcador exacto,0.06626,0.06785,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:1-0,Marcador exacto,0.06437,0.07453,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:0-2,Marcador exacto,0.06327,0.03153,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,ms:1-3,Marcador exacto,0.04965,0.03106,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_1,1er tiempo,0.35427,0.38521,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_X,1er tiempo,0.39424,0.37458,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,1t_2,1er tiempo,0.25149,0.24021,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,2t_mas:0.5,2º tiempo,0.81651,0.80764,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,2t_menos:0.5,2º tiempo,0.18349,0.19236,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,2t_mas:1.5,2º tiempo,0.51762,0.51039,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,2t_menos:1.5,2º tiempo,0.48238,0.48961,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:1/1,Descanso/final,0.21411,0.30449,1,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:2/2,Descanso/final,0.21213,0.15611,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:X/2,Descanso/final,0.19397,0.10536,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:X/X,Descanso/final,0.12373,0.14161,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:1/X,Descanso/final,0.08091,0.05848,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:X/1,Descanso/final,0.07655,0.1276,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:1/2,Descanso/final,0.05925,0.02223,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:2/X,Descanso/final,0.02963,0.05317,0,0
-USA,2026-11-21,New England Revolution,Philadelphia Union,htft:2/1,Descanso/final,0.00972,0.03093,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,goles_mas:1.5,Goles,0.81953,0.79742,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,goles_menos:1.5,Goles,0.18047,0.20258,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,goles_mas:2.5,Goles,0.62111,0.59723,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,goles_menos:2.5,Goles,0.37889,0.40277,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,goles_mas:3.5,Goles,0.39303,0.36312,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,goles_menos:3.5,Goles,0.60697,0.63688,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,btts_si,Ambos marcan,0.62441,0.60535,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,btts_no,Ambos marcan,0.37559,0.39465,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_mas:0.5,1er tiempo,0.77612,0.74577,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_menos:0.5,1er tiempo,0.22388,0.25423,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_mas:1.5,1er tiempo,0.44202,0.39391,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_menos:1.5,1er tiempo,0.55798,0.60609,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,tap_mas:8.5,Tiros a puerta,0.60502,0.58225,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,tap_menos:8.5,Tiros a puerta,0.39498,0.41775,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,tap_mas:9.5,Tiros a puerta,0.47654,0.44911,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,tap_menos:9.5,Tiros a puerta,0.52346,0.55089,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,tap_mas:10.5,Tiros a puerta,0.35758,0.32996,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,tap_menos:10.5,Tiros a puerta,0.64242,0.67004,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,cor_mas:9.5,Córners,0.5307,0.51761,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,cor_menos:9.5,Córners,0.4693,0.48239,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,cor_mas:10.5,Córners,0.41647,0.3999,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,cor_menos:10.5,Córners,0.58353,0.6001,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,cor_mas:11.5,Córners,0.31651,0.30053,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,cor_menos:11.5,Córners,0.68349,0.69947,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ama_mas:3.5,Amarillas,0.59347,0.61638,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ama_menos:3.5,Amarillas,0.40653,0.38362,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ama_mas:4.5,Amarillas,0.40097,0.42577,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ama_menos:4.5,Amarillas,0.59903,0.57423,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ama_mas:5.5,Amarillas,0.23274,0.24856,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ama_menos:5.5,Amarillas,0.76726,0.75144,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_l:-1.5,Hándicap,0.29235,0.24176,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_v:+1.5,Hándicap,0.70765,0.75824,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_l:+1.5,Hándicap,0.8838,0.88724,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_v:-1.5,Hándicap,0.1162,0.11276,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_l:-2.5,Hándicap,0.13857,0.11371,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_v:+2.5,Hándicap,0.86143,0.88629,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_l:+2.5,Hándicap,0.95849,0.96082,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,hc_v:-2.5,Hándicap,0.04151,0.03918,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,dnb_1,Empate no válido,0.66061,0.62031,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,dnb_2,Empate no válido,0.33939,0.37969,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gl_mas:0.5,Goles por equipo,0.86417,0.81749,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gl_menos:0.5,Goles por equipo,0.13583,0.18251,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gl_mas:1.5,Goles por equipo,0.59018,0.52031,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gl_menos:1.5,Goles por equipo,0.40982,0.47969,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gl_mas:2.5,Goles por equipo,0.31749,0.25131,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gl_menos:2.5,Goles por equipo,0.68251,0.74869,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gv_mas:0.5,Goles por equipo,0.7538,0.72193,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gv_menos:0.5,Goles por equipo,0.2462,0.27807,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gv_mas:1.5,Goles por equipo,0.40641,0.37793,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gv_menos:1.5,Goles por equipo,0.59359,0.62207,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gv_mas:2.5,Goles por equipo,0.16484,0.14907,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gv_menos:2.5,Goles por equipo,0.83516,0.85093,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gana_cero_1,Goles por equipo,0.20917,0.21214,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,gana_cero_2,Goles por equipo,0.09881,0.11658,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,par,Goles,0.51059,0.50167,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,impar,Goles,0.48941,0.49833,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:1-1,Marcador exacto,0.10036,0.10416,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:2-1,Marcador exacto,0.09397,0.09986,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:2-2,Marcador exacto,0.06881,0.06785,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:2-0,Marcador exacto,0.0663,0.0645,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:1-0,Marcador exacto,0.06595,0.07453,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:1-2,Marcador exacto,0.06329,0.07167,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:3-1,Marcador exacto,0.06156,0.04539,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,ms:0-1,Marcador exacto,0.04402,0.06211,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_1,1er tiempo,0.44205,0.38521,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_X,1er tiempo,0.32831,0.37458,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,1t_2,1er tiempo,0.22964,0.24021,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,2t_mas:0.5,2º tiempo,0.80844,0.80764,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,2t_menos:0.5,2º tiempo,0.19156,0.19236,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,2t_mas:1.5,2º tiempo,0.50378,0.51039,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,2t_menos:1.5,2º tiempo,0.49622,0.48961,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:1/1,Descanso/final,0.35646,0.30449,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:2/2,Descanso/final,0.1601,0.15611,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:X/1,Descanso/final,0.1228,0.1276,1,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:X/X,Descanso/final,0.1129,0.14161,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:X/2,Descanso/final,0.09261,0.10536,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:1/X,Descanso/final,0.06064,0.05848,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:2/X,Descanso/final,0.04523,0.05317,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:1/2,Descanso/final,0.02495,0.02223,0,0
-USA,2026-11-21,FC Dallas,Portland Timbers,htft:2/1,Descanso/final,0.02431,0.03093,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,goles_mas:1.5,Goles,0.82765,0.79742,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,goles_menos:1.5,Goles,0.17235,0.20258,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,goles_mas:2.5,Goles,0.63532,0.59723,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,goles_menos:2.5,Goles,0.36468,0.40277,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,goles_mas:3.5,Goles,0.40949,0.36312,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,goles_menos:3.5,Goles,0.59051,0.63688,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,btts_si,Ambos marcan,0.63157,0.60535,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,btts_no,Ambos marcan,0.36843,0.39465,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_mas:0.5,1er tiempo,0.78938,0.74577,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_menos:0.5,1er tiempo,0.21062,0.25423,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_mas:1.5,1er tiempo,0.46619,0.39391,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_menos:1.5,1er tiempo,0.53381,0.60609,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,tap_mas:8.5,Tiros a puerta,0.60927,0.58225,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,tap_menos:8.5,Tiros a puerta,0.39073,0.41775,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,tap_mas:9.5,Tiros a puerta,0.48115,0.44911,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,tap_menos:9.5,Tiros a puerta,0.51885,0.55089,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,tap_mas:10.5,Tiros a puerta,0.36213,0.32996,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,tap_menos:10.5,Tiros a puerta,0.63787,0.67004,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,cor_mas:9.5,Córners,0.4614,0.51761,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,cor_menos:9.5,Córners,0.5386,0.48239,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,cor_mas:10.5,Córners,0.35086,0.3999,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,cor_menos:10.5,Córners,0.64914,0.6001,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,cor_mas:11.5,Córners,0.25854,0.30053,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,cor_menos:11.5,Córners,0.74146,0.69947,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ama_mas:3.5,Amarillas,0.60378,0.61638,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ama_menos:3.5,Amarillas,0.39622,0.38362,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ama_mas:4.5,Amarillas,0.41135,0.42577,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ama_menos:4.5,Amarillas,0.58865,0.57423,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ama_mas:5.5,Amarillas,0.2411,0.24856,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ama_menos:5.5,Amarillas,0.7589,0.75144,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_l:-1.5,Hándicap,0.32657,0.24176,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_v:+1.5,Hándicap,0.67343,0.75824,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_l:+1.5,Hándicap,0.89461,0.88724,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_v:-1.5,Hándicap,0.10539,0.11276,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_l:-2.5,Hándicap,0.16554,0.11371,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_v:+2.5,Hándicap,0.83446,0.88629,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_l:+2.5,Hándicap,0.96285,0.96082,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,hc_v:-2.5,Hándicap,0.03715,0.03918,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,dnb_1,Empate no válido,0.69029,0.62031,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,dnb_2,Empate no válido,0.30971,0.37969,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gl_mas:0.5,Goles por equipo,0.88483,0.81749,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gl_menos:0.5,Goles por equipo,0.11517,0.18251,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gl_mas:1.5,Goles por equipo,0.63327,0.52031,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gl_menos:1.5,Goles por equipo,0.36673,0.47969,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gl_mas:2.5,Goles por equipo,0.36321,0.25131,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gl_menos:2.5,Goles por equipo,0.63679,0.74869,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gv_mas:0.5,Goles por equipo,0.75789,0.72193,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gv_menos:0.5,Goles por equipo,0.24211,0.27807,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gv_mas:1.5,Goles por equipo,0.41227,0.37793,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gv_menos:1.5,Goles por equipo,0.58773,0.62207,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gv_mas:2.5,Goles por equipo,0.16833,0.14907,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gv_menos:2.5,Goles por equipo,0.83167,0.85093,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gana_cero_1,Goles por equipo,0.21074,0.21214,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,gana_cero_2,Goles por equipo,0.08379,0.11658,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,par,Goles,0.512,0.50167,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,impar,Goles,0.488,0.49833,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:1-1,Marcador exacto,0.09285,0.10416,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:2-1,Marcador exacto,0.09125,0.09986,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:2-2,Marcador exacto,0.06977,0.06785,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:3-1,Marcador exacto,0.06566,0.04539,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:2-0,Marcador exacto,0.06451,0.0645,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:1-2,Marcador exacto,0.05901,0.07167,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:1-0,Marcador exacto,0.05843,0.07453,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,ms:3-2,Marcador exacto,0.04643,0.03392,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_1,1er tiempo,0.52957,0.38521,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_X,1er tiempo,0.29052,0.37458,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,1t_2,1er tiempo,0.17991,0.24021,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,2t_mas:0.5,2º tiempo,0.80726,0.80764,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,2t_menos:0.5,2º tiempo,0.19274,0.19236,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,2t_mas:1.5,2º tiempo,0.50184,0.51039,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,2t_menos:1.5,2º tiempo,0.49816,0.48961,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:1/1,Descanso/final,0.42754,0.30449,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:2/2,Descanso/final,0.12883,0.15611,1,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:X/X,Descanso/final,0.10089,0.14161,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:X/1,Descanso/final,0.10069,0.1276,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:X/2,Descanso/final,0.08895,0.10536,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:1/X,Descanso/final,0.07123,0.05848,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:2/X,Descanso/final,0.03406,0.05317,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:1/2,Descanso/final,0.03079,0.02223,0,0
-USA,2026-11-21,Inter Miami,Columbus Crew,htft:2/1,Descanso/final,0.01702,0.03093,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,goles_mas:1.5,Goles,0.81481,0.79742,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,goles_menos:1.5,Goles,0.18519,0.20258,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,goles_mas:2.5,Goles,0.61328,0.59723,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,goles_menos:2.5,Goles,0.38672,0.40277,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,goles_mas:3.5,Goles,0.38432,0.36312,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,goles_menos:3.5,Goles,0.61568,0.63688,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,btts_si,Ambos marcan,0.60413,0.60535,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,btts_no,Ambos marcan,0.39587,0.39465,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_mas:0.5,1er tiempo,0.73826,0.74577,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_menos:0.5,1er tiempo,0.26174,0.25423,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_mas:1.5,1er tiempo,0.38536,0.39391,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_menos:1.5,1er tiempo,0.61464,0.60609,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,tap_mas:8.5,Tiros a puerta,0.6007,0.58225,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,tap_menos:8.5,Tiros a puerta,0.3993,0.41775,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,tap_mas:9.5,Tiros a puerta,0.4719,0.44911,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,tap_menos:9.5,Tiros a puerta,0.5281,0.55089,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,tap_mas:10.5,Tiros a puerta,0.35305,0.32996,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,tap_menos:10.5,Tiros a puerta,0.64695,0.67004,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,cor_mas:9.5,Córners,0.53112,0.51761,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,cor_menos:9.5,Córners,0.46888,0.48239,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,cor_mas:10.5,Córners,0.41689,0.3999,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,cor_menos:10.5,Córners,0.58311,0.6001,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,cor_mas:11.5,Córners,0.31691,0.30053,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,cor_menos:11.5,Córners,0.68309,0.69947,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ama_mas:3.5,Amarillas,0.56251,0.61638,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ama_menos:3.5,Amarillas,0.43749,0.38362,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ama_mas:4.5,Amarillas,0.37178,0.42577,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ama_menos:4.5,Amarillas,0.62822,0.57423,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ama_mas:5.5,Amarillas,0.21069,0.24856,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ama_menos:5.5,Amarillas,0.78931,0.75144,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_l:-1.5,Hándicap,0.38308,0.24176,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_v:+1.5,Hándicap,0.61692,0.75824,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_l:+1.5,Hándicap,0.93176,0.88724,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_v:-1.5,Hándicap,0.06824,0.11276,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_l:-2.5,Hándicap,0.19744,0.11371,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_v:+2.5,Hándicap,0.80256,0.88629,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_l:+2.5,Hándicap,0.97963,0.96082,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,hc_v:-2.5,Hándicap,0.02037,0.03918,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,dnb_1,Empate no válido,0.77381,0.62031,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,dnb_2,Empate no válido,0.22619,0.37969,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gl_mas:0.5,Goles por equipo,0.88822,0.81749,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gl_menos:0.5,Goles por equipo,0.11178,0.18251,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gl_mas:1.5,Goles por equipo,0.64065,0.52031,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gl_menos:1.5,Goles por equipo,0.35935,0.47969,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gl_mas:2.5,Goles por equipo,0.36913,0.25131,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gl_menos:2.5,Goles por equipo,0.63087,0.74869,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gv_mas:0.5,Goles por equipo,0.67429,0.72193,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gv_menos:0.5,Goles por equipo,0.32571,0.27807,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gv_mas:1.5,Goles por equipo,0.30747,0.37793,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gv_menos:1.5,Goles por equipo,0.69253,0.62207,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gv_mas:2.5,Goles por equipo,0.10313,0.14907,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gv_menos:2.5,Goles por equipo,0.89687,0.85093,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gana_cero_1,Goles por equipo,0.28682,0.21214,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,gana_cero_2,Goles por equipo,0.07289,0.11658,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,par,Goles,0.50504,0.50167,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,impar,Goles,0.49496,0.49833,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:2-1,Marcador exacto,0.10047,0.09986,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:1-1,Marcador exacto,0.09303,0.10416,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:2-0,Marcador exacto,0.08799,0.0645,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:1-0,Marcador exacto,0.08066,0.07453,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:3-1,Marcador exacto,0.07174,0.04539,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:3-0,Marcador exacto,0.06283,0.04539,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:2-2,Marcador exacto,0.056,0.06785,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,ms:1-2,Marcador exacto,0.04862,0.07167,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_1,1er tiempo,0.44699,0.38521,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_X,1er tiempo,0.38366,0.37458,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,1t_2,1er tiempo,0.16935,0.24021,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,2t_mas:0.5,2º tiempo,0.82968,0.80764,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,2t_menos:0.5,2º tiempo,0.17032,0.19236,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,2t_mas:1.5,2º tiempo,0.54229,0.51039,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,2t_menos:1.5,2º tiempo,0.45771,0.48961,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:1/1,Descanso/final,0.37874,0.30449,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:X/1,Descanso/final,0.18963,0.1276,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:X/X,Descanso/final,0.11277,0.14161,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:2/2,Descanso/final,0.09468,0.15611,1,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:X/2,Descanso/final,0.08125,0.10536,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:1/X,Descanso/final,0.04933,0.05848,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:2/X,Descanso/final,0.0409,0.05317,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:2/1,Descanso/final,0.03377,0.03093,0,0
-USA,2026-11-22,Nashville SC,FC Cincinnati,htft:1/2,Descanso/final,0.01892,0.02223,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,goles_mas:1.5,Goles,0.83585,0.79742,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,goles_menos:1.5,Goles,0.16415,0.20258,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,goles_mas:2.5,Goles,0.65053,0.59723,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,goles_menos:2.5,Goles,0.34947,0.40277,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,goles_mas:3.5,Goles,0.42815,0.36312,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,goles_menos:3.5,Goles,0.57185,0.63688,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,btts_si,Ambos marcan,0.64131,0.60535,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,btts_no,Ambos marcan,0.35869,0.39465,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_mas:0.5,1er tiempo,0.7774,0.74577,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_menos:0.5,1er tiempo,0.2226,0.25423,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_mas:1.5,1er tiempo,0.44423,0.39391,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_menos:1.5,1er tiempo,0.55577,0.60609,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,tap_mas:8.5,Tiros a puerta,0.63504,0.58225,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,tap_menos:8.5,Tiros a puerta,0.36496,0.41775,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,tap_mas:9.5,Tiros a puerta,0.51001,0.44911,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,tap_menos:9.5,Tiros a puerta,0.48999,0.55089,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,tap_mas:10.5,Tiros a puerta,0.39151,0.32996,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,tap_menos:10.5,Tiros a puerta,0.60849,0.67004,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,cor_mas:9.5,Córners,0.54127,0.51761,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,cor_menos:9.5,Córners,0.45873,0.48239,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,cor_mas:10.5,Córners,0.4272,0.3999,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,cor_menos:10.5,Córners,0.5728,0.6001,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,cor_mas:11.5,Córners,0.32664,0.30053,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,cor_menos:11.5,Córners,0.67336,0.69947,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ama_mas:3.5,Amarillas,0.60332,0.61638,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ama_menos:3.5,Amarillas,0.39668,0.38362,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,ama_mas:4.5,Amarillas,0.41088,0.42577,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ama_menos:4.5,Amarillas,0.58912,0.57423,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,ama_mas:5.5,Amarillas,0.24071,0.24856,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ama_menos:5.5,Amarillas,0.75929,0.75144,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_l:-1.5,Hándicap,0.3308,0.24176,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_v:+1.5,Hándicap,0.6692,0.75824,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_l:+1.5,Hándicap,0.88753,0.88724,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_v:-1.5,Hándicap,0.11247,0.11276,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_l:-2.5,Hándicap,0.17623,0.11371,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_v:+2.5,Hándicap,0.82377,0.88629,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_l:+2.5,Hándicap,0.95974,0.96082,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,hc_v:-2.5,Hándicap,0.04026,0.03918,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,dnb_1,Empate no válido,0.67229,0.62031,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,dnb_2,Empate no válido,0.32771,0.37969,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gl_mas:0.5,Goles por equipo,0.89335,0.81749,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gl_menos:0.5,Goles por equipo,0.10665,0.18251,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gl_mas:1.5,Goles por equipo,0.6526,0.52031,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gl_menos:1.5,Goles por equipo,0.3474,0.47969,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gl_mas:2.5,Goles por equipo,0.3882,0.25131,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gl_menos:2.5,Goles por equipo,0.6118,0.74869,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gv_mas:0.5,Goles por equipo,0.78241,0.72193,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gv_menos:0.5,Goles por equipo,0.21759,0.27807,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gv_mas:1.5,Goles por equipo,0.44965,0.37793,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gv_menos:1.5,Goles por equipo,0.55035,0.62207,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gv_mas:2.5,Goles por equipo,0.19463,0.14907,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gv_menos:2.5,Goles por equipo,0.80537,0.85093,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,gana_cero_1,Goles por equipo,0.19099,0.21214,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,gana_cero_2,Goles por equipo,0.08005,0.11658,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,par,Goles,0.5155,0.50167,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,impar,Goles,0.4845,0.49833,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:1-1,Marcador exacto,0.08753,0.10416,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:2-1,Marcador exacto,0.08223,0.09986,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:2-2,Marcador exacto,0.07355,0.06785,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:3-1,Marcador exacto,0.06393,0.04539,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:1-2,Marcador exacto,0.0612,0.07167,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:2-0,Marcador exacto,0.05618,0.0645,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:1-0,Marcador exacto,0.04706,0.07453,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,ms:3-2,Marcador exacto,0.04679,0.03392,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_1,1er tiempo,0.48267,0.38521,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_X,1er tiempo,0.31877,0.37458,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,1t_2,1er tiempo,0.19856,0.24021,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,2t_mas:0.5,2º tiempo,0.8333,0.80764,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,2t_menos:0.5,2º tiempo,0.1667,0.19236,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,2t_mas:1.5,2º tiempo,0.5496,0.51039,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,2t_menos:1.5,2º tiempo,0.4504,0.48961,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:1/1,Descanso/final,0.39753,0.30449,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:X/1,Descanso/final,0.14056,0.1276,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:2/2,Descanso/final,0.12465,0.15611,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:X/X,Descanso/final,0.09477,0.14161,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:X/2,Descanso/final,0.08344,0.10536,1,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:1/X,Descanso/final,0.05833,0.05848,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:2/X,Descanso/final,0.04239,0.05317,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:2/1,Descanso/final,0.03151,0.03093,0,0
-USA,2026-11-22,Chicago Fire,Charlotte,htft:1/2,Descanso/final,0.02681,0.02223,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,goles_mas:1.5,Goles,0.80529,0.79742,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,goles_menos:1.5,Goles,0.19471,0.20258,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,goles_mas:2.5,Goles,0.59797,0.59723,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,goles_menos:2.5,Goles,0.40203,0.40277,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,goles_mas:3.5,Goles,0.36803,0.36312,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,goles_menos:3.5,Goles,0.63197,0.63688,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,btts_si,Ambos marcan,0.60289,0.60535,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,btts_no,Ambos marcan,0.39711,0.39465,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_mas:0.5,1er tiempo,0.7645,0.74577,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_menos:0.5,1er tiempo,0.2355,0.25423,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_mas:1.5,1er tiempo,0.42287,0.39391,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_menos:1.5,1er tiempo,0.57713,0.60609,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,tap_mas:8.5,Tiros a puerta,0.59071,0.58225,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,tap_menos:8.5,Tiros a puerta,0.40929,0.41775,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,tap_mas:9.5,Tiros a puerta,0.46131,0.44911,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,tap_menos:9.5,Tiros a puerta,0.53869,0.55089,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,tap_mas:10.5,Tiros a puerta,0.34285,0.32996,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,tap_menos:10.5,Tiros a puerta,0.65715,0.67004,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,cor_mas:9.5,Córners,0.54003,0.51761,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,cor_menos:9.5,Córners,0.45997,0.48239,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,cor_mas:10.5,Córners,0.42593,0.3999,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,cor_menos:10.5,Córners,0.57407,0.6001,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,cor_mas:11.5,Córners,0.32544,0.30053,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,cor_menos:11.5,Córners,0.67456,0.69947,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ama_mas:3.5,Amarillas,0.62099,0.61638,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ama_menos:3.5,Amarillas,0.37901,0.38362,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ama_mas:4.5,Amarillas,0.42947,0.42577,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ama_menos:4.5,Amarillas,0.57053,0.57423,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ama_mas:5.5,Amarillas,0.25636,0.24856,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ama_menos:5.5,Amarillas,0.74364,0.75144,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_l:-1.5,Hándicap,0.31774,0.24176,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_v:+1.5,Hándicap,0.68226,0.75824,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_l:+1.5,Hándicap,0.91073,0.88724,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_v:-1.5,Hándicap,0.08927,0.11276,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_l:-2.5,Hándicap,0.14799,0.11371,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_v:+2.5,Hándicap,0.85201,0.88629,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_l:+2.5,Hándicap,0.97147,0.96082,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,hc_v:-2.5,Hándicap,0.02853,0.03918,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,dnb_1,Empate no válido,0.71662,0.62031,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,dnb_2,Empate no válido,0.28338,0.37969,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gl_mas:0.5,Goles por equipo,0.85926,0.81749,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gl_menos:0.5,Goles por equipo,0.14074,0.18251,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gl_mas:1.5,Goles por equipo,0.57978,0.52031,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gl_menos:1.5,Goles por equipo,0.42022,0.47969,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gl_mas:2.5,Goles por equipo,0.30473,0.25131,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gl_menos:2.5,Goles por equipo,0.69527,0.74869,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gv_mas:0.5,Goles por equipo,0.69205,0.72193,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gv_menos:0.5,Goles por equipo,0.30795,0.27807,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gv_mas:1.5,Goles por equipo,0.32794,0.37793,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gv_menos:1.5,Goles por equipo,0.67206,0.62207,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gv_mas:2.5,Goles por equipo,0.11556,0.14907,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gv_menos:2.5,Goles por equipo,0.88444,0.85093,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gana_cero_1,Goles por equipo,0.26207,0.21214,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,gana_cero_2,Goles por equipo,0.09486,0.11658,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,par,Goles,0.50405,0.50167,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,impar,Goles,0.49595,0.49833,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:1-1,Marcador exacto,0.10327,0.10416,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:2-1,Marcador exacto,0.10254,0.09986,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:1-0,Marcador exacto,0.0876,0.07453,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:2-0,Marcador exacto,0.08395,0.0645,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:3-1,Marcador exacto,0.06425,0.04539,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:2-2,Marcador exacto,0.05835,0.06785,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:1-2,Marcador exacto,0.05646,0.07167,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,ms:3-0,Marcador exacto,0.05259,0.04539,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_1,1er tiempo,0.42166,0.38521,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_X,1er tiempo,0.34917,0.37458,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,1t_2,1er tiempo,0.22918,0.24021,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,2t_mas:0.5,2º tiempo,0.7978,0.80764,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,2t_menos:0.5,2º tiempo,0.2022,0.19236,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,2t_mas:1.5,2º tiempo,0.48685,0.51039,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,2t_menos:1.5,2º tiempo,0.51315,0.48961,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:1/1,Descanso/final,0.35457,0.30449,1,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:2/2,Descanso/final,0.1508,0.15611,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:X/1,Descanso/final,0.14498,0.1276,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:X/X,Descanso/final,0.12428,0.14161,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:X/2,Descanso/final,0.07991,0.10536,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:1/X,Descanso/final,0.05061,0.05848,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:2/X,Descanso/final,0.05024,0.05317,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:2/1,Descanso/final,0.02813,0.03093,0,0
-USA,2026-11-23,Vancouver Whitecaps,Real Salt Lake,htft:1/2,Descanso/final,0.01648,0.02223,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,goles_mas:1.5,Goles,0.84874,0.79742,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,goles_menos:1.5,Goles,0.15126,0.20258,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,goles_mas:2.5,Goles,0.67649,0.59723,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,goles_menos:2.5,Goles,0.32351,0.40277,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,goles_mas:3.5,Goles,0.46287,0.36312,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,goles_menos:3.5,Goles,0.53713,0.63688,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,btts_si,Ambos marcan,0.67316,0.60535,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,btts_no,Ambos marcan,0.32684,0.39465,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_mas:0.5,1er tiempo,0.76575,0.74577,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_menos:0.5,1er tiempo,0.23425,0.25423,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_mas:1.5,1er tiempo,0.42485,0.39391,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_menos:1.5,1er tiempo,0.57515,0.60609,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,tap_mas:8.5,Tiros a puerta,0.65163,0.58225,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,tap_menos:8.5,Tiros a puerta,0.34837,0.41775,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,tap_mas:9.5,Tiros a puerta,0.52949,0.44911,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,tap_menos:9.5,Tiros a puerta,0.47051,0.55089,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,tap_mas:10.5,Tiros a puerta,0.41228,0.32996,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,tap_menos:10.5,Tiros a puerta,0.58772,0.67004,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,cor_mas:9.5,Córners,0.54126,0.51761,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,cor_menos:9.5,Córners,0.45874,0.48239,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,cor_mas:10.5,Córners,0.42719,0.3999,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,cor_menos:10.5,Córners,0.57281,0.6001,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,cor_mas:11.5,Córners,0.32663,0.30053,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,cor_menos:11.5,Córners,0.67337,0.69947,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ama_mas:3.5,Amarillas,0.59942,0.61638,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ama_menos:3.5,Amarillas,0.40058,0.38362,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ama_mas:4.5,Amarillas,0.40692,0.42577,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ama_menos:4.5,Amarillas,0.59308,0.57423,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ama_mas:5.5,Amarillas,0.23749,0.24856,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ama_menos:5.5,Amarillas,0.76251,0.75144,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_l:-1.5,Hándicap,0.25521,0.24176,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_v:+1.5,Hándicap,0.74479,0.75824,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_l:+1.5,Hándicap,0.81578,0.88724,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_v:-1.5,Hándicap,0.18422,0.11276,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_l:-2.5,Hándicap,0.12523,0.11371,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_v:+2.5,Hándicap,0.87477,0.88629,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_l:+2.5,Hándicap,0.91536,0.96082,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,hc_v:-2.5,Hándicap,0.08464,0.03918,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,dnb_1,Empate no válido,0.56616,0.62031,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,dnb_2,Empate no válido,0.43384,0.37969,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gl_mas:0.5,Goles por equipo,0.89607,0.81749,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gl_menos:0.5,Goles por equipo,0.10393,0.18251,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gl_mas:1.5,Goles por equipo,0.65757,0.52031,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gl_menos:1.5,Goles por equipo,0.34243,0.47969,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gl_mas:2.5,Goles por equipo,0.38695,0.25131,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gl_menos:2.5,Goles por equipo,0.61305,0.74869,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gv_mas:0.5,Goles por equipo,0.86565,0.72193,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gv_menos:0.5,Goles por equipo,0.13435,0.27807,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gv_mas:1.5,Goles por equipo,0.59177,0.37793,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gv_menos:1.5,Goles por equipo,0.40823,0.62207,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gv_mas:2.5,Goles por equipo,0.31922,0.14907,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gv_menos:2.5,Goles por equipo,0.68078,0.85093,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gana_cero_1,Goles por equipo,0.1173,0.21214,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,gana_cero_2,Goles por equipo,0.08687,0.11658,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,par,Goles,0.51614,0.50167,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,impar,Goles,0.48386,0.49833,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:2-2,Marcador exacto,0.08041,0.06785,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:1-1,Marcador exacto,0.0727,0.10416,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:2-1,Marcador exacto,0.07269,0.09986,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:1-2,Marcador exacto,0.06021,0.07167,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:3-2,Marcador exacto,0.05445,0.03392,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:3-1,Marcador exacto,0.05341,0.04539,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:2-3,Marcador exacto,0.0451,0.02771,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,ms:1-3,Marcador exacto,0.04092,0.03106,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_1,1er tiempo,0.35323,0.38521,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_X,1er tiempo,0.35413,0.37458,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,1t_2,1er tiempo,0.29263,0.24021,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,2t_mas:0.5,2º tiempo,0.85646,0.80764,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,2t_menos:0.5,2º tiempo,0.14354,0.19236,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,2t_mas:1.5,2º tiempo,0.60344,0.51039,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,2t_menos:1.5,2º tiempo,0.39656,0.48961,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:1/1,Descanso/final,0.25473,0.30449,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:2/2,Descanso/final,0.20113,0.15611,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:X/1,Descanso/final,0.13585,0.1276,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:X/2,Descanso/final,0.126,0.10536,1,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:X/X,Descanso/final,0.09228,0.14161,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:1/X,Descanso/final,0.05663,0.05848,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:2/X,Descanso/final,0.05099,0.05317,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:1/2,Descanso/final,0.04187,0.02223,0,0
+USA,2026-11-20 00:00:00,Orlando City,FC Cincinnati,htft:2/1,Descanso/final,0.04051,0.03093,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,goles_mas:1.5,Goles,0.80301,0.79742,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,goles_menos:1.5,Goles,0.19699,0.20258,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,goles_mas:2.5,Goles,0.59439,0.59723,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,goles_menos:2.5,Goles,0.40561,0.40277,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,goles_mas:3.5,Goles,0.36436,0.36312,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,goles_menos:3.5,Goles,0.63564,0.63688,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,btts_si,Ambos marcan,0.60936,0.60535,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,btts_no,Ambos marcan,0.39064,0.39465,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_mas:0.5,1er tiempo,0.73573,0.74577,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_menos:0.5,1er tiempo,0.26427,0.25423,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_mas:1.5,1er tiempo,0.38211,0.39391,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_menos:1.5,1er tiempo,0.61789,0.60609,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_l:-1.5,Hándicap,0.19308,0.24176,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_v:+1.5,Hándicap,0.80692,0.75824,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_l:+1.5,Hándicap,0.8281,0.88724,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_v:-1.5,Hándicap,0.1719,0.11276,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_l:-2.5,Hándicap,0.07399,0.11371,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_v:+2.5,Hándicap,0.92601,0.88629,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_l:+2.5,Hándicap,0.93185,0.96082,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,hc_v:-2.5,Hándicap,0.06815,0.03918,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gl_mas:0.5,Goles por equipo,0.79516,0.81749,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gl_menos:0.5,Goles por equipo,0.20484,0.18251,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gl_mas:1.5,Goles por equipo,0.46786,0.52031,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gl_menos:1.5,Goles por equipo,0.53214,0.47969,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gl_mas:2.5,Goles por equipo,0.20711,0.25131,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gl_menos:2.5,Goles por equipo,0.79289,0.74869,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gv_mas:0.5,Goles por equipo,0.77203,0.72193,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gv_menos:0.5,Goles por equipo,0.22797,0.27807,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gv_mas:1.5,Goles por equipo,0.43445,0.37793,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gv_menos:1.5,Goles por equipo,0.56555,0.62207,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gv_mas:2.5,Goles por equipo,0.18804,0.14907,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gv_menos:2.5,Goles por equipo,0.81196,0.85093,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gana_cero_1,Goles por equipo,0.1781,0.21214,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,gana_cero_2,Goles por equipo,0.15497,0.11658,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,par,Goles,0.50838,0.50167,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,impar,Goles,0.49162,0.49833,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:1-1,Marcador exacto,0.11432,0.10416,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:2-1,Marcador exacto,0.09073,0.09986,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:1-2,Marcador exacto,0.07601,0.07167,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:1-0,Marcador exacto,0.07563,0.07453,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:2-2,Marcador exacto,0.06584,0.06785,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:0-1,Marcador exacto,0.06342,0.06211,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:2-0,Marcador exacto,0.05817,0.0645,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,ms:0-2,Marcador exacto,0.05067,0.03153,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_1,1er tiempo,0.25121,0.38521,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_X,1er tiempo,0.40303,0.37458,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,1t_2,1er tiempo,0.34576,0.24021,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,2t_mas:0.5,2º tiempo,0.81745,0.80764,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,2t_menos:0.5,2º tiempo,0.18255,0.19236,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,2t_mas:1.5,2º tiempo,0.51928,0.51039,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,2t_menos:1.5,2º tiempo,0.48072,0.48961,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:2/2,Descanso/final,0.24716,0.15611,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:1/1,Descanso/final,0.18682,0.30449,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:X/1,Descanso/final,0.14523,0.1276,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:X/X,Descanso/final,0.13302,0.14161,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:X/2,Descanso/final,0.12478,0.10536,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:2/X,Descanso/final,0.06373,0.05317,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:1/X,Descanso/final,0.0434,0.05848,1,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:2/1,Descanso/final,0.03487,0.03093,0,0
+USA,2026-11-20 00:00:00,Seattle Sounders,Real Salt Lake,htft:1/2,Descanso/final,0.02099,0.02223,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,goles_mas:1.5,Goles,0.80482,0.79742,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,goles_menos:1.5,Goles,0.19518,0.20258,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,goles_mas:2.5,Goles,0.59721,0.59723,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,goles_menos:2.5,Goles,0.40279,0.40277,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,goles_mas:3.5,Goles,0.36724,0.36312,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,goles_menos:3.5,Goles,0.63276,0.63688,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,btts_si,Ambos marcan,0.60847,0.60535,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,btts_no,Ambos marcan,0.39153,0.39465,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_mas:0.5,1er tiempo,0.74076,0.74577,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_menos:0.5,1er tiempo,0.25924,0.25423,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_mas:1.5,1er tiempo,0.38864,0.39391,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_menos:1.5,1er tiempo,0.61136,0.60609,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,tap_mas:8.5,Tiros a puerta,0.59258,0.58225,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,tap_menos:8.5,Tiros a puerta,0.40742,0.41775,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,tap_mas:9.5,Tiros a puerta,0.46327,0.44911,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,tap_menos:9.5,Tiros a puerta,0.53673,0.55089,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,tap_mas:10.5,Tiros a puerta,0.34473,0.32996,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,tap_menos:10.5,Tiros a puerta,0.65527,0.67004,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,cor_mas:9.5,Córners,0.53011,0.51761,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,cor_menos:9.5,Córners,0.46989,0.48239,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,cor_mas:10.5,Córners,0.41588,0.3999,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,cor_menos:10.5,Córners,0.58412,0.6001,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,cor_mas:11.5,Córners,0.31596,0.30053,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,cor_menos:11.5,Córners,0.68404,0.69947,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ama_mas:3.5,Amarillas,0.58489,0.61638,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ama_menos:3.5,Amarillas,0.41511,0.38362,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ama_mas:4.5,Amarillas,0.39259,0.42577,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ama_menos:4.5,Amarillas,0.60741,0.57423,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ama_mas:5.5,Amarillas,0.22618,0.24856,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ama_menos:5.5,Amarillas,0.77382,0.75144,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_l:-1.5,Hándicap,0.1418,0.24176,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_v:+1.5,Hándicap,0.8582,0.75824,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_l:+1.5,Hándicap,0.76989,0.88724,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_v:-1.5,Hándicap,0.23011,0.11276,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_l:-2.5,Hándicap,0.04962,0.11371,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_v:+2.5,Hándicap,0.95038,0.88629,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_l:+2.5,Hándicap,0.89995,0.96082,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,hc_v:-2.5,Hándicap,0.10005,0.03918,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,dnb_1,Empate no válido,0.42877,0.62031,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,dnb_2,Empate no válido,0.57123,0.37969,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gl_mas:0.5,Goles por equipo,0.75565,0.81749,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gl_menos:0.5,Goles por equipo,0.24435,0.18251,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gl_mas:1.5,Goles por equipo,0.40962,0.52031,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gl_menos:1.5,Goles por equipo,0.59038,0.47969,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gl_mas:2.5,Goles por equipo,0.16535,0.25131,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gl_menos:2.5,Goles por equipo,0.83465,0.74869,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gv_mas:0.5,Goles por equipo,0.81168,0.72193,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gv_menos:0.5,Goles por equipo,0.18832,0.27807,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gv_mas:1.5,Goles por equipo,0.49688,0.37793,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gv_menos:1.5,Goles por equipo,0.50312,0.62207,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gv_mas:2.5,Goles por equipo,0.2371,0.14907,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gv_menos:2.5,Goles por equipo,0.7629,0.85093,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gana_cero_1,Goles por equipo,0.13871,0.21214,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,gana_cero_2,Goles por equipo,0.19474,0.11658,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,par,Goles,0.51143,0.50167,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,impar,Goles,0.48857,0.49833,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:1-1,Marcador exacto,0.11438,0.10416,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:1-2,Marcador exacto,0.08573,0.07167,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:2-1,Marcador exacto,0.07791,0.09986,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:0-1,Marcador exacto,0.07128,0.06211,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:2-2,Marcador exacto,0.06626,0.06785,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:1-0,Marcador exacto,0.06437,0.07453,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:0-2,Marcador exacto,0.06327,0.03153,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,ms:1-3,Marcador exacto,0.04965,0.03106,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_1,1er tiempo,0.35427,0.38521,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_X,1er tiempo,0.39424,0.37458,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,1t_2,1er tiempo,0.25149,0.24021,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,2t_mas:0.5,2º tiempo,0.81651,0.80764,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,2t_menos:0.5,2º tiempo,0.18349,0.19236,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,2t_mas:1.5,2º tiempo,0.51762,0.51039,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,2t_menos:1.5,2º tiempo,0.48238,0.48961,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:1/1,Descanso/final,0.21411,0.30449,1,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:2/2,Descanso/final,0.21213,0.15611,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:X/2,Descanso/final,0.19397,0.10536,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:X/X,Descanso/final,0.12373,0.14161,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:1/X,Descanso/final,0.08091,0.05848,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:X/1,Descanso/final,0.07655,0.1276,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:1/2,Descanso/final,0.05925,0.02223,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:2/X,Descanso/final,0.02963,0.05317,0,0
+USA,2026-11-21 00:00:00,New England Revolution,Philadelphia Union,htft:2/1,Descanso/final,0.00972,0.03093,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,goles_mas:1.5,Goles,0.81953,0.79742,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,goles_menos:1.5,Goles,0.18047,0.20258,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,goles_mas:2.5,Goles,0.62111,0.59723,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,goles_menos:2.5,Goles,0.37889,0.40277,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,goles_mas:3.5,Goles,0.39303,0.36312,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,goles_menos:3.5,Goles,0.60697,0.63688,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,btts_si,Ambos marcan,0.62441,0.60535,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,btts_no,Ambos marcan,0.37559,0.39465,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_mas:0.5,1er tiempo,0.77612,0.74577,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_menos:0.5,1er tiempo,0.22388,0.25423,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_mas:1.5,1er tiempo,0.44202,0.39391,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_menos:1.5,1er tiempo,0.55798,0.60609,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,tap_mas:8.5,Tiros a puerta,0.60502,0.58225,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,tap_menos:8.5,Tiros a puerta,0.39498,0.41775,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,tap_mas:9.5,Tiros a puerta,0.47654,0.44911,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,tap_menos:9.5,Tiros a puerta,0.52346,0.55089,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,tap_mas:10.5,Tiros a puerta,0.35758,0.32996,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,tap_menos:10.5,Tiros a puerta,0.64242,0.67004,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,cor_mas:9.5,Córners,0.5307,0.51761,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,cor_menos:9.5,Córners,0.4693,0.48239,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,cor_mas:10.5,Córners,0.41647,0.3999,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,cor_menos:10.5,Córners,0.58353,0.6001,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,cor_mas:11.5,Córners,0.31651,0.30053,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,cor_menos:11.5,Córners,0.68349,0.69947,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ama_mas:3.5,Amarillas,0.59347,0.61638,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ama_menos:3.5,Amarillas,0.40653,0.38362,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ama_mas:4.5,Amarillas,0.40097,0.42577,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ama_menos:4.5,Amarillas,0.59903,0.57423,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ama_mas:5.5,Amarillas,0.23274,0.24856,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ama_menos:5.5,Amarillas,0.76726,0.75144,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_l:-1.5,Hándicap,0.29235,0.24176,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_v:+1.5,Hándicap,0.70765,0.75824,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_l:+1.5,Hándicap,0.8838,0.88724,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_v:-1.5,Hándicap,0.1162,0.11276,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_l:-2.5,Hándicap,0.13857,0.11371,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_v:+2.5,Hándicap,0.86143,0.88629,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_l:+2.5,Hándicap,0.95849,0.96082,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,hc_v:-2.5,Hándicap,0.04151,0.03918,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,dnb_1,Empate no válido,0.66061,0.62031,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,dnb_2,Empate no válido,0.33939,0.37969,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gl_mas:0.5,Goles por equipo,0.86417,0.81749,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gl_menos:0.5,Goles por equipo,0.13583,0.18251,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gl_mas:1.5,Goles por equipo,0.59018,0.52031,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gl_menos:1.5,Goles por equipo,0.40982,0.47969,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gl_mas:2.5,Goles por equipo,0.31749,0.25131,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gl_menos:2.5,Goles por equipo,0.68251,0.74869,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gv_mas:0.5,Goles por equipo,0.7538,0.72193,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gv_menos:0.5,Goles por equipo,0.2462,0.27807,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gv_mas:1.5,Goles por equipo,0.40641,0.37793,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gv_menos:1.5,Goles por equipo,0.59359,0.62207,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gv_mas:2.5,Goles por equipo,0.16484,0.14907,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gv_menos:2.5,Goles por equipo,0.83516,0.85093,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gana_cero_1,Goles por equipo,0.20917,0.21214,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,gana_cero_2,Goles por equipo,0.09881,0.11658,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,par,Goles,0.51059,0.50167,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,impar,Goles,0.48941,0.49833,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:1-1,Marcador exacto,0.10036,0.10416,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:2-1,Marcador exacto,0.09397,0.09986,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:2-2,Marcador exacto,0.06881,0.06785,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:2-0,Marcador exacto,0.0663,0.0645,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:1-0,Marcador exacto,0.06595,0.07453,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:1-2,Marcador exacto,0.06329,0.07167,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:3-1,Marcador exacto,0.06156,0.04539,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,ms:0-1,Marcador exacto,0.04402,0.06211,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_1,1er tiempo,0.44205,0.38521,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_X,1er tiempo,0.32831,0.37458,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,1t_2,1er tiempo,0.22964,0.24021,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,2t_mas:0.5,2º tiempo,0.80844,0.80764,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,2t_menos:0.5,2º tiempo,0.19156,0.19236,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,2t_mas:1.5,2º tiempo,0.50378,0.51039,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,2t_menos:1.5,2º tiempo,0.49622,0.48961,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:1/1,Descanso/final,0.35646,0.30449,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:2/2,Descanso/final,0.1601,0.15611,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:X/1,Descanso/final,0.1228,0.1276,1,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:X/X,Descanso/final,0.1129,0.14161,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:X/2,Descanso/final,0.09261,0.10536,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:1/X,Descanso/final,0.06064,0.05848,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:2/X,Descanso/final,0.04523,0.05317,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:1/2,Descanso/final,0.02495,0.02223,0,0
+USA,2026-11-21 00:00:00,FC Dallas,Portland Timbers,htft:2/1,Descanso/final,0.02431,0.03093,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,goles_mas:1.5,Goles,0.82765,0.79742,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,goles_menos:1.5,Goles,0.17235,0.20258,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,goles_mas:2.5,Goles,0.63532,0.59723,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,goles_menos:2.5,Goles,0.36468,0.40277,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,goles_mas:3.5,Goles,0.40949,0.36312,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,goles_menos:3.5,Goles,0.59051,0.63688,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,btts_si,Ambos marcan,0.63157,0.60535,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,btts_no,Ambos marcan,0.36843,0.39465,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_mas:0.5,1er tiempo,0.78938,0.74577,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_menos:0.5,1er tiempo,0.21062,0.25423,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_mas:1.5,1er tiempo,0.46619,0.39391,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_menos:1.5,1er tiempo,0.53381,0.60609,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,tap_mas:8.5,Tiros a puerta,0.60927,0.58225,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,tap_menos:8.5,Tiros a puerta,0.39073,0.41775,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,tap_mas:9.5,Tiros a puerta,0.48115,0.44911,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,tap_menos:9.5,Tiros a puerta,0.51885,0.55089,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,tap_mas:10.5,Tiros a puerta,0.36213,0.32996,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,tap_menos:10.5,Tiros a puerta,0.63787,0.67004,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,cor_mas:9.5,Córners,0.4614,0.51761,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,cor_menos:9.5,Córners,0.5386,0.48239,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,cor_mas:10.5,Córners,0.35086,0.3999,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,cor_menos:10.5,Córners,0.64914,0.6001,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,cor_mas:11.5,Córners,0.25854,0.30053,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,cor_menos:11.5,Córners,0.74146,0.69947,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ama_mas:3.5,Amarillas,0.60378,0.61638,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ama_menos:3.5,Amarillas,0.39622,0.38362,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ama_mas:4.5,Amarillas,0.41135,0.42577,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ama_menos:4.5,Amarillas,0.58865,0.57423,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ama_mas:5.5,Amarillas,0.2411,0.24856,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ama_menos:5.5,Amarillas,0.7589,0.75144,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_l:-1.5,Hándicap,0.32657,0.24176,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_v:+1.5,Hándicap,0.67343,0.75824,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_l:+1.5,Hándicap,0.89461,0.88724,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_v:-1.5,Hándicap,0.10539,0.11276,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_l:-2.5,Hándicap,0.16554,0.11371,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_v:+2.5,Hándicap,0.83446,0.88629,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_l:+2.5,Hándicap,0.96285,0.96082,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,hc_v:-2.5,Hándicap,0.03715,0.03918,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,dnb_1,Empate no válido,0.69029,0.62031,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,dnb_2,Empate no válido,0.30971,0.37969,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gl_mas:0.5,Goles por equipo,0.88483,0.81749,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gl_menos:0.5,Goles por equipo,0.11517,0.18251,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gl_mas:1.5,Goles por equipo,0.63327,0.52031,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gl_menos:1.5,Goles por equipo,0.36673,0.47969,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gl_mas:2.5,Goles por equipo,0.36321,0.25131,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gl_menos:2.5,Goles por equipo,0.63679,0.74869,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gv_mas:0.5,Goles por equipo,0.75789,0.72193,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gv_menos:0.5,Goles por equipo,0.24211,0.27807,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gv_mas:1.5,Goles por equipo,0.41227,0.37793,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gv_menos:1.5,Goles por equipo,0.58773,0.62207,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gv_mas:2.5,Goles por equipo,0.16833,0.14907,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gv_menos:2.5,Goles por equipo,0.83167,0.85093,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gana_cero_1,Goles por equipo,0.21074,0.21214,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,gana_cero_2,Goles por equipo,0.08379,0.11658,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,par,Goles,0.512,0.50167,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,impar,Goles,0.488,0.49833,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:1-1,Marcador exacto,0.09285,0.10416,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:2-1,Marcador exacto,0.09125,0.09986,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:2-2,Marcador exacto,0.06977,0.06785,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:3-1,Marcador exacto,0.06566,0.04539,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:2-0,Marcador exacto,0.06451,0.0645,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:1-2,Marcador exacto,0.05901,0.07167,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:1-0,Marcador exacto,0.05843,0.07453,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,ms:3-2,Marcador exacto,0.04643,0.03392,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_1,1er tiempo,0.52957,0.38521,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_X,1er tiempo,0.29052,0.37458,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,1t_2,1er tiempo,0.17991,0.24021,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,2t_mas:0.5,2º tiempo,0.80726,0.80764,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,2t_menos:0.5,2º tiempo,0.19274,0.19236,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,2t_mas:1.5,2º tiempo,0.50184,0.51039,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,2t_menos:1.5,2º tiempo,0.49816,0.48961,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:1/1,Descanso/final,0.42754,0.30449,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:2/2,Descanso/final,0.12883,0.15611,1,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:X/X,Descanso/final,0.10089,0.14161,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:X/1,Descanso/final,0.10069,0.1276,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:X/2,Descanso/final,0.08895,0.10536,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:1/X,Descanso/final,0.07123,0.05848,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:2/X,Descanso/final,0.03406,0.05317,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:1/2,Descanso/final,0.03079,0.02223,0,0
+USA,2026-11-21 00:00:00,Inter Miami,Columbus Crew,htft:2/1,Descanso/final,0.01702,0.03093,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,goles_mas:1.5,Goles,0.81481,0.79742,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,goles_menos:1.5,Goles,0.18519,0.20258,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,goles_mas:2.5,Goles,0.61328,0.59723,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,goles_menos:2.5,Goles,0.38672,0.40277,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,goles_mas:3.5,Goles,0.38432,0.36312,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,goles_menos:3.5,Goles,0.61568,0.63688,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,btts_si,Ambos marcan,0.60413,0.60535,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,btts_no,Ambos marcan,0.39587,0.39465,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_mas:0.5,1er tiempo,0.73826,0.74577,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_menos:0.5,1er tiempo,0.26174,0.25423,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_mas:1.5,1er tiempo,0.38536,0.39391,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_menos:1.5,1er tiempo,0.61464,0.60609,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,tap_mas:8.5,Tiros a puerta,0.6007,0.58225,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,tap_menos:8.5,Tiros a puerta,0.3993,0.41775,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,tap_mas:9.5,Tiros a puerta,0.4719,0.44911,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,tap_menos:9.5,Tiros a puerta,0.5281,0.55089,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,tap_mas:10.5,Tiros a puerta,0.35305,0.32996,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,tap_menos:10.5,Tiros a puerta,0.64695,0.67004,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,cor_mas:9.5,Córners,0.53112,0.51761,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,cor_menos:9.5,Córners,0.46888,0.48239,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,cor_mas:10.5,Córners,0.41689,0.3999,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,cor_menos:10.5,Córners,0.58311,0.6001,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,cor_mas:11.5,Córners,0.31691,0.30053,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,cor_menos:11.5,Córners,0.68309,0.69947,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ama_mas:3.5,Amarillas,0.56251,0.61638,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ama_menos:3.5,Amarillas,0.43749,0.38362,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ama_mas:4.5,Amarillas,0.37178,0.42577,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ama_menos:4.5,Amarillas,0.62822,0.57423,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ama_mas:5.5,Amarillas,0.21069,0.24856,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ama_menos:5.5,Amarillas,0.78931,0.75144,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_l:-1.5,Hándicap,0.38308,0.24176,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_v:+1.5,Hándicap,0.61692,0.75824,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_l:+1.5,Hándicap,0.93176,0.88724,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_v:-1.5,Hándicap,0.06824,0.11276,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_l:-2.5,Hándicap,0.19744,0.11371,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_v:+2.5,Hándicap,0.80256,0.88629,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_l:+2.5,Hándicap,0.97963,0.96082,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,hc_v:-2.5,Hándicap,0.02037,0.03918,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,dnb_1,Empate no válido,0.77381,0.62031,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,dnb_2,Empate no válido,0.22619,0.37969,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gl_mas:0.5,Goles por equipo,0.88822,0.81749,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gl_menos:0.5,Goles por equipo,0.11178,0.18251,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gl_mas:1.5,Goles por equipo,0.64065,0.52031,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gl_menos:1.5,Goles por equipo,0.35935,0.47969,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gl_mas:2.5,Goles por equipo,0.36913,0.25131,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gl_menos:2.5,Goles por equipo,0.63087,0.74869,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gv_mas:0.5,Goles por equipo,0.67429,0.72193,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gv_menos:0.5,Goles por equipo,0.32571,0.27807,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gv_mas:1.5,Goles por equipo,0.30747,0.37793,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gv_menos:1.5,Goles por equipo,0.69253,0.62207,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gv_mas:2.5,Goles por equipo,0.10313,0.14907,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gv_menos:2.5,Goles por equipo,0.89687,0.85093,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gana_cero_1,Goles por equipo,0.28682,0.21214,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,gana_cero_2,Goles por equipo,0.07289,0.11658,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,par,Goles,0.50504,0.50167,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,impar,Goles,0.49496,0.49833,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:2-1,Marcador exacto,0.10047,0.09986,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:1-1,Marcador exacto,0.09303,0.10416,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:2-0,Marcador exacto,0.08799,0.0645,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:1-0,Marcador exacto,0.08066,0.07453,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:3-1,Marcador exacto,0.07174,0.04539,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:3-0,Marcador exacto,0.06283,0.04539,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:2-2,Marcador exacto,0.056,0.06785,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,ms:1-2,Marcador exacto,0.04862,0.07167,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_1,1er tiempo,0.44699,0.38521,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_X,1er tiempo,0.38366,0.37458,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,1t_2,1er tiempo,0.16935,0.24021,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,2t_mas:0.5,2º tiempo,0.82968,0.80764,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,2t_menos:0.5,2º tiempo,0.17032,0.19236,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,2t_mas:1.5,2º tiempo,0.54229,0.51039,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,2t_menos:1.5,2º tiempo,0.45771,0.48961,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:1/1,Descanso/final,0.37874,0.30449,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:X/1,Descanso/final,0.18963,0.1276,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:X/X,Descanso/final,0.11277,0.14161,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:2/2,Descanso/final,0.09468,0.15611,1,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:X/2,Descanso/final,0.08125,0.10536,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:1/X,Descanso/final,0.04933,0.05848,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:2/X,Descanso/final,0.0409,0.05317,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:2/1,Descanso/final,0.03377,0.03093,0,0
+USA,2026-11-22 00:00:00,Nashville SC,FC Cincinnati,htft:1/2,Descanso/final,0.01892,0.02223,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,goles_mas:1.5,Goles,0.83585,0.79742,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,goles_menos:1.5,Goles,0.16415,0.20258,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,goles_mas:2.5,Goles,0.65053,0.59723,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,goles_menos:2.5,Goles,0.34947,0.40277,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,goles_mas:3.5,Goles,0.42815,0.36312,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,goles_menos:3.5,Goles,0.57185,0.63688,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,btts_si,Ambos marcan,0.64131,0.60535,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,btts_no,Ambos marcan,0.35869,0.39465,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_mas:0.5,1er tiempo,0.7774,0.74577,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_menos:0.5,1er tiempo,0.2226,0.25423,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_mas:1.5,1er tiempo,0.44423,0.39391,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_menos:1.5,1er tiempo,0.55577,0.60609,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,tap_mas:8.5,Tiros a puerta,0.63504,0.58225,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,tap_menos:8.5,Tiros a puerta,0.36496,0.41775,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,tap_mas:9.5,Tiros a puerta,0.51001,0.44911,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,tap_menos:9.5,Tiros a puerta,0.48999,0.55089,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,tap_mas:10.5,Tiros a puerta,0.39151,0.32996,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,tap_menos:10.5,Tiros a puerta,0.60849,0.67004,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,cor_mas:9.5,Córners,0.54127,0.51761,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,cor_menos:9.5,Córners,0.45873,0.48239,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,cor_mas:10.5,Córners,0.4272,0.3999,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,cor_menos:10.5,Córners,0.5728,0.6001,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,cor_mas:11.5,Córners,0.32664,0.30053,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,cor_menos:11.5,Córners,0.67336,0.69947,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ama_mas:3.5,Amarillas,0.60332,0.61638,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ama_menos:3.5,Amarillas,0.39668,0.38362,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ama_mas:4.5,Amarillas,0.41088,0.42577,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ama_menos:4.5,Amarillas,0.58912,0.57423,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ama_mas:5.5,Amarillas,0.24071,0.24856,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ama_menos:5.5,Amarillas,0.75929,0.75144,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_l:-1.5,Hándicap,0.3308,0.24176,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_v:+1.5,Hándicap,0.6692,0.75824,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_l:+1.5,Hándicap,0.88753,0.88724,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_v:-1.5,Hándicap,0.11247,0.11276,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_l:-2.5,Hándicap,0.17623,0.11371,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_v:+2.5,Hándicap,0.82377,0.88629,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_l:+2.5,Hándicap,0.95974,0.96082,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,hc_v:-2.5,Hándicap,0.04026,0.03918,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,dnb_1,Empate no válido,0.67229,0.62031,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,dnb_2,Empate no válido,0.32771,0.37969,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gl_mas:0.5,Goles por equipo,0.89335,0.81749,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gl_menos:0.5,Goles por equipo,0.10665,0.18251,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gl_mas:1.5,Goles por equipo,0.6526,0.52031,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gl_menos:1.5,Goles por equipo,0.3474,0.47969,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gl_mas:2.5,Goles por equipo,0.3882,0.25131,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gl_menos:2.5,Goles por equipo,0.6118,0.74869,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gv_mas:0.5,Goles por equipo,0.78241,0.72193,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gv_menos:0.5,Goles por equipo,0.21759,0.27807,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gv_mas:1.5,Goles por equipo,0.44965,0.37793,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gv_menos:1.5,Goles por equipo,0.55035,0.62207,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gv_mas:2.5,Goles por equipo,0.19463,0.14907,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gv_menos:2.5,Goles por equipo,0.80537,0.85093,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gana_cero_1,Goles por equipo,0.19099,0.21214,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,gana_cero_2,Goles por equipo,0.08005,0.11658,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,par,Goles,0.5155,0.50167,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,impar,Goles,0.4845,0.49833,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:1-1,Marcador exacto,0.08753,0.10416,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:2-1,Marcador exacto,0.08223,0.09986,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:2-2,Marcador exacto,0.07355,0.06785,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:3-1,Marcador exacto,0.06393,0.04539,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:1-2,Marcador exacto,0.0612,0.07167,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:2-0,Marcador exacto,0.05618,0.0645,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:1-0,Marcador exacto,0.04706,0.07453,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,ms:3-2,Marcador exacto,0.04679,0.03392,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_1,1er tiempo,0.48267,0.38521,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_X,1er tiempo,0.31877,0.37458,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,1t_2,1er tiempo,0.19856,0.24021,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,2t_mas:0.5,2º tiempo,0.8333,0.80764,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,2t_menos:0.5,2º tiempo,0.1667,0.19236,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,2t_mas:1.5,2º tiempo,0.5496,0.51039,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,2t_menos:1.5,2º tiempo,0.4504,0.48961,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:1/1,Descanso/final,0.39753,0.30449,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:X/1,Descanso/final,0.14056,0.1276,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:2/2,Descanso/final,0.12465,0.15611,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:X/X,Descanso/final,0.09477,0.14161,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:X/2,Descanso/final,0.08344,0.10536,1,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:1/X,Descanso/final,0.05833,0.05848,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:2/X,Descanso/final,0.04239,0.05317,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:2/1,Descanso/final,0.03151,0.03093,0,0
+USA,2026-11-22 00:00:00,Chicago Fire,Charlotte,htft:1/2,Descanso/final,0.02681,0.02223,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,goles_mas:1.5,Goles,0.80529,0.79742,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,goles_menos:1.5,Goles,0.19471,0.20258,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,goles_mas:2.5,Goles,0.59797,0.59723,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,goles_menos:2.5,Goles,0.40203,0.40277,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,goles_mas:3.5,Goles,0.36803,0.36312,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,goles_menos:3.5,Goles,0.63197,0.63688,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,btts_si,Ambos marcan,0.60289,0.60535,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,btts_no,Ambos marcan,0.39711,0.39465,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_mas:0.5,1er tiempo,0.7645,0.74577,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_menos:0.5,1er tiempo,0.2355,0.25423,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_mas:1.5,1er tiempo,0.42287,0.39391,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_menos:1.5,1er tiempo,0.57713,0.60609,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,tap_mas:8.5,Tiros a puerta,0.59071,0.58225,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,tap_menos:8.5,Tiros a puerta,0.40929,0.41775,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,tap_mas:9.5,Tiros a puerta,0.46131,0.44911,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,tap_menos:9.5,Tiros a puerta,0.53869,0.55089,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,tap_mas:10.5,Tiros a puerta,0.34285,0.32996,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,tap_menos:10.5,Tiros a puerta,0.65715,0.67004,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,cor_mas:9.5,Córners,0.54003,0.51761,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,cor_menos:9.5,Córners,0.45997,0.48239,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,cor_mas:10.5,Córners,0.42593,0.3999,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,cor_menos:10.5,Córners,0.57407,0.6001,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,cor_mas:11.5,Córners,0.32544,0.30053,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,cor_menos:11.5,Córners,0.67456,0.69947,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ama_mas:3.5,Amarillas,0.62099,0.61638,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ama_menos:3.5,Amarillas,0.37901,0.38362,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ama_mas:4.5,Amarillas,0.42947,0.42577,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ama_menos:4.5,Amarillas,0.57053,0.57423,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ama_mas:5.5,Amarillas,0.25636,0.24856,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ama_menos:5.5,Amarillas,0.74364,0.75144,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_l:-1.5,Hándicap,0.31774,0.24176,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_v:+1.5,Hándicap,0.68226,0.75824,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_l:+1.5,Hándicap,0.91073,0.88724,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_v:-1.5,Hándicap,0.08927,0.11276,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_l:-2.5,Hándicap,0.14799,0.11371,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_v:+2.5,Hándicap,0.85201,0.88629,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_l:+2.5,Hándicap,0.97147,0.96082,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,hc_v:-2.5,Hándicap,0.02853,0.03918,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,dnb_1,Empate no válido,0.71662,0.62031,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,dnb_2,Empate no válido,0.28338,0.37969,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gl_mas:0.5,Goles por equipo,0.85926,0.81749,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gl_menos:0.5,Goles por equipo,0.14074,0.18251,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gl_mas:1.5,Goles por equipo,0.57978,0.52031,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gl_menos:1.5,Goles por equipo,0.42022,0.47969,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gl_mas:2.5,Goles por equipo,0.30473,0.25131,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gl_menos:2.5,Goles por equipo,0.69527,0.74869,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gv_mas:0.5,Goles por equipo,0.69205,0.72193,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gv_menos:0.5,Goles por equipo,0.30795,0.27807,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gv_mas:1.5,Goles por equipo,0.32794,0.37793,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gv_menos:1.5,Goles por equipo,0.67206,0.62207,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gv_mas:2.5,Goles por equipo,0.11556,0.14907,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gv_menos:2.5,Goles por equipo,0.88444,0.85093,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gana_cero_1,Goles por equipo,0.26207,0.21214,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,gana_cero_2,Goles por equipo,0.09486,0.11658,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,par,Goles,0.50405,0.50167,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,impar,Goles,0.49595,0.49833,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:1-1,Marcador exacto,0.10327,0.10416,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:2-1,Marcador exacto,0.10254,0.09986,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:1-0,Marcador exacto,0.0876,0.07453,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:2-0,Marcador exacto,0.08395,0.0645,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:3-1,Marcador exacto,0.06425,0.04539,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:2-2,Marcador exacto,0.05835,0.06785,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:1-2,Marcador exacto,0.05646,0.07167,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,ms:3-0,Marcador exacto,0.05259,0.04539,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_1,1er tiempo,0.42166,0.38521,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_X,1er tiempo,0.34917,0.37458,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,1t_2,1er tiempo,0.22918,0.24021,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,2t_mas:0.5,2º tiempo,0.7978,0.80764,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,2t_menos:0.5,2º tiempo,0.2022,0.19236,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,2t_mas:1.5,2º tiempo,0.48685,0.51039,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,2t_menos:1.5,2º tiempo,0.51315,0.48961,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:1/1,Descanso/final,0.35457,0.30449,1,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:2/2,Descanso/final,0.1508,0.15611,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:X/1,Descanso/final,0.14498,0.1276,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:X/X,Descanso/final,0.12428,0.14161,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:X/2,Descanso/final,0.07991,0.10536,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:1/X,Descanso/final,0.05061,0.05848,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:2/X,Descanso/final,0.05024,0.05317,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:2/1,Descanso/final,0.02813,0.03093,0,0
+USA,2026-11-23 00:00:00,Vancouver Whitecaps,Real Salt Lake,htft:1/2,Descanso/final,0.01648,0.02223,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,goles_mas:1.5,Goles,0.79033,0.79772,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,goles_menos:1.5,Goles,0.20967,0.20228,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,goles_mas:2.5,Goles,0.57567,0.59686,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,goles_menos:2.5,Goles,0.42433,0.40314,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,goles_mas:3.5,Goles,0.34559,0.36221,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,goles_menos:3.5,Goles,0.65441,0.63779,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,btts_si,Ambos marcan,0.59326,0.60447,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,btts_no,Ambos marcan,0.40674,0.39553,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_mas:0.5,1er tiempo,0.74322,0.74579,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_menos:0.5,1er tiempo,0.25678,0.25421,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_mas:1.5,1er tiempo,0.39129,0.39287,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_menos:1.5,1er tiempo,0.60871,0.60713,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,tap_mas:8.5,Tiros a puerta,0.5728,0.58269,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,tap_menos:8.5,Tiros a puerta,0.4272,0.41731,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,tap_mas:9.5,Tiros a puerta,0.44258,0.44952,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,tap_menos:9.5,Tiros a puerta,0.55742,0.55048,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,tap_mas:10.5,Tiros a puerta,0.32504,0.33029,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,tap_menos:10.5,Tiros a puerta,0.67496,0.66971,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,cor_mas:9.5,Córners,0.54873,0.51827,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,cor_menos:9.5,Córners,0.45127,0.48173,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,cor_mas:10.5,Córners,0.43489,0.40096,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,cor_menos:10.5,Córners,0.56511,0.59904,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,cor_mas:11.5,Córners,0.33375,0.30144,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,cor_menos:11.5,Córners,0.66625,0.69856,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ama_mas:3.5,Amarillas,0.58821,0.61623,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ama_menos:3.5,Amarillas,0.41179,0.38377,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ama_mas:4.5,Amarillas,0.39618,0.42625,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ama_menos:4.5,Amarillas,0.60382,0.57375,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ama_mas:5.5,Amarillas,0.2291,0.24916,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ama_menos:5.5,Amarillas,0.7709,0.75084,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_l:-1.5,Hándicap,0.21629,0.24227,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_v:+1.5,Hándicap,0.78371,0.75773,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_l:+1.5,Hándicap,0.8634,0.88672,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_v:-1.5,Hándicap,0.1366,0.11328,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_l:-2.5,Hándicap,0.08551,0.11376,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_v:+2.5,Hándicap,0.91449,0.88624,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_l:+2.5,Hándicap,0.95236,0.9605,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,hc_v:-2.5,Hándicap,0.04764,0.0395,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,dnb_1,Empate no válido,0.58535,0.61945,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,dnb_2,Empate no válido,0.41465,0.38055,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gl_mas:0.5,Goles por equipo,0.79212,0.81723,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gl_menos:0.5,Goles por equipo,0.20788,0.18277,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gl_mas:1.5,Goles por equipo,0.4633,0.51975,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gl_menos:1.5,Goles por equipo,0.5367,0.48025,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gl_mas:2.5,Goles por equipo,0.20525,0.25083,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gl_menos:2.5,Goles por equipo,0.79475,0.74917,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gv_mas:0.5,Goles por equipo,0.72581,0.72156,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gv_menos:0.5,Goles por equipo,0.27419,0.27844,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gv_mas:1.5,Goles por equipo,0.37038,0.37792,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gv_menos:1.5,Goles por equipo,0.62962,0.62208,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gv_mas:2.5,Goles por equipo,0.14193,0.14945,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gv_menos:2.5,Goles por equipo,0.85807,0.85055,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gana_cero_1,Goles por equipo,0.21486,0.21276,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,gana_cero_2,Goles por equipo,0.14855,0.11709,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,par,Goles,0.50665,0.50167,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,impar,Goles,0.49335,0.49833,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:1-1,Marcador exacto,0.11947,0.10424,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:2-1,Marcador exacto,0.09261,0.09948,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:1-0,Marcador exacto,0.09033,0.07425,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:1-2,Marcador exacto,0.07265,0.07187,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:0-1,Marcador exacto,0.07074,0.06235,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:2-0,Marcador exacto,0.06981,0.06521,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:2-2,Marcador exacto,0.06015,0.06759,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,ms:0-0,Marcador exacto,0.05933,0.06568,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_1,1er tiempo,0.44189,0.38517,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_X,1er tiempo,0.37743,0.37458,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,1t_2,1er tiempo,0.18068,0.24025,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,2t_mas:0.5,2º tiempo,0.79653,0.8079,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,2t_menos:0.5,2º tiempo,0.20347,0.1921,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,2t_mas:1.5,2º tiempo,0.48466,0.51035,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,2t_menos:1.5,2º tiempo,0.51534,0.48965,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:1/1,Descanso/final,0.316,0.30429,1,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:X/2,Descanso/final,0.14568,0.10592,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:2/2,Descanso/final,0.14207,0.15648,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:X/X,Descanso/final,0.13659,0.14107,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:X/1,Descanso/final,0.09516,0.12759,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:1/X,Descanso/final,0.08345,0.05874,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:1/2,Descanso/final,0.04244,0.02215,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:2/X,Descanso/final,0.02844,0.05296,0,0
+USA,2026-11-24,St. Louis City,Los Angeles FC,htft:2/1,Descanso/final,0.01017,0.03081,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,goles_mas:1.5,Goles,0.76817,0.79772,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,goles_menos:1.5,Goles,0.23183,0.20228,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,goles_mas:2.5,Goles,0.54573,0.59686,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,goles_menos:2.5,Goles,0.45427,0.40314,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,goles_mas:3.5,Goles,0.31862,0.36221,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,goles_menos:3.5,Goles,0.68138,0.63779,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,btts_si,Ambos marcan,0.56953,0.60447,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,btts_no,Ambos marcan,0.43047,0.39553,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_mas:0.5,1er tiempo,0.73069,0.74579,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_menos:0.5,1er tiempo,0.26931,0.25421,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_mas:1.5,1er tiempo,0.37516,0.39287,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_menos:1.5,1er tiempo,0.62484,0.60713,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,tap_mas:8.5,Tiros a puerta,0.55653,0.58269,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,tap_menos:8.5,Tiros a puerta,0.44347,0.41731,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,tap_mas:9.5,Tiros a puerta,0.42639,0.44952,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,tap_menos:9.5,Tiros a puerta,0.57361,0.55048,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,tap_mas:10.5,Tiros a puerta,0.31041,0.33029,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,tap_menos:10.5,Tiros a puerta,0.68959,0.66971,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,cor_mas:9.5,Córners,0.52325,0.51827,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,cor_menos:9.5,Córners,0.47675,0.48173,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,cor_mas:10.5,Córners,0.40905,0.40096,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,cor_menos:10.5,Córners,0.59095,0.59904,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,cor_mas:11.5,Córners,0.30937,0.30144,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,cor_menos:11.5,Córners,0.69063,0.69856,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ama_mas:3.5,Amarillas,0.60474,0.61623,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ama_menos:3.5,Amarillas,0.39526,0.38377,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ama_mas:4.5,Amarillas,0.41272,0.42625,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ama_menos:4.5,Amarillas,0.58728,0.57375,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ama_mas:5.5,Amarillas,0.24234,0.24916,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ama_menos:5.5,Amarillas,0.75766,0.75084,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_l:-1.5,Hándicap,0.20127,0.24227,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_v:+1.5,Hándicap,0.79873,0.75773,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_l:+1.5,Hándicap,0.87476,0.88672,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_v:-1.5,Hándicap,0.12524,0.11328,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_l:-2.5,Hándicap,0.07424,0.11376,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_v:+2.5,Hándicap,0.92576,0.88624,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_l:+2.5,Hándicap,0.96019,0.9605,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,hc_v:-2.5,Hándicap,0.03981,0.0395,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,dnb_1,Empate no válido,0.58366,0.61945,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,dnb_2,Empate no válido,0.41634,0.38055,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gl_mas:0.5,Goles por equipo,0.75494,0.81723,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gl_menos:0.5,Goles por equipo,0.24506,0.18277,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gl_mas:1.5,Goles por equipo,0.40914,0.51975,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gl_menos:1.5,Goles por equipo,0.59086,0.48025,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gl_mas:2.5,Goles por equipo,0.166,0.25083,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gl_menos:2.5,Goles por equipo,0.834,0.74917,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gv_mas:0.5,Goles por equipo,0.68305,0.72156,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gv_menos:0.5,Goles por equipo,0.31695,0.27844,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gv_mas:1.5,Goles por equipo,0.31924,0.37792,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gv_menos:1.5,Goles por equipo,0.68076,0.62208,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gv_mas:2.5,Goles por equipo,0.11053,0.14945,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gv_menos:2.5,Goles por equipo,0.88947,0.85055,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gana_cero_1,Goles por equipo,0.23812,0.21276,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,gana_cero_2,Goles por equipo,0.16624,0.11709,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,par,Goles,0.50489,0.50167,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,impar,Goles,0.49511,0.49833,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:1-1,Marcador exacto,0.1267,0.10424,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:1-0,Marcador exacto,0.10983,0.07425,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:2-1,Marcador exacto,0.08949,0.09948,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:0-1,Marcador exacto,0.08714,0.06235,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:0-0,Marcador exacto,0.07883,0.06568,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:2-0,Marcador exacto,0.07655,0.06521,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:1-2,Marcador exacto,0.07112,0.07187,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,ms:0-2,Marcador exacto,0.05148,0.03141,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_1,1er tiempo,0.34714,0.38517,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_X,1er tiempo,0.41107,0.37458,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,1t_2,1er tiempo,0.2418,0.24025,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,2t_mas:0.5,2º tiempo,0.77781,0.8079,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,2t_menos:0.5,2º tiempo,0.22219,0.1921,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,2t_mas:1.5,2º tiempo,0.45821,0.51035,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,2t_menos:1.5,2º tiempo,0.54179,0.48965,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:1/1,Descanso/final,0.27018,0.30429,1,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:2/2,Descanso/final,0.17878,0.15648,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:X/X,Descanso/final,0.1631,0.14107,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:X/1,Descanso/final,0.12964,0.12759,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:X/2,Descanso/final,0.11833,0.10592,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:1/X,Descanso/final,0.05669,0.05874,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:2/X,Descanso/final,0.0453,0.05296,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:1/2,Descanso/final,0.02027,0.02215,0,0
+USA,2026-11-25,San Jose Earthquakes,Houston Dynamo,htft:2/1,Descanso/final,0.01772,0.03081,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,goles_mas:1.5,Goles,0.80709,0.79772,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,goles_menos:1.5,Goles,0.19291,0.20228,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,goles_mas:2.5,Goles,0.60084,0.59686,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,goles_menos:2.5,Goles,0.39916,0.40314,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,goles_mas:3.5,Goles,0.3707,0.36221,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,goles_menos:3.5,Goles,0.6293,0.63779,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,btts_si,Ambos marcan,0.59328,0.60447,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,btts_no,Ambos marcan,0.40672,0.39553,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_mas:0.5,1er tiempo,0.73711,0.74579,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_menos:0.5,1er tiempo,0.26289,0.25421,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_mas:1.5,1er tiempo,0.38325,0.39287,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_menos:1.5,1er tiempo,0.61675,0.60713,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,tap_mas:8.5,Tiros a puerta,0.59941,0.58269,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,tap_menos:8.5,Tiros a puerta,0.40059,0.41731,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,tap_mas:9.5,Tiros a puerta,0.47022,0.44952,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,tap_menos:9.5,Tiros a puerta,0.52978,0.55048,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,tap_mas:10.5,Tiros a puerta,0.35113,0.33029,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,tap_menos:10.5,Tiros a puerta,0.64887,0.66971,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,cor_mas:9.5,Córners,0.55357,0.51827,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,cor_menos:9.5,Córners,0.44643,0.48173,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,cor_mas:10.5,Córners,0.43994,0.40096,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,cor_menos:10.5,Córners,0.56006,0.59904,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,cor_mas:11.5,Córners,0.33863,0.30144,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,cor_menos:11.5,Córners,0.66137,0.69856,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ama_mas:3.5,Amarillas,0.58121,0.61623,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ama_menos:3.5,Amarillas,0.41879,0.38377,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ama_mas:4.5,Amarillas,0.38944,0.42625,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ama_menos:4.5,Amarillas,0.61056,0.57375,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ama_mas:5.5,Amarillas,0.2239,0.24916,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ama_menos:5.5,Amarillas,0.7761,0.75084,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_l:-1.5,Hándicap,0.34692,0.24227,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_v:+1.5,Hándicap,0.65308,0.75773,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_l:+1.5,Hándicap,0.92365,0.88672,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_v:-1.5,Hándicap,0.07635,0.11328,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_l:-2.5,Hándicap,0.17467,0.11376,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_v:+2.5,Hándicap,0.82533,0.88624,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_l:+2.5,Hándicap,0.97813,0.9605,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,hc_v:-2.5,Hándicap,0.02187,0.0395,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,dnb_1,Empate no válido,0.73097,0.61945,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,dnb_2,Empate no válido,0.26903,0.38055,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gl_mas:0.5,Goles por equipo,0.86171,0.81723,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gl_menos:0.5,Goles por equipo,0.13829,0.18277,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gl_mas:1.5,Goles por equipo,0.58989,0.51975,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gl_menos:1.5,Goles por equipo,0.41011,0.48025,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gl_mas:2.5,Goles por equipo,0.32357,0.25083,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gl_menos:2.5,Goles por equipo,0.67643,0.74917,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gv_mas:0.5,Goles por equipo,0.6727,0.72156,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gv_menos:0.5,Goles por equipo,0.3273,0.27844,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gv_mas:1.5,Goles por equipo,0.30686,0.37792,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gv_menos:1.5,Goles por equipo,0.69314,0.62208,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gv_mas:2.5,Goles por equipo,0.10189,0.14945,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gv_menos:2.5,Goles por equipo,0.89811,0.85055,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gana_cero_1,Goles por equipo,0.28004,0.21276,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,gana_cero_2,Goles por equipo,0.09103,0.11709,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,par,Goles,0.50931,0.50167,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,impar,Goles,0.49069,0.49833,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:1-1,Marcador exacto,0.10397,0.10424,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:2-1,Marcador exacto,0.0939,0.09948,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:2-0,Marcador exacto,0.08704,0.06521,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:1-0,Marcador exacto,0.08387,0.07425,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:3-1,Marcador exacto,0.06442,0.04522,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:3-0,Marcador exacto,0.05972,0.04569,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:2-2,Marcador exacto,0.05728,0.06759,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,ms:1-2,Marcador exacto,0.05666,0.07187,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_1,1er tiempo,0.33807,0.38517,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_X,1er tiempo,0.40138,0.37458,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,1t_2,1er tiempo,0.26055,0.24025,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,2t_mas:0.5,2º tiempo,0.82181,0.8079,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,2t_menos:0.5,2º tiempo,0.17819,0.1921,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,2t_mas:1.5,2º tiempo,0.52689,0.51035,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,2t_menos:1.5,2º tiempo,0.47311,0.48965,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:1/1,Descanso/final,0.30334,0.30429,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:X/1,Descanso/final,0.23335,0.12759,1,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:2/2,Descanso/final,0.13028,0.15648,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:X/X,Descanso/final,0.11333,0.14107,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:2/X,Descanso/final,0.0676,0.05296,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:2/1,Descanso/final,0.06267,0.03081,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:X/2,Descanso/final,0.0547,0.10592,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:1/X,Descanso/final,0.02759,0.05874,0,0
+USA,2026-11-28,Philadelphia Union,New England Revolution,htft:1/2,Descanso/final,0.00714,0.02215,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,goles_mas:1.5,Goles,0.82379,0.79772,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,goles_menos:1.5,Goles,0.17621,0.20228,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,goles_mas:2.5,Goles,0.62843,0.59686,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,goles_menos:2.5,Goles,0.37157,0.40314,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,goles_mas:3.5,Goles,0.40111,0.36221,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,goles_menos:3.5,Goles,0.59889,0.63779,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,btts_si,Ambos marcan,0.63365,0.60447,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,btts_no,Ambos marcan,0.36635,0.39553,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_mas:0.5,1er tiempo,0.77894,0.74579,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_menos:0.5,1er tiempo,0.22106,0.25421,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_mas:1.5,1er tiempo,0.4463,0.39287,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_menos:1.5,1er tiempo,0.5537,0.60713,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,tap_mas:8.5,Tiros a puerta,0.6051,0.58269,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,tap_menos:8.5,Tiros a puerta,0.3949,0.41731,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,tap_mas:9.5,Tiros a puerta,0.47633,0.44952,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,tap_menos:9.5,Tiros a puerta,0.52367,0.55048,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,tap_mas:10.5,Tiros a puerta,0.35708,0.33029,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,tap_menos:10.5,Tiros a puerta,0.64292,0.66971,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,cor_mas:9.5,Córners,0.4618,0.51827,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,cor_menos:9.5,Córners,0.5382,0.48173,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,cor_mas:10.5,Córners,0.35129,0.40096,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,cor_menos:10.5,Córners,0.64871,0.59904,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,cor_mas:11.5,Córners,0.25875,0.30144,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,cor_menos:11.5,Córners,0.74125,0.69856,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ama_mas:3.5,Amarillas,0.619,0.61623,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ama_menos:3.5,Amarillas,0.381,0.38377,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ama_mas:4.5,Amarillas,0.42771,0.42625,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ama_menos:4.5,Amarillas,0.57229,0.57375,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ama_mas:5.5,Amarillas,0.25495,0.24916,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ama_menos:5.5,Amarillas,0.74505,0.75084,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_l:-1.5,Hándicap,0.2431,0.24227,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_v:+1.5,Hándicap,0.7569,0.75773,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_l:+1.5,Hándicap,0.84515,0.88672,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_v:-1.5,Hándicap,0.15485,0.11328,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_l:-2.5,Hándicap,0.10997,0.11376,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_v:+2.5,Hándicap,0.89003,0.88624,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_l:+2.5,Hándicap,0.93892,0.9605,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,hc_v:-2.5,Hándicap,0.06108,0.0395,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,dnb_1,Empate no válido,0.58082,0.61945,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,dnb_2,Empate no válido,0.41918,0.38055,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gl_mas:0.5,Goles por equipo,0.84971,0.81723,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gl_menos:0.5,Goles por equipo,0.15029,0.18277,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gl_mas:1.5,Goles por equipo,0.56179,0.51975,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gl_menos:1.5,Goles por equipo,0.43821,0.48025,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gl_mas:2.5,Goles por equipo,0.29042,0.25083,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gl_menos:2.5,Goles por equipo,0.70958,0.74917,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gv_mas:0.5,Goles por equipo,0.79757,0.72156,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gv_menos:0.5,Goles por equipo,0.20243,0.27844,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gv_mas:1.5,Goles por equipo,0.47139,0.37792,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gv_menos:1.5,Goles por equipo,0.52861,0.62208,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gv_mas:2.5,Goles por equipo,0.21274,0.14945,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gv_menos:2.5,Goles por equipo,0.78726,0.85055,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gana_cero_1,Goles por equipo,0.16877,0.21276,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,gana_cero_2,Goles por equipo,0.11664,0.11709,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,par,Goles,0.51204,0.50167,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,impar,Goles,0.48796,0.49833,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:1-1,Marcador exacto,0.09983,0.10424,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:2-1,Marcador exacto,0.08646,0.09948,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:2-2,Marcador exacto,0.0746,0.06759,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:1-2,Marcador exacto,0.07138,0.07187,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:1-0,Marcador exacto,0.0567,0.07425,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:3-1,Marcador exacto,0.05415,0.04522,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:2-0,Marcador exacto,0.05394,0.06521,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,ms:0-1,Marcador exacto,0.04671,0.06235,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_1,1er tiempo,0.30093,0.38517,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_X,1er tiempo,0.33203,0.37458,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,1t_2,1er tiempo,0.36705,0.24025,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,2t_mas:0.5,2º tiempo,0.81294,0.8079,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,2t_menos:0.5,2º tiempo,0.18706,0.1921,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,2t_mas:1.5,2º tiempo,0.5111,0.51035,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,2t_menos:1.5,2º tiempo,0.4889,0.48965,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:1/1,Descanso/final,0.2502,0.30429,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:2/2,Descanso/final,0.24417,0.15648,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:X/1,Descanso/final,0.14779,0.12759,1,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:X/X,Descanso/final,0.10907,0.14107,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:X/2,Descanso/final,0.07517,0.10592,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:2/X,Descanso/final,0.07497,0.05296,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:2/1,Descanso/final,0.0479,0.03081,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:1/X,Descanso/final,0.03736,0.05874,0,0
+USA,2026-11-28,Columbus Crew,Inter Miami,htft:1/2,Descanso/final,0.01337,0.02215,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,goles_mas:1.5,Goles,0.80141,0.79772,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,goles_menos:1.5,Goles,0.19859,0.20228,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,goles_mas:2.5,Goles,0.592,0.59686,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,goles_menos:2.5,Goles,0.408,0.40314,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,goles_mas:3.5,Goles,0.36162,0.36221,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,goles_menos:3.5,Goles,0.63838,0.63779,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,btts_si,Ambos marcan,0.60686,0.60447,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,btts_no,Ambos marcan,0.39314,0.39553,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_mas:0.5,1er tiempo,0.76208,0.74579,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_menos:0.5,1er tiempo,0.23792,0.25421,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_mas:1.5,1er tiempo,0.41847,0.39287,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_menos:1.5,1er tiempo,0.58153,0.60713,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,tap_mas:8.5,Tiros a puerta,0.59659,0.58269,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,tap_menos:8.5,Tiros a puerta,0.40341,0.41731,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,tap_mas:9.5,Tiros a puerta,0.46722,0.44952,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,tap_menos:9.5,Tiros a puerta,0.53278,0.55048,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,tap_mas:10.5,Tiros a puerta,0.34823,0.33029,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,tap_menos:10.5,Tiros a puerta,0.65177,0.66971,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,cor_mas:9.5,Córners,0.53667,0.51827,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,cor_menos:9.5,Córners,0.46333,0.48173,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,cor_mas:10.5,Córners,0.42252,0.40096,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,cor_menos:10.5,Córners,0.57748,0.59904,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,cor_mas:11.5,Córners,0.32194,0.30144,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,cor_menos:11.5,Córners,0.67806,0.69856,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ama_mas:3.5,Amarillas,0.62223,0.61623,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ama_menos:3.5,Amarillas,0.37777,0.38377,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ama_mas:4.5,Amarillas,0.4312,0.42625,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ama_menos:4.5,Amarillas,0.5688,0.57375,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ama_mas:5.5,Amarillas,0.25797,0.24916,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ama_menos:5.5,Amarillas,0.74203,0.75084,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_l:-1.5,Hándicap,0.17231,0.24227,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_v:+1.5,Hándicap,0.82769,0.75773,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_l:+1.5,Hándicap,0.81013,0.88672,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_v:-1.5,Hándicap,0.18987,0.11328,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_l:-2.5,Hándicap,0.06743,0.11376,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_v:+2.5,Hándicap,0.93257,0.88624,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_l:+2.5,Hándicap,0.92706,0.9605,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,hc_v:-2.5,Hándicap,0.07294,0.0395,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,dnb_1,Empate no válido,0.47156,0.61945,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,dnb_2,Empate no válido,0.52844,0.38055,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gl_mas:0.5,Goles por equipo,0.77177,0.81723,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gl_menos:0.5,Goles por equipo,0.22823,0.18277,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gl_mas:1.5,Goles por equipo,0.4337,0.51975,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gl_menos:1.5,Goles por equipo,0.5663,0.48025,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gl_mas:2.5,Goles por equipo,0.18653,0.25083,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gl_menos:2.5,Goles por equipo,0.81347,0.74917,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gv_mas:0.5,Goles por equipo,0.79022,0.72156,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gv_menos:0.5,Goles por equipo,0.20978,0.27844,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gv_mas:1.5,Goles por equipo,0.46005,0.37792,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gv_menos:1.5,Goles por equipo,0.53995,0.62208,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gv_mas:2.5,Goles por equipo,0.202,0.14945,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gv_menos:2.5,Goles por equipo,0.798,0.85055,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gana_cero_1,Goles por equipo,0.15921,0.21276,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,gana_cero_2,Goles por equipo,0.17766,0.11709,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,par,Goles,0.50819,0.50167,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,impar,Goles,0.49181,0.49833,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:1-1,Marcador exacto,0.11533,0.10424,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:1-2,Marcador exacto,0.0885,0.07187,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:2-1,Marcador exacto,0.07774,0.09948,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:0-1,Marcador exacto,0.07594,0.06235,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:1-0,Marcador exacto,0.06672,0.07425,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:2-2,Marcador exacto,0.0659,0.06759,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:0-2,Marcador exacto,0.05771,0.03141,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,ms:2-0,Marcador exacto,0.05176,0.06521,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_1,1er tiempo,0.31808,0.38517,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_X,1er tiempo,0.36102,0.37458,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,1t_2,1er tiempo,0.3209,0.24025,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,2t_mas:0.5,2º tiempo,0.79471,0.8079,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,2t_menos:0.5,2º tiempo,0.20529,0.1921,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,2t_mas:1.5,2º tiempo,0.48192,0.51035,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,2t_menos:1.5,2º tiempo,0.51808,0.48965,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:1/1,Descanso/final,0.2441,0.30429,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:2/2,Descanso/final,0.24074,0.15648,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:X/X,Descanso/final,0.13308,0.14107,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:X/1,Descanso/final,0.11787,0.12759,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:X/2,Descanso/final,0.11007,0.10592,1,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:2/X,Descanso/final,0.05582,0.05296,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:1/X,Descanso/final,0.05245,0.05874,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:2/1,Descanso/final,0.02434,0.03081,0,0
+USA,2026-11-28,Real Salt Lake,Vancouver Whitecaps,htft:1/2,Descanso/final,0.02154,0.02215,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,goles_mas:1.5,Goles,0.82942,0.79772,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,goles_menos:1.5,Goles,0.17058,0.20228,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,goles_mas:2.5,Goles,0.63846,0.59686,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,goles_menos:2.5,Goles,0.36154,0.40314,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,goles_mas:3.5,Goles,0.41297,0.36221,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,goles_menos:3.5,Goles,0.58703,0.63779,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,btts_si,Ambos marcan,0.64248,0.60447,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,btts_no,Ambos marcan,0.35752,0.39553,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_mas:0.5,1er tiempo,0.75993,0.74579,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_menos:0.5,1er tiempo,0.24007,0.25421,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_mas:1.5,1er tiempo,0.41518,0.39287,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_menos:1.5,1er tiempo,0.58482,0.60713,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,tap_mas:8.5,Tiros a puerta,0.62113,0.58269,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,tap_menos:8.5,Tiros a puerta,0.37887,0.41731,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,tap_mas:9.5,Tiros a puerta,0.49394,0.44952,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,tap_menos:9.5,Tiros a puerta,0.50606,0.55048,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,tap_mas:10.5,Tiros a puerta,0.37465,0.33029,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,tap_menos:10.5,Tiros a puerta,0.62535,0.66971,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,cor_mas:9.5,Córners,0.53792,0.51827,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,cor_menos:9.5,Córners,0.46208,0.48173,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,cor_mas:10.5,Córners,0.42379,0.40096,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,cor_menos:10.5,Córners,0.57621,0.59904,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,cor_mas:11.5,Córners,0.32314,0.30144,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,cor_menos:11.5,Córners,0.67686,0.69856,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,ama_mas:3.5,Amarillas,0.59916,0.61623,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,ama_menos:3.5,Amarillas,0.40084,0.38377,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ama_mas:4.5,Amarillas,0.40704,0.42625,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ama_menos:4.5,Amarillas,0.59296,0.57375,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,ama_mas:5.5,Amarillas,0.23772,0.24916,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ama_menos:5.5,Amarillas,0.76228,0.75084,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_l:-1.5,Hándicap,0.24057,0.24227,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_v:+1.5,Hándicap,0.75943,0.75773,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_l:+1.5,Hándicap,0.83436,0.88672,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_v:-1.5,Hándicap,0.16564,0.11328,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_l:-2.5,Hándicap,0.10765,0.11376,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_v:+2.5,Hándicap,0.89235,0.88624,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_l:+2.5,Hándicap,0.93045,0.9605,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,hc_v:-2.5,Hándicap,0.06955,0.0395,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,dnb_1,Empate no válido,0.57815,0.61945,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,dnb_2,Empate no válido,0.42185,0.38055,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gl_mas:0.5,Goles por equipo,0.85899,0.81723,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,gl_menos:0.5,Goles por equipo,0.14101,0.18277,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gl_mas:1.5,Goles por equipo,0.57965,0.51975,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,gl_menos:1.5,Goles por equipo,0.42035,0.48025,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gl_mas:2.5,Goles por equipo,0.30506,0.25083,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gl_menos:2.5,Goles por equipo,0.69494,0.74917,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,gv_mas:0.5,Goles por equipo,0.81405,0.72156,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,gv_menos:0.5,Goles por equipo,0.18595,0.27844,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gv_mas:1.5,Goles por equipo,0.49805,0.37792,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gv_menos:1.5,Goles por equipo,0.50195,0.62208,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,gv_mas:2.5,Goles por equipo,0.23582,0.14945,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gv_menos:2.5,Goles por equipo,0.76418,0.85055,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,gana_cero_1,Goles por equipo,0.15691,0.21276,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,gana_cero_2,Goles por equipo,0.11197,0.11709,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,par,Goles,0.51028,0.50167,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,impar,Goles,0.48972,0.49833,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:1-1,Marcador exacto,0.09339,0.10424,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:2-1,Marcador exacto,0.08747,0.09948,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:2-2,Marcador exacto,0.07582,0.06759,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:1-2,Marcador exacto,0.06809,0.07187,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:3-1,Marcador exacto,0.05473,0.04522,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:1-0,Marcador exacto,0.05274,0.07425,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:2-0,Marcador exacto,0.05018,0.06521,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,ms:3-2,Marcador exacto,0.0477,0.03379,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_1,1er tiempo,0.29995,0.38517,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_X,1er tiempo,0.36432,0.37458,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,1t_2,1er tiempo,0.33573,0.24025,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,2t_mas:0.5,2º tiempo,0.83581,0.8079,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,2t_menos:0.5,2º tiempo,0.16419,0.1921,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,2t_mas:1.5,2º tiempo,0.55448,0.51035,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,2t_menos:1.5,2º tiempo,0.44552,0.48965,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:2/2,Descanso/final,0.22922,0.15648,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:1/1,Descanso/final,0.22857,0.30429,1,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:X/1,Descanso/final,0.1462,0.12759,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:X/2,Descanso/final,0.10972,0.10592,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:X/X,Descanso/final,0.1084,0.14107,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:2/X,Descanso/final,0.06332,0.05296,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:1/X,Descanso/final,0.04649,0.05874,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:2/1,Descanso/final,0.04319,0.03081,0,0
+USA,2026-11-28,Charlotte,Chicago Fire,htft:1/2,Descanso/final,0.02489,0.02215,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,goles_mas:1.5,Goles,0.76969,0.79772,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,goles_menos:1.5,Goles,0.23031,0.20228,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,goles_mas:2.5,Goles,0.54769,0.59686,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,goles_menos:2.5,Goles,0.45231,0.40314,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,goles_mas:3.5,Goles,0.32029,0.36221,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,goles_menos:3.5,Goles,0.67971,0.63779,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,btts_si,Ambos marcan,0.56834,0.60447,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,btts_no,Ambos marcan,0.43166,0.39553,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_mas:0.5,1er tiempo,0.73035,0.74579,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_menos:0.5,1er tiempo,0.26965,0.25421,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_mas:1.5,1er tiempo,0.37475,0.39287,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_menos:1.5,1er tiempo,0.62525,0.60713,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,tap_mas:8.5,Tiros a puerta,0.55805,0.58269,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,tap_menos:8.5,Tiros a puerta,0.44195,0.41731,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,tap_mas:9.5,Tiros a puerta,0.42789,0.44952,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,tap_menos:9.5,Tiros a puerta,0.57211,0.55048,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,tap_mas:10.5,Tiros a puerta,0.31174,0.33029,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,tap_menos:10.5,Tiros a puerta,0.68826,0.66971,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,cor_mas:9.5,Córners,0.51693,0.51827,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,cor_menos:9.5,Córners,0.48307,0.48173,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,cor_mas:10.5,Córners,0.40282,0.40096,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,cor_menos:10.5,Córners,0.59718,0.59904,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,cor_mas:11.5,Córners,0.30365,0.30144,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,cor_menos:11.5,Córners,0.69635,0.69856,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ama_mas:3.5,Amarillas,0.6057,0.61623,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ama_menos:3.5,Amarillas,0.3943,0.38377,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ama_mas:4.5,Amarillas,0.4137,0.42625,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ama_menos:4.5,Amarillas,0.5863,0.57375,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ama_mas:5.5,Amarillas,0.24315,0.24916,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ama_menos:5.5,Amarillas,0.75685,0.75084,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_l:-1.5,Hándicap,0.22601,0.24227,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_v:+1.5,Hándicap,0.77399,0.75773,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_l:+1.5,Hándicap,0.89107,0.88672,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_v:-1.5,Hándicap,0.10893,0.11328,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_l:-2.5,Hándicap,0.08826,0.11376,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_v:+2.5,Hándicap,0.91174,0.88624,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_l:+2.5,Hándicap,0.96736,0.9605,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,hc_v:-2.5,Hándicap,0.03264,0.0395,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,dnb_1,Empate no válido,0.61934,0.61945,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,dnb_2,Empate no válido,0.38066,0.38055,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gl_mas:0.5,Goles por equipo,0.77066,0.81723,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gl_menos:0.5,Goles por equipo,0.22934,0.18277,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gl_mas:1.5,Goles por equipo,0.43292,0.51975,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gl_menos:1.5,Goles por equipo,0.56708,0.48025,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gl_mas:2.5,Goles por equipo,0.18436,0.25083,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gl_menos:2.5,Goles por equipo,0.81564,0.74917,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gv_mas:0.5,Goles por equipo,0.66595,0.72156,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gv_menos:0.5,Goles por equipo,0.33405,0.27844,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gv_mas:1.5,Goles por equipo,0.29955,0.37792,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gv_menos:1.5,Goles por equipo,0.70045,0.62208,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gv_mas:2.5,Goles por equipo,0.09875,0.14945,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gv_menos:2.5,Goles por equipo,0.90125,0.85055,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gana_cero_1,Goles por equipo,0.25629,0.21276,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,gana_cero_2,Goles por equipo,0.15158,0.11709,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,par,Goles,0.50536,0.50167,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,impar,Goles,0.49464,0.49833,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:1-1,Marcador exacto,0.12498,0.10424,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:1-0,Marcador exacto,0.11164,0.07425,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:2-1,Marcador exacto,0.09091,0.09948,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:2-0,Marcador exacto,0.08301,0.06521,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:0-1,Marcador exacto,0.083,0.06235,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:0-0,Marcador exacto,0.07776,0.06568,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:1-2,Marcador exacto,0.06779,0.07187,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,ms:2-2,Marcador exacto,0.05007,0.06759,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_1,1er tiempo,0.33699,0.38517,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_X,1er tiempo,0.41244,0.37458,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,1t_2,1er tiempo,0.25057,0.24025,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,2t_mas:0.5,2º tiempo,0.78015,0.8079,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,2t_menos:0.5,2º tiempo,0.21985,0.1921,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,2t_mas:1.5,2º tiempo,0.46133,0.51035,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,2t_menos:1.5,2º tiempo,0.53867,0.48965,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:1/1,Descanso/final,0.27697,0.30429,1,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:2/2,Descanso/final,0.17158,0.15648,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:X/X,Descanso/final,0.16014,0.14107,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:X/1,Descanso/final,0.15653,0.12759,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:X/2,Descanso/final,0.09578,0.10592,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:2/X,Descanso/final,0.05375,0.05296,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:1/X,Descanso/final,0.04614,0.05874,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:2/1,Descanso/final,0.02525,0.03081,0,0
+USA,2026-11-28,Houston Dynamo,San Jose Earthquakes,htft:1/2,Descanso/final,0.01387,0.02215,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,goles_mas:1.5,Goles,0.80239,0.79772,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,goles_menos:1.5,Goles,0.19761,0.20228,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,goles_mas:2.5,Goles,0.5935,0.59686,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,goles_menos:2.5,Goles,0.4065,0.40314,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,goles_mas:3.5,Goles,0.36314,0.36221,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,goles_menos:3.5,Goles,0.63686,0.63779,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,btts_si,Ambos marcan,0.6072,0.60447,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,btts_no,Ambos marcan,0.3928,0.39553,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_mas:0.5,1er tiempo,0.73549,0.74579,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_menos:0.5,1er tiempo,0.26451,0.25421,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_mas:1.5,1er tiempo,0.38118,0.39287,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_menos:1.5,1er tiempo,0.61882,0.60713,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,tap_mas:8.5,Tiros a puerta,0.59619,0.58269,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,tap_menos:8.5,Tiros a puerta,0.40381,0.41731,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,tap_mas:9.5,Tiros a puerta,0.4668,0.44952,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,tap_menos:9.5,Tiros a puerta,0.5332,0.55048,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,tap_mas:10.5,Tiros a puerta,0.34782,0.33029,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,tap_menos:10.5,Tiros a puerta,0.65218,0.66971,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,cor_mas:9.5,Córners,0.52304,0.51827,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,cor_menos:9.5,Córners,0.47696,0.48173,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,cor_mas:10.5,Córners,0.40884,0.40096,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,cor_menos:10.5,Córners,0.59116,0.59904,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,cor_mas:11.5,Córners,0.30918,0.30144,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,cor_menos:11.5,Córners,0.69082,0.69856,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ama_mas:3.5,Amarillas,0.57394,0.61623,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ama_menos:3.5,Amarillas,0.42606,0.38377,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ama_mas:4.5,Amarillas,0.3826,0.42625,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ama_menos:4.5,Amarillas,0.6174,0.57375,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ama_mas:5.5,Amarillas,0.21875,0.24916,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ama_menos:5.5,Amarillas,0.78125,0.75084,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_l:-1.5,Hándicap,0.1532,0.24227,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_v:+1.5,Hándicap,0.8468,0.75773,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_l:+1.5,Hándicap,0.788,0.88672,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_v:-1.5,Hándicap,0.212,0.11328,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_l:-2.5,Hándicap,0.05625,0.11376,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_v:+2.5,Hándicap,0.94375,0.88624,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_l:+2.5,Hándicap,0.91285,0.9605,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,hc_v:-2.5,Hándicap,0.08715,0.0395,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,dnb_1,Empate no válido,0.44481,0.61945,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,dnb_2,Empate no válido,0.55519,0.38055,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gl_mas:0.5,Goles por equipo,0.76119,0.81723,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gl_menos:0.5,Goles por equipo,0.23881,0.18277,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gl_mas:1.5,Goles por equipo,0.41733,0.51975,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gl_menos:1.5,Goles por equipo,0.58267,0.48025,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gl_mas:2.5,Goles por equipo,0.17235,0.25083,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gl_menos:2.5,Goles por equipo,0.82765,0.74917,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gv_mas:0.5,Goles por equipo,0.80255,0.72156,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gv_menos:0.5,Goles por equipo,0.19745,0.27844,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gv_mas:1.5,Goles por equipo,0.48038,0.37792,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gv_menos:1.5,Goles por equipo,0.51962,0.62208,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gv_mas:2.5,Goles por equipo,0.22059,0.14945,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gv_menos:2.5,Goles por equipo,0.77941,0.85055,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gana_cero_1,Goles por equipo,0.14725,0.21276,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,gana_cero_2,Goles por equipo,0.18861,0.11709,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,par,Goles,0.50974,0.50167,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,impar,Goles,0.49026,0.49833,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:1-1,Marcador exacto,0.11529,0.10424,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:1-2,Marcador exacto,0.08757,0.07187,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:2-1,Marcador exacto,0.07737,0.09948,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:0-1,Marcador exacto,0.07467,0.06235,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:2-2,Marcador exacto,0.06635,0.06759,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:1-0,Marcador exacto,0.06587,0.07425,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:0-2,Marcador exacto,0.06133,0.03141,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,ms:0-0,Marcador exacto,0.0502,0.06568,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_1,1er tiempo,0.27123,0.38517,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_X,1er tiempo,0.4048,0.37458,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,1t_2,1er tiempo,0.32397,0.24025,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,2t_mas:0.5,2º tiempo,0.81724,0.8079,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,2t_menos:0.5,2º tiempo,0.18276,0.1921,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,2t_mas:1.5,2º tiempo,0.51861,0.51035,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,2t_menos:1.5,2º tiempo,0.48139,0.48965,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:2/2,Descanso/final,0.24593,0.15648,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:1/1,Descanso/final,0.18933,0.30429,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:X/2,Descanso/final,0.14796,0.10592,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:X/X,Descanso/final,0.13375,0.14107,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:X/1,Descanso/final,0.12308,0.12759,1,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:2/X,Descanso/final,0.05303,0.05296,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:1/X,Descanso/final,0.05259,0.05874,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:1/2,Descanso/final,0.02931,0.02215,0,0
+USA,2026-11-28,FC Cincinnati,Nashville SC,htft:2/1,Descanso/final,0.02502,0.03081,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,goles_mas:1.5,Goles,0.79225,0.79772,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,goles_menos:1.5,Goles,0.20775,0.20228,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,goles_mas:2.5,Goles,0.57844,0.59686,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,goles_menos:2.5,Goles,0.42156,0.40314,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,goles_mas:3.5,Goles,0.34823,0.36221,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,goles_menos:3.5,Goles,0.65177,0.63779,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,btts_si,Ambos marcan,0.59135,0.60447,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,btts_no,Ambos marcan,0.40865,0.39553,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_mas:0.5,1er tiempo,0.73652,0.74579,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_menos:0.5,1er tiempo,0.26348,0.25421,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_mas:1.5,1er tiempo,0.3825,0.39287,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_menos:1.5,1er tiempo,0.6175,0.60713,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,tap_mas:8.5,Tiros a puerta,0.57679,0.58269,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,tap_menos:8.5,Tiros a puerta,0.42321,0.41731,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,tap_mas:9.5,Tiros a puerta,0.44663,0.44952,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,tap_menos:9.5,Tiros a puerta,0.55337,0.55048,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,tap_mas:10.5,Tiros a puerta,0.32878,0.33029,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,tap_menos:10.5,Tiros a puerta,0.67122,0.66971,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,cor_mas:9.5,Córners,0.55981,0.51827,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,cor_menos:9.5,Córners,0.44019,0.48173,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,cor_mas:10.5,Córners,0.4465,0.40096,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,cor_menos:10.5,Córners,0.5535,0.59904,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,cor_mas:11.5,Córners,0.34505,0.30144,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,cor_menos:11.5,Córners,0.65495,0.69856,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ama_mas:3.5,Amarillas,0.58889,0.61623,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ama_menos:3.5,Amarillas,0.41111,0.38377,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ama_mas:4.5,Amarillas,0.39684,0.42625,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ama_menos:4.5,Amarillas,0.60316,0.57375,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ama_mas:5.5,Amarillas,0.22962,0.24916,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ama_menos:5.5,Amarillas,0.77038,0.75084,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_l:-1.5,Hándicap,0.24752,0.24227,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_v:+1.5,Hándicap,0.75248,0.75773,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_l:+1.5,Hándicap,0.88403,0.88672,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_v:-1.5,Hándicap,0.11597,0.11328,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_l:-2.5,Hándicap,0.10573,0.11376,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_v:+2.5,Hándicap,0.89427,0.88624,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_l:+2.5,Hándicap,0.96269,0.9605,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,hc_v:-2.5,Hándicap,0.03731,0.0395,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,dnb_1,Empate no válido,0.62223,0.61945,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,dnb_2,Empate no válido,0.37777,0.38055,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gl_mas:0.5,Goles por equipo,0.80734,0.81723,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gl_menos:0.5,Goles por equipo,0.19266,0.18277,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gl_mas:1.5,Goles por equipo,0.48978,0.51975,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gl_menos:1.5,Goles por equipo,0.51022,0.48025,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gl_mas:2.5,Goles por equipo,0.22972,0.25083,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gl_menos:2.5,Goles por equipo,0.77028,0.74917,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gv_mas:0.5,Goles por equipo,0.70811,0.72156,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gv_menos:0.5,Goles por equipo,0.29189,0.27844,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gv_mas:1.5,Goles por equipo,0.34751,0.37792,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gv_menos:1.5,Goles por equipo,0.65249,0.62208,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gv_mas:2.5,Goles por equipo,0.12586,0.14945,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gv_menos:2.5,Goles por equipo,0.87414,0.85055,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gana_cero_1,Goles por equipo,0.23325,0.21276,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,gana_cero_2,Goles por equipo,0.13402,0.11709,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,par,Goles,0.50828,0.50167,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,impar,Goles,0.49172,0.49833,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:1-1,Marcador exacto,0.11807,0.10424,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:2-1,Marcador exacto,0.09179,0.09948,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:1-0,Marcador exacto,0.08962,0.07425,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:2-0,Marcador exacto,0.07569,0.06521,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:1-2,Marcador exacto,0.07026,0.07187,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:0-1,Marcador exacto,0.06836,0.06235,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:2-2,Marcador exacto,0.05944,0.06759,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,ms:0-0,Marcador exacto,0.05864,0.06568,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_1,1er tiempo,0.26546,0.38517,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_X,1er tiempo,0.40271,0.37458,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,1t_2,1er tiempo,0.33183,0.24025,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,2t_mas:0.5,2º tiempo,0.80427,0.8079,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,2t_menos:0.5,2º tiempo,0.19573,0.1921,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,2t_mas:1.5,2º tiempo,0.49671,0.51035,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,2t_menos:1.5,2º tiempo,0.50329,0.48965,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:1/1,Descanso/final,0.22854,0.30429,1,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:X/1,Descanso/final,0.19889,0.12759,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:2/2,Descanso/final,0.19878,0.15648,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:X/X,Descanso/final,0.13339,0.14107,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:2/X,Descanso/final,0.07889,0.05296,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:X/2,Descanso/final,0.07043,0.10592,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:2/1,Descanso/final,0.05416,0.03081,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:1/X,Descanso/final,0.02892,0.05874,0,0
+USA,2026-11-29,Los Angeles FC,St. Louis City,htft:1/2,Descanso/final,0.00799,0.02215,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,goles_mas:1.5,Goles,0.81901,0.79772,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,goles_menos:1.5,Goles,0.18099,0.20228,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,goles_mas:2.5,Goles,0.62021,0.59686,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,goles_menos:2.5,Goles,0.37979,0.40314,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,goles_mas:3.5,Goles,0.39172,0.36221,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,goles_menos:3.5,Goles,0.60828,0.63779,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,btts_si,Ambos marcan,0.62825,0.60447,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,btts_no,Ambos marcan,0.37175,0.39553,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_mas:0.5,1er tiempo,0.76525,0.74579,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_menos:0.5,1er tiempo,0.23475,0.25421,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_mas:1.5,1er tiempo,0.42342,0.39287,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_menos:1.5,1er tiempo,0.57658,0.60713,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_l:-1.5,Hándicap,0.20946,0.24227,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_v:+1.5,Hándicap,0.79054,0.75773,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_l:+1.5,Hándicap,0.82335,0.88672,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_v:-1.5,Hándicap,0.17665,0.11328,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_l:-2.5,Hándicap,0.09017,0.11376,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_v:+2.5,Hándicap,0.90983,0.88624,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_l:+2.5,Hándicap,0.92934,0.9605,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,hc_v:-2.5,Hándicap,0.07066,0.0395,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gl_mas:0.5,Goles por equipo,0.82436,0.81723,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gl_menos:0.5,Goles por equipo,0.17564,0.18277,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gl_mas:1.5,Goles por equipo,0.51624,0.51975,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gl_menos:1.5,Goles por equipo,0.48376,0.48025,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gl_mas:2.5,Goles por equipo,0.25072,0.25083,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gl_menos:2.5,Goles por equipo,0.74928,0.74917,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gv_mas:0.5,Goles por equipo,0.80596,0.72156,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gv_menos:0.5,Goles por equipo,0.19404,0.27844,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gv_mas:1.5,Goles por equipo,0.48506,0.37792,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gv_menos:1.5,Goles por equipo,0.51494,0.62208,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gv_mas:2.5,Goles por equipo,0.22297,0.14945,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gv_menos:2.5,Goles por equipo,0.77703,0.85055,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gana_cero_1,Goles por equipo,0.15664,0.21276,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,gana_cero_2,Goles por equipo,0.13824,0.11709,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,par,Goles,0.51205,0.50167,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,impar,Goles,0.48795,0.49833,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:1-1,Marcador exacto,0.10478,0.10424,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:2-1,Marcador exacto,0.08182,0.09948,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:1-2,Marcador exacto,0.07914,0.07187,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:2-2,Marcador exacto,0.07386,0.06759,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:1-0,Marcador exacto,0.05688,0.07425,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:0-1,Marcador exacto,0.05496,0.06235,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:2-0,Marcador exacto,0.05065,0.06521,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,ms:3-1,Marcador exacto,0.04796,0.04522,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_1,1er tiempo,0.35297,0.38517,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_X,1er tiempo,0.35497,0.37458,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,1t_2,1er tiempo,0.29205,0.24025,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,2t_mas:0.5,2º tiempo,0.81809,0.8079,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,2t_menos:0.5,2º tiempo,0.18191,0.1921,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,2t_mas:1.5,2º tiempo,0.52014,0.51035,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,2t_menos:1.5,2º tiempo,0.47986,0.48965,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:1/1,Descanso/final,0.26637,0.30429,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:2/2,Descanso/final,0.21258,0.15648,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:X/1,Descanso/final,0.12259,0.12759,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:X/X,Descanso/final,0.11702,0.14107,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:X/2,Descanso/final,0.11536,0.10592,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:1/X,Descanso/final,0.05781,0.05874,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:2/X,Descanso/final,0.05199,0.05296,1,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:1/2,Descanso/final,0.02879,0.02215,0,0
+USA,2026-11-29,Portland Timbers,FC Dallas,htft:2/1,Descanso/final,0.02748,0.03081,0,0

@@ -22,6 +22,7 @@ from registro_util import previas
 from dashboard_export import LABEL
 from fd_common import DATA_DIR, load_league, played
 from models import implied_probs
+import noticias as NOT
 
 REGISTRO = "registro_pronosticos.csv"
 LIGAS_EXCLUIDAS: set[str] = set()  # BRA y ARG estuvieron fuera del 31-oct al 22-nov-2026; volvieron a pedido del usuario
@@ -146,6 +147,10 @@ def evaluate(log: pd.DataFrame) -> pd.DataFrame:
                    "rec_mercado": r.get("rec_mercado"), "codigo": code, "local": r.local, "visitante": r.visitante,
                    "hg": int(r.hg), "ag": int(r.ag), "fuente": r.get("fuente"), "fecha_prediccion": r.fecha_prediccion,
                    "xg": r.get("xg_l", np.nan) + r.get("xg_v", np.nan)}
+            # noticias (3-dic-2026): probabilidad con y sin el delta, también en sombra con cuotas
+            if pd.notna(r.get("p_con_noticias_l", np.nan)):
+                row["sin_noticias"] = [r.p_sin_noticias_l, r.p_sin_noticias_e, r.p_sin_noticias_v]
+                row["con_noticias"] = [r.p_con_noticias_l, r.p_con_noticias_e, r.p_con_noticias_v]
             # error absoluto de los totales esperados (columnas del registro desde 2026.10b)
             for k, (a_, b_) in STAT_TOT.items():
                 if pd.notna(r.get(f"{k}_e", np.nan)) and a_ in r and pd.notna(r[a_]):
@@ -332,6 +337,11 @@ def main():
             (out.parent / "evaluados.json").write_text(
                 json.dumps(rows_export(E), ensure_ascii=False, indent=1), encoding="utf-8")
     out.write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+    ev = NOT.evaluar(E if path.exists() else pd.DataFrame())
+    ev["actualizado"] = pd.Timestamp.now().isoformat(timespec="minutes")
+    (DATA_DIR / NOT.ARCHIVO_EVAL).write_text(json.dumps(ev, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Noticias: {ev['detalle']}"
+          + (f" (RPS con {ev['rps_con']} vs sin {ev['rps_sin']})" if ev.get("partidos") else ""))
     try:
         jug = evaluate_players(DATA_DIR / REGISTRO_JUGADORES)
     except Exception as e:  # sin ESPN no se puede liquidar; se reintenta en la siguiente corrida

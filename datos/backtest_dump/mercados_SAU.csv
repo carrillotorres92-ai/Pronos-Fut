@@ -11963,83 +11963,789 @@ SAU,2026-10-31 00:00:00,Al Hilal,Al Fateh,ama_mas:4.5,Amarillas,0.35499,0.36128,
 SAU,2026-10-31 00:00:00,Al Hilal,Al Fateh,ama_menos:4.5,Amarillas,0.64501,0.63872,1,0
 SAU,2026-10-31 00:00:00,Al Hilal,Al Fateh,ama_mas:5.5,Amarillas,0.20244,0.20758,0,0
 SAU,2026-10-31 00:00:00,Al Hilal,Al Fateh,ama_menos:5.5,Amarillas,0.79756,0.79242,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,goles_mas:1.5,Goles,0.79347,0.78474,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,goles_menos:1.5,Goles,0.20653,0.21526,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,goles_mas:2.5,Goles,0.56515,0.5636,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,goles_menos:2.5,Goles,0.43485,0.4364,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,goles_mas:3.5,Goles,0.35697,0.36595,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,goles_menos:3.5,Goles,0.64303,0.63405,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,btts_si,Ambos marcan,0.58262,0.56556,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,btts_no,Ambos marcan,0.41738,0.43444,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_mas:0.5,1er tiempo,0.71704,0.72211,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_menos:0.5,1er tiempo,0.28296,0.27789,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_mas:1.5,1er tiempo,0.36086,0.36791,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_menos:1.5,1er tiempo,0.63914,0.63209,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,tap_mas:8.5,Tiros a puerta,0.52284,0.53504,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,tap_menos:8.5,Tiros a puerta,0.47716,0.46496,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,tap_mas:9.5,Tiros a puerta,0.39281,0.40573,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,tap_menos:9.5,Tiros a puerta,0.60719,0.59427,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,tap_mas:10.5,Tiros a puerta,0.28558,0.30306,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,tap_menos:10.5,Tiros a puerta,0.71442,0.69694,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,cor_mas:9.5,Córners,0.47277,0.51234,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,cor_menos:9.5,Córners,0.52723,0.48766,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,cor_mas:10.5,Córners,0.3699,0.4077,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,cor_menos:10.5,Córners,0.6301,0.5923,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,cor_mas:11.5,Córners,0.26375,0.28727,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,cor_menos:11.5,Córners,0.73625,0.71273,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ama_mas:3.5,Amarillas,0.59507,0.57591,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ama_menos:3.5,Amarillas,0.40493,0.42409,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ama_mas:4.5,Amarillas,0.38791,0.35945,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ama_menos:4.5,Amarillas,0.61209,0.64055,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ama_mas:5.5,Amarillas,0.23027,0.20764,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ama_menos:5.5,Amarillas,0.76973,0.79236,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_l:-1.5,Hándicap,0.16097,0.22896,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_v:+1.5,Hándicap,0.83903,0.77104,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_l:+1.5,Hándicap,0.80152,0.82779,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_v:-1.5,Hándicap,0.19848,0.17221,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_l:-2.5,Hándicap,0.0607,0.09687,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_v:+2.5,Hándicap,0.9393,0.90313,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_l:+2.5,Hándicap,0.92355,0.92857,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,hc_v:-2.5,Hándicap,0.07645,0.07143,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,dnb_1,Empate no válido,0.45232,0.55556,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,dnb_2,Empate no válido,0.54768,0.44444,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gl_mas:0.5,Goles por equipo,0.75599,0.77593,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gl_menos:0.5,Goles por equipo,0.24401,0.22407,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gl_mas:1.5,Goles por equipo,0.41086,0.44814,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gl_menos:1.5,Goles por equipo,0.58914,0.55186,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gl_mas:2.5,Goles por equipo,0.17025,0.21918,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gl_menos:2.5,Goles por equipo,0.82975,0.78082,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gv_mas:0.5,Goles por equipo,0.78825,0.72896,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gv_menos:0.5,Goles por equipo,0.21175,0.27104,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gv_mas:1.5,Goles por equipo,0.45907,0.38454,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gv_menos:1.5,Goles por equipo,0.54093,0.61546,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gv_mas:2.5,Goles por equipo,0.20144,0.18102,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gv_menos:2.5,Goles por equipo,0.79856,0.81898,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gana_cero_1,Goles por equipo,0.14755,0.21037,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,gana_cero_2,Goles por equipo,0.17981,0.16341,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,par,Goles,0.52633,0.50881,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,impar,Goles,0.47367,0.49119,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:1-1,Marcador exacto,0.12617,0.11057,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:1-2,Marcador exacto,0.09095,0.06947,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:2-1,Marcador exacto,0.07657,0.07534,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:0-1,Marcador exacto,0.07031,0.06654,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:0-0,Marcador exacto,0.0642,0.06067,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:2-2,Marcador exacto,0.06243,0.04403,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:0-2,Marcador exacto,0.06224,0.04599,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,ms:1-0,Marcador exacto,0.05893,0.08806,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_1,1er tiempo,0.30592,0.34247,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_X,1er tiempo,0.41246,0.4002,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,1t_2,1er tiempo,0.28162,0.25734,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,2t_mas:0.5,2º tiempo,0.8182,0.81605,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,2t_menos:0.5,2º tiempo,0.1818,0.18395,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,2t_mas:1.5,2º tiempo,0.50611,0.50098,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,2t_menos:1.5,2º tiempo,0.49389,0.49902,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:1/1,Descanso/final,0.21871,0.26223,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:2/2,Descanso/final,0.21032,0.19276,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:X/2,Descanso/final,0.14519,0.12622,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:X/X,Descanso/final,0.13917,0.12916,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:X/1,Descanso/final,0.1281,0.14481,1,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:1/X,Descanso/final,0.05723,0.05479,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:2/X,Descanso/final,0.04849,0.0411,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:1/2,Descanso/final,0.02998,0.02544,0,0
-SAU,2026-11-20,Al Ahli,Al Nassr,htft:2/1,Descanso/final,0.02281,0.02348,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,goles_mas:1.5,Goles,0.79347,0.78474,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,goles_menos:1.5,Goles,0.20653,0.21526,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,goles_mas:2.5,Goles,0.56515,0.5636,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,goles_menos:2.5,Goles,0.43485,0.4364,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,goles_mas:3.5,Goles,0.35697,0.36595,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,goles_menos:3.5,Goles,0.64303,0.63405,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,btts_si,Ambos marcan,0.58262,0.56556,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,btts_no,Ambos marcan,0.41738,0.43444,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_mas:0.5,1er tiempo,0.71704,0.72211,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_menos:0.5,1er tiempo,0.28296,0.27789,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_mas:1.5,1er tiempo,0.36086,0.36791,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_menos:1.5,1er tiempo,0.63914,0.63209,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,tap_mas:8.5,Tiros a puerta,0.52284,0.53504,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,tap_menos:8.5,Tiros a puerta,0.47716,0.46496,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,tap_mas:9.5,Tiros a puerta,0.39281,0.40573,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,tap_menos:9.5,Tiros a puerta,0.60719,0.59427,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,tap_mas:10.5,Tiros a puerta,0.28558,0.30306,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,tap_menos:10.5,Tiros a puerta,0.71442,0.69694,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,cor_mas:9.5,Córners,0.47277,0.51234,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,cor_menos:9.5,Córners,0.52723,0.48766,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,cor_mas:10.5,Córners,0.3699,0.4077,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,cor_menos:10.5,Córners,0.6301,0.5923,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,cor_mas:11.5,Córners,0.26375,0.28727,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,cor_menos:11.5,Córners,0.73625,0.71273,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ama_mas:3.5,Amarillas,0.59507,0.57591,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ama_menos:3.5,Amarillas,0.40493,0.42409,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ama_mas:4.5,Amarillas,0.38791,0.35945,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ama_menos:4.5,Amarillas,0.61209,0.64055,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ama_mas:5.5,Amarillas,0.23027,0.20764,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ama_menos:5.5,Amarillas,0.76973,0.79236,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_l:-1.5,Hándicap,0.16097,0.22896,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_v:+1.5,Hándicap,0.83903,0.77104,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_l:+1.5,Hándicap,0.80152,0.82779,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_v:-1.5,Hándicap,0.19848,0.17221,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_l:-2.5,Hándicap,0.0607,0.09687,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_v:+2.5,Hándicap,0.9393,0.90313,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_l:+2.5,Hándicap,0.92355,0.92857,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,hc_v:-2.5,Hándicap,0.07645,0.07143,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,dnb_1,Empate no válido,0.45232,0.55556,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,dnb_2,Empate no válido,0.54768,0.44444,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gl_mas:0.5,Goles por equipo,0.75599,0.77593,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gl_menos:0.5,Goles por equipo,0.24401,0.22407,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gl_mas:1.5,Goles por equipo,0.41086,0.44814,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gl_menos:1.5,Goles por equipo,0.58914,0.55186,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gl_mas:2.5,Goles por equipo,0.17025,0.21918,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gl_menos:2.5,Goles por equipo,0.82975,0.78082,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gv_mas:0.5,Goles por equipo,0.78825,0.72896,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gv_menos:0.5,Goles por equipo,0.21175,0.27104,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gv_mas:1.5,Goles por equipo,0.45907,0.38454,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gv_menos:1.5,Goles por equipo,0.54093,0.61546,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gv_mas:2.5,Goles por equipo,0.20144,0.18102,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gv_menos:2.5,Goles por equipo,0.79856,0.81898,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gana_cero_1,Goles por equipo,0.14755,0.21037,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,gana_cero_2,Goles por equipo,0.17981,0.16341,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,par,Goles,0.52633,0.50881,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,impar,Goles,0.47367,0.49119,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:1-1,Marcador exacto,0.12617,0.11057,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:1-2,Marcador exacto,0.09095,0.06947,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:2-1,Marcador exacto,0.07657,0.07534,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:0-1,Marcador exacto,0.07031,0.06654,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:0-0,Marcador exacto,0.0642,0.06067,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:2-2,Marcador exacto,0.06243,0.04403,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:0-2,Marcador exacto,0.06224,0.04599,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,ms:1-0,Marcador exacto,0.05893,0.08806,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_1,1er tiempo,0.30592,0.34247,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_X,1er tiempo,0.41246,0.4002,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,1t_2,1er tiempo,0.28162,0.25734,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,2t_mas:0.5,2º tiempo,0.8182,0.81605,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,2t_menos:0.5,2º tiempo,0.1818,0.18395,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,2t_mas:1.5,2º tiempo,0.50611,0.50098,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,2t_menos:1.5,2º tiempo,0.49389,0.49902,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:1/1,Descanso/final,0.21871,0.26223,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:2/2,Descanso/final,0.21032,0.19276,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:X/2,Descanso/final,0.14519,0.12622,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:X/X,Descanso/final,0.13917,0.12916,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:X/1,Descanso/final,0.1281,0.14481,1,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:1/X,Descanso/final,0.05723,0.05479,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:2/X,Descanso/final,0.04849,0.0411,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:1/2,Descanso/final,0.02998,0.02544,0,0
+SAU,2026-11-20 00:00:00,Al Ahli,Al Nassr,htft:2/1,Descanso/final,0.02281,0.02348,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,goles_mas:1.5,Goles,0.80485,0.78495,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,goles_menos:1.5,Goles,0.19515,0.21505,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,goles_mas:2.5,Goles,0.58328,0.56403,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,goles_menos:2.5,Goles,0.41672,0.43597,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,goles_mas:3.5,Goles,0.37556,0.36657,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,goles_menos:3.5,Goles,0.62444,0.63343,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,btts_si,Ambos marcan,0.59156,0.56598,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,btts_no,Ambos marcan,0.40844,0.43402,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_mas:0.5,1er tiempo,0.72481,0.72239,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_menos:0.5,1er tiempo,0.27519,0.27761,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_mas:1.5,1er tiempo,0.37089,0.36852,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_menos:1.5,1er tiempo,0.62911,0.63148,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,tap_mas:8.5,Tiros a puerta,0.56715,0.5355,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,tap_menos:8.5,Tiros a puerta,0.43285,0.4645,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,tap_mas:9.5,Tiros a puerta,0.43778,0.40631,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,tap_menos:9.5,Tiros a puerta,0.56222,0.59369,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,tap_mas:10.5,Tiros a puerta,0.32671,0.30375,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,tap_menos:10.5,Tiros a puerta,0.67329,0.69625,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,cor_mas:9.5,Córners,0.55462,0.51282,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,cor_menos:9.5,Córners,0.44538,0.48718,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,cor_mas:10.5,Córners,0.45037,0.40828,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,cor_menos:10.5,Córners,0.54963,0.59172,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,cor_mas:11.5,Córners,0.33791,0.28797,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,cor_menos:11.5,Córners,0.66209,0.71203,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ama_mas:3.5,Amarillas,0.56832,0.57632,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ama_menos:3.5,Amarillas,0.43168,0.42368,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ama_mas:4.5,Amarillas,0.36045,0.36008,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ama_menos:4.5,Amarillas,0.63955,0.63992,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ama_mas:5.5,Amarillas,0.20777,0.20841,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ama_menos:5.5,Amarillas,0.79223,0.79159,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_l:-1.5,Hándicap,0.24693,0.22972,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_v:+1.5,Hándicap,0.75307,0.77028,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_l:+1.5,Hándicap,0.86439,0.82796,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_v:-1.5,Hándicap,0.13561,0.17204,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_l:-2.5,Hándicap,0.11127,0.09677,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_v:+2.5,Hándicap,0.88873,0.90323,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_l:+2.5,Hándicap,0.95314,0.92864,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,hc_v:-2.5,Hándicap,0.04686,0.07136,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,dnb_1,Empate no válido,0.59201,0.55612,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,dnb_2,Empate no válido,0.40799,0.44388,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gl_mas:0.5,Goles por equipo,0.82437,0.77615,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gl_menos:0.5,Goles por equipo,0.17563,0.22385,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gl_mas:1.5,Goles por equipo,0.51814,0.44868,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gl_menos:1.5,Goles por equipo,0.48186,0.55132,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gl_mas:2.5,Goles por equipo,0.25632,0.21994,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gl_menos:2.5,Goles por equipo,0.74368,0.78006,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gv_mas:0.5,Goles por equipo,0.75353,0.72923,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gv_menos:0.5,Goles por equipo,0.24647,0.27077,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gv_mas:1.5,Goles por equipo,0.40885,0.38416,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gv_menos:1.5,Goles por equipo,0.59115,0.61584,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gv_mas:2.5,Goles por equipo,0.16493,0.18084,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gv_menos:2.5,Goles por equipo,0.83507,0.81916,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gana_cero_1,Goles por equipo,0.19099,0.21017,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,gana_cero_2,Goles por equipo,0.12015,0.16325,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,par,Goles,0.52775,0.50929,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,impar,Goles,0.47225,0.49071,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:1-1,Marcador exacto,0.11913,0.11046,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:2-1,Marcador exacto,0.08638,0.07527,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:1-2,Marcador exacto,0.07664,0.0694,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:2-2,Marcador exacto,0.06582,0.04399,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:2-0,Marcador exacto,0.06436,0.06452,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:1-0,Marcador exacto,0.06072,0.08798,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:0-0,Marcador exacto,0.05548,0.06061,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,ms:3-1,Marcador exacto,0.05241,0.05474,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_1,1er tiempo,0.42311,0.34213,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_X,1er tiempo,0.38769,0.40078,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,1t_2,1er tiempo,0.1892,0.25709,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,2t_mas:0.5,2º tiempo,0.82738,0.81623,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,2t_menos:0.5,2º tiempo,0.17262,0.18377,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,2t_mas:1.5,2º tiempo,0.52263,0.50147,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,2t_menos:1.5,2º tiempo,0.47737,0.49853,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:1/1,Descanso/final,0.32394,0.26197,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:X/1,Descanso/final,0.14144,0.14565,1,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:2/2,Descanso/final,0.12944,0.19257,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:X/X,Descanso/final,0.12483,0.12903,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:X/2,Descanso/final,0.12142,0.1261,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:1/X,Descanso/final,0.06629,0.05474,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:2/X,Descanso/final,0.0378,0.04106,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:1/2,Descanso/final,0.03289,0.02542,0,0
+SAU,2026-11-26,Al Fateh,Al Riyadh,htft:2/1,Descanso/final,0.02196,0.02346,0,0
+SAU,2026-11-26,Abha,Al Shabab,goles_mas:1.5,Goles,0.77751,0.78495,0,0
+SAU,2026-11-26,Abha,Al Shabab,goles_menos:1.5,Goles,0.22249,0.21505,1,0
+SAU,2026-11-26,Abha,Al Shabab,goles_mas:2.5,Goles,0.5426,0.56403,0,0
+SAU,2026-11-26,Abha,Al Shabab,goles_menos:2.5,Goles,0.4574,0.43597,1,0
+SAU,2026-11-26,Abha,Al Shabab,goles_mas:3.5,Goles,0.33578,0.36657,0,0
+SAU,2026-11-26,Abha,Al Shabab,goles_menos:3.5,Goles,0.66422,0.63343,1,0
+SAU,2026-11-26,Abha,Al Shabab,btts_si,Ambos marcan,0.55234,0.56598,0,0
+SAU,2026-11-26,Abha,Al Shabab,btts_no,Ambos marcan,0.44766,0.43402,1,0
+SAU,2026-11-26,Abha,Al Shabab,1t_mas:0.5,1er tiempo,0.7023,0.72239,1,0
+SAU,2026-11-26,Abha,Al Shabab,1t_menos:0.5,1er tiempo,0.2977,0.27761,0,0
+SAU,2026-11-26,Abha,Al Shabab,1t_mas:1.5,1er tiempo,0.34374,0.36852,0,0
+SAU,2026-11-26,Abha,Al Shabab,1t_menos:1.5,1er tiempo,0.65626,0.63148,1,0
+SAU,2026-11-26,Abha,Al Shabab,tap_mas:8.5,Tiros a puerta,0.51462,0.5355,0,0
+SAU,2026-11-26,Abha,Al Shabab,tap_menos:8.5,Tiros a puerta,0.48538,0.4645,1,0
+SAU,2026-11-26,Abha,Al Shabab,tap_mas:9.5,Tiros a puerta,0.38502,0.40631,0,0
+SAU,2026-11-26,Abha,Al Shabab,tap_menos:9.5,Tiros a puerta,0.61498,0.59369,1,0
+SAU,2026-11-26,Abha,Al Shabab,tap_mas:10.5,Tiros a puerta,0.27897,0.30375,0,0
+SAU,2026-11-26,Abha,Al Shabab,tap_menos:10.5,Tiros a puerta,0.72103,0.69625,1,0
+SAU,2026-11-26,Abha,Al Shabab,cor_mas:9.5,Córners,0.50279,0.51282,0,0
+SAU,2026-11-26,Abha,Al Shabab,cor_menos:9.5,Córners,0.49721,0.48718,1,0
+SAU,2026-11-26,Abha,Al Shabab,cor_mas:10.5,Córners,0.39817,0.40828,0,0
+SAU,2026-11-26,Abha,Al Shabab,cor_menos:10.5,Córners,0.60183,0.59172,1,0
+SAU,2026-11-26,Abha,Al Shabab,cor_mas:11.5,Córners,0.28873,0.28797,0,0
+SAU,2026-11-26,Abha,Al Shabab,cor_menos:11.5,Córners,0.71127,0.71203,1,0
+SAU,2026-11-26,Abha,Al Shabab,ama_mas:3.5,Amarillas,0.55195,0.57632,0,0
+SAU,2026-11-26,Abha,Al Shabab,ama_menos:3.5,Amarillas,0.44805,0.42368,1,0
+SAU,2026-11-26,Abha,Al Shabab,ama_mas:4.5,Amarillas,0.34471,0.36008,0,0
+SAU,2026-11-26,Abha,Al Shabab,ama_menos:4.5,Amarillas,0.65529,0.63992,1,0
+SAU,2026-11-26,Abha,Al Shabab,ama_mas:5.5,Amarillas,0.19566,0.20841,0,0
+SAU,2026-11-26,Abha,Al Shabab,ama_menos:5.5,Amarillas,0.80434,0.79159,1,0
+SAU,2026-11-26,Abha,Al Shabab,hc_l:-1.5,Hándicap,0.0826,0.22972,0,0
+SAU,2026-11-26,Abha,Al Shabab,hc_v:+1.5,Hándicap,0.9174,0.77028,1,0
+SAU,2026-11-26,Abha,Al Shabab,hc_l:+1.5,Hándicap,0.70809,0.82796,1,0
+SAU,2026-11-26,Abha,Al Shabab,hc_v:-1.5,Hándicap,0.29191,0.17204,0,0
+SAU,2026-11-26,Abha,Al Shabab,hc_l:-2.5,Hándicap,0.02279,0.09677,0,0
+SAU,2026-11-26,Abha,Al Shabab,hc_v:+2.5,Hándicap,0.97721,0.90323,1,0
+SAU,2026-11-26,Abha,Al Shabab,hc_l:+2.5,Hándicap,0.87124,0.92864,1,0
+SAU,2026-11-26,Abha,Al Shabab,hc_v:-2.5,Hándicap,0.12876,0.07136,0,0
+SAU,2026-11-26,Abha,Al Shabab,dnb_1,Empate no válido,0.2966,0.55612,0,0
+SAU,2026-11-26,Abha,Al Shabab,dnb_2,Empate no válido,0.7034,0.44388,1,0
+SAU,2026-11-26,Abha,Al Shabab,gl_mas:0.5,Goles por equipo,0.63914,0.77615,0,0
+SAU,2026-11-26,Abha,Al Shabab,gl_menos:0.5,Goles por equipo,0.36086,0.22385,1,0
+SAU,2026-11-26,Abha,Al Shabab,gl_mas:1.5,Goles por equipo,0.27231,0.44868,0,0
+SAU,2026-11-26,Abha,Al Shabab,gl_menos:1.5,Goles por equipo,0.72769,0.55132,1,0
+SAU,2026-11-26,Abha,Al Shabab,gl_mas:2.5,Goles por equipo,0.08418,0.21994,0,0
+SAU,2026-11-26,Abha,Al Shabab,gl_menos:2.5,Goles por equipo,0.91582,0.78006,1,0
+SAU,2026-11-26,Abha,Al Shabab,gv_mas:0.5,Goles por equipo,0.81522,0.72923,1,0
+SAU,2026-11-26,Abha,Al Shabab,gv_menos:0.5,Goles por equipo,0.18478,0.27077,0,0
+SAU,2026-11-26,Abha,Al Shabab,gv_mas:1.5,Goles por equipo,0.50457,0.38416,0,0
+SAU,2026-11-26,Abha,Al Shabab,gv_menos:1.5,Goles por equipo,0.49543,0.61584,1,0
+SAU,2026-11-26,Abha,Al Shabab,gv_mas:2.5,Goles por equipo,0.2422,0.18084,0,0
+SAU,2026-11-26,Abha,Al Shabab,gv_menos:2.5,Goles por equipo,0.7578,0.81916,1,0
+SAU,2026-11-26,Abha,Al Shabab,gana_cero_1,Goles por equipo,0.10716,0.21017,0,0
+SAU,2026-11-26,Abha,Al Shabab,gana_cero_2,Goles por equipo,0.28324,0.16325,1,0
+SAU,2026-11-26,Abha,Al Shabab,par,Goles,0.52441,0.50929,0,0
+SAU,2026-11-26,Abha,Al Shabab,impar,Goles,0.47559,0.49071,1,0
+SAU,2026-11-26,Abha,Al Shabab,ms:1-1,Marcador exacto,0.12504,0.11046,0,0
+SAU,2026-11-26,Abha,Al Shabab,ms:0-1,Marcador exacto,0.09961,0.06647,1,0
+SAU,2026-11-26,Abha,Al Shabab,ms:1-2,Marcador exacto,0.09593,0.0694,0,0
+SAU,2026-11-26,Abha,Al Shabab,ms:0-2,Marcador exacto,0.09526,0.04594,0,0
+SAU,2026-11-26,Abha,Al Shabab,ms:0-0,Marcador exacto,0.07762,0.06061,0,0
+SAU,2026-11-26,Abha,Al Shabab,ms:2-1,Marcador exacto,0.0597,0.07527,0,0
+SAU,2026-11-26,Abha,Al Shabab,ms:1-0,Marcador exacto,0.05686,0.08798,0,0
+SAU,2026-11-26,Abha,Al Shabab,ms:1-3,Marcador exacto,0.05467,0.04399,0,0
+SAU,2026-11-26,Abha,Al Shabab,1t_1,1er tiempo,0.18521,0.34213,0,0
+SAU,2026-11-26,Abha,Al Shabab,1t_X,1er tiempo,0.42883,0.40078,0,0
+SAU,2026-11-26,Abha,Al Shabab,1t_2,1er tiempo,0.38596,0.25709,1,0
+SAU,2026-11-26,Abha,Al Shabab,2t_mas:0.5,2º tiempo,0.80909,0.81623,0,0
+SAU,2026-11-26,Abha,Al Shabab,2t_menos:0.5,2º tiempo,0.19091,0.18377,1,0
+SAU,2026-11-26,Abha,Al Shabab,2t_mas:1.5,2º tiempo,0.49109,0.50147,0,0
+SAU,2026-11-26,Abha,Al Shabab,2t_menos:1.5,2º tiempo,0.50891,0.49853,1,0
+SAU,2026-11-26,Abha,Al Shabab,htft:2/2,Descanso/final,0.32227,0.19257,1,0
+SAU,2026-11-26,Abha,Al Shabab,htft:X/2,Descanso/final,0.18864,0.1261,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:X/X,Descanso/final,0.14696,0.12903,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:1/1,Descanso/final,0.11322,0.26197,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:X/1,Descanso/final,0.09323,0.14565,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:2/X,Descanso/final,0.04798,0.04106,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:1/X,Descanso/final,0.04437,0.05474,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:1/2,Descanso/final,0.02761,0.02542,0,0
+SAU,2026-11-26,Abha,Al Shabab,htft:2/1,Descanso/final,0.01571,0.02346,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,goles_mas:1.5,Goles,0.76137,0.78495,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,goles_menos:1.5,Goles,0.23863,0.21505,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,goles_mas:2.5,Goles,0.5208,0.56403,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,goles_menos:2.5,Goles,0.4792,0.43597,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,goles_mas:3.5,Goles,0.31683,0.36657,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,goles_menos:3.5,Goles,0.68317,0.63343,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,btts_si,Ambos marcan,0.54801,0.56598,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,btts_no,Ambos marcan,0.45199,0.43402,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_mas:0.5,1er tiempo,0.73814,0.72239,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_menos:0.5,1er tiempo,0.26186,0.27761,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_mas:1.5,1er tiempo,0.38913,0.36852,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_menos:1.5,1er tiempo,0.61087,0.63148,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ama_mas:3.5,Amarillas,0.56618,0.57632,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ama_menos:3.5,Amarillas,0.43382,0.42368,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ama_mas:4.5,Amarillas,0.35835,0.36008,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ama_menos:4.5,Amarillas,0.64165,0.63992,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ama_mas:5.5,Amarillas,0.20611,0.20841,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ama_menos:5.5,Amarillas,0.79389,0.79159,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_l:-1.5,Hándicap,0.14055,0.22972,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_v:+1.5,Hándicap,0.85945,0.77028,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_l:+1.5,Hándicap,0.81993,0.82796,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_v:-1.5,Hándicap,0.18007,0.17204,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_l:-2.5,Hándicap,0.04525,0.09677,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_v:+2.5,Hándicap,0.95475,0.90323,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_l:+2.5,Hándicap,0.93611,0.92864,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,hc_v:-2.5,Hándicap,0.06389,0.07136,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gl_mas:0.5,Goles por equipo,0.69524,0.77615,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gl_menos:0.5,Goles por equipo,0.30476,0.22385,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gl_mas:1.5,Goles por equipo,0.33398,0.44868,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gl_menos:1.5,Goles por equipo,0.66602,0.55132,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gl_mas:2.5,Goles por equipo,0.1183,0.21994,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gl_menos:2.5,Goles por equipo,0.8817,0.78006,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gv_mas:0.5,Goles por equipo,0.73077,0.72923,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gv_menos:0.5,Goles por equipo,0.26923,0.27077,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gv_mas:1.5,Goles por equipo,0.37851,0.38416,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gv_menos:1.5,Goles por equipo,0.62149,0.61584,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gv_mas:2.5,Goles por equipo,0.14668,0.18084,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gv_menos:2.5,Goles por equipo,0.85332,0.81916,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gana_cero_1,Goles por equipo,0.1754,0.21017,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,gana_cero_2,Goles por equipo,0.21092,0.16325,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,par,Goles,0.52654,0.50929,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,impar,Goles,0.47346,0.49071,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:1-1,Marcador exacto,0.13872,0.11046,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:0-1,Marcador exacto,0.09467,0.06647,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:0-0,Marcador exacto,0.09383,0.06061,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:1-0,Marcador exacto,0.08517,0.08798,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:1-2,Marcador exacto,0.08417,0.0694,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:2-1,Marcador exacto,0.07698,0.07527,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:0-2,Marcador exacto,0.07123,0.04594,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,ms:2-0,Marcador exacto,0.05843,0.06452,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_1,1er tiempo,0.242,0.34213,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_X,1er tiempo,0.37309,0.40078,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,1t_2,1er tiempo,0.38491,0.25709,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,2t_mas:0.5,2º tiempo,0.75179,0.81623,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,2t_menos:0.5,2º tiempo,0.24821,0.18377,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,2t_mas:1.5,2º tiempo,0.41607,0.50147,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,2t_menos:1.5,2º tiempo,0.58393,0.49853,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:2/2,Descanso/final,0.29804,0.19257,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:1/1,Descanso/final,0.19575,0.26197,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:X/X,Descanso/final,0.16738,0.12903,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:X/1,Descanso/final,0.11574,0.14565,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:X/2,Descanso/final,0.08996,0.1261,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:2/X,Descanso/final,0.06537,0.04106,1,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:1/X,Descanso/final,0.03658,0.05474,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:2/1,Descanso/final,0.0215,0.02346,0,0
+SAU,2026-11-26,Al Faisaly,Al Diriyah,htft:1/2,Descanso/final,0.00967,0.02542,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,goles_mas:1.5,Goles,0.79651,0.78495,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,goles_menos:1.5,Goles,0.20349,0.21505,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,goles_mas:2.5,Goles,0.56991,0.56403,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,goles_menos:2.5,Goles,0.43009,0.43597,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,goles_mas:3.5,Goles,0.36182,0.36657,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,goles_menos:3.5,Goles,0.63818,0.63343,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,btts_si,Ambos marcan,0.58567,0.56598,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,btts_no,Ambos marcan,0.41433,0.43402,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_mas:0.5,1er tiempo,0.7478,0.72239,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_menos:0.5,1er tiempo,0.2522,0.27761,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_mas:1.5,1er tiempo,0.40349,0.36852,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_menos:1.5,1er tiempo,0.59651,0.63148,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,tap_mas:8.5,Tiros a puerta,0.53556,0.5355,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,tap_menos:8.5,Tiros a puerta,0.46444,0.4645,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,tap_mas:9.5,Tiros a puerta,0.40536,0.40631,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,tap_menos:9.5,Tiros a puerta,0.59464,0.59369,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,tap_mas:10.5,Tiros a puerta,0.29675,0.30375,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,tap_menos:10.5,Tiros a puerta,0.70325,0.69625,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,cor_mas:9.5,Córners,0.49543,0.51282,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,cor_menos:9.5,Córners,0.50457,0.48718,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,cor_mas:10.5,Córners,0.39112,0.40828,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,cor_menos:10.5,Córners,0.60888,0.59172,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,cor_mas:11.5,Córners,0.28241,0.28797,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,cor_menos:11.5,Córners,0.71759,0.71203,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ama_mas:3.5,Amarillas,0.56429,0.57632,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ama_menos:3.5,Amarillas,0.43571,0.42368,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ama_mas:4.5,Amarillas,0.3565,0.36008,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ama_menos:4.5,Amarillas,0.6435,0.63992,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ama_mas:5.5,Amarillas,0.20467,0.20841,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ama_menos:5.5,Amarillas,0.79533,0.79159,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_l:-1.5,Hándicap,0.19879,0.22972,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_v:+1.5,Hándicap,0.80121,0.77028,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_l:+1.5,Hándicap,0.83619,0.82796,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_v:-1.5,Hándicap,0.16381,0.17204,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_l:-2.5,Hándicap,0.08033,0.09677,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_v:+2.5,Hándicap,0.91967,0.90323,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_l:+2.5,Hándicap,0.93993,0.92864,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,hc_v:-2.5,Hándicap,0.06007,0.07136,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,dnb_1,Empate no válido,0.52764,0.55612,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,dnb_2,Empate no válido,0.47236,0.44388,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gl_mas:0.5,Goles por equipo,0.78841,0.77615,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gl_menos:0.5,Goles por equipo,0.21159,0.22385,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gl_mas:1.5,Goles por equipo,0.45892,0.44868,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gl_menos:1.5,Goles por equipo,0.54108,0.55132,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gl_mas:2.5,Goles por equipo,0.20532,0.21994,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gl_menos:2.5,Goles por equipo,0.79468,0.78006,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gv_mas:0.5,Goles por equipo,0.76582,0.72923,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gv_menos:0.5,Goles por equipo,0.23418,0.27077,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gv_mas:1.5,Goles por equipo,0.42538,0.38416,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gv_menos:1.5,Goles por equipo,0.57462,0.61584,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gv_mas:2.5,Goles por equipo,0.17743,0.18084,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gv_menos:2.5,Goles por equipo,0.82257,0.81916,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gana_cero_1,Goles por equipo,0.17182,0.21017,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,gana_cero_2,Goles por equipo,0.14923,0.16325,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,par,Goles,0.52794,0.50929,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,impar,Goles,0.47206,0.49071,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:1-1,Marcador exacto,0.12565,0.11046,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:2-1,Marcador exacto,0.08421,0.07527,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:1-2,Marcador exacto,0.08237,0.0694,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:2-2,Marcador exacto,0.06411,0.04399,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:1-0,Marcador exacto,0.06348,0.08798,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:0-0,Marcador exacto,0.06236,0.06061,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:0-1,Marcador exacto,0.06081,0.06647,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,ms:2-0,Marcador exacto,0.05926,0.06452,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_1,1er tiempo,0.3944,0.34213,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_X,1er tiempo,0.35692,0.40078,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,1t_2,1er tiempo,0.24868,0.25709,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,2t_mas:0.5,2º tiempo,0.79751,0.81623,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,2t_menos:0.5,2º tiempo,0.20249,0.18377,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,2t_mas:1.5,2º tiempo,0.47333,0.50147,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,2t_menos:1.5,2º tiempo,0.52667,0.49853,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:1/1,Descanso/final,0.29655,0.26197,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:2/2,Descanso/final,0.19149,0.19257,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:X/X,Descanso/final,0.13272,0.12903,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:X/2,Descanso/final,0.12112,0.1261,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:X/1,Descanso/final,0.10308,0.14565,1,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:1/X,Descanso/final,0.06782,0.05474,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:2/X,Descanso/final,0.04117,0.04106,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:1/2,Descanso/final,0.03004,0.02542,0,0
+SAU,2026-11-27,Al Kholood,Al Khaleej,htft:2/1,Descanso/final,0.01603,0.02346,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,goles_mas:1.5,Goles,0.80247,0.78495,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,goles_menos:1.5,Goles,0.19753,0.21505,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,goles_mas:2.5,Goles,0.58101,0.56403,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,goles_menos:2.5,Goles,0.41899,0.43597,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,goles_mas:3.5,Goles,0.37319,0.36657,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,goles_menos:3.5,Goles,0.62681,0.63343,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,btts_si,Ambos marcan,0.54164,0.56598,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,btts_no,Ambos marcan,0.45836,0.43402,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_mas:0.5,1er tiempo,0.72973,0.72239,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_menos:0.5,1er tiempo,0.27027,0.27761,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_mas:1.5,1er tiempo,0.37742,0.36852,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_menos:1.5,1er tiempo,0.62258,0.63148,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,tap_mas:8.5,Tiros a puerta,0.54498,0.5355,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,tap_menos:8.5,Tiros a puerta,0.45502,0.4645,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,tap_mas:9.5,Tiros a puerta,0.41481,0.40631,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,tap_menos:9.5,Tiros a puerta,0.58519,0.59369,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,tap_mas:10.5,Tiros a puerta,0.30527,0.30375,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,tap_menos:10.5,Tiros a puerta,0.69473,0.69625,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,cor_mas:9.5,Córners,0.53719,0.51282,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,cor_menos:9.5,Córners,0.46281,0.48718,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,cor_mas:10.5,Córners,0.4323,0.40828,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,cor_menos:10.5,Córners,0.5677,0.59172,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,cor_mas:11.5,Córners,0.32041,0.28797,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,cor_menos:11.5,Córners,0.67959,0.71203,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ama_mas:3.5,Amarillas,0.54153,0.57632,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ama_menos:3.5,Amarillas,0.45847,0.42368,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ama_mas:4.5,Amarillas,0.33512,0.36008,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ama_menos:4.5,Amarillas,0.66488,0.63992,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ama_mas:5.5,Amarillas,0.18859,0.20841,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ama_menos:5.5,Amarillas,0.81141,0.79159,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_l:-1.5,Hándicap,0.51499,0.22972,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_v:+1.5,Hándicap,0.48501,0.77028,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_l:+1.5,Hándicap,0.97256,0.82796,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_v:-1.5,Hándicap,0.02744,0.17204,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_l:-2.5,Hándicap,0.29079,0.09677,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_v:+2.5,Hándicap,0.70921,0.90323,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_l:+2.5,Hándicap,0.99395,0.92864,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,hc_v:-2.5,Hándicap,0.00605,0.07136,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,dnb_1,Empate no válido,0.8947,0.55612,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,dnb_2,Empate no válido,0.1053,0.44388,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gl_mas:0.5,Goles por equipo,0.91675,0.77615,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gl_menos:0.5,Goles por equipo,0.08325,0.22385,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gl_mas:1.5,Goles por equipo,0.70415,0.44868,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gl_menos:1.5,Goles por equipo,0.29585,0.55132,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gl_mas:2.5,Goles por equipo,0.43525,0.21994,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gl_menos:2.5,Goles por equipo,0.56475,0.78006,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gv_mas:0.5,Goles por equipo,0.53444,0.72923,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gv_menos:0.5,Goles por equipo,0.46556,0.27077,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gv_mas:1.5,Goles por equipo,0.17752,0.38416,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gv_menos:1.5,Goles por equipo,0.82248,0.61584,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gv_mas:2.5,Goles por equipo,0.04237,0.18084,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gv_menos:2.5,Goles por equipo,0.95763,0.81916,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gana_cero_1,Goles por equipo,0.42085,0.21017,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,gana_cero_2,Goles por equipo,0.03855,0.16325,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,par,Goles,0.50531,0.50929,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,impar,Goles,0.49469,0.49071,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:2-0,Marcador exacto,0.12552,0.06452,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:2-1,Marcador exacto,0.10013,0.07527,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:1-0,Marcador exacto,0.09835,0.08798,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:3-0,Marcador exacto,0.09782,0.03128,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:3-1,Marcador exacto,0.07803,0.05474,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:1-1,Marcador exacto,0.07703,0.11046,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:4-0,Marcador exacto,0.05718,0.01662,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,ms:4-1,Marcador exacto,0.04561,0.02542,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_1,1er tiempo,0.54044,0.34213,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_X,1er tiempo,0.34993,0.40078,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,1t_2,1er tiempo,0.10963,0.25709,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,2t_mas:0.5,2º tiempo,0.82267,0.81623,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,2t_menos:0.5,2º tiempo,0.17733,0.18377,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,2t_mas:1.5,2º tiempo,0.51404,0.50147,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,2t_menos:1.5,2º tiempo,0.48596,0.49853,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:1/1,Descanso/final,0.49186,0.26197,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:X/1,Descanso/final,0.19915,0.14565,1,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:X/X,Descanso/final,0.1021,0.12903,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:2/2,Descanso/final,0.05205,0.19257,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:X/2,Descanso/final,0.04868,0.1261,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:1/X,Descanso/final,0.03883,0.05474,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:2/X,Descanso/final,0.03024,0.04106,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:2/1,Descanso/final,0.02735,0.02346,0,0
+SAU,2026-11-27,Al Qadsiah,Al Fayha,htft:1/2,Descanso/final,0.00975,0.02542,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,goles_mas:1.5,Goles,0.78966,0.78495,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,goles_menos:1.5,Goles,0.21034,0.21505,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,goles_mas:2.5,Goles,0.55959,0.56403,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,goles_menos:2.5,Goles,0.44041,0.43597,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,goles_mas:3.5,Goles,0.35166,0.36657,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,goles_menos:3.5,Goles,0.64834,0.63343,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,btts_si,Ambos marcan,0.57663,0.56598,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,btts_no,Ambos marcan,0.42337,0.43402,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_mas:0.5,1er tiempo,0.72687,0.72239,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_menos:0.5,1er tiempo,0.27313,0.27761,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_mas:1.5,1er tiempo,0.37361,0.36852,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_menos:1.5,1er tiempo,0.62639,0.63148,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,tap_mas:8.5,Tiros a puerta,0.54147,0.5355,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,tap_menos:8.5,Tiros a puerta,0.45853,0.4645,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,tap_mas:9.5,Tiros a puerta,0.41126,0.40631,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,tap_menos:9.5,Tiros a puerta,0.58874,0.59369,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,tap_mas:10.5,Tiros a puerta,0.30205,0.30375,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,tap_menos:10.5,Tiros a puerta,0.69795,0.69625,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,cor_mas:9.5,Córners,0.48866,0.51282,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,cor_menos:9.5,Córners,0.51134,0.48718,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,cor_mas:10.5,Córners,0.38472,0.40828,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,cor_menos:10.5,Córners,0.61528,0.59172,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,cor_mas:11.5,Córners,0.27674,0.28797,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,cor_menos:11.5,Córners,0.72326,0.71203,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ama_mas:3.5,Amarillas,0.54797,0.57632,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ama_menos:3.5,Amarillas,0.45203,0.42368,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ama_mas:4.5,Amarillas,0.34101,0.36008,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ama_menos:4.5,Amarillas,0.65899,0.63992,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ama_mas:5.5,Amarillas,0.1929,0.20841,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ama_menos:5.5,Amarillas,0.8071,0.79159,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_l:-1.5,Hándicap,0.24877,0.22972,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_v:+1.5,Hándicap,0.75123,0.77028,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_l:+1.5,Hándicap,0.88049,0.82796,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_v:-1.5,Hándicap,0.11951,0.17204,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_l:-2.5,Hándicap,0.10127,0.09677,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_v:+2.5,Hándicap,0.89873,0.90323,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_l:+2.5,Hándicap,0.95891,0.92864,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,hc_v:-2.5,Hándicap,0.04109,0.07136,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,dnb_1,Empate no válido,0.64315,0.55612,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,dnb_2,Empate no válido,0.35685,0.44388,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gl_mas:0.5,Goles por equipo,0.81565,0.77615,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gl_menos:0.5,Goles por equipo,0.18435,0.22385,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gl_mas:1.5,Goles por equipo,0.50295,0.44868,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gl_menos:1.5,Goles por equipo,0.49705,0.55132,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gl_mas:2.5,Goles por equipo,0.23387,0.21994,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gl_menos:2.5,Goles por equipo,0.76613,0.78006,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gv_mas:0.5,Goles por equipo,0.70898,0.72923,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gv_menos:0.5,Goles por equipo,0.29102,0.27077,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gv_mas:1.5,Goles por equipo,0.34889,0.38416,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gv_menos:1.5,Goles por equipo,0.65111,0.61584,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gv_mas:2.5,Goles por equipo,0.12986,0.18084,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gv_menos:2.5,Goles por equipo,0.87014,0.81916,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gana_cero_1,Goles por equipo,0.22639,0.21017,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,gana_cero_2,Goles por equipo,0.11972,0.16325,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,par,Goles,0.52001,0.50929,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,impar,Goles,0.47999,0.49071,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:1-1,Marcador exacto,0.12172,0.11046,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:2-1,Marcador exacto,0.10169,0.07527,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:1-0,Marcador exacto,0.08444,0.08798,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:2-0,Marcador exacto,0.07768,0.06452,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:1-2,Marcador exacto,0.0655,0.0694,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:0-0,Marcador exacto,0.06463,0.06061,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:2-2,Marcador exacto,0.05716,0.04399,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,ms:3-1,Marcador exacto,0.05376,0.05474,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_1,1er tiempo,0.31714,0.34213,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_X,1er tiempo,0.3961,0.40078,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,1t_2,1er tiempo,0.28676,0.25709,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,2t_mas:0.5,2º tiempo,0.80672,0.81623,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,2t_menos:0.5,2º tiempo,0.19328,0.18377,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,2t_mas:1.5,2º tiempo,0.48732,0.50147,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,2t_menos:1.5,2º tiempo,0.51268,0.49853,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:1/1,Descanso/final,0.2535,0.26197,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:2/2,Descanso/final,0.1962,0.19257,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:X/1,Descanso/final,0.15393,0.14565,1,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:X/X,Descanso/final,0.14001,0.12903,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:X/2,Descanso/final,0.10216,0.1261,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:2/X,Descanso/final,0.05897,0.04106,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:1/X,Descanso/final,0.04638,0.05474,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:2/1,Descanso/final,0.03158,0.02346,0,0
+SAU,2026-11-27,Al Ittihad,Neom SC,htft:1/2,Descanso/final,0.01726,0.02542,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,goles_mas:1.5,Goles,0.81632,0.78495,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,goles_menos:1.5,Goles,0.18368,0.21505,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,goles_mas:2.5,Goles,0.60391,0.56403,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,goles_menos:2.5,Goles,0.39609,0.43597,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,goles_mas:3.5,Goles,0.39817,0.36657,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,goles_menos:3.5,Goles,0.60183,0.63343,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,btts_si,Ambos marcan,0.56955,0.56598,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,btts_no,Ambos marcan,0.43045,0.43402,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_mas:0.5,1er tiempo,0.7238,0.72239,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_menos:0.5,1er tiempo,0.2762,0.27761,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_mas:1.5,1er tiempo,0.36958,0.36852,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_menos:1.5,1er tiempo,0.63042,0.63148,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,tap_mas:8.5,Tiros a puerta,0.56614,0.5355,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,tap_menos:8.5,Tiros a puerta,0.43386,0.4645,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,tap_mas:9.5,Tiros a puerta,0.43672,0.40631,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,tap_menos:9.5,Tiros a puerta,0.56328,0.59369,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,tap_mas:10.5,Tiros a puerta,0.3257,0.30375,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,tap_menos:10.5,Tiros a puerta,0.6743,0.69625,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,cor_mas:9.5,Córners,0.5202,0.51282,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,cor_menos:9.5,Córners,0.4798,0.48718,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,cor_mas:10.5,Córners,0.4152,0.40828,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,cor_menos:10.5,Córners,0.5848,0.59172,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,cor_mas:11.5,Córners,0.30431,0.28797,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,cor_menos:11.5,Córners,0.69569,0.71203,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ama_mas:3.5,Amarillas,0.59297,0.57632,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ama_menos:3.5,Amarillas,0.40703,0.42368,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ama_mas:4.5,Amarillas,0.38577,0.36008,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ama_menos:4.5,Amarillas,0.61423,0.63992,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ama_mas:5.5,Amarillas,0.22858,0.20841,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ama_menos:5.5,Amarillas,0.77142,0.79159,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_l:-1.5,Hándicap,0.03759,0.22972,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_v:+1.5,Hándicap,0.96241,0.77028,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_l:+1.5,Hándicap,0.50022,0.82796,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_v:-1.5,Hándicap,0.49978,0.17204,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_l:-2.5,Hándicap,0.00967,0.09677,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_v:+2.5,Hándicap,0.99033,0.90323,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_l:+2.5,Hándicap,0.71299,0.92864,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,hc_v:-2.5,Hándicap,0.28701,0.07136,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,dnb_1,Empate no válido,0.12931,0.55612,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,dnb_2,Empate no válido,0.87069,0.44388,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gl_mas:0.5,Goles por equipo,0.60821,0.77615,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gl_menos:0.5,Goles por equipo,0.39179,0.22385,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gl_mas:1.5,Goles por equipo,0.23937,0.44868,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gl_menos:1.5,Goles por equipo,0.76063,0.55132,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gl_mas:2.5,Goles por equipo,0.06842,0.21994,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gl_menos:2.5,Goles por equipo,0.93158,0.78006,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gv_mas:0.5,Goles por equipo,0.92304,0.72923,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gv_menos:0.5,Goles por equipo,0.07696,0.27077,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gv_mas:1.5,Goles por equipo,0.72279,0.38416,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gv_menos:1.5,Goles por equipo,0.27721,0.61584,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gv_mas:2.5,Goles por equipo,0.46139,0.18084,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gv_menos:2.5,Goles por equipo,0.53861,0.81916,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gana_cero_1,Goles por equipo,0.03988,0.21017,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,gana_cero_2,Goles por equipo,0.35471,0.16325,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,par,Goles,0.50903,0.50929,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,impar,Goles,0.49097,0.49071,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:0-2,Marcador exacto,0.10298,0.04594,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:1-2,Marcador exacto,0.09971,0.0694,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:0-3,Marcador exacto,0.0841,0.02151,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:1-3,Marcador exacto,0.08143,0.04399,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:1-1,Marcador exacto,0.07779,0.11046,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:0-1,Marcador exacto,0.07549,0.06647,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:0-4,Marcador exacto,0.05151,0.01075,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,ms:1-4,Marcador exacto,0.04987,0.00978,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_1,1er tiempo,0.16996,0.34213,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_X,1er tiempo,0.38464,0.40078,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,1t_2,1er tiempo,0.4454,0.25709,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,2t_mas:0.5,2º tiempo,0.84191,0.81623,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,2t_menos:0.5,2º tiempo,0.15809,0.18377,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,2t_mas:1.5,2º tiempo,0.55147,0.50147,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,2t_menos:1.5,2º tiempo,0.44853,0.49853,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:2/2,Descanso/final,0.4059,0.19257,1,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:X/2,Descanso/final,0.24114,0.1261,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:X/X,Descanso/final,0.09504,0.12903,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:1/1,Descanso/final,0.07323,0.26197,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:1/2,Descanso/final,0.0519,0.02542,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:X/1,Descanso/final,0.04846,0.14565,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:1/X,Descanso/final,0.04484,0.05474,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:2/X,Descanso/final,0.03088,0.04106,0,0
+SAU,2026-11-28,Al Hazem,Al Nassr,htft:2/1,Descanso/final,0.00861,0.02346,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,goles_mas:1.5,Goles,0.81251,0.78495,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,goles_menos:1.5,Goles,0.18749,0.21505,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,goles_mas:2.5,Goles,0.59708,0.56403,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,goles_menos:2.5,Goles,0.40292,0.43597,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,goles_mas:3.5,Goles,0.39049,0.36657,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,goles_menos:3.5,Goles,0.60951,0.63343,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,btts_si,Ambos marcan,0.57141,0.56598,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,btts_no,Ambos marcan,0.42859,0.43402,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_mas:0.5,1er tiempo,0.74387,0.72239,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_menos:0.5,1er tiempo,0.25613,0.27761,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_mas:1.5,1er tiempo,0.39753,0.36852,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_menos:1.5,1er tiempo,0.60247,0.63148,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,tap_mas:8.5,Tiros a puerta,0.56732,0.5355,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,tap_menos:8.5,Tiros a puerta,0.43268,0.4645,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,tap_mas:9.5,Tiros a puerta,0.43796,0.40631,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,tap_menos:9.5,Tiros a puerta,0.56204,0.59369,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,tap_mas:10.5,Tiros a puerta,0.32688,0.30375,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,tap_menos:10.5,Tiros a puerta,0.67312,0.69625,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,cor_mas:9.5,Córners,0.50433,0.51282,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,cor_menos:9.5,Córners,0.49567,0.48718,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,cor_mas:10.5,Córners,0.39965,0.40828,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,cor_menos:10.5,Córners,0.60035,0.59172,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,cor_mas:11.5,Córners,0.29007,0.28797,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,cor_menos:11.5,Córners,0.70993,0.71203,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ama_mas:3.5,Amarillas,0.54698,0.57632,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ama_menos:3.5,Amarillas,0.45302,0.42368,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ama_mas:4.5,Amarillas,0.3401,0.36008,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ama_menos:4.5,Amarillas,0.6599,0.63992,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ama_mas:5.5,Amarillas,0.19223,0.20841,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ama_menos:5.5,Amarillas,0.80777,0.79159,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_l:-1.5,Hándicap,0.04597,0.22972,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_v:+1.5,Hándicap,0.95403,0.77028,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_l:+1.5,Hándicap,0.54172,0.82796,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_v:-1.5,Hándicap,0.45828,0.17204,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_l:-2.5,Hándicap,0.01222,0.09677,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_v:+2.5,Hándicap,0.98778,0.90323,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_l:+2.5,Hándicap,0.74643,0.92864,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,hc_v:-2.5,Hándicap,0.25357,0.07136,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,dnb_1,Empate no válido,0.15748,0.55612,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,dnb_2,Empate no válido,0.84252,0.44388,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gl_mas:0.5,Goles por equipo,0.62428,0.77615,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gl_menos:0.5,Goles por equipo,0.37572,0.22385,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gl_mas:1.5,Goles por equipo,0.25539,0.44868,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gl_menos:1.5,Goles por equipo,0.74461,0.55132,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gl_mas:2.5,Goles por equipo,0.0761,0.21994,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gl_menos:2.5,Goles por equipo,0.9239,0.78006,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gv_mas:0.5,Goles por equipo,0.90912,0.72923,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gv_menos:0.5,Goles por equipo,0.09088,0.27077,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gv_mas:1.5,Goles por equipo,0.68953,0.38416,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gv_menos:1.5,Goles por equipo,0.31047,0.61584,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gv_mas:2.5,Goles por equipo,0.4234,0.18084,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gv_menos:2.5,Goles por equipo,0.5766,0.81916,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gana_cero_1,Goles por equipo,0.04868,0.21017,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,gana_cero_2,Goles por equipo,0.33353,0.16325,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,par,Goles,0.51356,0.50929,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,impar,Goles,0.48644,0.49071,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:1-2,Marcador exacto,0.10028,0.0694,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:0-2,Marcador exacto,0.10023,0.04594,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:1-1,Marcador exacto,0.08729,0.11046,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:1-3,Marcador exacto,0.07789,0.04399,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:0-3,Marcador exacto,0.07785,0.02151,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:0-1,Marcador exacto,0.07697,0.06647,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:2-2,Marcador exacto,0.04602,0.04399,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,ms:1-4,Marcador exacto,0.04537,0.00978,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_1,1er tiempo,0.15953,0.34213,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_X,1er tiempo,0.34327,0.40078,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,1t_2,1er tiempo,0.49721,0.25709,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,2t_mas:0.5,2º tiempo,0.82582,0.81623,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,2t_menos:0.5,2º tiempo,0.17418,0.18377,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,2t_mas:1.5,2º tiempo,0.51975,0.50147,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,2t_menos:1.5,2º tiempo,0.48025,0.49853,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:2/2,Descanso/final,0.44577,0.19257,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:X/2,Descanso/final,0.18856,0.1261,1,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:X/X,Descanso/final,0.10072,0.12903,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:1/1,Descanso/final,0.08172,0.26197,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:X/1,Descanso/final,0.05399,0.14565,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:1/X,Descanso/final,0.04156,0.05474,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:2/X,Descanso/final,0.0401,0.04106,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:1/2,Descanso/final,0.03625,0.02542,0,0
+SAU,2026-11-28,Al Ettifaq,Al Hilal,htft:2/1,Descanso/final,0.01134,0.02346,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,goles_mas:1.5,Goles,0.79112,0.78495,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,goles_menos:1.5,Goles,0.20888,0.21505,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,goles_mas:2.5,Goles,0.56297,0.56403,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,goles_menos:2.5,Goles,0.43703,0.43597,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,goles_mas:3.5,Goles,0.35495,0.36657,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,goles_menos:3.5,Goles,0.64505,0.63343,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,btts_si,Ambos marcan,0.54405,0.56598,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,btts_no,Ambos marcan,0.45595,0.43402,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_mas:0.5,1er tiempo,0.73289,0.72239,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_menos:0.5,1er tiempo,0.26711,0.27761,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_mas:1.5,1er tiempo,0.38173,0.36852,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_menos:1.5,1er tiempo,0.61827,0.63148,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,tap_mas:8.5,Tiros a puerta,0.53388,0.5355,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,tap_menos:8.5,Tiros a puerta,0.46612,0.4645,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,tap_mas:9.5,Tiros a puerta,0.40369,0.40631,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,tap_menos:9.5,Tiros a puerta,0.59631,0.59369,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,tap_mas:10.5,Tiros a puerta,0.29526,0.30375,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,tap_menos:10.5,Tiros a puerta,0.70474,0.69625,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,cor_mas:9.5,Córners,0.48646,0.51282,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,cor_menos:9.5,Córners,0.51354,0.48718,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,cor_mas:10.5,Córners,0.38265,0.40828,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,cor_menos:10.5,Córners,0.61735,0.59172,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,cor_mas:11.5,Córners,0.27492,0.28797,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,cor_menos:11.5,Córners,0.72508,0.71203,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ama_mas:3.5,Amarillas,0.59546,0.57632,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ama_menos:3.5,Amarillas,0.40454,0.42368,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ama_mas:4.5,Amarillas,0.38844,0.36008,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ama_menos:4.5,Amarillas,0.61156,0.63992,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ama_mas:5.5,Amarillas,0.23088,0.20841,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ama_menos:5.5,Amarillas,0.76912,0.79159,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_l:-1.5,Hándicap,0.4445,0.22972,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_v:+1.5,Hándicap,0.5555,0.77028,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_l:+1.5,Hándicap,0.962,0.82796,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_v:-1.5,Hándicap,0.038,0.17204,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_l:-2.5,Hándicap,0.23008,0.09677,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_v:+2.5,Hándicap,0.76992,0.90323,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_l:+2.5,Hándicap,0.99106,0.92864,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,hc_v:-2.5,Hándicap,0.00894,0.07136,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,dnb_1,Empate no válido,0.85719,0.55612,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,dnb_2,Empate no válido,0.14281,0.44388,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gl_mas:0.5,Goles por equipo,0.89124,0.77615,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gl_menos:0.5,Goles por equipo,0.10876,0.22385,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gl_mas:1.5,Goles por equipo,0.64481,0.44868,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gl_menos:1.5,Goles por equipo,0.35519,0.55132,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gl_mas:2.5,Goles por equipo,0.36701,0.21994,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gl_menos:2.5,Goles por equipo,0.63299,0.78006,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gv_mas:0.5,Goles por equipo,0.55543,0.72923,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gv_menos:0.5,Goles por equipo,0.44457,0.27077,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gv_mas:1.5,Goles por equipo,0.19437,0.38416,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gv_menos:1.5,Goles por equipo,0.80563,0.61584,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gv_mas:2.5,Goles por equipo,0.04926,0.18084,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gv_menos:2.5,Goles por equipo,0.95074,0.81916,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gana_cero_1,Goles por equipo,0.38923,0.21017,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,gana_cero_2,Goles por equipo,0.05342,0.16325,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,par,Goles,0.50786,0.50929,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,impar,Goles,0.49214,0.49071,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:2-0,Marcador exacto,0.12345,0.06452,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:1-0,Marcador exacto,0.10797,0.08798,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:2-1,Marcador exacto,0.10494,0.07527,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:1-1,Marcador exacto,0.09123,0.11046,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:3-0,Marcador exacto,0.08567,0.03128,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:3-1,Marcador exacto,0.07282,0.05474,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:0-0,Marcador exacto,0.05533,0.06061,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,ms:4-0,Marcador exacto,0.04459,0.01662,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_1,1er tiempo,0.51302,0.34213,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_X,1er tiempo,0.35422,0.40078,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,1t_2,1er tiempo,0.13276,0.25709,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,2t_mas:0.5,2º tiempo,0.80492,0.81623,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,2t_menos:0.5,2º tiempo,0.19508,0.18377,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,2t_mas:1.5,2º tiempo,0.48452,0.50147,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,2t_menos:1.5,2º tiempo,0.51548,0.49853,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:1/1,Descanso/final,0.45748,0.26197,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:X/1,Descanso/final,0.17672,0.14565,1,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:X/X,Descanso/final,0.11907,0.12903,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:2/2,Descanso/final,0.07323,0.19257,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:X/2,Descanso/final,0.05843,0.1261,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:1/X,Descanso/final,0.04435,0.05474,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:2/X,Descanso/final,0.0351,0.04106,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:2/1,Descanso/final,0.02443,0.02346,0,0
+SAU,2026-11-28,Al Ahli,Al Taawoun,htft:1/2,Descanso/final,0.01119,0.02542,0,0

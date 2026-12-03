@@ -40,6 +40,11 @@ W_MARKET = 1.0  # 2-nov-2026: con cuotas previas y desmarginado de Shin, 0.9 sup
 # al modelo (ago–oct 2026, 94 partidos: RPS 0.1704 modelo, 0.1726 mercado, 0.1704 mitad y mitad);
 # en Champions sí (53 partidos: 0.1962 → 0.1804 con 0.8). Provisional: revisar con más partidos.
 W_MARKET_LIGA = {"SAU": 0.5}
+# 3-dic-2026 (auditoría): peso por liga con cuotas de cierre, entrenado antes de jul-2026 y probado después (14 ligas,
+# 1,871 partidos): RPS −0.00008 (z −0.44); solo Premier (0.75) y Eredivisie (0.5) apuntaban a menos mercado, sin
+# significancia (z −0.47 y −0.65). Se queda 1.0. Recalibrar el 1X2 del mercado (potencia y factor de empate) tampoco
+# mejora fuera de muestra (4,255 partidos, +0.00009); sin cuotas, la potencia óptima reentrenada mes a mes es 1.16
+# (RPS −0.00044, z −2.2), en línea con CALIB_SIN_CUOTAS.
 
 
 # Recalibración del 1X2 cuando NO hay cuotas (1-nov-2026): el modelo solo subestima a los favoritos claros
@@ -55,6 +60,9 @@ CALIB_SIN_CUOTAS = 1.2
 # sin mezclar con la liga, salen las demás líneas: más 1.5 −0.8% (IC −1.7% a +0.1%), más 3.5 −1.9% (−3.2% a −0.6%),
 # ambos marcan −0.4% (−1.2% a +0.4%). Factor típico 1.03 (90% entre 0.91 y 1.17). Sin cuotas de goles, como antes.
 W_MARKET_OU = 0.9
+# 3-dic-2026 (auditoría): binomial negativa en lugar de Poisson para los goles (r = 37 entrenado en la 1ª mitad del
+# walk-forward, 8.5 mil partidos): peor en la 2ª mitad (más 1.5 +0.13%, más 2.5 +0.05%, ambos marcan +0.11% de log
+# loss; 1X2 +0.00013 de RPS). Escalar los goles esperados tampoco (óptimo 1.00). Se queda Dixon-Coles con Poisson.
 
 
 def calibrar(p, a: float = CALIB_SIN_CUOTAS) -> list[float]:

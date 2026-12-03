@@ -72,8 +72,15 @@ Reescribe `datos/ajustes.json` (lista JSON UTF-8 sin BOM, formato en el docstrin
 una entrada por partido):
 - nombres de equipo exactamente como en `datos/<LIGA>_fixtures.csv` (columnas home/away);
 - cada entrada con `fuente` (medio y URL), `publicado` (fecha ISO de la nota) y `estado`: `confirmada` (comunicado
-  oficial o el entrenador), `probable`, `duda` o `rumor`. Solo las confirmadas mueven la probabilidad;
-- `delta` en puntos (local, empate, visitante), cada uno entre -3 y +3; `[0,0,0]` con nota si no la mueve;
+  oficial o el entrenador), `probable`, `duda` o `rumor`. Confirmada mueve la probabilidad completa, probable
+  la mitad; duda y rumor solo dejan la nota;
+- desde el 3-dic-2026 no escribas `delta` a mano: escribe `bajas`, una lista de
+  `{"equipo": "local"|"visitante", "jugador": "<nombre>", "rol": "goleador"|"portero"|"clave"|"rotacion"}`
+  (`goleador` = máximo anotador o delantero titular de referencia; `portero` = portero titular; `clave` = otro
+  titular habitual importante; `rotacion` = 4 o más titulares fuera, equipo B o técnico nuevo). Suplentes y
+  lesionados de larga duración que ya no jugaban no cuentan. Si las bajas se compensan o no son importantes, deja
+  `bajas: []` con la nota. `scripts/noticias.py` convierte las bajas en un delta pequeño (máx. 5 puntos por equipo)
+  y lo mide: con cuotas queda «en sombra» (solo se registra); con 200 partidos sin mejora de RPS pasa a solo texto;
 - conserva las entradas vigentes de partidos pendientes y quita las de partidos jugados o empezados;
 - notas breves en español, sin copiar textos.
 

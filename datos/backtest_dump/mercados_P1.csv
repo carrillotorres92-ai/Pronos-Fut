@@ -11759,241 +11759,559 @@ P1,2026-11-08 00:00:00,Rio Ave,Sp Braga,ama_mas:5.5,Amarillas,0.35577,0.38523,0,
 P1,2026-11-08 00:00:00,Rio Ave,Sp Braga,ama_menos:5.5,Amarillas,0.64423,0.61477,1,1
 P1,2026-11-08 00:00:00,Rio Ave,Sp Braga,ama_mas:6.5,Amarillas,0.21868,0.24451,0,1
 P1,2026-11-08 00:00:00,Rio Ave,Sp Braga,ama_menos:6.5,Amarillas,0.78132,0.75549,1,1
-P1,2026-11-27,Maritimo,Nacional,goles_mas:1.5,Goles,0.7673,0.74213,1,0
-P1,2026-11-27,Maritimo,Nacional,goles_menos:1.5,Goles,0.2327,0.25787,0,0
-P1,2026-11-27,Maritimo,Nacional,goles_mas:2.5,Goles,0.55393,0.52756,1,0
-P1,2026-11-27,Maritimo,Nacional,goles_menos:2.5,Goles,0.44607,0.47244,0,0
-P1,2026-11-27,Maritimo,Nacional,goles_mas:3.5,Goles,0.32916,0.30217,0,0
-P1,2026-11-27,Maritimo,Nacional,goles_menos:3.5,Goles,0.67084,0.69783,1,0
-P1,2026-11-27,Maritimo,Nacional,btts_si,Ambos marcan,0.54152,0.49803,1,0
-P1,2026-11-27,Maritimo,Nacional,btts_no,Ambos marcan,0.45848,0.50197,0,0
-P1,2026-11-27,Maritimo,Nacional,1t_mas:0.5,1er tiempo,0.71993,0.69094,1,0
-P1,2026-11-27,Maritimo,Nacional,1t_menos:0.5,1er tiempo,0.28007,0.30906,0,0
-P1,2026-11-27,Maritimo,Nacional,1t_mas:1.5,1er tiempo,0.37506,0.3435,0,0
-P1,2026-11-27,Maritimo,Nacional,1t_menos:1.5,1er tiempo,0.62494,0.6565,1,0
-P1,2026-11-27,Maritimo,Nacional,tap_mas:7.5,Tiros a puerta,0.62607,0.58465,1,0
-P1,2026-11-27,Maritimo,Nacional,tap_menos:7.5,Tiros a puerta,0.37393,0.41535,0,0
-P1,2026-11-27,Maritimo,Nacional,tap_mas:8.5,Tiros a puerta,0.49605,0.45472,0,0
-P1,2026-11-27,Maritimo,Nacional,tap_menos:8.5,Tiros a puerta,0.50395,0.54528,1,0
-P1,2026-11-27,Maritimo,Nacional,tap_mas:9.5,Tiros a puerta,0.3672,0.32776,0,0
-P1,2026-11-27,Maritimo,Nacional,tap_menos:9.5,Tiros a puerta,0.6328,0.67224,1,0
-P1,2026-11-27,Maritimo,Nacional,cor_mas:8.5,Córners,0.5697,0.59843,1,0
-P1,2026-11-27,Maritimo,Nacional,cor_menos:8.5,Córners,0.4303,0.40157,0,0
-P1,2026-11-27,Maritimo,Nacional,cor_mas:9.5,Córners,0.45093,0.47638,1,0
-P1,2026-11-27,Maritimo,Nacional,cor_menos:9.5,Córners,0.54907,0.52362,0,0
-P1,2026-11-27,Maritimo,Nacional,cor_mas:10.5,Córners,0.34732,0.37205,0,0
-P1,2026-11-27,Maritimo,Nacional,cor_menos:10.5,Córners,0.65268,0.62795,1,0
-P1,2026-11-27,Maritimo,Nacional,ama_mas:4.5,Amarillas,0.51654,0.53248,1,0
-P1,2026-11-27,Maritimo,Nacional,ama_menos:4.5,Amarillas,0.48346,0.46752,0,0
-P1,2026-11-27,Maritimo,Nacional,ama_mas:5.5,Amarillas,0.35877,0.38484,1,0
-P1,2026-11-27,Maritimo,Nacional,ama_menos:5.5,Amarillas,0.64123,0.61516,0,0
-P1,2026-11-27,Maritimo,Nacional,ama_mas:6.5,Amarillas,0.22032,0.24311,1,0
-P1,2026-11-27,Maritimo,Nacional,ama_menos:6.5,Amarillas,0.77968,0.75689,0,0
-P1,2026-11-27,Maritimo,Nacional,hc_l:-1.5,Hándicap,0.15948,0.2126,0,0
-P1,2026-11-27,Maritimo,Nacional,hc_v:+1.5,Hándicap,0.84052,0.7874,1,0
-P1,2026-11-27,Maritimo,Nacional,hc_l:+1.5,Hándicap,0.80463,0.85335,1,0
-P1,2026-11-27,Maritimo,Nacional,hc_v:-1.5,Hándicap,0.19537,0.14665,0,0
-P1,2026-11-27,Maritimo,Nacional,hc_l:-2.5,Hándicap,0.05824,0.10433,0,0
-P1,2026-11-27,Maritimo,Nacional,hc_v:+2.5,Hándicap,0.94176,0.89567,1,0
-P1,2026-11-27,Maritimo,Nacional,hc_l:+2.5,Hándicap,0.91854,0.93012,1,0
-P1,2026-11-27,Maritimo,Nacional,hc_v:-2.5,Hándicap,0.08146,0.06988,0,0
-P1,2026-11-27,Maritimo,Nacional,dnb_1,Empate no válido,0.48086,0.56653,0,0
-P1,2026-11-27,Maritimo,Nacional,dnb_2,Empate no válido,0.51914,0.43347,1,0
-P1,2026-11-27,Maritimo,Nacional,gl_mas:0.5,Goles por equipo,0.77721,0.75394,1,0
-P1,2026-11-27,Maritimo,Nacional,gl_menos:0.5,Goles por equipo,0.22279,0.24606,0,0
-P1,2026-11-27,Maritimo,Nacional,gl_mas:1.5,Goles por equipo,0.43505,0.41831,0,0
-P1,2026-11-27,Maritimo,Nacional,gl_menos:1.5,Goles por equipo,0.56495,0.58169,1,0
-P1,2026-11-27,Maritimo,Nacional,gl_mas:2.5,Goles por equipo,0.18131,0.1939,0,0
-P1,2026-11-27,Maritimo,Nacional,gl_menos:2.5,Goles por equipo,0.81869,0.8061,1,0
-P1,2026-11-27,Maritimo,Nacional,gv_mas:0.5,Goles por equipo,0.79406,0.68209,1,0
-P1,2026-11-27,Maritimo,Nacional,gv_menos:0.5,Goles por equipo,0.20594,0.31791,0,0
-P1,2026-11-27,Maritimo,Nacional,gv_mas:1.5,Goles por equipo,0.46481,0.35433,1,0
-P1,2026-11-27,Maritimo,Nacional,gv_menos:1.5,Goles por equipo,0.53519,0.64567,0,0
-P1,2026-11-27,Maritimo,Nacional,gv_mas:2.5,Goles por equipo,0.20952,0.13189,0,0
-P1,2026-11-27,Maritimo,Nacional,gv_menos:2.5,Goles por equipo,0.79048,0.86811,1,0
-P1,2026-11-27,Maritimo,Nacional,gana_cero_1,Goles por equipo,0.16051,0.25591,0,0
-P1,2026-11-27,Maritimo,Nacional,gana_cero_2,Goles por equipo,0.17737,0.18406,0,0
-P1,2026-11-27,Maritimo,Nacional,par,Goles,0.50914,0.48622,0,0
-P1,2026-11-27,Maritimo,Nacional,impar,Goles,0.49086,0.51378,1,0
-P1,2026-11-27,Maritimo,Nacional,ms:1-1,Marcador exacto,0.1173,0.10827,0,0
-P1,2026-11-27,Maritimo,Nacional,ms:2-1,Marcador exacto,0.08154,0.07283,0,0
-P1,2026-11-27,Maritimo,Nacional,ms:1-2,Marcador exacto,0.07883,0.07677,1,0
-P1,2026-11-27,Maritimo,Nacional,ms:1-0,Marcador exacto,0.07651,0.11024,0,0
-P1,2026-11-27,Maritimo,Nacional,ms:2-2,Marcador exacto,0.07352,0.07087,0,0
-P1,2026-11-27,Maritimo,Nacional,ms:0-1,Marcador exacto,0.073,0.08563,0,0
-P1,2026-11-27,Maritimo,Nacional,ms:0-2,Marcador exacto,0.05547,0.04528,0,0
-P1,2026-11-27,Maritimo,Nacional,ms:2-0,Marcador exacto,0.0493,0.06102,0,0
-P1,2026-11-27,Maritimo,Nacional,1t_1,1er tiempo,0.24883,0.31693,0,0
-P1,2026-11-27,Maritimo,Nacional,1t_X,1er tiempo,0.37278,0.42126,0,0
-P1,2026-11-27,Maritimo,Nacional,1t_2,1er tiempo,0.37838,0.26181,1,0
-P1,2026-11-27,Maritimo,Nacional,2t_mas:0.5,2º tiempo,0.79792,0.79331,1,0
-P1,2026-11-27,Maritimo,Nacional,2t_menos:0.5,2º tiempo,0.20208,0.20669,0,0
-P1,2026-11-27,Maritimo,Nacional,2t_mas:1.5,2º tiempo,0.46308,0.44783,1,0
-P1,2026-11-27,Maritimo,Nacional,2t_menos:1.5,2º tiempo,0.53692,0.55217,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:2/2,Descanso/final,0.28713,0.18799,1,0
-P1,2026-11-27,Maritimo,Nacional,htft:1/1,Descanso/final,0.18199,0.24114,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:X/X,Descanso/final,0.13004,0.1437,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:X/2,Descanso/final,0.12291,0.11811,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:X/1,Descanso/final,0.11984,0.15945,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:2/X,Descanso/final,0.06254,0.05118,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:1/X,Descanso/final,0.04531,0.05807,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:2/1,Descanso/final,0.02872,0.02264,0,0
-P1,2026-11-27,Maritimo,Nacional,htft:1/2,Descanso/final,0.02154,0.01772,0,0
-P1,2026-11-28,Arouca,Rio Ave,goles_mas:1.5,Goles,0.75191,0.74213,0,0
-P1,2026-11-28,Arouca,Rio Ave,goles_menos:1.5,Goles,0.24809,0.25787,1,0
-P1,2026-11-28,Arouca,Rio Ave,goles_mas:2.5,Goles,0.53139,0.52756,0,0
-P1,2026-11-28,Arouca,Rio Ave,goles_menos:2.5,Goles,0.46861,0.47244,1,0
-P1,2026-11-28,Arouca,Rio Ave,goles_mas:3.5,Goles,0.307,0.30217,0,0
-P1,2026-11-28,Arouca,Rio Ave,goles_menos:3.5,Goles,0.693,0.69783,1,0
-P1,2026-11-28,Arouca,Rio Ave,btts_si,Ambos marcan,0.51617,0.49803,0,0
-P1,2026-11-28,Arouca,Rio Ave,btts_no,Ambos marcan,0.48383,0.50197,1,0
-P1,2026-11-28,Arouca,Rio Ave,1t_mas:0.5,1er tiempo,0.69853,0.69094,0,0
-P1,2026-11-28,Arouca,Rio Ave,1t_menos:0.5,1er tiempo,0.30147,0.30906,1,0
-P1,2026-11-28,Arouca,Rio Ave,1t_mas:1.5,1er tiempo,0.34647,0.3435,0,0
-P1,2026-11-28,Arouca,Rio Ave,1t_menos:1.5,1er tiempo,0.65353,0.6565,1,0
-P1,2026-11-28,Arouca,Rio Ave,tap_mas:7.5,Tiros a puerta,0.59452,0.58465,0,0
-P1,2026-11-28,Arouca,Rio Ave,tap_menos:7.5,Tiros a puerta,0.40548,0.41535,1,0
-P1,2026-11-28,Arouca,Rio Ave,tap_mas:8.5,Tiros a puerta,0.46144,0.45472,0,0
-P1,2026-11-28,Arouca,Rio Ave,tap_menos:8.5,Tiros a puerta,0.53856,0.54528,1,0
-P1,2026-11-28,Arouca,Rio Ave,tap_mas:9.5,Tiros a puerta,0.33344,0.32776,0,0
-P1,2026-11-28,Arouca,Rio Ave,tap_menos:9.5,Tiros a puerta,0.66656,0.67224,1,0
-P1,2026-11-28,Arouca,Rio Ave,cor_mas:8.5,Córners,0.59691,0.59843,1,0
-P1,2026-11-28,Arouca,Rio Ave,cor_menos:8.5,Córners,0.40309,0.40157,0,0
-P1,2026-11-28,Arouca,Rio Ave,cor_mas:9.5,Córners,0.47847,0.47638,0,0
-P1,2026-11-28,Arouca,Rio Ave,cor_menos:9.5,Córners,0.52153,0.52362,1,0
-P1,2026-11-28,Arouca,Rio Ave,cor_mas:10.5,Córners,0.37309,0.37205,0,0
-P1,2026-11-28,Arouca,Rio Ave,cor_menos:10.5,Córners,0.62691,0.62795,1,0
-P1,2026-11-28,Arouca,Rio Ave,ama_mas:4.5,Amarillas,0.5232,0.53248,1,0
-P1,2026-11-28,Arouca,Rio Ave,ama_menos:4.5,Amarillas,0.4768,0.46752,0,0
-P1,2026-11-28,Arouca,Rio Ave,ama_mas:5.5,Amarillas,0.365,0.38484,1,0
-P1,2026-11-28,Arouca,Rio Ave,ama_menos:5.5,Amarillas,0.635,0.61516,0,0
-P1,2026-11-28,Arouca,Rio Ave,ama_mas:6.5,Amarillas,0.22518,0.24311,1,0
-P1,2026-11-28,Arouca,Rio Ave,ama_menos:6.5,Amarillas,0.77482,0.75689,0,0
-P1,2026-11-28,Arouca,Rio Ave,hc_l:-1.5,Hándicap,0.30317,0.2126,0,0
-P1,2026-11-28,Arouca,Rio Ave,hc_v:+1.5,Hándicap,0.69683,0.7874,1,0
-P1,2026-11-28,Arouca,Rio Ave,hc_l:+1.5,Hándicap,0.92229,0.85335,1,0
-P1,2026-11-28,Arouca,Rio Ave,hc_v:-1.5,Hándicap,0.07771,0.14665,0,0
-P1,2026-11-28,Arouca,Rio Ave,hc_l:-2.5,Hándicap,0.13302,0.10433,0,0
-P1,2026-11-28,Arouca,Rio Ave,hc_v:+2.5,Hándicap,0.86698,0.89567,1,0
-P1,2026-11-28,Arouca,Rio Ave,hc_l:+2.5,Hándicap,0.97675,0.93012,1,0
-P1,2026-11-28,Arouca,Rio Ave,hc_v:-2.5,Hándicap,0.02325,0.06988,0,0
-P1,2026-11-28,Arouca,Rio Ave,gl_mas:0.5,Goles por equipo,0.8421,0.75394,0,0
-P1,2026-11-28,Arouca,Rio Ave,gl_menos:0.5,Goles por equipo,0.1579,0.24606,1,0
-P1,2026-11-28,Arouca,Rio Ave,gl_mas:1.5,Goles por equipo,0.54022,0.41831,0,0
-P1,2026-11-28,Arouca,Rio Ave,gl_menos:1.5,Goles por equipo,0.45978,0.58169,1,0
-P1,2026-11-28,Arouca,Rio Ave,gl_mas:2.5,Goles por equipo,0.26485,0.1939,0,0
-P1,2026-11-28,Arouca,Rio Ave,gl_menos:2.5,Goles por equipo,0.73515,0.8061,1,0
-P1,2026-11-28,Arouca,Rio Ave,gv_mas:0.5,Goles por equipo,0.64816,0.68209,0,0
-P1,2026-11-28,Arouca,Rio Ave,gv_menos:0.5,Goles por equipo,0.35184,0.31791,1,0
-P1,2026-11-28,Arouca,Rio Ave,gv_mas:1.5,Goles por equipo,0.27895,0.35433,0,0
-P1,2026-11-28,Arouca,Rio Ave,gv_menos:1.5,Goles por equipo,0.72105,0.64567,1,0
-P1,2026-11-28,Arouca,Rio Ave,gv_mas:2.5,Goles por equipo,0.08845,0.13189,0,0
-P1,2026-11-28,Arouca,Rio Ave,gv_menos:2.5,Goles por equipo,0.91155,0.86811,1,0
-P1,2026-11-28,Arouca,Rio Ave,gana_cero_1,Goles por equipo,0.29912,0.25591,0,0
-P1,2026-11-28,Arouca,Rio Ave,gana_cero_2,Goles por equipo,0.10518,0.18406,0,0
-P1,2026-11-28,Arouca,Rio Ave,par,Goles,0.49306,0.48622,1,0
-P1,2026-11-28,Arouca,Rio Ave,impar,Goles,0.50694,0.51378,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:1-0,Marcador exacto,0.11724,0.11024,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:1-1,Marcador exacto,0.10704,0.10827,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:2-1,Marcador exacto,0.1046,0.07283,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:2-0,Marcador exacto,0.09408,0.06102,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:0-1,Marcador exacto,0.05996,0.08563,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:3-1,Marcador exacto,0.05983,0.04232,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:2-2,Marcador exacto,0.05445,0.07087,0,0
-P1,2026-11-28,Arouca,Rio Ave,ms:3-0,Marcador exacto,0.05381,0.04232,0,0
-P1,2026-11-28,Arouca,Rio Ave,1t_1,1er tiempo,0.33825,0.31693,0,0
-P1,2026-11-28,Arouca,Rio Ave,1t_X,1er tiempo,0.41057,0.42126,1,0
-P1,2026-11-28,Arouca,Rio Ave,1t_2,1er tiempo,0.25118,0.26181,0,0
-P1,2026-11-28,Arouca,Rio Ave,2t_mas:0.5,2º tiempo,0.79443,0.79331,0,0
-P1,2026-11-28,Arouca,Rio Ave,2t_menos:0.5,2º tiempo,0.20557,0.20669,1,0
-P1,2026-11-28,Arouca,Rio Ave,2t_mas:1.5,2º tiempo,0.45746,0.44783,0,0
-P1,2026-11-28,Arouca,Rio Ave,2t_menos:1.5,2º tiempo,0.54254,0.55217,1,0
-P1,2026-11-28,Arouca,Rio Ave,htft:1/1,Descanso/final,0.28695,0.24114,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:X/1,Descanso/final,0.18968,0.15945,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:2/2,Descanso/final,0.153,0.18799,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:X/X,Descanso/final,0.13955,0.1437,1,0
-P1,2026-11-28,Arouca,Rio Ave,htft:X/2,Descanso/final,0.08134,0.11811,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:2/X,Descanso/final,0.05972,0.05118,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:1/X,Descanso/final,0.0394,0.05807,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:2/1,Descanso/final,0.03845,0.02264,0,0
-P1,2026-11-28,Arouca,Rio Ave,htft:1/2,Descanso/final,0.01191,0.01772,0,0
-P1,2026-11-28,Moreirense,Santa Clara,goles_mas:1.5,Goles,0.68105,0.74213,1,0
-P1,2026-11-28,Moreirense,Santa Clara,goles_menos:1.5,Goles,0.31895,0.25787,0,0
-P1,2026-11-28,Moreirense,Santa Clara,goles_mas:2.5,Goles,0.44741,0.52756,0,0
-P1,2026-11-28,Moreirense,Santa Clara,goles_menos:2.5,Goles,0.55259,0.47244,1,0
-P1,2026-11-28,Moreirense,Santa Clara,goles_mas:3.5,Goles,0.23948,0.30217,0,0
-P1,2026-11-28,Moreirense,Santa Clara,goles_menos:3.5,Goles,0.76052,0.69783,1,0
-P1,2026-11-28,Moreirense,Santa Clara,btts_si,Ambos marcan,0.45626,0.49803,0,0
-P1,2026-11-28,Moreirense,Santa Clara,btts_no,Ambos marcan,0.54374,0.50197,1,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_mas:0.5,1er tiempo,0.65804,0.69094,1,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_menos:0.5,1er tiempo,0.34196,0.30906,0,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_mas:1.5,1er tiempo,0.30271,0.3435,0,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_menos:1.5,1er tiempo,0.69729,0.6565,1,0
-P1,2026-11-28,Moreirense,Santa Clara,tap_mas:7.5,Tiros a puerta,0.52438,0.58465,0,0
-P1,2026-11-28,Moreirense,Santa Clara,tap_menos:7.5,Tiros a puerta,0.47562,0.41535,1,0
-P1,2026-11-28,Moreirense,Santa Clara,tap_mas:8.5,Tiros a puerta,0.39282,0.45472,0,0
-P1,2026-11-28,Moreirense,Santa Clara,tap_menos:8.5,Tiros a puerta,0.60718,0.54528,1,0
-P1,2026-11-28,Moreirense,Santa Clara,tap_mas:9.5,Tiros a puerta,0.27364,0.32776,0,0
-P1,2026-11-28,Moreirense,Santa Clara,tap_menos:9.5,Tiros a puerta,0.72636,0.67224,1,0
-P1,2026-11-28,Moreirense,Santa Clara,cor_mas:8.5,Córners,0.54505,0.59843,1,0
-P1,2026-11-28,Moreirense,Santa Clara,cor_menos:8.5,Córners,0.45495,0.40157,0,0
-P1,2026-11-28,Moreirense,Santa Clara,cor_mas:9.5,Córners,0.42715,0.47638,1,0
-P1,2026-11-28,Moreirense,Santa Clara,cor_menos:9.5,Córners,0.57285,0.52362,0,0
-P1,2026-11-28,Moreirense,Santa Clara,cor_mas:10.5,Córners,0.32606,0.37205,1,0
-P1,2026-11-28,Moreirense,Santa Clara,cor_menos:10.5,Córners,0.67394,0.62795,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ama_mas:4.5,Amarillas,0.55206,0.53248,1,0
-P1,2026-11-28,Moreirense,Santa Clara,ama_menos:4.5,Amarillas,0.44794,0.46752,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ama_mas:5.5,Amarillas,0.3934,0.38484,1,0
-P1,2026-11-28,Moreirense,Santa Clara,ama_menos:5.5,Amarillas,0.6066,0.61516,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ama_mas:6.5,Amarillas,0.24848,0.24311,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ama_menos:6.5,Amarillas,0.75152,0.75689,1,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_l:-1.5,Hándicap,0.11417,0.2126,0,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_v:+1.5,Hándicap,0.88583,0.7874,1,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_l:+1.5,Hándicap,0.85505,0.85335,0,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_v:-1.5,Hándicap,0.14495,0.14665,1,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_l:-2.5,Hándicap,0.03131,0.10433,0,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_v:+2.5,Hándicap,0.96869,0.89567,1,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_l:+2.5,Hándicap,0.95655,0.93012,1,0
-P1,2026-11-28,Moreirense,Santa Clara,hc_v:-2.5,Hándicap,0.04345,0.06988,0,0
-P1,2026-11-28,Moreirense,Santa Clara,dnb_1,Empate no válido,0.46205,0.56653,0,0
-P1,2026-11-28,Moreirense,Santa Clara,dnb_2,Empate no válido,0.53795,0.43347,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gl_mas:0.5,Goles por equipo,0.61464,0.75394,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gl_menos:0.5,Goles por equipo,0.38536,0.24606,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gl_mas:1.5,Goles por equipo,0.24607,0.41831,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gl_menos:1.5,Goles por equipo,0.75393,0.58169,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gl_mas:2.5,Goles por equipo,0.07146,0.1939,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gl_menos:2.5,Goles por equipo,0.92854,0.8061,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gv_mas:0.5,Goles por equipo,0.65166,0.68209,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gv_menos:0.5,Goles por equipo,0.34834,0.31791,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gv_mas:1.5,Goles por equipo,0.283,0.35433,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gv_menos:1.5,Goles por equipo,0.717,0.64567,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gv_mas:2.5,Goles por equipo,0.08989,0.13189,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gv_menos:2.5,Goles por equipo,0.91011,0.86811,1,0
-P1,2026-11-28,Moreirense,Santa Clara,gana_cero_1,Goles por equipo,0.21801,0.25591,0,0
-P1,2026-11-28,Moreirense,Santa Clara,gana_cero_2,Goles por equipo,0.25503,0.18406,1,0
-P1,2026-11-28,Moreirense,Santa Clara,par,Goles,0.50092,0.48622,1,0
-P1,2026-11-28,Moreirense,Santa Clara,impar,Goles,0.49908,0.51378,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:0-1,Marcador exacto,0.14724,0.08563,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:1-0,Marcador exacto,0.13334,0.11024,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:1-1,Marcador exacto,0.13198,0.10827,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:0-0,Marcador exacto,0.13032,0.06201,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:0-2,Marcador exacto,0.07339,0.04528,1,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:1-2,Marcador exacto,0.0703,0.07677,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:2-1,Marcador exacto,0.0633,0.07283,0,0
-P1,2026-11-28,Moreirense,Santa Clara,ms:2-0,Marcador exacto,0.05992,0.06102,0,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_1,1er tiempo,0.26276,0.31693,0,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_X,1er tiempo,0.48228,0.42126,0,0
-P1,2026-11-28,Moreirense,Santa Clara,1t_2,1er tiempo,0.25497,0.26181,1,0
-P1,2026-11-28,Moreirense,Santa Clara,2t_mas:0.5,2º tiempo,0.73961,0.79331,1,0
-P1,2026-11-28,Moreirense,Santa Clara,2t_menos:0.5,2º tiempo,0.26039,0.20669,0,0
-P1,2026-11-28,Moreirense,Santa Clara,2t_mas:1.5,2º tiempo,0.38557,0.44783,0,0
-P1,2026-11-28,Moreirense,Santa Clara,2t_menos:1.5,2º tiempo,0.61443,0.55217,1,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:X/X,Descanso/final,0.21501,0.1437,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:2/2,Descanso/final,0.2039,0.18799,1,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:1/1,Descanso/final,0.19399,0.24114,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:X/2,Descanso/final,0.15105,0.11811,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:X/1,Descanso/final,0.11621,0.15945,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:1/X,Descanso/final,0.05135,0.05807,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:2/X,Descanso/final,0.0403,0.05118,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:1/2,Descanso/final,0.01742,0.01772,0,0
-P1,2026-11-28,Moreirense,Santa Clara,htft:2/1,Descanso/final,0.01077,0.02264,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,goles_mas:1.5,Goles,0.7673,0.74213,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,goles_menos:1.5,Goles,0.2327,0.25787,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,goles_mas:2.5,Goles,0.55393,0.52756,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,goles_menos:2.5,Goles,0.44607,0.47244,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,goles_mas:3.5,Goles,0.32916,0.30217,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,goles_menos:3.5,Goles,0.67084,0.69783,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,btts_si,Ambos marcan,0.54152,0.49803,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,btts_no,Ambos marcan,0.45848,0.50197,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_mas:0.5,1er tiempo,0.71993,0.69094,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_menos:0.5,1er tiempo,0.28007,0.30906,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_mas:1.5,1er tiempo,0.37506,0.3435,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_menos:1.5,1er tiempo,0.62494,0.6565,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,tap_mas:7.5,Tiros a puerta,0.62607,0.58465,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,tap_menos:7.5,Tiros a puerta,0.37393,0.41535,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,tap_mas:8.5,Tiros a puerta,0.49605,0.45472,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,tap_menos:8.5,Tiros a puerta,0.50395,0.54528,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,tap_mas:9.5,Tiros a puerta,0.3672,0.32776,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,tap_menos:9.5,Tiros a puerta,0.6328,0.67224,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,cor_mas:8.5,Córners,0.5697,0.59843,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,cor_menos:8.5,Córners,0.4303,0.40157,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,cor_mas:9.5,Córners,0.45093,0.47638,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,cor_menos:9.5,Córners,0.54907,0.52362,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,cor_mas:10.5,Córners,0.34732,0.37205,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,cor_menos:10.5,Córners,0.65268,0.62795,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ama_mas:4.5,Amarillas,0.51654,0.53248,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ama_menos:4.5,Amarillas,0.48346,0.46752,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ama_mas:5.5,Amarillas,0.35877,0.38484,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ama_menos:5.5,Amarillas,0.64123,0.61516,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ama_mas:6.5,Amarillas,0.22032,0.24311,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ama_menos:6.5,Amarillas,0.77968,0.75689,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_l:-1.5,Hándicap,0.15948,0.2126,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_v:+1.5,Hándicap,0.84052,0.7874,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_l:+1.5,Hándicap,0.80463,0.85335,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_v:-1.5,Hándicap,0.19537,0.14665,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_l:-2.5,Hándicap,0.05824,0.10433,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_v:+2.5,Hándicap,0.94176,0.89567,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_l:+2.5,Hándicap,0.91854,0.93012,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,hc_v:-2.5,Hándicap,0.08146,0.06988,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,dnb_1,Empate no válido,0.48086,0.56653,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,dnb_2,Empate no válido,0.51914,0.43347,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gl_mas:0.5,Goles por equipo,0.77721,0.75394,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gl_menos:0.5,Goles por equipo,0.22279,0.24606,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gl_mas:1.5,Goles por equipo,0.43505,0.41831,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gl_menos:1.5,Goles por equipo,0.56495,0.58169,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gl_mas:2.5,Goles por equipo,0.18131,0.1939,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gl_menos:2.5,Goles por equipo,0.81869,0.8061,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gv_mas:0.5,Goles por equipo,0.79406,0.68209,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gv_menos:0.5,Goles por equipo,0.20594,0.31791,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gv_mas:1.5,Goles por equipo,0.46481,0.35433,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gv_menos:1.5,Goles por equipo,0.53519,0.64567,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gv_mas:2.5,Goles por equipo,0.20952,0.13189,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gv_menos:2.5,Goles por equipo,0.79048,0.86811,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gana_cero_1,Goles por equipo,0.16051,0.25591,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,gana_cero_2,Goles por equipo,0.17737,0.18406,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,par,Goles,0.50914,0.48622,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,impar,Goles,0.49086,0.51378,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:1-1,Marcador exacto,0.1173,0.10827,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:2-1,Marcador exacto,0.08154,0.07283,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:1-2,Marcador exacto,0.07883,0.07677,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:1-0,Marcador exacto,0.07651,0.11024,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:2-2,Marcador exacto,0.07352,0.07087,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:0-1,Marcador exacto,0.073,0.08563,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:0-2,Marcador exacto,0.05547,0.04528,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,ms:2-0,Marcador exacto,0.0493,0.06102,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_1,1er tiempo,0.24883,0.31693,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_X,1er tiempo,0.37278,0.42126,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,1t_2,1er tiempo,0.37838,0.26181,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,2t_mas:0.5,2º tiempo,0.79792,0.79331,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,2t_menos:0.5,2º tiempo,0.20208,0.20669,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,2t_mas:1.5,2º tiempo,0.46308,0.44783,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,2t_menos:1.5,2º tiempo,0.53692,0.55217,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:2/2,Descanso/final,0.28713,0.18799,1,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:1/1,Descanso/final,0.18199,0.24114,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:X/X,Descanso/final,0.13004,0.1437,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:X/2,Descanso/final,0.12291,0.11811,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:X/1,Descanso/final,0.11984,0.15945,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:2/X,Descanso/final,0.06254,0.05118,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:1/X,Descanso/final,0.04531,0.05807,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:2/1,Descanso/final,0.02872,0.02264,0,0
+P1,2026-11-27 00:00:00,Maritimo,Nacional,htft:1/2,Descanso/final,0.02154,0.01772,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,goles_mas:1.5,Goles,0.75191,0.74213,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,goles_menos:1.5,Goles,0.24809,0.25787,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,goles_mas:2.5,Goles,0.53139,0.52756,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,goles_menos:2.5,Goles,0.46861,0.47244,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,goles_mas:3.5,Goles,0.307,0.30217,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,goles_menos:3.5,Goles,0.693,0.69783,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,btts_si,Ambos marcan,0.51617,0.49803,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,btts_no,Ambos marcan,0.48383,0.50197,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_mas:0.5,1er tiempo,0.69853,0.69094,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_menos:0.5,1er tiempo,0.30147,0.30906,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_mas:1.5,1er tiempo,0.34647,0.3435,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_menos:1.5,1er tiempo,0.65353,0.6565,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,tap_mas:7.5,Tiros a puerta,0.59452,0.58465,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,tap_menos:7.5,Tiros a puerta,0.40548,0.41535,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,tap_mas:8.5,Tiros a puerta,0.46144,0.45472,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,tap_menos:8.5,Tiros a puerta,0.53856,0.54528,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,tap_mas:9.5,Tiros a puerta,0.33344,0.32776,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,tap_menos:9.5,Tiros a puerta,0.66656,0.67224,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,cor_mas:8.5,Córners,0.59691,0.59843,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,cor_menos:8.5,Córners,0.40309,0.40157,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,cor_mas:9.5,Córners,0.47847,0.47638,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,cor_menos:9.5,Córners,0.52153,0.52362,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,cor_mas:10.5,Córners,0.37309,0.37205,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,cor_menos:10.5,Córners,0.62691,0.62795,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ama_mas:4.5,Amarillas,0.5232,0.53248,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ama_menos:4.5,Amarillas,0.4768,0.46752,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ama_mas:5.5,Amarillas,0.365,0.38484,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ama_menos:5.5,Amarillas,0.635,0.61516,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ama_mas:6.5,Amarillas,0.22518,0.24311,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ama_menos:6.5,Amarillas,0.77482,0.75689,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_l:-1.5,Hándicap,0.30317,0.2126,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_v:+1.5,Hándicap,0.69683,0.7874,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_l:+1.5,Hándicap,0.92229,0.85335,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_v:-1.5,Hándicap,0.07771,0.14665,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_l:-2.5,Hándicap,0.13302,0.10433,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_v:+2.5,Hándicap,0.86698,0.89567,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_l:+2.5,Hándicap,0.97675,0.93012,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,hc_v:-2.5,Hándicap,0.02325,0.06988,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gl_mas:0.5,Goles por equipo,0.8421,0.75394,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gl_menos:0.5,Goles por equipo,0.1579,0.24606,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gl_mas:1.5,Goles por equipo,0.54022,0.41831,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gl_menos:1.5,Goles por equipo,0.45978,0.58169,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gl_mas:2.5,Goles por equipo,0.26485,0.1939,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gl_menos:2.5,Goles por equipo,0.73515,0.8061,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gv_mas:0.5,Goles por equipo,0.64816,0.68209,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gv_menos:0.5,Goles por equipo,0.35184,0.31791,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gv_mas:1.5,Goles por equipo,0.27895,0.35433,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gv_menos:1.5,Goles por equipo,0.72105,0.64567,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gv_mas:2.5,Goles por equipo,0.08845,0.13189,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gv_menos:2.5,Goles por equipo,0.91155,0.86811,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gana_cero_1,Goles por equipo,0.29912,0.25591,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,gana_cero_2,Goles por equipo,0.10518,0.18406,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,par,Goles,0.49306,0.48622,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,impar,Goles,0.50694,0.51378,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:1-0,Marcador exacto,0.11724,0.11024,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:1-1,Marcador exacto,0.10704,0.10827,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:2-1,Marcador exacto,0.1046,0.07283,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:2-0,Marcador exacto,0.09408,0.06102,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:0-1,Marcador exacto,0.05996,0.08563,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:3-1,Marcador exacto,0.05983,0.04232,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:2-2,Marcador exacto,0.05445,0.07087,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,ms:3-0,Marcador exacto,0.05381,0.04232,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_1,1er tiempo,0.33825,0.31693,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_X,1er tiempo,0.41057,0.42126,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,1t_2,1er tiempo,0.25118,0.26181,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,2t_mas:0.5,2º tiempo,0.79443,0.79331,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,2t_menos:0.5,2º tiempo,0.20557,0.20669,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,2t_mas:1.5,2º tiempo,0.45746,0.44783,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,2t_menos:1.5,2º tiempo,0.54254,0.55217,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:1/1,Descanso/final,0.28695,0.24114,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:X/1,Descanso/final,0.18968,0.15945,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:2/2,Descanso/final,0.153,0.18799,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:X/X,Descanso/final,0.13955,0.1437,1,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:X/2,Descanso/final,0.08134,0.11811,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:2/X,Descanso/final,0.05972,0.05118,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:1/X,Descanso/final,0.0394,0.05807,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:2/1,Descanso/final,0.03845,0.02264,0,0
+P1,2026-11-28 00:00:00,Arouca,Rio Ave,htft:1/2,Descanso/final,0.01191,0.01772,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,goles_mas:1.5,Goles,0.68105,0.74213,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,goles_menos:1.5,Goles,0.31895,0.25787,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,goles_mas:2.5,Goles,0.44741,0.52756,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,goles_menos:2.5,Goles,0.55259,0.47244,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,goles_mas:3.5,Goles,0.23948,0.30217,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,goles_menos:3.5,Goles,0.76052,0.69783,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,btts_si,Ambos marcan,0.45626,0.49803,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,btts_no,Ambos marcan,0.54374,0.50197,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_mas:0.5,1er tiempo,0.65804,0.69094,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_menos:0.5,1er tiempo,0.34196,0.30906,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_mas:1.5,1er tiempo,0.30271,0.3435,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_menos:1.5,1er tiempo,0.69729,0.6565,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,tap_mas:7.5,Tiros a puerta,0.52438,0.58465,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,tap_menos:7.5,Tiros a puerta,0.47562,0.41535,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,tap_mas:8.5,Tiros a puerta,0.39282,0.45472,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,tap_menos:8.5,Tiros a puerta,0.60718,0.54528,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,tap_mas:9.5,Tiros a puerta,0.27364,0.32776,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,tap_menos:9.5,Tiros a puerta,0.72636,0.67224,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,cor_mas:8.5,Córners,0.54505,0.59843,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,cor_menos:8.5,Córners,0.45495,0.40157,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,cor_mas:9.5,Córners,0.42715,0.47638,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,cor_menos:9.5,Córners,0.57285,0.52362,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,cor_mas:10.5,Córners,0.32606,0.37205,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,cor_menos:10.5,Córners,0.67394,0.62795,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ama_mas:4.5,Amarillas,0.55206,0.53248,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ama_menos:4.5,Amarillas,0.44794,0.46752,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ama_mas:5.5,Amarillas,0.3934,0.38484,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ama_menos:5.5,Amarillas,0.6066,0.61516,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ama_mas:6.5,Amarillas,0.24848,0.24311,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ama_menos:6.5,Amarillas,0.75152,0.75689,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_l:-1.5,Hándicap,0.11417,0.2126,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_v:+1.5,Hándicap,0.88583,0.7874,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_l:+1.5,Hándicap,0.85505,0.85335,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_v:-1.5,Hándicap,0.14495,0.14665,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_l:-2.5,Hándicap,0.03131,0.10433,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_v:+2.5,Hándicap,0.96869,0.89567,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_l:+2.5,Hándicap,0.95655,0.93012,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,hc_v:-2.5,Hándicap,0.04345,0.06988,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,dnb_1,Empate no válido,0.46205,0.56653,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,dnb_2,Empate no válido,0.53795,0.43347,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gl_mas:0.5,Goles por equipo,0.61464,0.75394,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gl_menos:0.5,Goles por equipo,0.38536,0.24606,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gl_mas:1.5,Goles por equipo,0.24607,0.41831,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gl_menos:1.5,Goles por equipo,0.75393,0.58169,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gl_mas:2.5,Goles por equipo,0.07146,0.1939,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gl_menos:2.5,Goles por equipo,0.92854,0.8061,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gv_mas:0.5,Goles por equipo,0.65166,0.68209,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gv_menos:0.5,Goles por equipo,0.34834,0.31791,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gv_mas:1.5,Goles por equipo,0.283,0.35433,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gv_menos:1.5,Goles por equipo,0.717,0.64567,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gv_mas:2.5,Goles por equipo,0.08989,0.13189,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gv_menos:2.5,Goles por equipo,0.91011,0.86811,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gana_cero_1,Goles por equipo,0.21801,0.25591,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,gana_cero_2,Goles por equipo,0.25503,0.18406,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,par,Goles,0.50092,0.48622,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,impar,Goles,0.49908,0.51378,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:0-1,Marcador exacto,0.14724,0.08563,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:1-0,Marcador exacto,0.13334,0.11024,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:1-1,Marcador exacto,0.13198,0.10827,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:0-0,Marcador exacto,0.13032,0.06201,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:0-2,Marcador exacto,0.07339,0.04528,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:1-2,Marcador exacto,0.0703,0.07677,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:2-1,Marcador exacto,0.0633,0.07283,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,ms:2-0,Marcador exacto,0.05992,0.06102,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_1,1er tiempo,0.26276,0.31693,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_X,1er tiempo,0.48228,0.42126,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,1t_2,1er tiempo,0.25497,0.26181,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,2t_mas:0.5,2º tiempo,0.73961,0.79331,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,2t_menos:0.5,2º tiempo,0.26039,0.20669,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,2t_mas:1.5,2º tiempo,0.38557,0.44783,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,2t_menos:1.5,2º tiempo,0.61443,0.55217,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:X/X,Descanso/final,0.21501,0.1437,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:2/2,Descanso/final,0.2039,0.18799,1,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:1/1,Descanso/final,0.19399,0.24114,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:X/2,Descanso/final,0.15105,0.11811,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:X/1,Descanso/final,0.11621,0.15945,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:1/X,Descanso/final,0.05135,0.05807,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:2/X,Descanso/final,0.0403,0.05118,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:1/2,Descanso/final,0.01742,0.01772,0,0
+P1,2026-11-28 00:00:00,Moreirense,Santa Clara,htft:2/1,Descanso/final,0.01077,0.02264,0,0
+P1,2026-11-29,Gil Vicente,Estoril,goles_mas:1.5,Goles,0.74242,0.74241,1,1
+P1,2026-11-29,Gil Vicente,Estoril,goles_menos:1.5,Goles,0.25758,0.25759,0,1
+P1,2026-11-29,Gil Vicente,Estoril,goles_mas:2.5,Goles,0.50186,0.52693,1,1
+P1,2026-11-29,Gil Vicente,Estoril,goles_menos:2.5,Goles,0.49814,0.47307,0,1
+P1,2026-11-29,Gil Vicente,Estoril,goles_mas:3.5,Goles,0.28186,0.30069,1,1
+P1,2026-11-29,Gil Vicente,Estoril,goles_menos:3.5,Goles,0.71814,0.69931,0,1
+P1,2026-11-29,Gil Vicente,Estoril,btts_si,Ambos marcan,0.52523,0.49853,1,1
+P1,2026-11-29,Gil Vicente,Estoril,btts_no,Ambos marcan,0.47477,0.50147,0,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_mas:0.5,1er tiempo,0.70058,0.69148,1,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_menos:0.5,1er tiempo,0.29942,0.30852,0,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_mas:1.5,1er tiempo,0.3482,0.3428,0,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_menos:1.5,1er tiempo,0.6518,0.6572,1,1
+P1,2026-11-29,Gil Vicente,Estoril,tap_mas:7.5,Tiros a puerta,0.57251,0.58472,1,1
+P1,2026-11-29,Gil Vicente,Estoril,tap_menos:7.5,Tiros a puerta,0.42749,0.41528,0,1
+P1,2026-11-29,Gil Vicente,Estoril,tap_mas:8.5,Tiros a puerta,0.43794,0.45348,1,1
+P1,2026-11-29,Gil Vicente,Estoril,tap_menos:8.5,Tiros a puerta,0.56206,0.54652,0,1
+P1,2026-11-29,Gil Vicente,Estoril,tap_mas:9.5,Tiros a puerta,0.3116,0.32615,1,1
+P1,2026-11-29,Gil Vicente,Estoril,tap_menos:9.5,Tiros a puerta,0.6884,0.67385,0,1
+P1,2026-11-29,Gil Vicente,Estoril,cor_mas:8.5,Córners,0.57528,0.60039,1,1
+P1,2026-11-29,Gil Vicente,Estoril,cor_menos:8.5,Córners,0.42472,0.39961,0,1
+P1,2026-11-29,Gil Vicente,Estoril,cor_mas:9.5,Córners,0.45639,0.47796,0,1
+P1,2026-11-29,Gil Vicente,Estoril,cor_menos:9.5,Córners,0.54361,0.52204,1,1
+P1,2026-11-29,Gil Vicente,Estoril,cor_mas:10.5,Córners,0.35226,0.37316,0,1
+P1,2026-11-29,Gil Vicente,Estoril,cor_menos:10.5,Córners,0.64774,0.62684,1,1
+P1,2026-11-29,Gil Vicente,Estoril,ama_mas:4.5,Amarillas,0.49486,0.53379,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ama_menos:4.5,Amarillas,0.50514,0.46621,1,1
+P1,2026-11-29,Gil Vicente,Estoril,ama_mas:5.5,Amarillas,0.33984,0.38688,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ama_menos:5.5,Amarillas,0.66016,0.61312,1,1
+P1,2026-11-29,Gil Vicente,Estoril,ama_mas:6.5,Amarillas,0.20631,0.24486,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ama_menos:6.5,Amarillas,0.79369,0.75514,1,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_l:-1.5,Hándicap,0.27095,0.21156,1,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_v:+1.5,Hándicap,0.72905,0.78844,0,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_l:+1.5,Hándicap,0.9152,0.85309,1,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_v:-1.5,Hándicap,0.0848,0.14691,0,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_l:-2.5,Hándicap,0.11133,0.10382,1,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_v:+2.5,Hándicap,0.88867,0.89618,0,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_l:+2.5,Hándicap,0.97452,0.93046,1,1
+P1,2026-11-29,Gil Vicente,Estoril,hc_v:-2.5,Hándicap,0.02548,0.06954,0,1
+P1,2026-11-29,Gil Vicente,Estoril,dnb_1,Empate no válido,0.70353,0.5643,1,1
+P1,2026-11-29,Gil Vicente,Estoril,dnb_2,Empate no válido,0.29647,0.4357,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gl_mas:0.5,Goles por equipo,0.81759,0.75318,1,1
+P1,2026-11-29,Gil Vicente,Estoril,gl_menos:0.5,Goles por equipo,0.18241,0.24682,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gl_mas:1.5,Goles por equipo,0.49681,0.41626,1,1
+P1,2026-11-29,Gil Vicente,Estoril,gl_menos:1.5,Goles por equipo,0.50319,0.58374,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gl_mas:2.5,Goles por equipo,0.22745,0.19295,1,1
+P1,2026-11-29,Gil Vicente,Estoril,gl_menos:2.5,Goles por equipo,0.77255,0.80705,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gv_mas:0.5,Goles por equipo,0.64383,0.68266,1,1
+P1,2026-11-29,Gil Vicente,Estoril,gv_menos:0.5,Goles por equipo,0.35617,0.31734,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gv_mas:1.5,Goles por equipo,0.27478,0.35553,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gv_menos:1.5,Goles por equipo,0.72522,0.64447,1,1
+P1,2026-11-29,Gil Vicente,Estoril,gv_mas:2.5,Goles por equipo,0.08676,0.13124,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gv_menos:2.5,Goles por equipo,0.91324,0.86876,1,1
+P1,2026-11-29,Gil Vicente,Estoril,gana_cero_1,Goles por equipo,0.29212,0.25465,0,1
+P1,2026-11-29,Gil Vicente,Estoril,gana_cero_2,Goles por equipo,0.11836,0.18413,0,1
+P1,2026-11-29,Gil Vicente,Estoril,par,Goles,0.49735,0.48678,0,1
+P1,2026-11-29,Gil Vicente,Estoril,impar,Goles,0.50265,0.51322,1,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:1-0,Marcador exacto,0.12369,0.1097,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:1-1,Marcador exacto,0.11585,0.10872,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:2-1,Marcador exacto,0.10251,0.07248,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:2-0,Marcador exacto,0.09262,0.06072,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:0-1,Marcador exacto,0.06677,0.08521,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:0-0,Marcador exacto,0.06405,0.06268,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:1-2,Marcador exacto,0.05421,0.07835,0,1
+P1,2026-11-29,Gil Vicente,Estoril,ms:3-1,Marcador exacto,0.05381,0.04212,0,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_1,1er tiempo,0.41165,0.31538,1,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_X,1er tiempo,0.39841,0.42116,0,1
+P1,2026-11-29,Gil Vicente,Estoril,1t_2,1er tiempo,0.18994,0.26347,0,1
+P1,2026-11-29,Gil Vicente,Estoril,2t_mas:0.5,2º tiempo,0.7796,0.79236,1,1
+P1,2026-11-29,Gil Vicente,Estoril,2t_menos:0.5,2º tiempo,0.2204,0.20764,0,1
+P1,2026-11-29,Gil Vicente,Estoril,2t_mas:1.5,2º tiempo,0.43582,0.4476,1,1
+P1,2026-11-29,Gil Vicente,Estoril,2t_menos:1.5,2º tiempo,0.56418,0.5524,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:1/1,Descanso/final,0.32702,0.23996,1,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:X/X,Descanso/final,0.15036,0.14496,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:X/1,Descanso/final,0.13723,0.15867,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:2/2,Descanso/final,0.1338,0.19001,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:X/2,Descanso/final,0.11082,0.11753,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:1/X,Descanso/final,0.06195,0.05779,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:2/X,Descanso/final,0.03869,0.05093,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:1/2,Descanso/final,0.02268,0.01763,0,1
+P1,2026-11-29,Gil Vicente,Estoril,htft:2/1,Descanso/final,0.01746,0.02253,0,1
+P1,2026-11-29,Porto,Sp Lisbon,goles_mas:1.5,Goles,0.75347,0.74241,1,1
+P1,2026-11-29,Porto,Sp Lisbon,goles_menos:1.5,Goles,0.24653,0.25759,0,1
+P1,2026-11-29,Porto,Sp Lisbon,goles_mas:2.5,Goles,0.51695,0.52693,0,1
+P1,2026-11-29,Porto,Sp Lisbon,goles_menos:2.5,Goles,0.48305,0.47307,1,1
+P1,2026-11-29,Porto,Sp Lisbon,goles_mas:3.5,Goles,0.2955,0.30069,0,1
+P1,2026-11-29,Porto,Sp Lisbon,goles_menos:3.5,Goles,0.7045,0.69931,1,1
+P1,2026-11-29,Porto,Sp Lisbon,btts_si,Ambos marcan,0.55081,0.49853,0,1
+P1,2026-11-29,Porto,Sp Lisbon,btts_no,Ambos marcan,0.44919,0.50147,1,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_mas:0.5,1er tiempo,0.6793,0.69148,1,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_menos:0.5,1er tiempo,0.3207,0.30852,0,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_mas:1.5,1er tiempo,0.32341,0.3428,1,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_menos:1.5,1er tiempo,0.67659,0.6572,0,1
+P1,2026-11-29,Porto,Sp Lisbon,tap_mas:7.5,Tiros a puerta,0.56769,0.58472,1,1
+P1,2026-11-29,Porto,Sp Lisbon,tap_menos:7.5,Tiros a puerta,0.43231,0.41528,0,1
+P1,2026-11-29,Porto,Sp Lisbon,tap_mas:8.5,Tiros a puerta,0.43311,0.45348,1,1
+P1,2026-11-29,Porto,Sp Lisbon,tap_menos:8.5,Tiros a puerta,0.56689,0.54652,0,1
+P1,2026-11-29,Porto,Sp Lisbon,tap_mas:9.5,Tiros a puerta,0.30731,0.32615,1,1
+P1,2026-11-29,Porto,Sp Lisbon,tap_menos:9.5,Tiros a puerta,0.69269,0.67385,0,1
+P1,2026-11-29,Porto,Sp Lisbon,cor_mas:8.5,Córners,0.56003,0.60039,0,1
+P1,2026-11-29,Porto,Sp Lisbon,cor_menos:8.5,Córners,0.43997,0.39961,1,1
+P1,2026-11-29,Porto,Sp Lisbon,cor_mas:9.5,Córners,0.44143,0.47796,0,1
+P1,2026-11-29,Porto,Sp Lisbon,cor_menos:9.5,Córners,0.55857,0.52204,1,1
+P1,2026-11-29,Porto,Sp Lisbon,cor_mas:10.5,Córners,0.33867,0.37316,0,1
+P1,2026-11-29,Porto,Sp Lisbon,cor_menos:10.5,Córners,0.66133,0.62684,1,1
+P1,2026-11-29,Porto,Sp Lisbon,ama_mas:4.5,Amarillas,0.53236,0.53379,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ama_menos:4.5,Amarillas,0.46764,0.46621,1,1
+P1,2026-11-29,Porto,Sp Lisbon,ama_mas:5.5,Amarillas,0.37422,0.38688,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ama_menos:5.5,Amarillas,0.62578,0.61312,1,1
+P1,2026-11-29,Porto,Sp Lisbon,ama_mas:6.5,Amarillas,0.2326,0.24486,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ama_menos:6.5,Amarillas,0.7674,0.75514,1,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_l:-1.5,Hándicap,0.1911,0.21156,1,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_v:+1.5,Hándicap,0.8089,0.78844,0,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_l:+1.5,Hándicap,0.86319,0.85309,1,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_v:-1.5,Hándicap,0.13681,0.14691,0,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_l:-2.5,Hándicap,0.07121,0.10382,0,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_v:+2.5,Hándicap,0.92879,0.89618,1,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_l:+2.5,Hándicap,0.95199,0.93046,1,1
+P1,2026-11-29,Porto,Sp Lisbon,hc_v:-2.5,Hándicap,0.04801,0.06954,0,1
+P1,2026-11-29,Porto,Sp Lisbon,dnb_1,Empate no válido,0.56892,0.5643,1,1
+P1,2026-11-29,Porto,Sp Lisbon,dnb_2,Empate no válido,0.43108,0.4357,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gl_mas:0.5,Goles por equipo,0.77312,0.75318,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gl_menos:0.5,Goles por equipo,0.22688,0.24682,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gl_mas:1.5,Goles por equipo,0.42811,0.41626,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gl_menos:1.5,Goles por equipo,0.57189,0.58374,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gl_mas:2.5,Goles por equipo,0.1769,0.19295,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gl_menos:2.5,Goles por equipo,0.8231,0.80705,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gv_mas:0.5,Goles por equipo,0.71997,0.68266,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gv_menos:0.5,Goles por equipo,0.28003,0.31734,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gv_mas:1.5,Goles por equipo,0.3596,0.35553,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gv_menos:1.5,Goles por equipo,0.6404,0.64447,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gv_mas:2.5,Goles por equipo,0.13465,0.13124,0,1
+P1,2026-11-29,Porto,Sp Lisbon,gv_menos:2.5,Goles por equipo,0.86535,0.86876,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gana_cero_1,Goles por equipo,0.21387,0.25465,1,1
+P1,2026-11-29,Porto,Sp Lisbon,gana_cero_2,Goles por equipo,0.16071,0.18413,0,1
+P1,2026-11-29,Porto,Sp Lisbon,par,Goles,0.51207,0.48678,1,1
+P1,2026-11-29,Porto,Sp Lisbon,impar,Goles,0.48793,0.51322,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:1-1,Marcador exacto,0.12995,0.10872,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:1-0,Marcador exacto,0.10011,0.1097,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:2-1,Marcador exacto,0.0886,0.07248,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:0-1,Marcador exacto,0.07965,0.08521,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:1-2,Marcador exacto,0.0702,0.07835,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:2-0,Marcador exacto,0.06685,0.06072,1,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:0-0,Marcador exacto,0.06617,0.06268,0,1
+P1,2026-11-29,Porto,Sp Lisbon,ms:2-2,Marcador exacto,0.06404,0.07052,0,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_1,1er tiempo,0.24863,0.31538,1,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_X,1er tiempo,0.44488,0.42116,0,1
+P1,2026-11-29,Porto,Sp Lisbon,1t_2,1er tiempo,0.30649,0.26347,0,1
+P1,2026-11-29,Porto,Sp Lisbon,2t_mas:0.5,2º tiempo,0.79948,0.79236,0,1
+P1,2026-11-29,Porto,Sp Lisbon,2t_menos:0.5,2º tiempo,0.20052,0.20764,1,1
+P1,2026-11-29,Porto,Sp Lisbon,2t_mas:1.5,2º tiempo,0.46645,0.4476,0,1
+P1,2026-11-29,Porto,Sp Lisbon,2t_menos:1.5,2º tiempo,0.53355,0.5524,1,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:2/2,Descanso/final,0.21055,0.19001,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:1/1,Descanso/final,0.19078,0.23996,1,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:X/1,Descanso/final,0.16876,0.15867,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:X/X,Descanso/final,0.15266,0.14496,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:X/2,Descanso/final,0.12347,0.11753,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:2/X,Descanso/final,0.06202,0.05093,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:1/X,Descanso/final,0.04081,0.05779,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:2/1,Descanso/final,0.03392,0.02253,0,1
+P1,2026-11-29,Porto,Sp Lisbon,htft:1/2,Descanso/final,0.01703,0.01763,0,1
+P1,2026-11-30,Benfica,Famalicao,goles_mas:1.5,Goles,0.85365,0.74241,1,1
+P1,2026-11-30,Benfica,Famalicao,goles_menos:1.5,Goles,0.14635,0.25759,0,1
+P1,2026-11-30,Benfica,Famalicao,goles_mas:2.5,Goles,0.66754,0.52693,1,1
+P1,2026-11-30,Benfica,Famalicao,goles_menos:2.5,Goles,0.33246,0.47307,0,1
+P1,2026-11-30,Benfica,Famalicao,goles_mas:3.5,Goles,0.44993,0.30069,1,1
+P1,2026-11-30,Benfica,Famalicao,goles_menos:3.5,Goles,0.55007,0.69931,0,1
+P1,2026-11-30,Benfica,Famalicao,btts_si,Ambos marcan,0.58802,0.49853,0,1
+P1,2026-11-30,Benfica,Famalicao,btts_no,Ambos marcan,0.41198,0.50147,1,1
+P1,2026-11-30,Benfica,Famalicao,1t_mas:0.5,1er tiempo,0.70654,0.69148,1,1
+P1,2026-11-30,Benfica,Famalicao,1t_menos:0.5,1er tiempo,0.29346,0.30852,0,1
+P1,2026-11-30,Benfica,Famalicao,1t_mas:1.5,1er tiempo,0.35582,0.3428,0,1
+P1,2026-11-30,Benfica,Famalicao,1t_menos:1.5,1er tiempo,0.64418,0.6572,1,1
+P1,2026-11-30,Benfica,Famalicao,tap_mas:7.5,Tiros a puerta,0.60273,0.58472,1,1
+P1,2026-11-30,Benfica,Famalicao,tap_menos:7.5,Tiros a puerta,0.39727,0.41528,0,1
+P1,2026-11-30,Benfica,Famalicao,tap_mas:8.5,Tiros a puerta,0.46941,0.45348,1,1
+P1,2026-11-30,Benfica,Famalicao,tap_menos:8.5,Tiros a puerta,0.53059,0.54652,0,1
+P1,2026-11-30,Benfica,Famalicao,tap_mas:9.5,Tiros a puerta,0.34075,0.32615,0,1
+P1,2026-11-30,Benfica,Famalicao,tap_menos:9.5,Tiros a puerta,0.65925,0.67385,1,1
+P1,2026-11-30,Benfica,Famalicao,cor_mas:8.5,Córners,0.62356,0.60039,1,1
+P1,2026-11-30,Benfica,Famalicao,cor_menos:8.5,Córners,0.37644,0.39961,0,1
+P1,2026-11-30,Benfica,Famalicao,cor_mas:9.5,Córners,0.50662,0.47796,1,1
+P1,2026-11-30,Benfica,Famalicao,cor_menos:9.5,Córners,0.49338,0.52204,0,1
+P1,2026-11-30,Benfica,Famalicao,cor_mas:10.5,Córners,0.40061,0.37316,1,1
+P1,2026-11-30,Benfica,Famalicao,cor_menos:10.5,Córners,0.59939,0.62684,0,1
+P1,2026-11-30,Benfica,Famalicao,ama_mas:4.5,Amarillas,0.53934,0.53379,0,1
+P1,2026-11-30,Benfica,Famalicao,ama_menos:4.5,Amarillas,0.46066,0.46621,1,1
+P1,2026-11-30,Benfica,Famalicao,ama_mas:5.5,Amarillas,0.38104,0.38688,0,1
+P1,2026-11-30,Benfica,Famalicao,ama_menos:5.5,Amarillas,0.61896,0.61312,1,1
+P1,2026-11-30,Benfica,Famalicao,ama_mas:6.5,Amarillas,0.23815,0.24486,0,1
+P1,2026-11-30,Benfica,Famalicao,ama_menos:6.5,Amarillas,0.76185,0.75514,1,1
+P1,2026-11-30,Benfica,Famalicao,hc_l:-1.5,Hándicap,0.44994,0.21156,1,1
+P1,2026-11-30,Benfica,Famalicao,hc_v:+1.5,Hándicap,0.55006,0.78844,0,1
+P1,2026-11-30,Benfica,Famalicao,hc_l:+1.5,Hándicap,0.9545,0.85309,1,1
+P1,2026-11-30,Benfica,Famalicao,hc_v:-1.5,Hándicap,0.0455,0.14691,0,1
+P1,2026-11-30,Benfica,Famalicao,hc_l:-2.5,Hándicap,0.25161,0.10382,1,1
+P1,2026-11-30,Benfica,Famalicao,hc_v:+2.5,Hándicap,0.74839,0.89618,0,1
+P1,2026-11-30,Benfica,Famalicao,hc_l:+2.5,Hándicap,0.98741,0.93046,1,1
+P1,2026-11-30,Benfica,Famalicao,hc_v:-2.5,Hándicap,0.01259,0.06954,0,1
+P1,2026-11-30,Benfica,Famalicao,dnb_1,Empate no válido,0.83612,0.5643,1,1
+P1,2026-11-30,Benfica,Famalicao,dnb_2,Empate no válido,0.16388,0.4357,0,1
+P1,2026-11-30,Benfica,Famalicao,gl_mas:0.5,Goles por equipo,0.91449,0.75318,1,1
+P1,2026-11-30,Benfica,Famalicao,gl_menos:0.5,Goles por equipo,0.08551,0.24682,0,1
+P1,2026-11-30,Benfica,Famalicao,gl_mas:1.5,Goles por equipo,0.696,0.41626,1,1
+P1,2026-11-30,Benfica,Famalicao,gl_menos:1.5,Goles por equipo,0.304,0.58374,0,1
+P1,2026-11-30,Benfica,Famalicao,gl_mas:2.5,Goles por equipo,0.43091,0.19295,1,1
+P1,2026-11-30,Benfica,Famalicao,gl_menos:2.5,Goles por equipo,0.56909,0.80705,0,1
+P1,2026-11-30,Benfica,Famalicao,gv_mas:0.5,Goles por equipo,0.64593,0.68266,0,1
+P1,2026-11-30,Benfica,Famalicao,gv_menos:0.5,Goles por equipo,0.35407,0.31734,1,1
+P1,2026-11-30,Benfica,Famalicao,gv_mas:1.5,Goles por equipo,0.27452,0.35553,0,1
+P1,2026-11-30,Benfica,Famalicao,gv_menos:1.5,Goles por equipo,0.72548,0.64447,1,1
+P1,2026-11-30,Benfica,Famalicao,gv_mas:2.5,Goles por equipo,0.08409,0.13124,0,1
+P1,2026-11-30,Benfica,Famalicao,gv_menos:2.5,Goles por equipo,0.91591,0.86876,1,1
+P1,2026-11-30,Benfica,Famalicao,gana_cero_1,Goles por equipo,0.32323,0.25465,1,1
+P1,2026-11-30,Benfica,Famalicao,gana_cero_2,Goles por equipo,0.05468,0.18413,0,1
+P1,2026-11-30,Benfica,Famalicao,par,Goles,0.5052,0.48678,1,1
+P1,2026-11-30,Benfica,Famalicao,impar,Goles,0.4948,0.51322,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:2-1,Marcador exacto,0.09732,0.07248,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:2-0,Marcador exacto,0.09221,0.06072,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:1-1,Marcador exacto,0.08375,0.10872,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:1-0,Marcador exacto,0.08121,0.1097,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:3-1,Marcador exacto,0.07729,0.04212,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:3-0,Marcador exacto,0.07323,0.04212,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:2-2,Marcador exacto,0.05523,0.07052,0,1
+P1,2026-11-30,Benfica,Famalicao,ms:4-1,Marcador exacto,0.04604,0.01175,0,1
+P1,2026-11-30,Benfica,Famalicao,1t_1,1er tiempo,0.47021,0.31538,1,1
+P1,2026-11-30,Benfica,Famalicao,1t_X,1er tiempo,0.37692,0.42116,0,1
+P1,2026-11-30,Benfica,Famalicao,1t_2,1er tiempo,0.15287,0.26347,0,1
+P1,2026-11-30,Benfica,Famalicao,2t_mas:0.5,2º tiempo,0.82798,0.79236,1,1
+P1,2026-11-30,Benfica,Famalicao,2t_menos:0.5,2º tiempo,0.17202,0.20764,0,1
+P1,2026-11-30,Benfica,Famalicao,2t_mas:1.5,2º tiempo,0.51998,0.4476,1,1
+P1,2026-11-30,Benfica,Famalicao,2t_menos:1.5,2º tiempo,0.48002,0.5524,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:1/1,Descanso/final,0.41461,0.23996,1,1
+P1,2026-11-30,Benfica,Famalicao,htft:X/1,Descanso/final,0.21338,0.15867,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:X/X,Descanso/final,0.10011,0.14496,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:2/2,Descanso/final,0.07422,0.19001,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:X/2,Descanso/final,0.06342,0.11753,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:1/X,Descanso/final,0.04136,0.05779,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:2/1,Descanso/final,0.03975,0.02253,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:2/X,Descanso/final,0.03891,0.05093,0,1
+P1,2026-11-30,Benfica,Famalicao,htft:1/2,Descanso/final,0.01424,0.01763,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,goles_mas:1.5,Goles,0.73345,0.74241,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,goles_menos:1.5,Goles,0.26655,0.25759,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,goles_mas:2.5,Goles,0.48946,0.52693,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,goles_menos:2.5,Goles,0.51054,0.47307,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,goles_mas:3.5,Goles,0.27088,0.30069,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,goles_menos:3.5,Goles,0.72912,0.69931,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,btts_si,Ambos marcan,0.4802,0.49853,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,btts_no,Ambos marcan,0.5198,0.50147,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_mas:0.5,1er tiempo,0.69698,0.69148,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_menos:0.5,1er tiempo,0.30302,0.30852,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_mas:1.5,1er tiempo,0.34374,0.3428,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_menos:1.5,1er tiempo,0.65626,0.6572,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,tap_mas:7.5,Tiros a puerta,0.57025,0.58472,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,tap_menos:7.5,Tiros a puerta,0.42975,0.41528,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,tap_mas:8.5,Tiros a puerta,0.43567,0.45348,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,tap_menos:8.5,Tiros a puerta,0.56433,0.54652,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,tap_mas:9.5,Tiros a puerta,0.30958,0.32615,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,tap_menos:9.5,Tiros a puerta,0.69042,0.67385,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,cor_mas:8.5,Córners,0.58379,0.60039,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,cor_menos:8.5,Córners,0.41621,0.39961,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,cor_mas:9.5,Córners,0.46493,0.47796,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,cor_menos:9.5,Córners,0.53507,0.52204,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,cor_mas:10.5,Córners,0.36018,0.37316,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,cor_menos:10.5,Córners,0.63982,0.62684,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ama_mas:4.5,Amarillas,0.52699,0.53379,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,ama_menos:4.5,Amarillas,0.47301,0.46621,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ama_mas:5.5,Amarillas,0.36907,0.38688,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ama_menos:5.5,Amarillas,0.63093,0.61312,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,ama_mas:6.5,Amarillas,0.22848,0.24486,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ama_menos:6.5,Amarillas,0.77152,0.75514,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_l:-1.5,Hándicap,0.05628,0.21156,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_v:+1.5,Hándicap,0.94372,0.78844,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_l:+1.5,Hándicap,0.67403,0.85309,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_v:-1.5,Hándicap,0.32597,0.14691,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_l:-2.5,Hándicap,0.01394,0.10382,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_v:+2.5,Hándicap,0.98606,0.89618,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_l:+2.5,Hándicap,0.85258,0.93046,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,hc_v:-2.5,Hándicap,0.14742,0.06954,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gl_mas:0.5,Goles por equipo,0.58307,0.75318,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,gl_menos:0.5,Goles por equipo,0.41693,0.24682,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gl_mas:1.5,Goles por equipo,0.21607,0.41626,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gl_menos:1.5,Goles por equipo,0.78393,0.58374,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,gl_mas:2.5,Goles por equipo,0.05745,0.19295,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gl_menos:2.5,Goles por equipo,0.94255,0.80705,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,gv_mas:0.5,Goles por equipo,0.82973,0.68266,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,gv_menos:0.5,Goles por equipo,0.17027,0.31734,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gv_mas:1.5,Goles por equipo,0.5233,0.35553,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gv_menos:1.5,Goles por equipo,0.4767,0.64447,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,gv_mas:2.5,Goles por equipo,0.25548,0.13124,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gv_menos:2.5,Goles por equipo,0.74452,0.86876,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,gana_cero_1,Goles por equipo,0.09924,0.25465,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,gana_cero_2,Goles por equipo,0.3459,0.18413,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,par,Goles,0.50309,0.48678,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,impar,Goles,0.49691,0.51322,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:0-1,Marcador exacto,0.13106,0.08521,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:1-1,Marcador exacto,0.11294,0.10872,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:0-2,Marcador exacto,0.10976,0.04603,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:1-2,Marcador exacto,0.09738,0.07835,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:0-0,Marcador exacto,0.07103,0.06268,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:0-3,Marcador exacto,0.06382,0.0333,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:1-0,Marcador exacto,0.06345,0.1097,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,ms:1-3,Marcador exacto,0.05662,0.02449,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_1,1er tiempo,0.17603,0.31538,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_X,1er tiempo,0.40188,0.42116,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,1t_2,1er tiempo,0.42209,0.26347,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,2t_mas:0.5,2º tiempo,0.77776,0.79236,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,2t_menos:0.5,2º tiempo,0.22224,0.20764,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,2t_mas:1.5,2º tiempo,0.43321,0.4476,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,2t_menos:1.5,2º tiempo,0.56679,0.5524,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:2/2,Descanso/final,0.36752,0.19001,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:X/2,Descanso/final,0.18284,0.11753,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:X/X,Descanso/final,0.14667,0.14496,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:1/1,Descanso/final,0.10567,0.23996,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:X/1,Descanso/final,0.07237,0.15867,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:1/X,Descanso/final,0.04433,0.05779,1,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:2/X,Descanso/final,0.0436,0.05093,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:1/2,Descanso/final,0.02604,0.01763,0,1
+P1,2026-11-30,Casa Pia,Sp Braga,htft:2/1,Descanso/final,0.01097,0.02253,0,1

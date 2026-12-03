@@ -19,9 +19,10 @@ Ajustes por noticias (opcional, --ajustes): JSON con una lista de
 con los nombres de equipo de football-data y `delta` en puntos porcentuales
 (local, empate, visitante). Una entrada con delta [0, 0, 0] solo añade la nota.
 Campos de trazabilidad (desde el 2-nov-2026): "fuente" (medio o URL), "publicado" (fecha y hora
-ISO de la noticia) y "estado": "confirmada", "probable", "duda" o "rumor". Solo las confirmadas
-mueven la probabilidad; las demás se muestran como nota. Las entradas antiguas sin estado se
-toman como confirmadas (así se pedían).
+ISO de la noticia) y "estado": "confirmada", "probable", "duda" o "rumor". Las entradas antiguas sin
+estado se toman como confirmadas (así se pedían).
+Desde el 3-dic-2026 el delta sale de "bajas" con las reglas de noticias.py (confirmada completo, probable
+la mitad, duda y rumor 0); con cuotas se registra en sombra para medir si ayuda.
 
 Ejemplo:
     python scripts/dashboard_export.py --league MEX SP1 E0 --ajustes ajustes.json --out dash_out
@@ -44,6 +45,8 @@ import compromisos
 import importancia as IMP
 import jugadores as J
 import recalibracion as RECAL
+import noticias as NOT
+import eliminatorias as ELIM
 
 LABEL = {"MEX": "Liga MX", "SP1": "LaLiga", "E0": "Premier League", "I1": "Serie A", "D1": "Bundesliga",
          "F1": "Ligue 1", "N1": "Eredivisie", "P1": "Primeira Liga", "UCL": "Champions League", "UEL": "Europa League", "UECL": "Conference League", "USA": "MLS",
@@ -104,6 +107,9 @@ COPAS = tuple(europa.COPAS_POOL)  # copas que se pronostican con su conjunto de 
 # calculando y guardando en el registro solo para análisis interno.
 REC_GRUPOS = ("Resultado", "Doble oportunidad", "Goles", "Ambos marcan", "Tiros a puerta")
 REC_MIN, REC_MAX = 0.55, 0.85
+# 3-dic-2026: mínimo propio de los picks de goles. En el walk-forward (7,122 partidos) los de 65–70% acertaron 56%
+# (132 casos) y en vivo 55% contra 66% prometido; desde 70% salen calibrados (78.9% vs 78.9%).
+REC_MIN_GRUPO = {"Goles": 0.70}
 FALTAS_INTERNAS = {"fal_local", "fal_visita", "fal_linea", "fal_mas", "arbitro_faltas", "arbitro_partidos",
                    "ctx_faltas", "hum_fal_mas"}
 STAT_MARKETS = (("tiros_puerta", "Tiros a puerta", "tap", "sot", "tiros a puerta"),
@@ -331,7 +337,7 @@ def market_rows(mm, p, aj, odds, local, visita, delta=None) -> list[dict]:
         print(f"  (mercados derivados no disponibles: {e})")
     out = [{"codigo": c, "grupo": g, "mercado": t, "prob": float(pr), "base": float(b), "cuota": cu}
            for c, g, t, pr, b, cu in rows]
-    cands = [r for r in out if r["grupo"] in REC_GRUPOS and REC_MIN <= r["prob"] <= REC_MAX]
+    cands = [r for r in out if r["grupo"] in REC_GRUPOS and max(REC_MIN, REC_MIN_GRUPO.get(r["grupo"], 0)) <= r["prob"] <= REC_MAX]
     best = max(cands, key=lambda r: (r["prob"] - r["base"], r["prob"]), default=None)
     for r in out:
         r["recomendada"] = r is best
@@ -359,6 +365,18 @@ def descanso(fechas, inicio: pd.Timestamp):
         return None, None
     dias = int((inicio.normalize() - prev[-1].normalize()).days)
     return dias, int(sum((inicio.normalize() - d.normalize()).days <= 14 for d in prev))
+
+
+def tras_fifa(fechas, inicio: pd.Timestamp, fechas_fifa) -> bool:
+    """Primer partido de club tras una fecha FIFA: sin partido del equipo en 9+ días y con partidos de selecciones
+    en medio (desde el último partido del equipo hasta este)."""
+    prev = [d for d in fechas if d.normalize() < inicio.normalize()]
+    if not prev:
+        return False
+    ult = max(prev).normalize()
+    if (inicio.normalize() - ult).days < 9:
+        return False
+    return any(ult < d < inicio.normalize() for d in fechas_fifa)
 
 
 def next_round(fx: pd.DataFrame, today: date, max_days: int) -> pd.DataFrame:
@@ -408,11 +426,15 @@ def main():
     today = date.today()
     ajustes = {}
     if a.ajustes and Path(a.ajustes).exists():
+        # 3-dic-2026: el delta sale de las bajas con reglas fijas (noticias.py); probable = medio delta
         for e in json.loads(Path(a.ajustes).read_text(encoding="utf-8")):
             estado = str(e.get("estado") or "confirmada").lower()
-            delta = e.get("delta", [0, 0, 0]) if estado == "confirmada" else [0, 0, 0]
+            delta = NOT.delta_de(e)
             nota = e.get("nota", "") + ("" if estado == "confirmada" else f" (sin confirmar: {estado})")
             ajustes[(e["liga"].upper(), e["local"], e["visitante"])] = (delta, nota)
+    aplicar_noticias = NOT.decision(DATA_DIR) == "aplicar"
+    if not aplicar_noticias:
+        print("Noticias: solo texto (la evaluación no encontró mejora); los deltas se registran en sombra")
 
     partidos, marcadores, fiab, registro, mercados = [], [], [], [], []
     form, registro_hum = [], []
@@ -441,6 +463,14 @@ def main():
     recal = RECAL.cargar()
     for fam, f in recal.get("familias", {}).items():
         print(f"Recalibración {fam}: global {f['global']:+.3f} (logit)")
+    # fechas de partidos de selecciones (Ligas de Naciones) para detectar la vuelta de una fecha FIFA (3-dic-2026)
+    fechas_fifa = []
+    for c in ("UNL", "CNL"):
+        try:
+            fechas_fifa += list(pd.to_datetime(pd.read_csv(DATA_DIR / f"{c}.csv", usecols=["date"]).date))
+        except Exception:
+            pass
+    fechas_fifa = sorted(set(d.normalize() for d in fechas_fifa))
     fechas_eq = {}  # equipo ESPN -> fechas de sus partidos jugados (todas las competiciones de JUG_LIGAS)
     if st_j is not None:
         for eq, h in st_j.team_hist.items():
@@ -522,15 +552,22 @@ def main():
             delta, nota = ajustes.get((code, r.home, r.away), ([0, 0, 0], ""))
             odds = tuple(getattr(r, c, np.nan) for c in ("odds_h", "odds_d", "odds_a"))
             mkt = implied_probs(*odds) if all(pd.notna(o) for o in odds) else None
+            vuelta = ELIM.ida(df, code, r.home, r.away, r.date)  # 3-dic-2026: contexto de eliminatoria
             if mkt:  # con cuotas: 100% mercado desde 24-nov-2026 (50% en Saudi); las noticias ya están en las cuotas
                 wm = w_market(code)
                 aj = [wm * mkt[k] + (1 - wm) * p["final"][k] for k in range(3)]
+                aj = [v / sum(aj) for v in aj]
+                # noticias en sombra: se registra cómo quedaría con el delta, sin publicarlo
+                sin_not, con_not = (aj, NOT.aplicar(aj, delta)) if any(delta) else (None, None)
                 fuente, delta = "mercado", [0, 0, 0]
             else:
-                cal = calibrar(p["final"])  # sin cuotas: recalibración del modelo (favoritos claros)
-                aj = [max(cal[k] + delta[k] / 100, 0.01) for k in range(3)]
+                cal = calibrar(ELIM.ajustar(p["final"], vuelta))  # sin cuotas: vuelta de eliminatoria + recalibración
+                cal = [v / sum(cal) for v in cal]
+                sin_not, con_not = (cal, NOT.aplicar(cal, delta)) if any(delta) else (None, None)
+                if not aplicar_noticias:
+                    delta = [0, 0, 0]
+                aj = NOT.aplicar(cal, delta)
                 fuente = "modelo+noticias" if any(delta) else "modelo"
-            aj = [v / sum(aj) for v in aj]
             m, gt = p.get("mitades"), p["goles_totales"]["rangos"]
             nuevo = [t for t in (r.home, r.away) if pocos(t)]
             # tiros a puerta esperados coherentes con la recalibración de sus líneas (18-nov-2026); también
@@ -546,6 +583,7 @@ def main():
                 "p_local": p["final"][0], "p_empate": p["final"][1], "p_visita": p["final"][2],
                 "p_local_aj": aj[0], "p_empate_aj": aj[1], "p_visita_aj": aj[2],
                 "ajustado": any(delta), "nota": nota, "fuente": fuente, "solo_modelo": solo_modelo,
+                "eliminatoria": ELIM.texto(vuelta, NOMBRES.get(r.home, r.home), NOMBRES.get(r.away, r.away)),
                 "p_mercado_local": mkt[0] if mkt else None, "p_mercado_empate": mkt[1] if mkt else None,
                 "p_mercado_visita": mkt[2] if mkt else None,
                 "cuota_local": float(odds[0]) if mkt else None, "cuota_empate": float(odds[1]) if mkt else None,
@@ -629,7 +667,10 @@ def main():
                 e_sot = p["tiros_puerta"]["exp"] if "tiros_puerta" in p else (p["xg"][0] * r_sot, p["xg"][1] * r_sot)
                 for lado, team, pretty, eg, es, opp in ((0, r.home, row["local"], p["xg"][0], e_sot[0], e_sot[1]),
                                                         (1, r.away, row["visitante"], p["xg"][1], e_sot[1], e_sot[0])):
-                    for x in J.team_players(st_j, to_es.get(team, team), eg, es, es * r_sh, opp, liga=code):
+                    f_tit = J.FACTOR_TRAS_FIFA if (not cup and inicio is not None and
+                                                   tras_fifa(fechas_eq.get(to_es.get(team, team), []), inicio, fechas_fifa)) else 1.0
+                    for x in J.team_players(st_j, to_es.get(team, team), eg, es, es * r_sh, opp, liga=code,
+                                            factor_titular=f_tit):
                         jr = {"jid": f"{pid}|{x['pid']}", "id": pid, "liga": nombre, "fecha": row["fecha"], "hora": row["hora"],
                               "partido": f"{row['local']} – {row['visitante']}", "equipo": pretty,
                               "lado": "Local" if lado == 0 else "Visitante", "jugador": x["jugador"],
@@ -682,6 +723,9 @@ def main():
                 "ama_e": tot("amarillas"), "g1t_e": sum(m["xg_1t"]) if m else None,
                 "arbitro": arbitro, "arbitro_faltas": ref_info["factor"] if ref_info else None,
                 "clasico": clasico, "nec_local": nec_h, "nec_visita": nec_a,
+                **({"p_sin_noticias_l": sin_not[0], "p_sin_noticias_e": sin_not[1], "p_sin_noticias_v": sin_not[2],
+                    "p_con_noticias_l": con_not[0], "p_con_noticias_e": con_not[1], "p_con_noticias_v": con_not[2]}
+                   if sin_not else {}),
             })
             for rank, (sc, pr) in enumerate(p["marcadores"], 1):
                 marcadores.append({"partido": pid, "orden": rank, "marcador": sc, "prob": round(pr, 4)})

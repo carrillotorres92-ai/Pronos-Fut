@@ -18,6 +18,10 @@ Escribe en datos/dashboard:
                      simulado a 1 unidad con cuotas reales (solo 1X2):
                        roi_favorito  apostar siempre al resultado más probable publicado
                        roi_valor     apostar solo cuando el MODELO ve ≥5% de valor frente a la cuota
+                       clv_valor     (en vivo) cuota publicada / cuota de cierre − 1 de esas apuestas; positivo = el
+                                     mercado se movió hacia el modelo. 3-dic-2026: subir el umbral no ayuda (histórico
+                                     de 5,812 partidos: 5% −15.6%, 10% −18.1%, 20% −29.2%), así que el «valor» sigue
+                                     sin publicarse; solo se mide aquí
 
     python scripts/calibracion.py
 """
@@ -76,6 +80,23 @@ def roi(P_pub, P_mod, y, odds):
     apuesta = ev[np.arange(len(y)), k] >= VALOR
     g_val = np.where(k == y, odds[np.arange(len(y)), k] - 1, -1.0)[apuesta]
     return float(g_fav.mean()), (float(g_val.mean()) if len(g_val) else None), int(len(g_fav)), int(len(g_val))
+
+
+def clv(P_mod, odds_pub, odds_cierre):
+    """CLV de las apuestas de valor del modelo (≥VALOR con la cuota publicada): cuota publicada / cuota de cierre − 1.
+    Positivo = el mercado se movió hacia el modelo (señal de información propia); se mide antes de tener cientos de
+    resultados. Devuelve (CLV medio, fracción con CLV > 0, n)."""
+    ok = np.isfinite(odds_pub).all(1) & np.isfinite(odds_cierre).all(1)
+    if ok.sum() == 0:
+        return None, None, 0
+    P_mod, op, oc = P_mod[ok], odds_pub[ok], odds_cierre[ok]
+    ev = P_mod * op - 1
+    k = ev.argmax(1)
+    m = ev[np.arange(len(k)), k] >= VALOR
+    if m.sum() == 0:
+        return None, None, 0
+    c = op[np.arange(len(k)), k][m] / oc[np.arange(len(k)), k][m] - 1
+    return float(c.mean()), float((c > 0).mean()), int(m.sum())
 
 
 def calib_rows(origen, mercado, liga, p, y) -> list[dict]:
@@ -173,6 +194,26 @@ def en_vivo():
     R = ultima_previa(R)  # última publicación ANTERIOR a la hora de inicio (regla de la auditoría P0)
     R["partido_id"] = R.liga + "|" + R.local + "|" + R.visitante + "|" + R.fecha_partido.astype(str)
     E = E.merge(R[["partido_id", "cuota_l", "cuota_e", "cuota_v", "p_modelo_l", "p_modelo_e", "p_modelo_v"]], on="partido_id", how="left")
+    # cuotas de cierre (football-data) para el CLV (3-dic-2026)
+    cierre = []
+    for code in E.partido_id.str.split("|").str[0].unique():
+        try:
+            L = load_league(code)[["date", "home", "away", "odds_h", "odds_d", "odds_a"]].copy()
+        except BaseException:
+            continue
+        L["code"] = code
+        cierre.append(L)
+    if cierre:
+        C = pd.concat(cierre)
+        pid = E.partido_id.str.split("|", expand=True)
+        E["_code"], E["_h"], E["_a"], E["_f"] = pid[0], pid[1], pid[2], pd.to_datetime(pid[3])
+        C = C.rename(columns={"code": "_code", "home": "_h", "away": "_a", "odds_h": "cierre_l", "odds_d": "cierre_e",
+                              "odds_a": "cierre_v"})
+        M = E[["partido_id", "_code", "_h", "_a", "_f"]].merge(C, on=["_code", "_h", "_a"])
+        M = M[(M.date - M._f).dt.days.abs() <= 3].drop_duplicates("partido_id")
+        E = E.merge(M[["partido_id", "cierre_l", "cierre_e", "cierre_v"]], on="partido_id", how="left")
+    else:
+        E["cierre_l"] = E["cierre_e"] = E["cierre_v"] = np.nan
     for liga, g in [("Todas", E), *E.groupby("liga")]:
         P = g[["p_local", "p_empate", "p_visita"]].to_numpy(float)
         Pm = g[["p_modelo_l", "p_modelo_e", "p_modelo_v"]].to_numpy(float)
@@ -181,10 +222,14 @@ def en_vivo():
         pb, yb = binarias_1x2(P, yy)
         cal += calib_rows("En vivo", "1X2", liga, pb, yb)
         fav, val, n_roi, n_val = roi(P, Pm, yy, g[["cuota_l", "cuota_e", "cuota_v"]].to_numpy(float))
+        c_m, c_p, c_n = clv(Pm, g[["cuota_l", "cuota_e", "cuota_v"]].to_numpy(float),
+                            g[["cierre_l", "cierre_e", "cierre_v"]].to_numpy(float))
         met.append(metric_row("En vivo", "1X2", liga, pb, yb, {
             "rps": round(rps(P, yy), 4), "acierto": round(float((P.argmax(1) == yy).mean()), 4), "n": int(len(yy)),
             "roi_favorito": None if fav is None else round(fav, 4), "n_roi": n_roi,
-            "roi_valor": None if val is None else round(val, 4), "n_valor": n_val}))
+            "roi_valor": None if val is None else round(val, 4), "n_valor": n_val,
+            "clv_valor": None if c_m is None else round(c_m, 4), "clv_positivo": None if c_p is None else round(c_p, 4),
+            "n_clv": c_n}))
         for nombre, cp, cy in (("Más de 2.5 goles", "p_mas_2_5", "mas_2_5"), ("Ambos marcan", "p_ambos", "ambos"),
                                ("Selección destacada", "p_recomendacion", "recomendacion_ok")):
             h = g.dropna(subset=[cp, cy])
@@ -207,7 +252,9 @@ def main():
             print(f"{m['origen']:9s} {m['mercado']:20s} n={m['n']:5d} Brier {m['brier']:.4f} log loss {m['log_loss']:.4f}"
                   + (f" RPS {m['rps']:.4f}" if m["rps"] else "")
                   + (f" · ROI favorito {m['roi_favorito']:+.1%} ({m['n_roi']})" if m["roi_favorito"] is not None else "")
-                  + (f" · ROI valor {m['roi_valor']:+.1%} ({m['n_valor']})" if m["roi_valor"] is not None else ""))
+                  + (f" · ROI valor {m['roi_valor']:+.1%} ({m['n_valor']})" if m["roi_valor"] is not None else "")
+                  + (f" · CLV valor {m['clv_valor']:+.1%}, {m['clv_positivo']:.0%} a favor ({m['n_clv']})"
+                     if m.get("clv_valor") is not None else ""))
 
 
 if __name__ == "__main__":

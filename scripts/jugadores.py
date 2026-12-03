@@ -51,7 +51,13 @@ P_TITULAR_POR = {False: ((0.625, 0.62), (0.875, 0.76), (1.01, 0.85)), True: ((0.
 # 30-nov-2026: recalibrada con el registro en vivo (oct–nov 2026, ligas, 5,531 delanteros y medios principales sin
 # duda): previsto 62/76/85% → real 53/68/82% (952 / 1,750 / 2,813 casos). Los porteros siguen con la tabla anterior
 # (en vivo 80% previsto, 82% real). Con duda hay pocos casos (16): 27% → 23%.
-P_TITULAR = {False: ((0.625, 0.53), (0.875, 0.675), (1.01, 0.815)), True: ((0.625, 0.15), (1.01, 0.23))}
+# 3-dic-2026: buena parte de esa caída venía de la jornada posterior a la fecha FIFA (real/previsto 0.76 en 1,280
+# casos; fuera de esa semana 0.96–0.99). Con la tabla del 30-nov, los casos nuevos quedaron cortos (1.07, 230), así
+# que la tabla sube 5% y la semana tras la fecha FIFA va aparte (FACTOR_TRAS_FIFA).
+P_TITULAR = {False: ((0.625, 0.555), (0.875, 0.71), (1.01, 0.855)), True: ((0.625, 0.15), (1.01, 0.23))}
+# Primer partido de liga después de una ventana de selecciones (sin partido de club en 9+ días y con partidos de la
+# Liga de Naciones en medio): vuelven los seleccionados cansados o tocados. Real/previsto 0.76; encogido a 0.80.
+FACTOR_TRAS_FIFA = 0.80
 
 
 # Copas (18-nov-2026): los equipos rotan y la regularidad sale de la liga. Registro en vivo oct–nov 2026,
@@ -241,7 +247,8 @@ def fd_to_espn(code: str, cache_root, pool=()) -> dict:
 
 
 def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, exp_shots: float,
-                 opp_exp_sot: float, n: int = N_PRINCIPALES, liga: str | None = None) -> list[dict]:
+                 opp_exp_sot: float, n: int = N_PRINCIPALES, liga: str | None = None,
+                 factor_titular: float = 1.0) -> list[dict]:
     """Principales (delanteros y medios habituales) y portero habitual de un equipo, con sus
     esperados para un partido dados los esperados del equipo (y los tiros a puerta del rival)."""
     regs = st.regulars(team)
@@ -253,7 +260,7 @@ def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, e
         lam = s["g"] * exp_goals
         e_sot, e_sh = s["sot"] * exp_sot, s["sh"] * exp_shots * ESCALA_TIROS
         out.append({"pid": pid, "jugador": name, "posicion": "Delantero" if g == "DEL" else "Medio",
-                    "regularidad": reg, "duda": not jugo, "p_titular": p_titular(reg, not jugo, liga),
+                    "regularidad": reg, "duda": not jugo, "p_titular": p_titular(reg, not jugo, liga) * factor_titular,
                     "tiros": e_sh, "tiros_puerta": e_sot, "p_2_tiros": p_tiros(e_sh, 2), "p_3_tiros": p_tiros(e_sh, 3),
                     "p_tiro_puerta": 1 - np.exp(-e_sot), "p_2_tiros_puerta": 1 - np.exp(-e_sot) * (1 + e_sot),
                     "p_anota": 1 - np.exp(-lam), "goles": lam})
@@ -273,7 +280,7 @@ def team_players(st: PlayerState, team: str, exp_goals: float, exp_sot: float, e
         e_sv = st.save_rate(pid) * opp_exp_sot
         from scipy.stats import poisson
         out.append({"pid": pid, "jugador": name, "posicion": "Portero", "regularidad": reg, "duda": not jugo,
-                    "p_titular": p_titular(reg, not jugo, liga, portero=True), "atajadas": e_sv,
+                    "p_titular": p_titular(reg, not jugo, liga, portero=True) * factor_titular, "atajadas": e_sv,
                     "p_atajadas_mas_2_5": float(1 - poisson.cdf(2, e_sv)),
                     "p_atajadas_mas_3_5": float(1 - poisson.cdf(3, e_sv))})
     return out

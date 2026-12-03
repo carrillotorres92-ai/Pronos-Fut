@@ -18509,139 +18509,339 @@ AUT,2026-11-22 00:00:00,Austria Vienna,Salzburg,htft:2/X,Descanso/final,0.05487,
 AUT,2026-11-22 00:00:00,Austria Vienna,Salzburg,htft:1/X,Descanso/final,0.04813,0.03236,0,0
 AUT,2026-11-22 00:00:00,Austria Vienna,Salzburg,htft:1/2,Descanso/final,0.02209,0.02157,0,0
 AUT,2026-11-22 00:00:00,Austria Vienna,Salzburg,htft:2/1,Descanso/final,0.01842,0.02773,0,0
-AUT,2026-11-27,Grazer AK,Altach,goles_mas:1.5,Goles,0.74595,0.76865,1,0
-AUT,2026-11-27,Grazer AK,Altach,goles_menos:1.5,Goles,0.25405,0.23135,0,0
-AUT,2026-11-27,Grazer AK,Altach,goles_mas:2.5,Goles,0.48888,0.52055,1,0
-AUT,2026-11-27,Grazer AK,Altach,goles_menos:2.5,Goles,0.51112,0.47945,0,0
-AUT,2026-11-27,Grazer AK,Altach,goles_mas:3.5,Goles,0.26561,0.28919,1,0
-AUT,2026-11-27,Grazer AK,Altach,goles_menos:3.5,Goles,0.73439,0.71081,0,0
-AUT,2026-11-27,Grazer AK,Altach,btts_si,Ambos marcan,0.51826,0.52816,1,0
-AUT,2026-11-27,Grazer AK,Altach,btts_no,Ambos marcan,0.48174,0.47184,0,0
-AUT,2026-11-27,Grazer AK,Altach,1t_mas:0.5,1er tiempo,0.70912,0.72366,1,0
-AUT,2026-11-27,Grazer AK,Altach,1t_menos:0.5,1er tiempo,0.29088,0.27634,0,0
-AUT,2026-11-27,Grazer AK,Altach,1t_mas:1.5,1er tiempo,0.34936,0.36641,1,0
-AUT,2026-11-27,Grazer AK,Altach,1t_menos:1.5,1er tiempo,0.65064,0.63359,0,0
-AUT,2026-11-27,Grazer AK,Altach,ama_mas:3.5,Amarillas,0.62613,0.63623,0,0
-AUT,2026-11-27,Grazer AK,Altach,ama_menos:3.5,Amarillas,0.37387,0.36377,1,0
-AUT,2026-11-27,Grazer AK,Altach,ama_mas:4.5,Amarillas,0.42247,0.42618,0,0
-AUT,2026-11-27,Grazer AK,Altach,ama_menos:4.5,Amarillas,0.57753,0.57382,1,0
-AUT,2026-11-27,Grazer AK,Altach,ama_mas:5.5,Amarillas,0.25992,0.26484,0,0
-AUT,2026-11-27,Grazer AK,Altach,ama_menos:5.5,Amarillas,0.74008,0.73516,1,0
-AUT,2026-11-27,Grazer AK,Altach,hc_l:-1.5,Hándicap,0.19261,0.21918,0,0
-AUT,2026-11-27,Grazer AK,Altach,hc_v:+1.5,Hándicap,0.80739,0.78082,1,0
-AUT,2026-11-27,Grazer AK,Altach,hc_l:+1.5,Hándicap,0.87555,0.84018,1,0
-AUT,2026-11-27,Grazer AK,Altach,hc_v:-1.5,Hándicap,0.12445,0.15982,0,0
-AUT,2026-11-27,Grazer AK,Altach,hc_l:-2.5,Hándicap,0.0702,0.09893,0,0
-AUT,2026-11-27,Grazer AK,Altach,hc_v:+2.5,Hándicap,0.9298,0.90107,1,0
-AUT,2026-11-27,Grazer AK,Altach,hc_l:+2.5,Hándicap,0.96256,0.93912,1,0
-AUT,2026-11-27,Grazer AK,Altach,hc_v:-2.5,Hándicap,0.03744,0.06088,0,0
-AUT,2026-11-27,Grazer AK,Altach,dnb_1,Empate no válido,0.56729,0.56315,0,0
-AUT,2026-11-27,Grazer AK,Altach,dnb_2,Empate no válido,0.43271,0.43685,1,0
-AUT,2026-11-27,Grazer AK,Altach,gl_mas:0.5,Goles por equipo,0.73322,0.75647,1,0
-AUT,2026-11-27,Grazer AK,Altach,gl_menos:0.5,Goles por equipo,0.26678,0.24353,0,0
-AUT,2026-11-27,Grazer AK,Altach,gl_mas:1.5,Goles por equipo,0.38246,0.42161,1,0
-AUT,2026-11-27,Grazer AK,Altach,gl_menos:1.5,Goles por equipo,0.61754,0.57839,0,0
-AUT,2026-11-27,Grazer AK,Altach,gl_mas:2.5,Goles por equipo,0.15049,0.18265,0,0
-AUT,2026-11-27,Grazer AK,Altach,gl_menos:2.5,Goles por equipo,0.84951,0.81735,1,0
-AUT,2026-11-27,Grazer AK,Altach,gv_mas:0.5,Goles por equipo,0.67273,0.69559,1,0
-AUT,2026-11-27,Grazer AK,Altach,gv_menos:0.5,Goles por equipo,0.32727,0.30441,0,0
-AUT,2026-11-27,Grazer AK,Altach,gv_mas:1.5,Goles por equipo,0.30767,0.36073,1,0
-AUT,2026-11-27,Grazer AK,Altach,gv_menos:1.5,Goles por equipo,0.69233,0.63927,0,0
-AUT,2026-11-27,Grazer AK,Altach,gv_mas:2.5,Goles por equipo,0.1024,0.14155,1,0
-AUT,2026-11-27,Grazer AK,Altach,gv_menos:2.5,Goles por equipo,0.8976,0.85845,0,0
-AUT,2026-11-27,Grazer AK,Altach,gana_cero_1,Goles por equipo,0.2303,0.22831,0,0
-AUT,2026-11-27,Grazer AK,Altach,gana_cero_2,Goles por equipo,0.16981,0.16743,0,0
-AUT,2026-11-27,Grazer AK,Altach,par,Goles,0.52328,0.5312,0,0
-AUT,2026-11-27,Grazer AK,Altach,impar,Goles,0.47672,0.4688,1,0
-AUT,2026-11-27,Grazer AK,Altach,ms:1-1,Marcador exacto,0.13775,0.12177,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:1-0,Marcador exacto,0.10299,0.0898,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:0-0,Marcador exacto,0.09697,0.0761,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:0-1,Marcador exacto,0.0884,0.06545,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:2-1,Marcador exacto,0.08392,0.08524,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:2-0,Marcador exacto,0.07691,0.07002,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:1-2,Marcador exacto,0.07389,0.07154,0,0
-AUT,2026-11-27,Grazer AK,Altach,ms:0-2,Marcador exacto,0.05467,0.05632,0,0
-AUT,2026-11-27,Grazer AK,Altach,1t_1,1er tiempo,0.32758,0.3084,0,0
-AUT,2026-11-27,Grazer AK,Altach,1t_X,1er tiempo,0.42614,0.40458,0,0
-AUT,2026-11-27,Grazer AK,Altach,1t_2,1er tiempo,0.24628,0.28702,1,0
-AUT,2026-11-27,Grazer AK,Altach,2t_mas:0.5,2º tiempo,0.74773,0.76489,1,0
-AUT,2026-11-27,Grazer AK,Altach,2t_menos:0.5,2º tiempo,0.25227,0.23511,0,0
-AUT,2026-11-27,Grazer AK,Altach,2t_mas:1.5,2º tiempo,0.42126,0.45802,1,0
-AUT,2026-11-27,Grazer AK,Altach,2t_menos:1.5,2º tiempo,0.57874,0.54198,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:1/1,Descanso/final,0.26182,0.25496,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:2/2,Descanso/final,0.17657,0.19847,1,0
-AUT,2026-11-27,Grazer AK,Altach,htft:X/X,Descanso/final,0.17156,0.17252,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:X/1,Descanso/final,0.14497,0.1313,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:X/2,Descanso/final,0.10961,0.10076,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:1/X,Descanso/final,0.04991,0.03206,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:2/X,Descanso/final,0.04942,0.06107,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:2/1,Descanso/final,0.0203,0.02748,0,0
-AUT,2026-11-27,Grazer AK,Altach,htft:1/2,Descanso/final,0.01585,0.02137,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,goles_mas:1.5,Goles,0.75342,0.76865,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,goles_menos:1.5,Goles,0.24658,0.23135,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,goles_mas:2.5,Goles,0.49836,0.52055,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,goles_menos:2.5,Goles,0.50164,0.47945,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,goles_mas:3.5,Goles,0.27347,0.28919,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,goles_menos:3.5,Goles,0.72653,0.71081,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,btts_si,Ambos marcan,0.5229,0.52816,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,btts_no,Ambos marcan,0.4771,0.47184,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_mas:0.5,1er tiempo,0.70227,0.72366,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_menos:0.5,1er tiempo,0.29773,0.27634,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_mas:1.5,1er tiempo,0.34158,0.36641,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_menos:1.5,1er tiempo,0.65842,0.63359,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ama_mas:3.5,Amarillas,0.62477,0.63623,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ama_menos:3.5,Amarillas,0.37523,0.36377,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ama_mas:4.5,Amarillas,0.42103,0.42618,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ama_menos:4.5,Amarillas,0.57897,0.57382,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ama_mas:5.5,Amarillas,0.2587,0.26484,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ama_menos:5.5,Amarillas,0.7413,0.73516,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_l:-1.5,Hándicap,0.23979,0.21918,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_v:+1.5,Hándicap,0.76021,0.78082,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_l:+1.5,Hándicap,0.90076,0.84018,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_v:-1.5,Hándicap,0.09924,0.15982,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_l:-2.5,Hándicap,0.0938,0.09893,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_v:+2.5,Hándicap,0.9062,0.90107,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_l:+2.5,Hándicap,0.97102,0.93912,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,hc_v:-2.5,Hándicap,0.02898,0.06088,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,dnb_1,Empate no válido,0.65239,0.56315,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,dnb_2,Empate no válido,0.34761,0.43685,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gl_mas:0.5,Goles por equipo,0.77846,0.75647,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gl_menos:0.5,Goles por equipo,0.22154,0.24353,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gl_mas:1.5,Goles por equipo,0.444,0.42161,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gl_menos:1.5,Goles por equipo,0.556,0.57839,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gl_mas:2.5,Goles por equipo,0.19066,0.18265,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gl_menos:2.5,Goles por equipo,0.80934,0.81735,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gv_mas:0.5,Goles por equipo,0.64672,0.69559,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gv_menos:0.5,Goles por equipo,0.35328,0.30441,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gv_mas:1.5,Goles por equipo,0.27977,0.36073,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gv_menos:1.5,Goles por equipo,0.72023,0.63927,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gv_mas:2.5,Goles por equipo,0.08895,0.14155,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gv_menos:2.5,Goles por equipo,0.91105,0.85845,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gana_cero_1,Goles por equipo,0.26557,0.22831,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,gana_cero_2,Goles por equipo,0.13383,0.16743,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,par,Goles,0.52054,0.5312,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,impar,Goles,0.47946,0.4688,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:1-1,Marcador exacto,0.13124,0.12177,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:1-0,Marcador exacto,0.11004,0.0898,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:2-1,Marcador exacto,0.09482,0.08524,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:2-0,Marcador exacto,0.08931,0.07002,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:0-0,Marcador exacto,0.08771,0.0761,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:0-1,Marcador exacto,0.07057,0.06545,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:1-2,Marcador exacto,0.06331,0.07154,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,ms:2-2,Marcador exacto,0.0472,0.05784,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_1,1er tiempo,0.29261,0.3084,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_X,1er tiempo,0.43921,0.40458,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,1t_2,1er tiempo,0.26819,0.28702,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,2t_mas:0.5,2º tiempo,0.76278,0.76489,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,2t_menos:0.5,2º tiempo,0.23722,0.23511,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,2t_mas:1.5,2º tiempo,0.4416,0.45802,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,2t_menos:1.5,2º tiempo,0.5584,0.54198,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:1/1,Descanso/final,0.2447,0.25496,1,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:X/1,Descanso/final,0.18741,0.1313,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:2/2,Descanso/final,0.17206,0.19847,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:X/X,Descanso/final,0.16175,0.17252,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:X/2,Descanso/final,0.09005,0.10076,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:2/X,Descanso/final,0.06203,0.06107,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:1/X,Descanso/final,0.03728,0.03206,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:2/1,Descanso/final,0.03409,0.02748,0,0
-AUT,2026-11-28,Austria Vienna,Wolfsberger AC,htft:1/2,Descanso/final,0.01063,0.02137,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,goles_mas:1.5,Goles,0.74595,0.76865,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,goles_menos:1.5,Goles,0.25405,0.23135,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,goles_mas:2.5,Goles,0.48888,0.52055,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,goles_menos:2.5,Goles,0.51112,0.47945,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,goles_mas:3.5,Goles,0.26561,0.28919,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,goles_menos:3.5,Goles,0.73439,0.71081,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,btts_si,Ambos marcan,0.51826,0.52816,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,btts_no,Ambos marcan,0.48174,0.47184,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_mas:0.5,1er tiempo,0.70912,0.72366,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_menos:0.5,1er tiempo,0.29088,0.27634,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_mas:1.5,1er tiempo,0.34936,0.36641,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_menos:1.5,1er tiempo,0.65064,0.63359,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ama_mas:3.5,Amarillas,0.62613,0.63623,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ama_menos:3.5,Amarillas,0.37387,0.36377,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ama_mas:4.5,Amarillas,0.42247,0.42618,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ama_menos:4.5,Amarillas,0.57753,0.57382,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ama_mas:5.5,Amarillas,0.25992,0.26484,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ama_menos:5.5,Amarillas,0.74008,0.73516,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_l:-1.5,Hándicap,0.19261,0.21918,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_v:+1.5,Hándicap,0.80739,0.78082,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_l:+1.5,Hándicap,0.87555,0.84018,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_v:-1.5,Hándicap,0.12445,0.15982,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_l:-2.5,Hándicap,0.0702,0.09893,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_v:+2.5,Hándicap,0.9298,0.90107,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_l:+2.5,Hándicap,0.96256,0.93912,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,hc_v:-2.5,Hándicap,0.03744,0.06088,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,dnb_1,Empate no válido,0.56729,0.56315,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,dnb_2,Empate no válido,0.43271,0.43685,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gl_mas:0.5,Goles por equipo,0.73322,0.75647,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gl_menos:0.5,Goles por equipo,0.26678,0.24353,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gl_mas:1.5,Goles por equipo,0.38246,0.42161,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gl_menos:1.5,Goles por equipo,0.61754,0.57839,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gl_mas:2.5,Goles por equipo,0.15049,0.18265,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gl_menos:2.5,Goles por equipo,0.84951,0.81735,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gv_mas:0.5,Goles por equipo,0.67273,0.69559,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gv_menos:0.5,Goles por equipo,0.32727,0.30441,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gv_mas:1.5,Goles por equipo,0.30767,0.36073,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gv_menos:1.5,Goles por equipo,0.69233,0.63927,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gv_mas:2.5,Goles por equipo,0.1024,0.14155,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gv_menos:2.5,Goles por equipo,0.8976,0.85845,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gana_cero_1,Goles por equipo,0.2303,0.22831,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,gana_cero_2,Goles por equipo,0.16981,0.16743,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,par,Goles,0.52328,0.5312,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,impar,Goles,0.47672,0.4688,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:1-1,Marcador exacto,0.13775,0.12177,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:1-0,Marcador exacto,0.10299,0.0898,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:0-0,Marcador exacto,0.09697,0.0761,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:0-1,Marcador exacto,0.0884,0.06545,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:2-1,Marcador exacto,0.08392,0.08524,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:2-0,Marcador exacto,0.07691,0.07002,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:1-2,Marcador exacto,0.07389,0.07154,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,ms:0-2,Marcador exacto,0.05467,0.05632,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_1,1er tiempo,0.32758,0.3084,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_X,1er tiempo,0.42614,0.40458,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,1t_2,1er tiempo,0.24628,0.28702,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,2t_mas:0.5,2º tiempo,0.74773,0.76489,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,2t_menos:0.5,2º tiempo,0.25227,0.23511,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,2t_mas:1.5,2º tiempo,0.42126,0.45802,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,2t_menos:1.5,2º tiempo,0.57874,0.54198,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:1/1,Descanso/final,0.26182,0.25496,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:2/2,Descanso/final,0.17657,0.19847,1,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:X/X,Descanso/final,0.17156,0.17252,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:X/1,Descanso/final,0.14497,0.1313,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:X/2,Descanso/final,0.10961,0.10076,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:1/X,Descanso/final,0.04991,0.03206,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:2/X,Descanso/final,0.04942,0.06107,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:2/1,Descanso/final,0.0203,0.02748,0,0
+AUT,2026-11-27 00:00:00,Grazer AK,Altach,htft:1/2,Descanso/final,0.01585,0.02137,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,goles_mas:1.5,Goles,0.75342,0.76865,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,goles_menos:1.5,Goles,0.24658,0.23135,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,goles_mas:2.5,Goles,0.49836,0.52055,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,goles_menos:2.5,Goles,0.50164,0.47945,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,goles_mas:3.5,Goles,0.27347,0.28919,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,goles_menos:3.5,Goles,0.72653,0.71081,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,btts_si,Ambos marcan,0.5229,0.52816,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,btts_no,Ambos marcan,0.4771,0.47184,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_mas:0.5,1er tiempo,0.70227,0.72366,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_menos:0.5,1er tiempo,0.29773,0.27634,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_mas:1.5,1er tiempo,0.34158,0.36641,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_menos:1.5,1er tiempo,0.65842,0.63359,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ama_mas:3.5,Amarillas,0.62477,0.63623,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ama_menos:3.5,Amarillas,0.37523,0.36377,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ama_mas:4.5,Amarillas,0.42103,0.42618,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ama_menos:4.5,Amarillas,0.57897,0.57382,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ama_mas:5.5,Amarillas,0.2587,0.26484,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ama_menos:5.5,Amarillas,0.7413,0.73516,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_l:-1.5,Hándicap,0.23979,0.21918,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_v:+1.5,Hándicap,0.76021,0.78082,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_l:+1.5,Hándicap,0.90076,0.84018,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_v:-1.5,Hándicap,0.09924,0.15982,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_l:-2.5,Hándicap,0.0938,0.09893,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_v:+2.5,Hándicap,0.9062,0.90107,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_l:+2.5,Hándicap,0.97102,0.93912,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,hc_v:-2.5,Hándicap,0.02898,0.06088,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,dnb_1,Empate no válido,0.65239,0.56315,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,dnb_2,Empate no válido,0.34761,0.43685,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gl_mas:0.5,Goles por equipo,0.77846,0.75647,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gl_menos:0.5,Goles por equipo,0.22154,0.24353,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gl_mas:1.5,Goles por equipo,0.444,0.42161,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gl_menos:1.5,Goles por equipo,0.556,0.57839,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gl_mas:2.5,Goles por equipo,0.19066,0.18265,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gl_menos:2.5,Goles por equipo,0.80934,0.81735,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gv_mas:0.5,Goles por equipo,0.64672,0.69559,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gv_menos:0.5,Goles por equipo,0.35328,0.30441,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gv_mas:1.5,Goles por equipo,0.27977,0.36073,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gv_menos:1.5,Goles por equipo,0.72023,0.63927,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gv_mas:2.5,Goles por equipo,0.08895,0.14155,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gv_menos:2.5,Goles por equipo,0.91105,0.85845,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gana_cero_1,Goles por equipo,0.26557,0.22831,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,gana_cero_2,Goles por equipo,0.13383,0.16743,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,par,Goles,0.52054,0.5312,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,impar,Goles,0.47946,0.4688,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:1-1,Marcador exacto,0.13124,0.12177,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:1-0,Marcador exacto,0.11004,0.0898,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:2-1,Marcador exacto,0.09482,0.08524,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:2-0,Marcador exacto,0.08931,0.07002,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:0-0,Marcador exacto,0.08771,0.0761,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:0-1,Marcador exacto,0.07057,0.06545,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:1-2,Marcador exacto,0.06331,0.07154,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,ms:2-2,Marcador exacto,0.0472,0.05784,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_1,1er tiempo,0.29261,0.3084,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_X,1er tiempo,0.43921,0.40458,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,1t_2,1er tiempo,0.26819,0.28702,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,2t_mas:0.5,2º tiempo,0.76278,0.76489,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,2t_menos:0.5,2º tiempo,0.23722,0.23511,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,2t_mas:1.5,2º tiempo,0.4416,0.45802,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,2t_menos:1.5,2º tiempo,0.5584,0.54198,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:1/1,Descanso/final,0.2447,0.25496,1,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:X/1,Descanso/final,0.18741,0.1313,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:2/2,Descanso/final,0.17206,0.19847,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:X/X,Descanso/final,0.16175,0.17252,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:X/2,Descanso/final,0.09005,0.10076,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:2/X,Descanso/final,0.06203,0.06107,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:1/X,Descanso/final,0.03728,0.03206,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:2/1,Descanso/final,0.03409,0.02748,0,0
+AUT,2026-11-28 00:00:00,Austria Vienna,Wolfsberger AC,htft:1/2,Descanso/final,0.01063,0.02137,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,goles_mas:1.5,Goles,0.7736,0.7697,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,goles_menos:1.5,Goles,0.2264,0.2303,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,goles_mas:2.5,Goles,0.52671,0.52273,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,goles_menos:2.5,Goles,0.47329,0.47727,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,goles_mas:3.5,Goles,0.29948,0.29242,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,goles_menos:3.5,Goles,0.70052,0.70758,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,btts_si,Ambos marcan,0.52483,0.5303,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,btts_no,Ambos marcan,0.47517,0.4697,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_mas:0.5,1er tiempo,0.72918,0.72492,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_menos:0.5,1er tiempo,0.27082,0.27508,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_mas:1.5,1er tiempo,0.37419,0.36778,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_menos:1.5,1er tiempo,0.62581,0.63222,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ama_mas:3.5,Amarillas,0.61933,0.63485,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,ama_menos:3.5,Amarillas,0.38067,0.36515,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ama_mas:4.5,Amarillas,0.41595,0.42576,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ama_menos:4.5,Amarillas,0.58405,0.57424,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,ama_mas:5.5,Amarillas,0.25394,0.26364,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ama_menos:5.5,Amarillas,0.74606,0.73636,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_l:-1.5,Hándicap,0.3656,0.2197,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_v:+1.5,Hándicap,0.6344,0.7803,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_l:+1.5,Hándicap,0.9439,0.84091,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_v:-1.5,Hándicap,0.0561,0.15909,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_l:-2.5,Hándicap,0.17611,0.1,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_v:+2.5,Hándicap,0.82389,0.9,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_l:+2.5,Hándicap,0.98594,0.93939,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,hc_v:-2.5,Hándicap,0.01406,0.06061,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,dnb_1,Empate no válido,0.78789,0.56173,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,dnb_2,Empate no válido,0.21211,0.43827,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gl_mas:0.5,Goles por equipo,0.8536,0.75758,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gl_menos:0.5,Goles por equipo,0.1464,0.24242,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gl_mas:1.5,Goles por equipo,0.57202,0.42424,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gl_menos:1.5,Goles por equipo,0.42798,0.57576,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gl_mas:2.5,Goles por equipo,0.30042,0.18333,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gl_menos:2.5,Goles por equipo,0.69958,0.81667,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gv_mas:0.5,Goles por equipo,0.59374,0.69697,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gv_menos:0.5,Goles por equipo,0.40626,0.30303,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gv_mas:1.5,Goles por equipo,0.22819,0.36212,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gv_menos:1.5,Goles por equipo,0.77181,0.63788,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gv_mas:2.5,Goles por equipo,0.0634,0.14394,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gv_menos:2.5,Goles por equipo,0.9366,0.85606,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,gana_cero_1,Goles por equipo,0.33892,0.22727,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,gana_cero_2,Goles por equipo,0.07905,0.16667,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,par,Goles,0.51616,0.52879,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,impar,Goles,0.48384,0.47121,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:2-0,Marcador exacto,0.11049,0.0697,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:1-1,Marcador exacto,0.1099,0.12121,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:1-0,Marcador exacto,0.10711,0.08939,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:2-1,Marcador exacto,0.10036,0.08485,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:3-0,Marcador exacto,0.07,0.04242,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:0-0,Marcador exacto,0.06734,0.07576,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:3-1,Marcador exacto,0.06358,0.03333,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,ms:1-2,Marcador exacto,0.04658,0.07121,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_1,1er tiempo,0.45785,0.30851,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_X,1er tiempo,0.37617,0.40274,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,1t_2,1er tiempo,0.16598,0.28875,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,2t_mas:0.5,2º tiempo,0.76842,0.76596,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,2t_menos:0.5,2º tiempo,0.23158,0.23404,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,2t_mas:1.5,2º tiempo,0.45033,0.46049,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,2t_menos:1.5,2º tiempo,0.54967,0.53951,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:1/1,Descanso/final,0.40223,0.25532,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:X/1,Descanso/final,0.17762,0.1307,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:X/X,Descanso/final,0.13229,0.17173,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:2/2,Descanso/final,0.09703,0.20061,1,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:X/2,Descanso/final,0.06626,0.1003,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:1/X,Descanso/final,0.04427,0.03191,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:2/X,Descanso/final,0.04227,0.06079,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:2/1,Descanso/final,0.02668,0.02736,0,0
+AUT,2026-11-29,Sturm Graz,Tirol,htft:1/2,Descanso/final,0.01134,0.02128,0,0
+AUT,2026-11-29,Ried,Hartberg,goles_mas:1.5,Goles,0.76351,0.7697,0,0
+AUT,2026-11-29,Ried,Hartberg,goles_menos:1.5,Goles,0.23649,0.2303,1,0
+AUT,2026-11-29,Ried,Hartberg,goles_mas:2.5,Goles,0.51203,0.52273,0,0
+AUT,2026-11-29,Ried,Hartberg,goles_menos:2.5,Goles,0.48797,0.47727,1,0
+AUT,2026-11-29,Ried,Hartberg,goles_mas:3.5,Goles,0.28611,0.29242,0,0
+AUT,2026-11-29,Ried,Hartberg,goles_menos:3.5,Goles,0.71389,0.70758,1,0
+AUT,2026-11-29,Ried,Hartberg,btts_si,Ambos marcan,0.53734,0.5303,0,0
+AUT,2026-11-29,Ried,Hartberg,btts_no,Ambos marcan,0.46266,0.4697,1,0
+AUT,2026-11-29,Ried,Hartberg,1t_mas:0.5,1er tiempo,0.7191,0.72492,0,0
+AUT,2026-11-29,Ried,Hartberg,1t_menos:0.5,1er tiempo,0.2809,0.27508,1,0
+AUT,2026-11-29,Ried,Hartberg,1t_mas:1.5,1er tiempo,0.36126,0.36778,0,0
+AUT,2026-11-29,Ried,Hartberg,1t_menos:1.5,1er tiempo,0.63874,0.63222,1,0
+AUT,2026-11-29,Ried,Hartberg,ama_mas:3.5,Amarillas,0.61242,0.63485,1,0
+AUT,2026-11-29,Ried,Hartberg,ama_menos:3.5,Amarillas,0.38758,0.36515,0,0
+AUT,2026-11-29,Ried,Hartberg,ama_mas:4.5,Amarillas,0.40886,0.42576,1,0
+AUT,2026-11-29,Ried,Hartberg,ama_menos:4.5,Amarillas,0.59114,0.57424,0,0
+AUT,2026-11-29,Ried,Hartberg,ama_mas:5.5,Amarillas,0.24811,0.26364,1,0
+AUT,2026-11-29,Ried,Hartberg,ama_menos:5.5,Amarillas,0.75189,0.73636,0,0
+AUT,2026-11-29,Ried,Hartberg,hc_l:-1.5,Hándicap,0.19466,0.2197,0,0
+AUT,2026-11-29,Ried,Hartberg,hc_v:+1.5,Hándicap,0.80534,0.7803,1,0
+AUT,2026-11-29,Ried,Hartberg,hc_l:+1.5,Hándicap,0.85979,0.84091,1,0
+AUT,2026-11-29,Ried,Hartberg,hc_v:-1.5,Hándicap,0.14021,0.15909,0,0
+AUT,2026-11-29,Ried,Hartberg,hc_l:-2.5,Hándicap,0.074,0.1,0,0
+AUT,2026-11-29,Ried,Hartberg,hc_v:+2.5,Hándicap,0.926,0.9,1,0
+AUT,2026-11-29,Ried,Hartberg,hc_l:+2.5,Hándicap,0.95412,0.93939,1,0
+AUT,2026-11-29,Ried,Hartberg,hc_v:-2.5,Hándicap,0.04588,0.06061,0,0
+AUT,2026-11-29,Ried,Hartberg,gl_mas:0.5,Goles por equipo,0.75498,0.75758,0,0
+AUT,2026-11-29,Ried,Hartberg,gl_menos:0.5,Goles por equipo,0.24502,0.24242,1,0
+AUT,2026-11-29,Ried,Hartberg,gl_mas:1.5,Goles por equipo,0.41109,0.42424,0,0
+AUT,2026-11-29,Ried,Hartberg,gl_menos:1.5,Goles por equipo,0.58891,0.57576,1,0
+AUT,2026-11-29,Ried,Hartberg,gl_mas:2.5,Goles por equipo,0.17019,0.18333,0,0
+AUT,2026-11-29,Ried,Hartberg,gl_menos:2.5,Goles por equipo,0.82981,0.81667,1,0
+AUT,2026-11-29,Ried,Hartberg,gv_mas:0.5,Goles por equipo,0.71237,0.69697,0,0
+AUT,2026-11-29,Ried,Hartberg,gv_menos:0.5,Goles por equipo,0.28763,0.30303,1,0
+AUT,2026-11-29,Ried,Hartberg,gv_mas:1.5,Goles por equipo,0.35389,0.36212,0,0
+AUT,2026-11-29,Ried,Hartberg,gv_menos:1.5,Goles por equipo,0.64611,0.63788,1,0
+AUT,2026-11-29,Ried,Hartberg,gv_mas:2.5,Goles por equipo,0.1295,0.14394,0,0
+AUT,2026-11-29,Ried,Hartberg,gv_menos:2.5,Goles por equipo,0.8705,0.85606,1,0
+AUT,2026-11-29,Ried,Hartberg,gana_cero_1,Goles por equipo,0.20658,0.22727,0,0
+AUT,2026-11-29,Ried,Hartberg,gana_cero_2,Goles por equipo,0.16397,0.16667,0,0
+AUT,2026-11-29,Ried,Hartberg,par,Goles,0.52397,0.52879,1,0
+AUT,2026-11-29,Ried,Hartberg,impar,Goles,0.47603,0.47121,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:1-1,Marcador exacto,0.13407,0.12121,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:1-0,Marcador exacto,0.08667,0.08939,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:2-1,Marcador exacto,0.08494,0.08485,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:0-0,Marcador exacto,0.08105,0.07576,1,0
+AUT,2026-11-29,Ried,Hartberg,ms:1-2,Marcador exacto,0.07862,0.07121,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:0-1,Marcador exacto,0.07849,0.06515,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:2-0,Marcador exacto,0.06979,0.0697,0,0
+AUT,2026-11-29,Ried,Hartberg,ms:0-2,Marcador exacto,0.05457,0.05606,0,0
+AUT,2026-11-29,Ried,Hartberg,1t_1,1er tiempo,0.34516,0.30851,0,0
+AUT,2026-11-29,Ried,Hartberg,1t_X,1er tiempo,0.40973,0.40274,1,0
+AUT,2026-11-29,Ried,Hartberg,1t_2,1er tiempo,0.24511,0.28875,0,0
+AUT,2026-11-29,Ried,Hartberg,2t_mas:0.5,2º tiempo,0.76276,0.76596,0,0
+AUT,2026-11-29,Ried,Hartberg,2t_menos:0.5,2º tiempo,0.23724,0.23404,1,0
+AUT,2026-11-29,Ried,Hartberg,2t_mas:1.5,2º tiempo,0.44213,0.46049,0,0
+AUT,2026-11-29,Ried,Hartberg,2t_menos:1.5,2º tiempo,0.55787,0.53951,1,0
+AUT,2026-11-29,Ried,Hartberg,htft:1/1,Descanso/final,0.26749,0.25532,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:2/2,Descanso/final,0.17824,0.20061,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:X/X,Descanso/final,0.15557,0.17173,1,0
+AUT,2026-11-29,Ried,Hartberg,htft:X/1,Descanso/final,0.13497,0.1307,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:X/2,Descanso/final,0.11918,0.1003,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:1/X,Descanso/final,0.05626,0.03191,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:2/X,Descanso/final,0.0468,0.06079,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:1/2,Descanso/final,0.02141,0.02128,0,0
+AUT,2026-11-29,Ried,Hartberg,htft:2/1,Descanso/final,0.02007,0.02736,0,0
+AUT,2026-11-29,Salzburg,LASK,goles_mas:1.5,Goles,0.7982,0.7697,1,0
+AUT,2026-11-29,Salzburg,LASK,goles_menos:1.5,Goles,0.2018,0.2303,0,0
+AUT,2026-11-29,Salzburg,LASK,goles_mas:2.5,Goles,0.56385,0.52273,0,0
+AUT,2026-11-29,Salzburg,LASK,goles_menos:2.5,Goles,0.43615,0.47727,1,0
+AUT,2026-11-29,Salzburg,LASK,goles_mas:3.5,Goles,0.33678,0.29242,0,0
+AUT,2026-11-29,Salzburg,LASK,goles_menos:3.5,Goles,0.66322,0.70758,1,0
+AUT,2026-11-29,Salzburg,LASK,btts_si,Ambos marcan,0.57384,0.5303,1,0
+AUT,2026-11-29,Salzburg,LASK,btts_no,Ambos marcan,0.42616,0.4697,0,0
+AUT,2026-11-29,Salzburg,LASK,1t_mas:0.5,1er tiempo,0.75992,0.72492,0,0
+AUT,2026-11-29,Salzburg,LASK,1t_menos:0.5,1er tiempo,0.24008,0.27508,1,0
+AUT,2026-11-29,Salzburg,LASK,1t_mas:1.5,1er tiempo,0.42006,0.36778,0,0
+AUT,2026-11-29,Salzburg,LASK,1t_menos:1.5,1er tiempo,0.57994,0.63222,1,0
+AUT,2026-11-29,Salzburg,LASK,ama_mas:3.5,Amarillas,0.57447,0.63485,0,0
+AUT,2026-11-29,Salzburg,LASK,ama_menos:3.5,Amarillas,0.42553,0.36515,1,0
+AUT,2026-11-29,Salzburg,LASK,ama_mas:4.5,Amarillas,0.37256,0.42576,0,0
+AUT,2026-11-29,Salzburg,LASK,ama_menos:4.5,Amarillas,0.62744,0.57424,1,0
+AUT,2026-11-29,Salzburg,LASK,ama_mas:5.5,Amarillas,0.22031,0.26364,0,0
+AUT,2026-11-29,Salzburg,LASK,ama_menos:5.5,Amarillas,0.77969,0.73636,1,0
+AUT,2026-11-29,Salzburg,LASK,hc_l:-1.5,Hándicap,0.25771,0.2197,0,0
+AUT,2026-11-29,Salzburg,LASK,hc_v:+1.5,Hándicap,0.74229,0.7803,1,0
+AUT,2026-11-29,Salzburg,LASK,hc_l:+1.5,Hándicap,0.86956,0.84091,1,0
+AUT,2026-11-29,Salzburg,LASK,hc_v:-1.5,Hándicap,0.13044,0.15909,0,0
+AUT,2026-11-29,Salzburg,LASK,hc_l:-2.5,Hándicap,0.11697,0.1,0,0
+AUT,2026-11-29,Salzburg,LASK,hc_v:+2.5,Hándicap,0.88303,0.9,1,0
+AUT,2026-11-29,Salzburg,LASK,hc_l:+2.5,Hándicap,0.95399,0.93939,1,0
+AUT,2026-11-29,Salzburg,LASK,hc_v:-2.5,Hándicap,0.04601,0.06061,0,0
+AUT,2026-11-29,Salzburg,LASK,gl_mas:0.5,Goles por equipo,0.83667,0.75758,1,0
+AUT,2026-11-29,Salzburg,LASK,gl_menos:0.5,Goles por equipo,0.16333,0.24242,0,0
+AUT,2026-11-29,Salzburg,LASK,gl_mas:1.5,Goles por equipo,0.53923,0.42424,0,0
+AUT,2026-11-29,Salzburg,LASK,gl_menos:1.5,Goles por equipo,0.46077,0.57576,1,0
+AUT,2026-11-29,Salzburg,LASK,gl_mas:2.5,Goles por equipo,0.27254,0.18333,0,0
+AUT,2026-11-29,Salzburg,LASK,gl_menos:2.5,Goles por equipo,0.72746,0.81667,1,0
+AUT,2026-11-29,Salzburg,LASK,gv_mas:0.5,Goles por equipo,0.75462,0.69697,1,0
+AUT,2026-11-29,Salzburg,LASK,gv_menos:0.5,Goles por equipo,0.24538,0.30303,0,0
+AUT,2026-11-29,Salzburg,LASK,gv_mas:1.5,Goles por equipo,0.40874,0.36212,0,0
+AUT,2026-11-29,Salzburg,LASK,gv_menos:1.5,Goles por equipo,0.59126,0.63788,1,0
+AUT,2026-11-29,Salzburg,LASK,gv_mas:2.5,Goles por equipo,0.16578,0.14394,0,0
+AUT,2026-11-29,Salzburg,LASK,gv_menos:2.5,Goles por equipo,0.83422,0.85606,1,0
+AUT,2026-11-29,Salzburg,LASK,gana_cero_1,Goles por equipo,0.19453,0.22727,0,0
+AUT,2026-11-29,Salzburg,LASK,gana_cero_2,Goles por equipo,0.11248,0.16667,0,0
+AUT,2026-11-29,Salzburg,LASK,par,Goles,0.52537,0.52879,1,0
+AUT,2026-11-29,Salzburg,LASK,impar,Goles,0.47463,0.47121,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:1-1,Marcador exacto,0.11535,0.12121,1,0
+AUT,2026-11-29,Salzburg,LASK,ms:2-1,Marcador exacto,0.08951,0.08485,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:1-2,Marcador exacto,0.07176,0.07121,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:2-2,Marcador exacto,0.06763,0.05758,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:2-0,Marcador exacto,0.06482,0.0697,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:1-0,Marcador exacto,0.06185,0.08939,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:3-1,Marcador exacto,0.05506,0.03333,0,0
+AUT,2026-11-29,Salzburg,LASK,ms:0-0,Marcador exacto,0.05085,0.07576,0,0
+AUT,2026-11-29,Salzburg,LASK,1t_1,1er tiempo,0.42724,0.30851,0,0
+AUT,2026-11-29,Salzburg,LASK,1t_X,1er tiempo,0.33623,0.40274,1,0
+AUT,2026-11-29,Salzburg,LASK,1t_2,1er tiempo,0.23653,0.28875,0,0
+AUT,2026-11-29,Salzburg,LASK,2t_mas:0.5,2º tiempo,0.7749,0.76596,1,0
+AUT,2026-11-29,Salzburg,LASK,2t_menos:0.5,2º tiempo,0.2251,0.23404,0,0
+AUT,2026-11-29,Salzburg,LASK,2t_mas:1.5,2º tiempo,0.46015,0.46049,1,0
+AUT,2026-11-29,Salzburg,LASK,2t_menos:1.5,2º tiempo,0.53985,0.53951,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:1/1,Descanso/final,0.34259,0.25532,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:2/2,Descanso/final,0.16874,0.20061,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:X/X,Descanso/final,0.12062,0.17173,1,0
+AUT,2026-11-29,Salzburg,LASK,htft:X/1,Descanso/final,0.11979,0.1307,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:X/2,Descanso/final,0.09581,0.1003,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:1/X,Descanso/final,0.06068,0.03191,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:2/X,Descanso/final,0.04552,0.06079,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:1/2,Descanso/final,0.02397,0.02128,0,0
+AUT,2026-11-29,Salzburg,LASK,htft:2/1,Descanso/final,0.02227,0.02736,0,0

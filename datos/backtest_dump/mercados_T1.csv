@@ -31075,83 +31075,801 @@ T1,2026-11-22 00:00:00,Trabzonspor,Eyupspor,htft:2/X,Descanso/final,0.04322,0.05
 T1,2026-11-22 00:00:00,Trabzonspor,Eyupspor,htft:1/X,Descanso/final,0.03721,0.05511,0,0
 T1,2026-11-22 00:00:00,Trabzonspor,Eyupspor,htft:2/1,Descanso/final,0.03383,0.02933,0,0
 T1,2026-11-22 00:00:00,Trabzonspor,Eyupspor,htft:1/2,Descanso/final,0.00875,0.02844,0,0
-T1,2026-11-23,Buyuksehyr,Corum,goles_mas:1.5,Goles,0.83386,0.77181,1,1
-T1,2026-11-23,Buyuksehyr,Corum,goles_menos:1.5,Goles,0.16614,0.22819,0,1
-T1,2026-11-23,Buyuksehyr,Corum,goles_mas:2.5,Goles,0.61405,0.53656,1,1
-T1,2026-11-23,Buyuksehyr,Corum,goles_menos:2.5,Goles,0.38595,0.46344,0,1
-T1,2026-11-23,Buyuksehyr,Corum,goles_mas:3.5,Goles,0.39106,0.30837,1,1
-T1,2026-11-23,Buyuksehyr,Corum,goles_menos:3.5,Goles,0.60894,0.69163,0,1
-T1,2026-11-23,Buyuksehyr,Corum,btts_si,Ambos marcan,0.62977,0.54449,1,1
-T1,2026-11-23,Buyuksehyr,Corum,btts_no,Ambos marcan,0.37023,0.45551,0,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_mas:0.5,1er tiempo,0.72372,0.72286,1,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_menos:0.5,1er tiempo,0.27628,0.27714,0,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_mas:1.5,1er tiempo,0.3577,0.34951,0,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_menos:1.5,1er tiempo,0.6423,0.65049,1,1
-T1,2026-11-23,Buyuksehyr,Corum,tap_mas:8.5,Tiros a puerta,0.55577,0.51986,0,1
-T1,2026-11-23,Buyuksehyr,Corum,tap_menos:8.5,Tiros a puerta,0.44423,0.48014,1,1
-T1,2026-11-23,Buyuksehyr,Corum,tap_mas:9.5,Tiros a puerta,0.43758,0.40688,0,1
-T1,2026-11-23,Buyuksehyr,Corum,tap_menos:9.5,Tiros a puerta,0.56242,0.59312,1,1
-T1,2026-11-23,Buyuksehyr,Corum,tap_mas:10.5,Tiros a puerta,0.32124,0.29303,0,1
-T1,2026-11-23,Buyuksehyr,Corum,tap_menos:10.5,Tiros a puerta,0.67876,0.70697,1,1
-T1,2026-11-23,Buyuksehyr,Corum,cor_mas:8.5,Córners,0.58026,0.59753,0,1
-T1,2026-11-23,Buyuksehyr,Corum,cor_menos:8.5,Córners,0.41974,0.40247,1,1
-T1,2026-11-23,Buyuksehyr,Corum,cor_mas:9.5,Córners,0.47105,0.49073,0,1
-T1,2026-11-23,Buyuksehyr,Corum,cor_menos:9.5,Córners,0.52895,0.50927,1,1
-T1,2026-11-23,Buyuksehyr,Corum,cor_mas:10.5,Córners,0.357,0.36981,0,1
-T1,2026-11-23,Buyuksehyr,Corum,cor_menos:10.5,Córners,0.643,0.63019,1,1
-T1,2026-11-23,Buyuksehyr,Corum,ama_mas:3.5,Amarillas,0.59739,0.63195,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ama_menos:3.5,Amarillas,0.40261,0.36805,1,1
-T1,2026-11-23,Buyuksehyr,Corum,ama_mas:4.5,Amarillas,0.41609,0.45984,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ama_menos:4.5,Amarillas,0.58391,0.54016,1,1
-T1,2026-11-23,Buyuksehyr,Corum,ama_mas:5.5,Amarillas,0.26476,0.30891,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ama_menos:5.5,Amarillas,0.73524,0.69109,1,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_l:-1.5,Hándicap,0.2946,0.22907,1,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_v:+1.5,Hándicap,0.7054,0.77093,0,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_l:+1.5,Hándicap,0.89289,0.86344,1,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_v:-1.5,Hándicap,0.10711,0.13656,0,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_l:-2.5,Hándicap,0.13271,0.10308,0,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_v:+2.5,Hándicap,0.86729,0.89692,1,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_l:+2.5,Hándicap,0.96282,0.94361,1,1
-T1,2026-11-23,Buyuksehyr,Corum,hc_v:-2.5,Hándicap,0.03718,0.05639,0,1
-T1,2026-11-23,Buyuksehyr,Corum,dnb_1,Empate no válido,0.68696,0.61131,1,1
-T1,2026-11-23,Buyuksehyr,Corum,dnb_2,Empate no válido,0.31304,0.38869,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gl_mas:0.5,Goles por equipo,0.85526,0.77709,1,1
-T1,2026-11-23,Buyuksehyr,Corum,gl_menos:0.5,Goles por equipo,0.14474,0.22291,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gl_mas:1.5,Goles por equipo,0.57388,0.46432,1,1
-T1,2026-11-23,Buyuksehyr,Corum,gl_menos:1.5,Goles por equipo,0.42612,0.53568,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gl_mas:2.5,Goles por equipo,0.2974,0.21674,1,1
-T1,2026-11-23,Buyuksehyr,Corum,gl_menos:2.5,Goles por equipo,0.7026,0.78326,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gv_mas:0.5,Goles por equipo,0.72212,0.69163,1,1
-T1,2026-11-23,Buyuksehyr,Corum,gv_menos:0.5,Goles por equipo,0.27788,0.30837,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gv_mas:1.5,Goles por equipo,0.36417,0.34361,1,1
-T1,2026-11-23,Buyuksehyr,Corum,gv_menos:1.5,Goles por equipo,0.63583,0.65639,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gv_mas:2.5,Goles por equipo,0.13865,0.14097,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gv_menos:2.5,Goles por equipo,0.86135,0.85903,1,1
-T1,2026-11-23,Buyuksehyr,Corum,gana_cero_1,Goles por equipo,0.22905,0.2326,0,1
-T1,2026-11-23,Buyuksehyr,Corum,gana_cero_2,Goles por equipo,0.09591,0.14714,0,1
-T1,2026-11-23,Buyuksehyr,Corum,par,Goles,0.5146,0.50749,1,1
-T1,2026-11-23,Buyuksehyr,Corum,impar,Goles,0.4854,0.49251,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:1-1,Marcador exacto,0.10765,0.11982,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:2-1,Marcador exacto,0.10324,0.09868,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:2-0,Marcador exacto,0.07646,0.07048,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:1-0,Marcador exacto,0.07424,0.08987,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:3-1,Marcador exacto,0.06267,0.04229,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:2-2,Marcador exacto,0.06094,0.04405,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:1-2,Marcador exacto,0.06014,0.06167,0,1
-T1,2026-11-23,Buyuksehyr,Corum,ms:0-0,Marcador exacto,0.04883,0.07577,0,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_1,1er tiempo,0.43459,0.36099,0,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_X,1er tiempo,0.38748,0.39011,0,1
-T1,2026-11-23,Buyuksehyr,Corum,1t_2,1er tiempo,0.17793,0.2489,1,1
-T1,2026-11-23,Buyuksehyr,Corum,2t_mas:0.5,2º tiempo,0.80446,0.77582,1,1
-T1,2026-11-23,Buyuksehyr,Corum,2t_menos:0.5,2º tiempo,0.19554,0.22418,0,1
-T1,2026-11-23,Buyuksehyr,Corum,2t_mas:1.5,2º tiempo,0.51285,0.48102,1,1
-T1,2026-11-23,Buyuksehyr,Corum,2t_menos:1.5,2º tiempo,0.48715,0.51898,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:1/1,Descanso/final,0.32865,0.27802,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:X/1,Descanso/final,0.13711,0.15004,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:X/2,Descanso/final,0.12633,0.09444,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:X/X,Descanso/final,0.12404,0.14563,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:2/2,Descanso/final,0.12304,0.1677,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:1/X,Descanso/final,0.06981,0.05472,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:1/2,Descanso/final,0.03613,0.02824,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:2/X,Descanso/final,0.03493,0.05207,0,1
-T1,2026-11-23,Buyuksehyr,Corum,htft:2/1,Descanso/final,0.01995,0.02913,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,goles_mas:1.5,Goles,0.83386,0.77181,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,goles_menos:1.5,Goles,0.16614,0.22819,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,goles_mas:2.5,Goles,0.61405,0.53656,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,goles_menos:2.5,Goles,0.38595,0.46344,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,goles_mas:3.5,Goles,0.39106,0.30837,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,goles_menos:3.5,Goles,0.60894,0.69163,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,btts_si,Ambos marcan,0.62977,0.54449,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,btts_no,Ambos marcan,0.37023,0.45551,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_mas:0.5,1er tiempo,0.72372,0.72286,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_menos:0.5,1er tiempo,0.27628,0.27714,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_mas:1.5,1er tiempo,0.3577,0.34951,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_menos:1.5,1er tiempo,0.6423,0.65049,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,tap_mas:8.5,Tiros a puerta,0.55577,0.51986,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,tap_menos:8.5,Tiros a puerta,0.44423,0.48014,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,tap_mas:9.5,Tiros a puerta,0.43758,0.40688,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,tap_menos:9.5,Tiros a puerta,0.56242,0.59312,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,tap_mas:10.5,Tiros a puerta,0.32124,0.29303,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,tap_menos:10.5,Tiros a puerta,0.67876,0.70697,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,cor_mas:8.5,Córners,0.58026,0.59753,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,cor_menos:8.5,Córners,0.41974,0.40247,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,cor_mas:9.5,Córners,0.47105,0.49073,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,cor_menos:9.5,Córners,0.52895,0.50927,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,cor_mas:10.5,Córners,0.357,0.36981,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,cor_menos:10.5,Córners,0.643,0.63019,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ama_mas:3.5,Amarillas,0.59739,0.63195,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ama_menos:3.5,Amarillas,0.40261,0.36805,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ama_mas:4.5,Amarillas,0.41609,0.45984,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ama_menos:4.5,Amarillas,0.58391,0.54016,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ama_mas:5.5,Amarillas,0.26476,0.30891,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ama_menos:5.5,Amarillas,0.73524,0.69109,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_l:-1.5,Hándicap,0.2946,0.22907,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_v:+1.5,Hándicap,0.7054,0.77093,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_l:+1.5,Hándicap,0.89289,0.86344,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_v:-1.5,Hándicap,0.10711,0.13656,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_l:-2.5,Hándicap,0.13271,0.10308,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_v:+2.5,Hándicap,0.86729,0.89692,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_l:+2.5,Hándicap,0.96282,0.94361,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,hc_v:-2.5,Hándicap,0.03718,0.05639,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,dnb_1,Empate no válido,0.68696,0.61131,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,dnb_2,Empate no válido,0.31304,0.38869,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gl_mas:0.5,Goles por equipo,0.85526,0.77709,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gl_menos:0.5,Goles por equipo,0.14474,0.22291,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gl_mas:1.5,Goles por equipo,0.57388,0.46432,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gl_menos:1.5,Goles por equipo,0.42612,0.53568,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gl_mas:2.5,Goles por equipo,0.2974,0.21674,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gl_menos:2.5,Goles por equipo,0.7026,0.78326,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gv_mas:0.5,Goles por equipo,0.72212,0.69163,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gv_menos:0.5,Goles por equipo,0.27788,0.30837,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gv_mas:1.5,Goles por equipo,0.36417,0.34361,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gv_menos:1.5,Goles por equipo,0.63583,0.65639,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gv_mas:2.5,Goles por equipo,0.13865,0.14097,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gv_menos:2.5,Goles por equipo,0.86135,0.85903,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gana_cero_1,Goles por equipo,0.22905,0.2326,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,gana_cero_2,Goles por equipo,0.09591,0.14714,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,par,Goles,0.5146,0.50749,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,impar,Goles,0.4854,0.49251,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:1-1,Marcador exacto,0.10765,0.11982,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:2-1,Marcador exacto,0.10324,0.09868,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:2-0,Marcador exacto,0.07646,0.07048,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:1-0,Marcador exacto,0.07424,0.08987,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:3-1,Marcador exacto,0.06267,0.04229,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:2-2,Marcador exacto,0.06094,0.04405,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:1-2,Marcador exacto,0.06014,0.06167,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,ms:0-0,Marcador exacto,0.04883,0.07577,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_1,1er tiempo,0.43459,0.36099,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_X,1er tiempo,0.38748,0.39011,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,1t_2,1er tiempo,0.17793,0.2489,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,2t_mas:0.5,2º tiempo,0.80446,0.77582,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,2t_menos:0.5,2º tiempo,0.19554,0.22418,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,2t_mas:1.5,2º tiempo,0.51285,0.48102,1,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,2t_menos:1.5,2º tiempo,0.48715,0.51898,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:1/1,Descanso/final,0.32865,0.27802,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:X/1,Descanso/final,0.13711,0.15004,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:X/2,Descanso/final,0.12633,0.09444,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:X/X,Descanso/final,0.12404,0.14563,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:2/2,Descanso/final,0.12304,0.1677,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:1/X,Descanso/final,0.06981,0.05472,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:1/2,Descanso/final,0.03613,0.02824,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:2/X,Descanso/final,0.03493,0.05207,0,1
+T1,2026-11-23 00:00:00,Buyuksehyr,Corum,htft:2/1,Descanso/final,0.01995,0.02913,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,goles_mas:1.5,Goles,0.70822,0.77201,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,goles_menos:1.5,Goles,0.29178,0.22799,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,goles_mas:2.5,Goles,0.43709,0.53697,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,goles_menos:2.5,Goles,0.56291,0.46303,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,goles_mas:3.5,Goles,0.22675,0.30898,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,goles_menos:3.5,Goles,0.77325,0.69102,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,btts_si,Ambos marcan,0.49873,0.54489,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,btts_no,Ambos marcan,0.50127,0.45511,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_mas:0.5,1er tiempo,0.6973,0.7231,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_menos:0.5,1er tiempo,0.3027,0.2769,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_mas:1.5,1er tiempo,0.3262,0.34921,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_menos:1.5,1er tiempo,0.6738,0.65079,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,tap_mas:8.5,Tiros a puerta,0.48402,0.5194,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,tap_menos:8.5,Tiros a puerta,0.51598,0.4806,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,tap_mas:9.5,Tiros a puerta,0.36719,0.40653,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,tap_menos:9.5,Tiros a puerta,0.63281,0.59347,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,tap_mas:10.5,Tiros a puerta,0.25857,0.29277,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,tap_menos:10.5,Tiros a puerta,0.74143,0.70723,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,cor_mas:8.5,Córners,0.5642,0.597,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,cor_menos:8.5,Córners,0.4358,0.403,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,cor_mas:9.5,Córners,0.4552,0.4903,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,cor_menos:9.5,Córners,0.5448,0.5097,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,cor_mas:10.5,Córners,0.34249,0.36949,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,cor_menos:10.5,Córners,0.65751,0.63051,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ama_mas:3.5,Amarillas,0.65088,0.63139,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ama_menos:3.5,Amarillas,0.34912,0.36861,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ama_mas:4.5,Amarillas,0.47306,0.45944,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ama_menos:4.5,Amarillas,0.52694,0.54056,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ama_mas:5.5,Amarillas,0.31337,0.30864,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ama_menos:5.5,Amarillas,0.68663,0.69136,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_l:-1.5,Hándicap,0.20727,0.22975,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_v:+1.5,Hándicap,0.79273,0.77025,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_l:+1.5,Hándicap,0.8915,0.86356,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_v:-1.5,Hándicap,0.1085,0.13644,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_l:-2.5,Hándicap,0.07585,0.10299,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_v:+2.5,Hándicap,0.92415,0.89701,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_l:+2.5,Hándicap,0.9679,0.94366,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,hc_v:-2.5,Hándicap,0.0321,0.05634,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,dnb_1,Empate no válido,0.61377,0.61176,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,dnb_2,Empate no válido,0.38623,0.38824,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gl_mas:0.5,Goles por equipo,0.74841,0.77729,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gl_menos:0.5,Goles por equipo,0.25159,0.22271,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gl_mas:1.5,Goles por equipo,0.39961,0.46479,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gl_menos:1.5,Goles por equipo,0.60039,0.53521,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gl_mas:2.5,Goles por equipo,0.15932,0.21743,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gl_menos:2.5,Goles por equipo,0.84068,0.78257,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gv_mas:0.5,Goles por equipo,0.65036,0.6919,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gv_menos:0.5,Goles por equipo,0.34964,0.3081,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gv_mas:1.5,Goles por equipo,0.28234,0.34419,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gv_menos:1.5,Goles por equipo,0.71766,0.65581,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gv_mas:2.5,Goles por equipo,0.09013,0.14085,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gv_menos:2.5,Goles por equipo,0.90987,0.85915,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gana_cero_1,Goles por equipo,0.24925,0.23239,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,gana_cero_2,Goles por equipo,0.1512,0.14701,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,par,Goles,0.52838,0.50792,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,impar,Goles,0.47162,0.49208,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:1-1,Marcador exacto,0.14065,0.11972,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:1-0,Marcador exacto,0.11135,0.08979,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:0-0,Marcador exacto,0.10039,0.0757,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:2-1,Marcador exacto,0.08897,0.09859,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:2-0,Marcador exacto,0.08315,0.07042,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:0-1,Marcador exacto,0.07982,0.0625,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:1-2,Marcador exacto,0.06555,0.06162,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,ms:0-2,Marcador exacto,0.04834,0.04489,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_1,1er tiempo,0.34478,0.36067,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_X,1er tiempo,0.44332,0.38977,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,1t_2,1er tiempo,0.2119,0.24956,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,2t_mas:0.5,2º tiempo,0.76206,0.77601,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,2t_menos:0.5,2º tiempo,0.23794,0.22399,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,2t_mas:1.5,2º tiempo,0.4454,0.48148,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,2t_menos:1.5,2º tiempo,0.5546,0.51852,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:1/1,Descanso/final,0.26913,0.27778,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:X/X,Descanso/final,0.1732,0.1455,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:2/2,Descanso/final,0.15192,0.16755,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:X/1,Descanso/final,0.14639,0.14991,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:X/2,Descanso/final,0.12373,0.09436,1,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:1/X,Descanso/final,0.05583,0.05467,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:2/X,Descanso/final,0.04233,0.05203,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:1/2,Descanso/final,0.01982,0.02822,0,1
+T1,2026-11-27,Alanyaspor,Konyaspor,htft:2/1,Descanso/final,0.01765,0.02998,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,goles_mas:1.5,Goles,0.80783,0.77201,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,goles_menos:1.5,Goles,0.19217,0.22799,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,goles_mas:2.5,Goles,0.57295,0.53697,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,goles_menos:2.5,Goles,0.42705,0.46303,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,goles_mas:3.5,Goles,0.34892,0.30898,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,goles_menos:3.5,Goles,0.65108,0.69102,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,btts_si,Ambos marcan,0.60342,0.54489,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,btts_no,Ambos marcan,0.39658,0.45511,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_mas:0.5,1er tiempo,0.72252,0.7231,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_menos:0.5,1er tiempo,0.27748,0.2769,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_mas:1.5,1er tiempo,0.35579,0.34921,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_menos:1.5,1er tiempo,0.64421,0.65079,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,tap_mas:8.5,Tiros a puerta,0.50543,0.5194,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,tap_menos:8.5,Tiros a puerta,0.49457,0.4806,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,tap_mas:9.5,Tiros a puerta,0.38713,0.40653,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,tap_menos:9.5,Tiros a puerta,0.61287,0.59347,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,tap_mas:10.5,Tiros a puerta,0.2754,0.29277,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,tap_menos:10.5,Tiros a puerta,0.7246,0.70723,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,cor_mas:8.5,Córners,0.58649,0.597,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,cor_menos:8.5,Córners,0.41351,0.403,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,cor_mas:9.5,Córners,0.47745,0.4903,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,cor_menos:9.5,Córners,0.52255,0.5097,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,cor_mas:10.5,Córners,0.36309,0.36949,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,cor_menos:10.5,Córners,0.63691,0.63051,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,ama_mas:3.5,Amarillas,0.63748,0.63139,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ama_menos:3.5,Amarillas,0.36252,0.36861,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,ama_mas:4.5,Amarillas,0.45787,0.45944,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ama_menos:4.5,Amarillas,0.54213,0.54056,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,ama_mas:5.5,Amarillas,0.29959,0.30864,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ama_menos:5.5,Amarillas,0.70041,0.69136,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_l:-1.5,Hándicap,0.22431,0.22975,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_v:+1.5,Hándicap,0.77569,0.77025,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_l:+1.5,Hándicap,0.86786,0.86356,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_v:-1.5,Hándicap,0.13214,0.13644,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_l:-2.5,Hándicap,0.09463,0.10299,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_v:+2.5,Hándicap,0.90537,0.89701,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_l:+2.5,Hándicap,0.95451,0.94366,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,hc_v:-2.5,Hándicap,0.04549,0.05634,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,dnb_1,Empate no válido,0.5874,0.61176,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,dnb_2,Empate no válido,0.4126,0.38824,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gl_mas:0.5,Goles por equipo,0.80448,0.77729,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,gl_menos:0.5,Goles por equipo,0.19552,0.22271,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gl_mas:1.5,Goles por equipo,0.48157,0.46479,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,gl_menos:1.5,Goles por equipo,0.51843,0.53521,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gl_mas:2.5,Goles por equipo,0.22276,0.21743,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,gl_menos:2.5,Goles por equipo,0.77724,0.78257,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gv_mas:0.5,Goles por equipo,0.73873,0.6919,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,gv_menos:0.5,Goles por equipo,0.26127,0.3081,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gv_mas:1.5,Goles por equipo,0.38418,0.34419,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,gv_menos:1.5,Goles por equipo,0.61582,0.65581,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gv_mas:2.5,Goles por equipo,0.14856,0.14085,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gv_menos:2.5,Goles por equipo,0.85144,0.85915,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,gana_cero_1,Goles por equipo,0.1951,0.23239,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,gana_cero_2,Goles por equipo,0.12935,0.14701,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,par,Goles,0.5366,0.50792,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,impar,Goles,0.4634,0.49208,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:1-1,Marcador exacto,0.13269,0.11972,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:2-1,Marcador exacto,0.0871,0.09859,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:1-2,Marcador exacto,0.07337,0.06162,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:1-0,Marcador exacto,0.07037,0.08979,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:2-2,Marcador exacto,0.06704,0.04401,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:0-0,Marcador exacto,0.06618,0.0757,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:2-0,Marcador exacto,0.06602,0.07042,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,ms:0-1,Marcador exacto,0.0573,0.0625,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_1,1er tiempo,0.41162,0.36067,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_X,1er tiempo,0.39391,0.38977,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,1t_2,1er tiempo,0.19448,0.24956,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,2t_mas:0.5,2º tiempo,0.79282,0.77601,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,2t_menos:0.5,2º tiempo,0.20718,0.22399,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,2t_mas:1.5,2º tiempo,0.49208,0.48148,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,2t_menos:1.5,2º tiempo,0.50792,0.51852,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:1/1,Descanso/final,0.3084,0.27778,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:2/2,Descanso/final,0.13983,0.16755,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:X/X,Descanso/final,0.13394,0.1455,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:X/2,Descanso/final,0.13087,0.09436,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:X/1,Descanso/final,0.12909,0.14991,1,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:1/X,Descanso/final,0.06936,0.05467,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:2/X,Descanso/final,0.03661,0.05203,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:1/2,Descanso/final,0.03386,0.02822,0,1
+T1,2026-11-27,Rizespor,Kasimpasa,htft:2/1,Descanso/final,0.01804,0.02998,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,goles_mas:1.5,Goles,0.78196,0.77201,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,goles_menos:1.5,Goles,0.21804,0.22799,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,goles_mas:2.5,Goles,0.53534,0.53697,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,goles_menos:2.5,Goles,0.46466,0.46303,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,goles_mas:3.5,Goles,0.31256,0.30898,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,goles_menos:3.5,Goles,0.68744,0.69102,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,btts_si,Ambos marcan,0.55393,0.54489,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,btts_no,Ambos marcan,0.44607,0.45511,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_mas:0.5,1er tiempo,0.73593,0.7231,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_menos:0.5,1er tiempo,0.26407,0.2769,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_mas:1.5,1er tiempo,0.37378,0.34921,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_menos:1.5,1er tiempo,0.62622,0.65079,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,tap_mas:8.5,Tiros a puerta,0.51001,0.5194,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,tap_menos:8.5,Tiros a puerta,0.48999,0.4806,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,tap_mas:9.5,Tiros a puerta,0.39151,0.40653,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,tap_menos:9.5,Tiros a puerta,0.60849,0.59347,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,tap_mas:10.5,Tiros a puerta,0.27919,0.29277,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,tap_menos:10.5,Tiros a puerta,0.72081,0.70723,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,cor_mas:8.5,Córners,0.5988,0.597,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,cor_menos:8.5,Córners,0.4012,0.403,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,cor_mas:9.5,Córners,0.49014,0.4903,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,cor_menos:9.5,Córners,0.50986,0.5097,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,cor_mas:10.5,Córners,0.37519,0.36949,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,cor_menos:10.5,Córners,0.62481,0.63051,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ama_mas:3.5,Amarillas,0.6182,0.63139,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ama_menos:3.5,Amarillas,0.3818,0.36861,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ama_mas:4.5,Amarillas,0.43714,0.45944,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ama_menos:4.5,Amarillas,0.56286,0.54056,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ama_mas:5.5,Amarillas,0.28176,0.30864,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ama_menos:5.5,Amarillas,0.71824,0.69136,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_l:-1.5,Hándicap,0.27219,0.22975,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_v:+1.5,Hándicap,0.72781,0.77025,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_l:+1.5,Hándicap,0.90686,0.86356,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_v:-1.5,Hándicap,0.09314,0.13644,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_l:-2.5,Hándicap,0.12109,0.10299,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_v:+2.5,Hándicap,0.87891,0.89701,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_l:+2.5,Hándicap,0.97285,0.94366,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,hc_v:-2.5,Hándicap,0.02715,0.05634,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,dnb_1,Empate no válido,0.66975,0.61176,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,dnb_2,Empate no válido,0.33025,0.38824,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gl_mas:0.5,Goles por equipo,0.81247,0.77729,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gl_menos:0.5,Goles por equipo,0.18753,0.22271,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gl_mas:1.5,Goles por equipo,0.49803,0.46479,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gl_menos:1.5,Goles por equipo,0.50197,0.53521,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gl_mas:2.5,Goles por equipo,0.23902,0.21743,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gl_menos:2.5,Goles por equipo,0.76098,0.78257,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gv_mas:0.5,Goles por equipo,0.67251,0.6919,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gv_menos:0.5,Goles por equipo,0.32749,0.3081,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gv_mas:1.5,Goles por equipo,0.30512,0.34419,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gv_menos:1.5,Goles por equipo,0.69488,0.65581,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gv_mas:2.5,Goles por equipo,0.10047,0.14085,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gv_menos:2.5,Goles por equipo,0.89953,0.85915,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gana_cero_1,Goles por equipo,0.25253,0.23239,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,gana_cero_2,Goles por equipo,0.11256,0.14701,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,par,Goles,0.533,0.50792,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,impar,Goles,0.467,0.49208,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:1-1,Marcador exacto,0.13166,0.11972,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:2-1,Marcador exacto,0.0909,0.09859,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:1-0,Marcador exacto,0.0878,0.08979,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:2-0,Marcador exacto,0.08427,0.07042,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:0-0,Marcador exacto,0.07496,0.0757,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:1-2,Marcador exacto,0.0641,0.06162,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:0-1,Marcador exacto,0.05802,0.0625,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,ms:2-2,Marcador exacto,0.05694,0.04401,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_1,1er tiempo,0.4318,0.36067,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_X,1er tiempo,0.37003,0.38977,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,1t_2,1er tiempo,0.19817,0.24956,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,2t_mas:0.5,2º tiempo,0.76825,0.77601,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,2t_menos:0.5,2º tiempo,0.23175,0.22399,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,2t_mas:1.5,2º tiempo,0.45395,0.48148,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,2t_menos:1.5,2º tiempo,0.54605,0.51852,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:1/1,Descanso/final,0.36136,0.27778,1,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:X/1,Descanso/final,0.14542,0.14991,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:X/X,Descanso/final,0.13888,0.1455,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:2/2,Descanso/final,0.13219,0.16755,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:X/2,Descanso/final,0.08573,0.09436,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:1/X,Descanso/final,0.05379,0.05467,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:2/X,Descanso/final,0.04383,0.05203,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:2/1,Descanso/final,0.02215,0.02998,0,1
+T1,2026-11-28,Samsunspor,Genclerbirligi,htft:1/2,Descanso/final,0.01666,0.02822,0,1
+T1,2026-11-28,Gaziantep,Amedspor,goles_mas:1.5,Goles,0.75778,0.77201,1,1
+T1,2026-11-28,Gaziantep,Amedspor,goles_menos:1.5,Goles,0.24222,0.22799,0,1
+T1,2026-11-28,Gaziantep,Amedspor,goles_mas:2.5,Goles,0.50121,0.53697,1,1
+T1,2026-11-28,Gaziantep,Amedspor,goles_menos:2.5,Goles,0.49879,0.46303,0,1
+T1,2026-11-28,Gaziantep,Amedspor,goles_mas:3.5,Goles,0.28128,0.30898,0,1
+T1,2026-11-28,Gaziantep,Amedspor,goles_menos:3.5,Goles,0.71872,0.69102,1,1
+T1,2026-11-28,Gaziantep,Amedspor,btts_si,Ambos marcan,0.54138,0.54489,1,1
+T1,2026-11-28,Gaziantep,Amedspor,btts_no,Ambos marcan,0.45862,0.45511,0,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_mas:0.5,1er tiempo,0.67798,0.7231,0,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_menos:0.5,1er tiempo,0.32202,0.2769,1,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_mas:1.5,1er tiempo,0.30675,0.34921,0,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_menos:1.5,1er tiempo,0.69325,0.65079,1,1
+T1,2026-11-28,Gaziantep,Amedspor,tap_mas:8.5,Tiros a puerta,0.53935,0.5194,1,1
+T1,2026-11-28,Gaziantep,Amedspor,tap_menos:8.5,Tiros a puerta,0.46065,0.4806,0,1
+T1,2026-11-28,Gaziantep,Amedspor,tap_mas:9.5,Tiros a puerta,0.42057,0.40653,1,1
+T1,2026-11-28,Gaziantep,Amedspor,tap_menos:9.5,Tiros a puerta,0.57943,0.59347,0,1
+T1,2026-11-28,Gaziantep,Amedspor,tap_mas:10.5,Tiros a puerta,0.30528,0.29277,1,1
+T1,2026-11-28,Gaziantep,Amedspor,tap_menos:10.5,Tiros a puerta,0.69472,0.70723,0,1
+T1,2026-11-28,Gaziantep,Amedspor,cor_mas:8.5,Córners,0.58181,0.597,1,1
+T1,2026-11-28,Gaziantep,Amedspor,cor_menos:8.5,Córners,0.41819,0.403,0,1
+T1,2026-11-28,Gaziantep,Amedspor,cor_mas:9.5,Córners,0.4727,0.4903,1,1
+T1,2026-11-28,Gaziantep,Amedspor,cor_menos:9.5,Córners,0.5273,0.5097,0,1
+T1,2026-11-28,Gaziantep,Amedspor,cor_mas:10.5,Córners,0.35862,0.36949,0,1
+T1,2026-11-28,Gaziantep,Amedspor,cor_menos:10.5,Córners,0.64138,0.63051,1,1
+T1,2026-11-28,Gaziantep,Amedspor,ama_mas:3.5,Amarillas,0.6958,0.63139,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ama_menos:3.5,Amarillas,0.3042,0.36861,1,1
+T1,2026-11-28,Gaziantep,Amedspor,ama_mas:4.5,Amarillas,0.52943,0.45944,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ama_menos:4.5,Amarillas,0.47057,0.54056,1,1
+T1,2026-11-28,Gaziantep,Amedspor,ama_mas:5.5,Amarillas,0.37008,0.30864,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ama_menos:5.5,Amarillas,0.62992,0.69136,1,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_l:-1.5,Hándicap,0.10601,0.22975,0,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_v:+1.5,Hándicap,0.89399,0.77025,1,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_l:+1.5,Hándicap,0.74889,0.86356,1,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_v:-1.5,Hándicap,0.25111,0.13644,0,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_l:-2.5,Hándicap,0.032,0.10299,0,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_v:+2.5,Hándicap,0.968,0.89701,1,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_l:+2.5,Hándicap,0.89728,0.94366,1,1
+T1,2026-11-28,Gaziantep,Amedspor,hc_v:-2.5,Hándicap,0.10272,0.05634,0,1
+T1,2026-11-28,Gaziantep,Amedspor,dnb_1,Empate no válido,0.35446,0.61176,0,1
+T1,2026-11-28,Gaziantep,Amedspor,dnb_2,Empate no válido,0.64554,0.38824,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gl_mas:0.5,Goles por equipo,0.66952,0.77729,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gl_menos:0.5,Goles por equipo,0.33048,0.22271,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gl_mas:1.5,Goles por equipo,0.30567,0.46479,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gl_menos:1.5,Goles por equipo,0.69433,0.53521,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gl_mas:2.5,Goles por equipo,0.10264,0.21743,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gl_menos:2.5,Goles por equipo,0.89736,0.78257,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gv_mas:0.5,Goles por equipo,0.79367,0.6919,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gv_menos:0.5,Goles por equipo,0.20633,0.3081,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gv_mas:1.5,Goles por equipo,0.46974,0.34419,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gv_menos:1.5,Goles por equipo,0.53026,0.65581,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gv_mas:2.5,Goles por equipo,0.21187,0.14085,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gv_menos:2.5,Goles por equipo,0.78813,0.85915,1,1
+T1,2026-11-28,Gaziantep,Amedspor,gana_cero_1,Goles por equipo,0.13133,0.23239,0,1
+T1,2026-11-28,Gaziantep,Amedspor,gana_cero_2,Goles por equipo,0.25547,0.14701,0,1
+T1,2026-11-28,Gaziantep,Amedspor,par,Goles,0.51419,0.50792,0,1
+T1,2026-11-28,Gaziantep,Amedspor,impar,Goles,0.48581,0.49208,1,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:1-1,Marcador exacto,0.12345,0.11972,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:0-1,Marcador exacto,0.09942,0.0625,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:1-2,Marcador exacto,0.09579,0.06162,1,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:0-2,Marcador exacto,0.08611,0.04489,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:0-0,Marcador exacto,0.07501,0.0757,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:2-1,Marcador exacto,0.06729,0.09859,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:1-0,Marcador exacto,0.06682,0.08979,0,1
+T1,2026-11-28,Gaziantep,Amedspor,ms:1-3,Marcador exacto,0.05002,0.02817,0,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_1,1er tiempo,0.27123,0.36067,0,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_X,1er tiempo,0.48102,0.38977,1,1
+T1,2026-11-28,Gaziantep,Amedspor,1t_2,1er tiempo,0.24775,0.24956,0,1
+T1,2026-11-28,Gaziantep,Amedspor,2t_mas:0.5,2º tiempo,0.79516,0.77601,1,1
+T1,2026-11-28,Gaziantep,Amedspor,2t_menos:0.5,2º tiempo,0.20484,0.22399,0,1
+T1,2026-11-28,Gaziantep,Amedspor,2t_mas:1.5,2º tiempo,0.4961,0.48148,1,1
+T1,2026-11-28,Gaziantep,Amedspor,2t_menos:1.5,2º tiempo,0.5039,0.51852,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:X/2,Descanso/final,0.22756,0.09436,1,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:2/2,Descanso/final,0.20484,0.16755,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:1/1,Descanso/final,0.16028,0.27778,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:X/X,Descanso/final,0.15456,0.1455,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:X/1,Descanso/final,0.09889,0.14991,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:1/X,Descanso/final,0.065,0.05467,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:1/2,Descanso/final,0.04595,0.02822,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:2/X,Descanso/final,0.03205,0.05203,0,1
+T1,2026-11-28,Gaziantep,Amedspor,htft:2/1,Descanso/final,0.01087,0.02998,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,goles_mas:1.5,Goles,0.85051,0.77201,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,goles_menos:1.5,Goles,0.14949,0.22799,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,goles_mas:2.5,Goles,0.64178,0.53697,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,goles_menos:2.5,Goles,0.35822,0.46303,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,goles_mas:3.5,Goles,0.42099,0.30898,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,goles_menos:3.5,Goles,0.57901,0.69102,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,btts_si,Ambos marcan,0.64774,0.54489,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,btts_no,Ambos marcan,0.35226,0.45511,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_mas:0.5,1er tiempo,0.73349,0.7231,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_menos:0.5,1er tiempo,0.26651,0.2769,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_mas:1.5,1er tiempo,0.37038,0.34921,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_menos:1.5,1er tiempo,0.62962,0.65079,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,tap_mas:8.5,Tiros a puerta,0.51362,0.5194,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,tap_menos:8.5,Tiros a puerta,0.48638,0.4806,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,tap_mas:9.5,Tiros a puerta,0.39499,0.40653,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,tap_menos:9.5,Tiros a puerta,0.60501,0.59347,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,tap_mas:10.5,Tiros a puerta,0.28224,0.29277,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,tap_menos:10.5,Tiros a puerta,0.71776,0.70723,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,cor_mas:8.5,Córners,0.57049,0.597,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,cor_menos:8.5,Córners,0.42951,0.403,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,cor_mas:9.5,Córners,0.46138,0.4903,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,cor_menos:9.5,Córners,0.53862,0.5097,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,cor_mas:10.5,Córners,0.34813,0.36949,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,cor_menos:10.5,Córners,0.65187,0.63051,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ama_mas:3.5,Amarillas,0.61388,0.63139,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ama_menos:3.5,Amarillas,0.38612,0.36861,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ama_mas:4.5,Amarillas,0.43267,0.45944,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ama_menos:4.5,Amarillas,0.56733,0.54056,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ama_mas:5.5,Amarillas,0.27806,0.30864,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ama_menos:5.5,Amarillas,0.72194,0.69136,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_l:-1.5,Hándicap,0.09819,0.22975,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_v:+1.5,Hándicap,0.90181,0.77025,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_l:+1.5,Hándicap,0.69264,0.86356,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_v:-1.5,Hándicap,0.30736,0.13644,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_l:-2.5,Hándicap,0.03445,0.10299,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_v:+2.5,Hándicap,0.96555,0.89701,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_l:+2.5,Hándicap,0.85604,0.94366,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,hc_v:-2.5,Hándicap,0.14396,0.05634,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,dnb_1,Empate no válido,0.29104,0.61176,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,dnb_2,Empate no válido,0.70896,0.38824,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gl_mas:0.5,Goles por equipo,0.73083,0.77729,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gl_menos:0.5,Goles por equipo,0.26917,0.22271,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gl_mas:1.5,Goles por equipo,0.37106,0.46479,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gl_menos:1.5,Goles por equipo,0.62894,0.53521,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gl_mas:2.5,Goles por equipo,0.14148,0.21743,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gl_menos:2.5,Goles por equipo,0.85852,0.78257,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gv_mas:0.5,Goles por equipo,0.87038,0.6919,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gv_menos:0.5,Goles por equipo,0.12962,0.3081,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gv_mas:1.5,Goles por equipo,0.60015,0.34419,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gv_menos:1.5,Goles por equipo,0.39985,0.65581,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gv_mas:2.5,Goles por equipo,0.32251,0.14085,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gv_menos:2.5,Goles por equipo,0.67749,0.85915,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gana_cero_1,Goles por equipo,0.08212,0.23239,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,gana_cero_2,Goles por equipo,0.22168,0.14701,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,par,Goles,0.52823,0.50792,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,impar,Goles,0.47177,0.49208,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:1-1,Marcador exacto,0.11158,0.11972,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:1-2,Marcador exacto,0.10073,0.06162,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:0-2,Marcador exacto,0.07299,0.04489,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:2-2,Marcador exacto,0.06828,0.04401,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:0-1,Marcador exacto,0.0668,0.0625,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:1-3,Marcador exacto,0.06467,0.02817,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:2-1,Marcador exacto,0.05484,0.09859,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,ms:0-0,Marcador exacto,0.04749,0.0757,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_1,1er tiempo,0.21833,0.36067,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_X,1er tiempo,0.37853,0.38977,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,1t_2,1er tiempo,0.40314,0.24956,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,2t_mas:0.5,2º tiempo,0.80717,0.77601,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,2t_menos:0.5,2º tiempo,0.19283,0.22399,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,2t_mas:1.5,2º tiempo,0.51804,0.48148,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,2t_menos:1.5,2º tiempo,0.48196,0.51852,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:2/2,Descanso/final,0.31889,0.16755,1,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:X/2,Descanso/final,0.15403,0.09436,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:1/1,Descanso/final,0.14266,0.27778,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:X/X,Descanso/final,0.11837,0.1455,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:X/1,Descanso/final,0.10614,0.14991,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:2/X,Descanso/final,0.05748,0.05203,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:1/X,Descanso/final,0.04568,0.05467,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:1/2,Descanso/final,0.02999,0.02822,0,1
+T1,2026-11-29,Eyupspor,Buyuksehyr,htft:2/1,Descanso/final,0.02678,0.02998,0,1
+T1,2026-11-29,Corum,Kocaelispor,goles_mas:1.5,Goles,0.754,0.77201,0,1
+T1,2026-11-29,Corum,Kocaelispor,goles_menos:1.5,Goles,0.246,0.22799,1,1
+T1,2026-11-29,Corum,Kocaelispor,goles_mas:2.5,Goles,0.49606,0.53697,0,1
+T1,2026-11-29,Corum,Kocaelispor,goles_menos:2.5,Goles,0.50394,0.46303,1,1
+T1,2026-11-29,Corum,Kocaelispor,goles_mas:3.5,Goles,0.27669,0.30898,0,1
+T1,2026-11-29,Corum,Kocaelispor,goles_menos:3.5,Goles,0.72331,0.69102,1,1
+T1,2026-11-29,Corum,Kocaelispor,btts_si,Ambos marcan,0.53879,0.54489,0,1
+T1,2026-11-29,Corum,Kocaelispor,btts_no,Ambos marcan,0.46121,0.45511,1,1
+T1,2026-11-29,Corum,Kocaelispor,1t_mas:0.5,1er tiempo,0.68549,0.7231,1,1
+T1,2026-11-29,Corum,Kocaelispor,1t_menos:0.5,1er tiempo,0.31451,0.2769,0,1
+T1,2026-11-29,Corum,Kocaelispor,1t_mas:1.5,1er tiempo,0.31401,0.34921,0,1
+T1,2026-11-29,Corum,Kocaelispor,1t_menos:1.5,1er tiempo,0.68599,0.65079,1,1
+T1,2026-11-29,Corum,Kocaelispor,tap_mas:8.5,Tiros a puerta,0.49393,0.5194,0,1
+T1,2026-11-29,Corum,Kocaelispor,tap_menos:8.5,Tiros a puerta,0.50607,0.4806,1,1
+T1,2026-11-29,Corum,Kocaelispor,tap_mas:9.5,Tiros a puerta,0.37632,0.40653,0,1
+T1,2026-11-29,Corum,Kocaelispor,tap_menos:9.5,Tiros a puerta,0.62368,0.59347,1,1
+T1,2026-11-29,Corum,Kocaelispor,tap_mas:10.5,Tiros a puerta,0.26618,0.29277,0,1
+T1,2026-11-29,Corum,Kocaelispor,tap_menos:10.5,Tiros a puerta,0.73382,0.70723,1,1
+T1,2026-11-29,Corum,Kocaelispor,cor_mas:8.5,Córners,0.55108,0.597,1,1
+T1,2026-11-29,Corum,Kocaelispor,cor_menos:8.5,Córners,0.44892,0.403,0,1
+T1,2026-11-29,Corum,Kocaelispor,cor_mas:9.5,Córners,0.44251,0.4903,0,1
+T1,2026-11-29,Corum,Kocaelispor,cor_menos:9.5,Córners,0.55749,0.5097,1,1
+T1,2026-11-29,Corum,Kocaelispor,cor_mas:10.5,Córners,0.3311,0.36949,0,1
+T1,2026-11-29,Corum,Kocaelispor,cor_menos:10.5,Córners,0.6689,0.63051,1,1
+T1,2026-11-29,Corum,Kocaelispor,ama_mas:3.5,Amarillas,0.60038,0.63139,1,1
+T1,2026-11-29,Corum,Kocaelispor,ama_menos:3.5,Amarillas,0.39962,0.36861,0,1
+T1,2026-11-29,Corum,Kocaelispor,ama_mas:4.5,Amarillas,0.4191,0.45944,1,1
+T1,2026-11-29,Corum,Kocaelispor,ama_menos:4.5,Amarillas,0.5809,0.54056,0,1
+T1,2026-11-29,Corum,Kocaelispor,ama_mas:5.5,Amarillas,0.26714,0.30864,0,1
+T1,2026-11-29,Corum,Kocaelispor,ama_menos:5.5,Amarillas,0.73286,0.69136,1,1
+T1,2026-11-29,Corum,Kocaelispor,hc_l:-1.5,Hándicap,0.22837,0.22975,0,1
+T1,2026-11-29,Corum,Kocaelispor,hc_v:+1.5,Hándicap,0.77163,0.77025,1,1
+T1,2026-11-29,Corum,Kocaelispor,hc_l:+1.5,Hándicap,0.8895,0.86356,1,1
+T1,2026-11-29,Corum,Kocaelispor,hc_v:-1.5,Hándicap,0.1105,0.13644,0,1
+T1,2026-11-29,Corum,Kocaelispor,hc_l:-2.5,Hándicap,0.09231,0.10299,0,1
+T1,2026-11-29,Corum,Kocaelispor,hc_v:+2.5,Hándicap,0.90769,0.89701,1,1
+T1,2026-11-29,Corum,Kocaelispor,hc_l:+2.5,Hándicap,0.96654,0.94366,1,1
+T1,2026-11-29,Corum,Kocaelispor,hc_v:-2.5,Hándicap,0.03346,0.05634,0,1
+T1,2026-11-29,Corum,Kocaelispor,dnb_1,Empate no válido,0.61681,0.61176,0,1
+T1,2026-11-29,Corum,Kocaelispor,dnb_2,Empate no válido,0.38319,0.38824,1,1
+T1,2026-11-29,Corum,Kocaelispor,gl_mas:0.5,Goles por equipo,0.77799,0.77729,0,1
+T1,2026-11-29,Corum,Kocaelispor,gl_menos:0.5,Goles por equipo,0.22201,0.22271,1,1
+T1,2026-11-29,Corum,Kocaelispor,gl_mas:1.5,Goles por equipo,0.44321,0.46479,0,1
+T1,2026-11-29,Corum,Kocaelispor,gl_menos:1.5,Goles por equipo,0.55679,0.53521,1,1
+T1,2026-11-29,Corum,Kocaelispor,gl_mas:2.5,Goles por equipo,0.19381,0.21743,0,1
+T1,2026-11-29,Corum,Kocaelispor,gl_menos:2.5,Goles por equipo,0.80619,0.78257,1,1
+T1,2026-11-29,Corum,Kocaelispor,gv_mas:0.5,Goles por equipo,0.67997,0.6919,1,1
+T1,2026-11-29,Corum,Kocaelispor,gv_menos:0.5,Goles por equipo,0.32003,0.3081,0,1
+T1,2026-11-29,Corum,Kocaelispor,gv_mas:1.5,Goles por equipo,0.31373,0.34419,0,1
+T1,2026-11-29,Corum,Kocaelispor,gv_menos:1.5,Goles por equipo,0.68627,0.65581,1,1
+T1,2026-11-29,Corum,Kocaelispor,gv_mas:2.5,Goles por equipo,0.10569,0.14085,0,1
+T1,2026-11-29,Corum,Kocaelispor,gv_menos:2.5,Goles por equipo,0.89431,0.85915,1,1
+T1,2026-11-29,Corum,Kocaelispor,gana_cero_1,Goles por equipo,0.2357,0.23239,0,1
+T1,2026-11-29,Corum,Kocaelispor,gana_cero_2,Goles por equipo,0.13768,0.14701,1,1
+T1,2026-11-29,Corum,Kocaelispor,par,Goles,0.53111,0.50792,0,1
+T1,2026-11-29,Corum,Kocaelispor,impar,Goles,0.46889,0.49208,1,1
+T1,2026-11-29,Corum,Kocaelispor,ms:1-1,Marcador exacto,0.13726,0.11972,0,1
+T1,2026-11-29,Corum,Kocaelispor,ms:1-0,Marcador exacto,0.09311,0.08979,0,1
+T1,2026-11-29,Corum,Kocaelispor,ms:2-1,Marcador exacto,0.08859,0.09859,0,1
+T1,2026-11-29,Corum,Kocaelispor,ms:0-0,Marcador exacto,0.08433,0.0757,0,1
+T1,2026-11-29,Corum,Kocaelispor,ms:2-0,Marcador exacto,0.07947,0.07042,0,1
+T1,2026-11-29,Corum,Kocaelispor,ms:0-1,Marcador exacto,0.07002,0.0625,1,1
+T1,2026-11-29,Corum,Kocaelispor,ms:1-2,Marcador exacto,0.06945,0.06162,0,1
+T1,2026-11-29,Corum,Kocaelispor,ms:2-2,Marcador exacto,0.05436,0.04401,0,1
+T1,2026-11-29,Corum,Kocaelispor,1t_1,1er tiempo,0.33371,0.36067,0,1
+T1,2026-11-29,Corum,Kocaelispor,1t_X,1er tiempo,0.46393,0.38977,0,1
+T1,2026-11-29,Corum,Kocaelispor,1t_2,1er tiempo,0.20236,0.24956,1,1
+T1,2026-11-29,Corum,Kocaelispor,2t_mas:0.5,2º tiempo,0.79003,0.77601,0,1
+T1,2026-11-29,Corum,Kocaelispor,2t_menos:0.5,2º tiempo,0.20997,0.22399,1,1
+T1,2026-11-29,Corum,Kocaelispor,2t_mas:1.5,2º tiempo,0.48738,0.48148,0,1
+T1,2026-11-29,Corum,Kocaelispor,2t_menos:1.5,2º tiempo,0.51262,0.51852,1,1
+T1,2026-11-29,Corum,Kocaelispor,htft:1/1,Descanso/final,0.26285,0.27778,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:X/1,Descanso/final,0.18328,0.14991,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:X/X,Descanso/final,0.15825,0.1455,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:2/2,Descanso/final,0.13194,0.16755,1,1
+T1,2026-11-29,Corum,Kocaelispor,htft:X/2,Descanso/final,0.12239,0.09436,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:1/X,Descanso/final,0.05066,0.05467,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:2/X,Descanso/final,0.04465,0.05203,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:2/1,Descanso/final,0.02576,0.02998,0,1
+T1,2026-11-29,Corum,Kocaelispor,htft:1/2,Descanso/final,0.0202,0.02822,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,goles_mas:1.5,Goles,0.83207,0.77201,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,goles_menos:1.5,Goles,0.16793,0.22799,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,goles_mas:2.5,Goles,0.61482,0.53697,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,goles_menos:2.5,Goles,0.38518,0.46303,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,goles_mas:3.5,Goles,0.39187,0.30898,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,goles_menos:3.5,Goles,0.60813,0.69102,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,btts_si,Ambos marcan,0.49048,0.54489,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,btts_no,Ambos marcan,0.50952,0.45511,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_mas:0.5,1er tiempo,0.73003,0.7231,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_menos:0.5,1er tiempo,0.26997,0.2769,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_mas:1.5,1er tiempo,0.36566,0.34921,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_menos:1.5,1er tiempo,0.63434,0.65079,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,tap_mas:8.5,Tiros a puerta,0.53497,0.5194,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,tap_menos:8.5,Tiros a puerta,0.46503,0.4806,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,tap_mas:9.5,Tiros a puerta,0.41612,0.40653,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,tap_menos:9.5,Tiros a puerta,0.58388,0.59347,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,tap_mas:10.5,Tiros a puerta,0.30118,0.29277,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,tap_menos:10.5,Tiros a puerta,0.69882,0.70723,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,cor_mas:8.5,Córners,0.58308,0.597,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,cor_menos:8.5,Córners,0.41692,0.403,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,cor_mas:9.5,Córners,0.47399,0.4903,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,cor_menos:9.5,Córners,0.52601,0.5097,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,cor_mas:10.5,Córners,0.35983,0.36949,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,cor_menos:10.5,Córners,0.64017,0.63051,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ama_mas:3.5,Amarillas,0.61984,0.63139,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ama_menos:3.5,Amarillas,0.38016,0.36861,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ama_mas:4.5,Amarillas,0.43886,0.45944,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ama_menos:4.5,Amarillas,0.56114,0.54056,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ama_mas:5.5,Amarillas,0.2832,0.30864,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ama_menos:5.5,Amarillas,0.7168,0.69136,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_l:-1.5,Hándicap,0.52821,0.22975,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_v:+1.5,Hándicap,0.47179,0.77025,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_l:+1.5,Hándicap,0.97566,0.86356,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_v:-1.5,Hándicap,0.02434,0.13644,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_l:-2.5,Hándicap,0.30631,0.10299,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_v:+2.5,Hándicap,0.69369,0.89701,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_l:+2.5,Hándicap,0.99488,0.94366,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,hc_v:-2.5,Hándicap,0.00512,0.05634,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,dnb_1,Empate no válido,0.90121,0.61176,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,dnb_2,Empate no válido,0.09879,0.38824,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gl_mas:0.5,Goles por equipo,0.91786,0.77729,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gl_menos:0.5,Goles por equipo,0.08214,0.22271,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gl_mas:1.5,Goles por equipo,0.70877,0.46479,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gl_menos:1.5,Goles por equipo,0.29123,0.53521,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gl_mas:2.5,Goles por equipo,0.4457,0.21743,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gl_menos:2.5,Goles por equipo,0.5543,0.78257,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gv_mas:0.5,Goles por equipo,0.52294,0.6919,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gv_menos:0.5,Goles por equipo,0.47706,0.3081,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gv_mas:1.5,Goles por equipo,0.16884,0.34419,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gv_menos:1.5,Goles por equipo,0.83116,0.65581,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gv_mas:2.5,Goles por equipo,0.03886,0.14085,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gv_menos:2.5,Goles por equipo,0.96114,0.85915,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gana_cero_1,Goles por equipo,0.43185,0.23239,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,gana_cero_2,Goles por equipo,0.03694,0.14701,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,par,Goles,0.50918,0.50792,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,impar,Goles,0.49082,0.49208,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:2-0,Marcador exacto,0.12545,0.07042,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:3-0,Marcador exacto,0.10108,0.04401,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:1-0,Marcador exacto,0.09704,0.08979,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:2-1,Marcador exacto,0.09506,0.09859,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:1-1,Marcador exacto,0.07768,0.11972,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:3-1,Marcador exacto,0.07659,0.04225,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:4-0,Marcador exacto,0.06108,0.01585,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,ms:4-1,Marcador exacto,0.04629,0.01673,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_1,1er tiempo,0.51298,0.36067,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_X,1er tiempo,0.35878,0.38977,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,1t_2,1er tiempo,0.12824,0.24956,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,2t_mas:0.5,2º tiempo,0.8012,0.77601,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,2t_menos:0.5,2º tiempo,0.1988,0.22399,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,2t_mas:1.5,2º tiempo,0.50686,0.48148,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,2t_menos:1.5,2º tiempo,0.49314,0.51852,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:1/1,Descanso/final,0.47807,0.27778,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:X/1,Descanso/final,0.22497,0.14991,1,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:X/X,Descanso/final,0.09625,0.1455,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:2/2,Descanso/final,0.05436,0.16755,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:2/1,Descanso/final,0.03763,0.02998,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:X/2,Descanso/final,0.03755,0.09436,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:2/X,Descanso/final,0.03625,0.05203,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:1/X,Descanso/final,0.02892,0.05467,0,1
+T1,2026-11-29,Fenerbahce,Erzurumspor,htft:1/2,Descanso/final,0.00598,0.02822,0,1
+T1,2026-11-30,Goztep,Trabzonspor,goles_mas:1.5,Goles,0.79869,0.77201,0,1
+T1,2026-11-30,Goztep,Trabzonspor,goles_menos:1.5,Goles,0.20131,0.22799,1,1
+T1,2026-11-30,Goztep,Trabzonspor,goles_mas:2.5,Goles,0.55906,0.53697,0,1
+T1,2026-11-30,Goztep,Trabzonspor,goles_menos:2.5,Goles,0.44094,0.46303,1,1
+T1,2026-11-30,Goztep,Trabzonspor,goles_mas:3.5,Goles,0.33525,0.30898,0,1
+T1,2026-11-30,Goztep,Trabzonspor,goles_menos:3.5,Goles,0.66475,0.69102,1,1
+T1,2026-11-30,Goztep,Trabzonspor,btts_si,Ambos marcan,0.59686,0.54489,0,1
+T1,2026-11-30,Goztep,Trabzonspor,btts_no,Ambos marcan,0.40314,0.45511,1,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_mas:0.5,1er tiempo,0.74109,0.7231,0,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_menos:0.5,1er tiempo,0.25891,0.2769,1,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_mas:1.5,1er tiempo,0.38118,0.34921,0,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_menos:1.5,1er tiempo,0.61882,0.65079,1,1
+T1,2026-11-30,Goztep,Trabzonspor,tap_mas:8.5,Tiros a puerta,0.54533,0.5194,1,1
+T1,2026-11-30,Goztep,Trabzonspor,tap_menos:8.5,Tiros a puerta,0.45467,0.4806,0,1
+T1,2026-11-30,Goztep,Trabzonspor,tap_mas:9.5,Tiros a puerta,0.42671,0.40653,1,1
+T1,2026-11-30,Goztep,Trabzonspor,tap_menos:9.5,Tiros a puerta,0.57329,0.59347,0,1
+T1,2026-11-30,Goztep,Trabzonspor,tap_mas:10.5,Tiros a puerta,0.31099,0.29277,1,1
+T1,2026-11-30,Goztep,Trabzonspor,tap_menos:10.5,Tiros a puerta,0.68901,0.70723,0,1
+T1,2026-11-30,Goztep,Trabzonspor,cor_mas:8.5,Córners,0.59132,0.597,1,1
+T1,2026-11-30,Goztep,Trabzonspor,cor_menos:8.5,Córners,0.40868,0.403,0,1
+T1,2026-11-30,Goztep,Trabzonspor,cor_mas:9.5,Córners,0.4824,0.4903,1,1
+T1,2026-11-30,Goztep,Trabzonspor,cor_menos:9.5,Córners,0.5176,0.5097,0,1
+T1,2026-11-30,Goztep,Trabzonspor,cor_mas:10.5,Córners,0.36777,0.36949,1,1
+T1,2026-11-30,Goztep,Trabzonspor,cor_menos:10.5,Córners,0.63223,0.63051,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ama_mas:3.5,Amarillas,0.63406,0.63139,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ama_menos:3.5,Amarillas,0.36594,0.36861,1,1
+T1,2026-11-30,Goztep,Trabzonspor,ama_mas:4.5,Amarillas,0.4541,0.45944,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ama_menos:4.5,Amarillas,0.5459,0.54056,1,1
+T1,2026-11-30,Goztep,Trabzonspor,ama_mas:5.5,Amarillas,0.29626,0.30864,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ama_menos:5.5,Amarillas,0.70374,0.69136,1,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_l:-1.5,Hándicap,0.18849,0.22975,0,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_v:+1.5,Hándicap,0.81151,0.77025,1,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_l:+1.5,Hándicap,0.83445,0.86356,1,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_v:-1.5,Hándicap,0.16555,0.13644,0,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_l:-2.5,Hándicap,0.07587,0.10299,0,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_v:+2.5,Hándicap,0.92413,0.89701,1,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_l:+2.5,Hándicap,0.94154,0.94366,1,1
+T1,2026-11-30,Goztep,Trabzonspor,hc_v:-2.5,Hándicap,0.05846,0.05634,0,1
+T1,2026-11-30,Goztep,Trabzonspor,dnb_1,Empate no válido,0.50408,0.61176,0,1
+T1,2026-11-30,Goztep,Trabzonspor,dnb_2,Empate no válido,0.49592,0.38824,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gl_mas:0.5,Goles por equipo,0.77127,0.77729,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gl_menos:0.5,Goles por equipo,0.22873,0.22271,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gl_mas:1.5,Goles por equipo,0.4333,0.46479,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gl_menos:1.5,Goles por equipo,0.5667,0.53521,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gl_mas:2.5,Goles por equipo,0.18842,0.21743,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gl_menos:2.5,Goles por equipo,0.81158,0.78257,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gv_mas:0.5,Goles por equipo,0.76253,0.6919,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gv_menos:0.5,Goles por equipo,0.23747,0.3081,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gv_mas:1.5,Goles por equipo,0.42031,0.34419,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gv_menos:1.5,Goles por equipo,0.57969,0.65581,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gv_mas:2.5,Goles por equipo,0.17147,0.14085,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gv_menos:2.5,Goles por equipo,0.82853,0.85915,1,1
+T1,2026-11-30,Goztep,Trabzonspor,gana_cero_1,Goles por equipo,0.17209,0.23239,0,1
+T1,2026-11-30,Goztep,Trabzonspor,gana_cero_2,Goles por equipo,0.16336,0.14701,1,1
+T1,2026-11-30,Goztep,Trabzonspor,par,Goles,0.52456,0.50792,0,1
+T1,2026-11-30,Goztep,Trabzonspor,impar,Goles,0.47544,0.49208,1,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:1-1,Marcador exacto,0.12742,0.11972,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:1-2,Marcador exacto,0.08735,0.06162,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:2-1,Marcador exacto,0.07914,0.09859,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:0-1,Marcador exacto,0.07121,0.0625,1,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:1-0,Marcador exacto,0.06591,0.08979,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:0-0,Marcador exacto,0.06537,0.0757,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:2-2,Marcador exacto,0.06226,0.04401,0,1
+T1,2026-11-30,Goztep,Trabzonspor,ms:2-0,Marcador exacto,0.05852,0.07042,0,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_1,1er tiempo,0.3963,0.36067,0,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_X,1er tiempo,0.36777,0.38977,1,1
+T1,2026-11-30,Goztep,Trabzonspor,1t_2,1er tiempo,0.23593,0.24956,0,1
+T1,2026-11-30,Goztep,Trabzonspor,2t_mas:0.5,2º tiempo,0.77276,0.77601,1,1
+T1,2026-11-30,Goztep,Trabzonspor,2t_menos:0.5,2º tiempo,0.22724,0.22399,0,1
+T1,2026-11-30,Goztep,Trabzonspor,2t_mas:1.5,2º tiempo,0.46043,0.48148,0,1
+T1,2026-11-30,Goztep,Trabzonspor,2t_menos:1.5,2º tiempo,0.53957,0.51852,1,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:1/1,Descanso/final,0.30019,0.27778,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:2/2,Descanso/final,0.17905,0.16755,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:X/X,Descanso/final,0.13725,0.1455,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:X/2,Descanso/final,0.12122,0.09436,1,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:X/1,Descanso/final,0.1093,0.14991,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:1/X,Descanso/final,0.06718,0.05467,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:2/X,Descanso/final,0.04066,0.05203,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:1/2,Descanso/final,0.02893,0.02822,0,1
+T1,2026-11-30,Goztep,Trabzonspor,htft:2/1,Descanso/final,0.01621,0.02998,0,1
+T1,2026-11-30,Besiktas,Galatasaray,goles_mas:1.5,Goles,0.80216,0.77201,1,1
+T1,2026-11-30,Besiktas,Galatasaray,goles_menos:1.5,Goles,0.19784,0.22799,0,1
+T1,2026-11-30,Besiktas,Galatasaray,goles_mas:2.5,Goles,0.56418,0.53697,0,1
+T1,2026-11-30,Besiktas,Galatasaray,goles_menos:2.5,Goles,0.43582,0.46303,1,1
+T1,2026-11-30,Besiktas,Galatasaray,goles_mas:3.5,Goles,0.34026,0.30898,0,1
+T1,2026-11-30,Besiktas,Galatasaray,goles_menos:3.5,Goles,0.65974,0.69102,1,1
+T1,2026-11-30,Besiktas,Galatasaray,btts_si,Ambos marcan,0.60346,0.54489,1,1
+T1,2026-11-30,Besiktas,Galatasaray,btts_no,Ambos marcan,0.39654,0.45511,0,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_mas:0.5,1er tiempo,0.71427,0.7231,1,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_menos:0.5,1er tiempo,0.28573,0.2769,0,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_mas:1.5,1er tiempo,0.34554,0.34921,1,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_menos:1.5,1er tiempo,0.65446,0.65079,0,1
+T1,2026-11-30,Besiktas,Galatasaray,tap_mas:8.5,Tiros a puerta,0.55684,0.5194,0,1
+T1,2026-11-30,Besiktas,Galatasaray,tap_menos:8.5,Tiros a puerta,0.44316,0.4806,1,1
+T1,2026-11-30,Besiktas,Galatasaray,tap_mas:9.5,Tiros a puerta,0.43875,0.40653,0,1
+T1,2026-11-30,Besiktas,Galatasaray,tap_menos:9.5,Tiros a puerta,0.56125,0.59347,1,1
+T1,2026-11-30,Besiktas,Galatasaray,tap_mas:10.5,Tiros a puerta,0.32239,0.29277,0,1
+T1,2026-11-30,Besiktas,Galatasaray,tap_menos:10.5,Tiros a puerta,0.67761,0.70723,1,1
+T1,2026-11-30,Besiktas,Galatasaray,cor_mas:8.5,Córners,0.6025,0.597,0,1
+T1,2026-11-30,Besiktas,Galatasaray,cor_menos:8.5,Córners,0.3975,0.403,1,1
+T1,2026-11-30,Besiktas,Galatasaray,cor_mas:9.5,Córners,0.49401,0.4903,0,1
+T1,2026-11-30,Besiktas,Galatasaray,cor_menos:9.5,Córners,0.50599,0.5097,1,1
+T1,2026-11-30,Besiktas,Galatasaray,cor_mas:10.5,Córners,0.37894,0.36949,0,1
+T1,2026-11-30,Besiktas,Galatasaray,cor_menos:10.5,Córners,0.62106,0.63051,1,1
+T1,2026-11-30,Besiktas,Galatasaray,ama_mas:3.5,Amarillas,0.64126,0.63139,1,1
+T1,2026-11-30,Besiktas,Galatasaray,ama_menos:3.5,Amarillas,0.35874,0.36861,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ama_mas:4.5,Amarillas,0.46208,0.45944,1,1
+T1,2026-11-30,Besiktas,Galatasaray,ama_menos:4.5,Amarillas,0.53792,0.54056,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ama_mas:5.5,Amarillas,0.30335,0.30864,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ama_menos:5.5,Amarillas,0.69665,0.69136,1,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_l:-1.5,Hándicap,0.1624,0.22975,0,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_v:+1.5,Hándicap,0.8376,0.77025,1,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_l:+1.5,Hándicap,0.80469,0.86356,1,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_v:-1.5,Hándicap,0.19531,0.13644,0,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_l:-2.5,Hándicap,0.06095,0.10299,0,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_v:+2.5,Hándicap,0.93905,0.89701,1,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_l:+2.5,Hándicap,0.92492,0.94366,1,1
+T1,2026-11-30,Besiktas,Galatasaray,hc_v:-2.5,Hándicap,0.07508,0.05634,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gl_mas:0.5,Goles por equipo,0.7563,0.77729,1,1
+T1,2026-11-30,Besiktas,Galatasaray,gl_menos:0.5,Goles por equipo,0.2437,0.22271,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gl_mas:1.5,Goles por equipo,0.41153,0.46479,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gl_menos:1.5,Goles por equipo,0.58847,0.53521,1,1
+T1,2026-11-30,Besiktas,Galatasaray,gl_mas:2.5,Goles por equipo,0.1703,0.21743,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gl_menos:2.5,Goles por equipo,0.8297,0.78257,1,1
+T1,2026-11-30,Besiktas,Galatasaray,gv_mas:0.5,Goles por equipo,0.78461,0.6919,1,1
+T1,2026-11-30,Besiktas,Galatasaray,gv_menos:0.5,Goles por equipo,0.21539,0.3081,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gv_mas:1.5,Goles por equipo,0.45316,0.34419,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gv_menos:1.5,Goles por equipo,0.54684,0.65581,1,1
+T1,2026-11-30,Besiktas,Galatasaray,gv_mas:2.5,Goles por equipo,0.19746,0.14085,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gv_menos:2.5,Goles por equipo,0.80254,0.85915,1,1
+T1,2026-11-30,Besiktas,Galatasaray,gana_cero_1,Goles por equipo,0.15238,0.23239,0,1
+T1,2026-11-30,Besiktas,Galatasaray,gana_cero_2,Goles por equipo,0.18069,0.14701,0,1
+T1,2026-11-30,Besiktas,Galatasaray,par,Goles,0.52265,0.50792,1,1
+T1,2026-11-30,Besiktas,Galatasaray,impar,Goles,0.47735,0.49208,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:1-1,Marcador exacto,0.12498,0.11972,1,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:1-2,Marcador exacto,0.08958,0.06162,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:2-1,Marcador exacto,0.07769,0.09859,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:0-1,Marcador exacto,0.07237,0.0625,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:0-0,Marcador exacto,0.06301,0.0757,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:1-0,Marcador exacto,0.06251,0.08979,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:2-2,Marcador exacto,0.06234,0.04401,0,1
+T1,2026-11-30,Besiktas,Galatasaray,ms:0-2,Marcador exacto,0.0617,0.04489,0,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_1,1er tiempo,0.2557,0.36067,0,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_X,1er tiempo,0.41714,0.38977,1,1
+T1,2026-11-30,Besiktas,Galatasaray,1t_2,1er tiempo,0.32716,0.24956,0,1
+T1,2026-11-30,Besiktas,Galatasaray,2t_mas:0.5,2º tiempo,0.79517,0.77601,0,1
+T1,2026-11-30,Besiktas,Galatasaray,2t_menos:0.5,2º tiempo,0.20483,0.22399,1,1
+T1,2026-11-30,Besiktas,Galatasaray,2t_mas:1.5,2º tiempo,0.49612,0.48148,0,1
+T1,2026-11-30,Besiktas,Galatasaray,2t_menos:1.5,2º tiempo,0.50388,0.51852,1,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:2/2,Descanso/final,0.23461,0.16755,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:1/1,Descanso/final,0.18943,0.27778,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:X/1,Descanso/final,0.14692,0.14991,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:X/X,Descanso/final,0.14007,0.1455,1,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:X/2,Descanso/final,0.13015,0.09436,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:2/X,Descanso/final,0.06063,0.05203,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:1/X,Descanso/final,0.04487,0.05467,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:2/1,Descanso/final,0.03192,0.02998,0,1
+T1,2026-11-30,Besiktas,Galatasaray,htft:1/2,Descanso/final,0.02139,0.02822,0,1
