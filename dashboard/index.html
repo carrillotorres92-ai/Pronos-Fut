@@ -764,6 +764,13 @@ span.lx-crest { border-radius: 50%; background: var(--color-bg); border: 1px sol
   </section>
 
   <section id="pronosticos" class="lx-combos" hidden>
+    <section class="lx-card" id="alta-confianza">
+      <h2>Alta confianza</h2>
+      <p class="lx-note lx-wide">Una selección por partido con 80% a 90% de probabilidad que además supera lo típico de su liga (en Liga MX, MLS, Argentina, Bélgica y Premier, el resultado y la doble oportunidad necesitan 85%). En la prueba con dos años de partidos que el modelo no había visto acertó 84.6% prometiendo 84.1%. Sin Austria ni Copa del Rey (prometían de más) ni partidos «solo modelo». Acertar mucho paga poco: la cuota justa media es 1.19. Son probabilidades, no consejos de apuesta.</p>
+      <div class="lx-combo-kpis" id="lx-ac-real" data-source="rendimiento"></div>
+      <div class="lx-table-wrap" id="lx-ac" data-source="partidos"></div>
+    </section>
+
     <section class="lx-card" id="recomendaciones">
       <h2>Recomendaciones</h2>
       <p class="lx-note lx-wide">Hasta dos selecciones por partido, con la misma regla del «Mejor pronóstico» del sitio: de 55% a 85% de probabilidad, primero las que superan por 3 puntos o más a lo típico de su liga. El círculo es la confianza (probabilidad del modelo y el mercado). Abajo, la evidencia: el promedio del dato que decide la selección, en cuántos de sus últimos 10 partidos se cumplió para cada equipo (visto desde ese equipo: para «Barcelona: más de 1.5 goles», el rival cuenta cuántas veces recibió 2 o más) y en sus enfrentamientos directos. Verde 70% o más, naranja 50–70%, rojo menos de 50%. Cuota justa = 1 ÷ probabilidad; la de la casa y el valor esperado (EV) solo existen en el resultado 1X2. «+» la suma a «Mi lista»; ▦ abre el partido. Son probabilidades, no consejos de apuesta.</p>
@@ -1225,6 +1232,7 @@ dash.calc('por_liga', {
       kpi(d3.format('.4f')(Number(r.rps_base)), 'rps_base', 'RPS línea base', 'B'),
       r.rps_mercado == null ? null : kpi(d3.format('.4f')(Number(r.rps_mercado)), 'rps_mercado', 'RPS mercado (cierre)', '$'),
       Number(r.rec_partidos) > 0 ? kpi(pct(Number(r.rec_acierto)), 'rec_acierto', 'recomendaciones cumplidas', '✓') : null,
+      Number(r.ac_partidos) > 0 ? kpi(pct(Number(r.ac_acierto)), 'ac_acierto', 'alta confianza cumplidas', '★') : null,
       r.cor_mae == null ? null : kpi(dec(Number(r.cor_mae)), 'cor_mae', 'error medio en córners', '⚑'),
     ].filter(Boolean));
     if (Number(r.partidos) < 100) box.append(el('p', 'lx-note', 'Con menos de 100 partidos estas cifras todavía varían mucho por azar.'));
@@ -1730,6 +1738,46 @@ dash.calc('por_liga', {
       n.append(mark(el('p', 'lx-news', p.eliminatoria), 'partidos', 'eliminatoria', where));
       box.append(n);
     }
+    if (p.alta_confianza) {
+      const n = card('Alta confianza', 'La selección de 80% a 90% de este partido que más supera lo típico de su liga. Acertar mucho paga poco: cuota justa = 1 ÷ probabilidad.', 'alta_confianza');
+      const d = el('div', 'lx-mk');
+      const f = el('div');
+      const b = el('b');
+      b.append(mark(el('span', null, pct(Number(p.p_alta_confianza))), 'partidos', 'p_alta_confianza', where));
+      f.append(b, mark(el('span', null, p.alta_confianza + ' · cuota justa ' + dec2(1 / Number(p.p_alta_confianza))), 'partidos', 'alta_confianza', where));
+      d.append(f);
+      n.append(d);
+      box.append(n);
+    }
+    if (p.perfil_texto || p.perfil_liga) {
+      const n = plegar(card('Perfil del partido', 'Cómo juega cada equipo en los últimos 12 meses (posesión, pases, balones largos, centros, tiros, córners, faltas y tarjetas por partido). Es contexto: no cambia las probabilidades.', 'perfil'));
+      if (p.perfil_texto) n.append(mark(el('p', 'lx-news', p.perfil_texto), 'partidos', 'perfil_texto', where));
+      if (p.perfil_liga) n.append(mark(el('p', 'lx-note', 'La liga: ' + p.perfil_liga + '.'), 'partidos', 'perfil_liga', where));
+      const filas = [['Posesión', 'posesion', (v) => d3.format('.0f')(v) + '%'], ['Pases', 'pases', d3.format('.0f')],
+        ['Precisión de pase', 'prec_pase', pct], ['Balones largos', 'pct_largos', pct], ['Centros', 'centros', d3.format('.1f')],
+        ['Tiros', 'tiros', d3.format('.1f')], ['Córners', 'corners', d3.format('.1f')], ['Faltas', 'faltas', d3.format('.1f')],
+        ['Amarillas', 'amarillas', d3.format('.1f')]];
+      const t = el('table', 'lx-table');
+      const hd = el('tr');
+      [' ', p.local, p.visitante].forEach((h) => hd.append(el('th', null, h)));
+      t.append(hd);
+      filas.forEach(([lab, k, fm]) => {
+        const a = p['pf_' + k + '_local'], v = p['pf_' + k + '_visita'];
+        if ((a == null || a === '') && (v == null || v === '')) return;
+        const tr = el('tr');
+        tr.append(el('td', null, lab));
+        [['local', a], ['visita', v]].forEach(([lado, x]) => {
+          const td = el('td');
+          td.append(mark(el('span', null, x == null || x === '' ? '—' : fm(Number(x))), 'partidos', 'pf_' + k + '_' + lado, where));
+          tr.append(td);
+        });
+        t.append(tr);
+      });
+      const wrap = el('div', 'lx-table-wrap');
+      wrap.append(t);
+      n.append(wrap);
+      box.append(n);
+    }
   }
 
   // ---- Pronósticos: recomendación por partido, constructor y mi lista ----
@@ -1814,6 +1862,64 @@ dash.calc('por_liga', {
     dash.setLink('p-' + r.id);
     draw();
     window.scrollTo({ top: 0, behavior: quieto.matches ? 'auto' : 'smooth' });
+  }
+
+  // Alta confianza (3-dic-2026): selección de 80–90% por partido (scripts/confianza.py)
+  function drawAltaConfianza(P, R) {
+    const caja = document.getElementById('lx-ac');
+    const kp = document.getElementById('lx-ac-real');
+    if (!caja || !kp) return;
+    caja.replaceChildren();
+    kp.replaceChildren();
+    if (R.status === 'ok') {
+      const tot = R.data.find((x) => x.liga === 'Todas') || (R.data.length === 1 ? R.data[0] : null);
+      if (tot && Number(tot.ac_partidos) > 0) {
+        const w = 'liga=' + encodeURIComponent(tot.liga);
+        const k = (val, field, label) => {
+          const d = el('div', 'lx-kpi');
+          d.append(mark(el('b', null, val), 'rendimiento', field, w), el('span', null, label));
+          return d;
+        };
+        kp.append(k(d3.format(',')(Number(tot.ac_partidos)), 'ac_partidos', 'de alta confianza ya jugadas'),
+          k(pct(Number(tot.ac_acierto)), 'ac_acierto', 'se cumplieron'),
+          k(pct(Number(tot.ac_prob_media)), 'ac_prob_media', 'probabilidad media anunciada'));
+      } else {
+        kp.append(el('p', 'lx-note', 'Rendimiento en vivo: se mide desde las publicadas el 3 de diciembre de 2026.'));
+      }
+    }
+    if (P.status !== 'ok') { caja.classList.add('dash-skeleton'); return; }
+    caja.classList.remove('dash-skeleton');
+    const filas = P.data.filter((p) => p.alta_confianza)
+      .sort((a, b) => String(a.fecha).localeCompare(String(b.fecha)) || String(a.hora || '').localeCompare(String(b.hora || '')));
+    if (!filas.length) { caja.append(el('p', 'lx-note', 'No hay selecciones de alta confianza en los partidos publicados.')); return; }
+    const t = el('table', 'lx-table');
+    const hd = el('tr');
+    ['Partido', 'Selección', 'Probabilidad', 'Cuota justa', ''].forEach((h) => hd.append(el('th', null, h)));
+    t.append(el('thead'));
+    t.firstChild.append(hd);
+    const tb = el('tbody');
+    filas.forEach((p) => {
+      const w = 'id=' + p.id;
+      const tr = el('tr');
+      const td0 = el('td');
+      td0.append(el('span', null, p.local + ' – ' + p.visitante),
+        el('small', null, p.liga + ' · ' + fmtFecha(p.fecha) + (p.hora ? ' · ' + p.hora : '')));
+      const ver = el('button', 'lx-rc-ico', '▦');
+      ver.type = 'button';
+      ver.setAttribute('aria-label', 'Ver el pronóstico completo del partido');
+      ver.addEventListener('click', () => verPartido(p));
+      const td4 = el('td');
+      td4.append(ver);
+      const pr = Number(p.p_alta_confianza);
+      const tdS = el('td');
+      tdS.append(mark(el('span', null, p.alta_confianza), 'partidos', 'alta_confianza', w), el('small', null, p.grupo_alta_confianza || ''));
+      const tdP = el('td');
+      tdP.append(mark(el('b', null, pct(pr)), 'partidos', 'p_alta_confianza', w));
+      tr.append(td0, tdS, tdP, el('td', null, pr > 0 ? dec2(1 / pr) : '—'), td4);
+      tb.append(tr);
+    });
+    t.append(tb);
+    caja.append(t);
   }
 
   function drawRec(Mk, R) {
@@ -2879,6 +2985,7 @@ dash.calc('por_liga', {
       take.classList.remove('dash-skeleton');
       take.textContent = 'Recomendaciones con su evidencia, generador de parlays y tu propia lista con cualquier estimación del modelo. Probabilidades, no certezas.';
       const Mk = dash.data('mercados');
+      drawAltaConfianza(P, dash.data('rendimiento'));
       drawRec(Mk, dash.data('rendimiento'));
       drawGenerador();
       drawConstructor(P, Mk);

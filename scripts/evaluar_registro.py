@@ -144,7 +144,9 @@ def evaluate(log: pd.DataFrame) -> pd.DataFrame:
                    "o25_p": r.over_2_5, "o25": int(r.hg + r.ag > 2.5),
                    "btts_p": r.get("btts", np.nan), "btts": int(r.hg > 0 and r.ag > 0),
                    "rec_ok": settle(r.get("rec_codigo"), r), "rec_prob": r.get("rec_prob", np.nan),
-                   "rec_mercado": r.get("rec_mercado"), "codigo": code, "local": r.local, "visitante": r.visitante,
+                   "rec_mercado": r.get("rec_mercado"),
+                   "ac_ok": settle(r.get("ac_codigo"), r), "ac_prob": r.get("ac_prob", np.nan),
+                   "ac_mercado": r.get("ac_mercado"), "codigo": code, "local": r.local, "visitante": r.visitante,
                    "hg": int(r.hg), "ag": int(r.ag), "fuente": r.get("fuente"), "fecha_prediccion": r.fecha_prediccion,
                    "xg": r.get("xg_l", np.nan) + r.get("xg_v", np.nan)}
             # noticias (3-dic-2026): probabilidad con y sin el delta, también en sombra con cuotas
@@ -178,6 +180,10 @@ def summarize(E: pd.DataFrame) -> list[dict]:
         row["rec_partidos"] = int(len(rec))
         row["rec_acierto"] = round(float(rec.rec_ok.mean()), 4) if len(rec) else None
         row["rec_prob_media"] = round(float(rec.rec_prob.mean()), 4) if len(rec) else None
+        ac = g.dropna(subset=["ac_ok"]) if "ac_ok" in g else g.iloc[:0]  # Alta confianza (3-dic-2026)
+        row["ac_partidos"] = int(len(ac))
+        row["ac_acierto"] = round(float(ac.ac_ok.mean()), 4) if len(ac) else None
+        row["ac_prob_media"] = round(float(ac.ac_prob.mean()), 4) if len(ac) else None
         for k in STAT_TOT:
             col = f"{k}_err"
             row[f"{k}_mae"] = round(float(g[col].mean()), 2) if col in g and g[col].notna().any() else None
@@ -213,7 +219,10 @@ def rows_export(E: pd.DataFrame) -> list[dict]:
                "p_ambos": num(r.btts_p), "ambos": int(r.btts),
                "brier_ambos": num((r.btts_p - r.btts) ** 2) if pd.notna(r.btts_p) else None,
                "recomendacion": r.rec_mercado if isinstance(r.rec_mercado, str) else None,
-               "p_recomendacion": num(r.rec_prob), "recomendacion_ok": None if pd.isna(r.rec_ok) else int(r.rec_ok)}
+               "p_recomendacion": num(r.rec_prob), "recomendacion_ok": None if pd.isna(r.rec_ok) else int(r.rec_ok),
+               "alta_confianza": r.get("ac_mercado") if isinstance(r.get("ac_mercado"), str) else None,
+               "p_alta_confianza": num(r.get("ac_prob")),
+               "alta_confianza_ok": None if pd.isna(r.get("ac_ok", np.nan)) else int(r.get("ac_ok"))}
         for k in STAT_TOT:
             row[f"{k}_esperado"] = num(r.get(f"{k}_e"), 2)
             row[f"{k}_real"] = num(r.get(f"{k}_real"), 0)

@@ -47,6 +47,8 @@ import jugadores as J
 import recalibracion as RECAL
 import noticias as NOT
 import eliminatorias as ELIM
+import confianza as CONF
+import perfil_partido as PERF
 
 LABEL = {"MEX": "Liga MX", "SP1": "LaLiga", "E0": "Premier League", "I1": "Serie A", "D1": "Bundesliga",
          "F1": "Ligue 1", "N1": "Eredivisie", "P1": "Primeira Liga", "UCL": "Champions League", "UEL": "Europa League", "UECL": "Conference League", "USA": "MLS",
@@ -650,19 +652,40 @@ def main():
                 row[f"esc{k}_prob"] = aj[idx[e["escenario"]]]
                 row[f"esc{k}_prob_marcador"] = e["prob_marcador"]
             # faltas: solo análisis interno (registro); no se publican en el dashboard
-            partidos.append({k: (round(v, 4) if isinstance(v, float) else v) for k, v in row.items()
-                             if k not in FALTAS_INTERNAS})
+            # perfil del partido (3-dic-2026): estilo de ambos equipos y rasgos de la liga; solo contexto
+            try:
+                pf = PERF.perfil(code, to_es.get(r.home, r.home), to_es.get(r.away, r.away), row["local"],
+                                 row["visitante"], DATA_DIR)
+            except Exception as e:  # nunca frena la exportación
+                pf = None
+                print(f"  (perfil no disponible: {e})")
+            if pf:
+                row["perfil_texto"] = pf["texto"]
+                row["perfil_liga"] = ", ".join(pf["liga"])
+                for lado in ("local", "visita"):
+                    for k in ("posesion", "pases", "prec_pase", "pct_largos", "centros", "tiros", "corners",
+                              "faltas", "amarillas", "estilo"):
+                        row[f"pf_{k}_{lado}"] = (pf[lado] or {}).get(k)
             sels = market_rows(mm, p, aj, odds if mkt else (None,) * 3, row["local"], row["visitante"], delta_recal)
             if solo_modelo:  # selección sin cuotas: el modelo es poco fiable entre selecciones, no se recomienda nada
                 for s in sels:
                     s["recomendada"] = False
+            # Alta confianza (3-dic-2026): una selección de 80–90 % por partido (confianza.py)
+            ac = CONF.elegir(sels, code, solo_modelo)
+            for s in sels:
+                s["alta_confianza"] = s is ac
+            if ac:
+                row.update(alta_confianza=ac["mercado"], p_alta_confianza=ac["prob"], grupo_alta_confianza=ac["grupo"])
+            partidos.append({k: (round(v, 4) if isinstance(v, float) else v) for k, v in row.items()
+                             if k not in FALTAS_INTERNAS})
             for s in sels:
                 mercados.append({"sel": f"{pid}|{s['codigo']}", "id": pid, "liga": nombre, "fecha": row["fecha"],
                                  "hora": row["hora"],
                                  "partido": f"{row['local']} – {row['visitante']}", "grupo": s["grupo"],
                                  "mercado": s["mercado"], "prob": round(s["prob"], 4), "base": round(s["base"], 4),
                                  "cuota_justa": round(1 / s["prob"], 2) if s["prob"] > 0 else None,
-                                 "cuota": s["cuota"], "recomendada": s["recomendada"]})
+                                 "cuota": s["cuota"], "recomendada": s["recomendada"],
+                                 "alta_confianza": s["alta_confianza"]})
             if st_j is not None:
                 e_sot = p["tiros_puerta"]["exp"] if "tiros_puerta" in p else (p["xg"][0] * r_sot, p["xg"][1] * r_sot)
                 for lado, team, pretty, eg, es, opp in ((0, r.home, row["local"], p["xg"][0], e_sot[0], e_sot[1]),
@@ -704,7 +727,7 @@ def main():
                                              "partido": f"{row['local']} – {row['visitante']}", "grupo": "Jugadores",
                                              "mercado": txt, "prob": round(float(pr), 4), "base": None,
                                              "cuota_justa": round(1 / pr, 2) if pr > 0 else None, "cuota": None,
-                                             "recomendada": False})
+                                             "recomendada": False, "alta_confianza": False})
             rec = next((s for s in sels if s["recomendada"]), None)
             tot = lambda k: sum(p[k]["exp"]) if k in p else None
             registro.append({
@@ -719,6 +742,8 @@ def main():
                 "cuota_l": odds[0], "cuota_e": odds[1], "cuota_v": odds[2],
                 "rec_codigo": rec["codigo"] if rec else None, "rec_mercado": rec["mercado"] if rec else None,
                 "rec_prob": rec["prob"] if rec else None, "rec_base": rec["base"] if rec else None,
+                "ac_codigo": ac["codigo"] if ac else None, "ac_mercado": ac["mercado"] if ac else None,
+                "ac_prob": ac["prob"] if ac else None, "ac_base": ac["base"] if ac else None,
                 "tap_e": tot("tiros_puerta"), "cor_e": tot("corners"), "fal_e": tot("faltas"),
                 "ama_e": tot("amarillas"), "g1t_e": sum(m["xg_1t"]) if m else None,
                 "arbitro": arbitro, "arbitro_faltas": ref_info["factor"] if ref_info else None,
