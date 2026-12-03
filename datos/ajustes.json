@@ -111,9 +111,9 @@
    }
   ],
   "estado": "probable",
-  "fuente": "TUDN https://www.tudn.com/futbol/liga-mx/monterrey-puede-tener-ocho-bajas-para-juego-de-ida-de-las-semifinales-ante-chivas",
-  "publicado": "2026-12-01",
-  "nota": "Rayados sin Andrada, Pineda, Erick Aguirre y Guzmán; Cuypers en duda y Orellano, Ocampos y Rossi por pruebas. Chivas sin Bryan González."
+  "fuente": "Excélsior https://www.excelsior.com.mx/deportes/rayados-es-hospital-tendra-5-bajas-para-ida-semifinales-chivas",
+  "publicado": "2026-12-03",
+  "nota": "Rayados sin Andrada (operado, resto del año), Pineda, Erick Aguirre y Guzmán; Cuypers en duda hasta el último minuto; Orellano y Rossi no serían titulares. Chivas sin Bryan González."
  },
  {
   "liga": "E0",
@@ -121,9 +121,9 @@
   "visitante": "Fulham",
   "bajas": [],
   "estado": "duda",
-  "fuente": "Tottenham Hotspur https://www.tottenhamhotspur.com/news/1269721/team-news-bergvall-tosin-available-maddison-latest-ahead-of-fulham",
+  "fuente": "Spurs Web https://www.spurs-web.com/spurs-news/tottenham-injury-update-for-fulham-clash-three-out-maddison-doubt-two-returns/",
   "publicado": "2026-12-02",
-  "nota": "De Zerbi recupera a Bergvall y Tosin; Maddison por valorar. Las bajas de Fulham varían según la fuente."
+  "nota": "De Zerbi recupera a Bergvall y Tosin; Maddison en duda tras 71 minutos ante Sunderland; Savio, Mudryk y Tel fuera."
  },
  {
   "liga": "D1",
@@ -151,10 +151,10 @@
   "local": "Bologna",
   "visitante": "Roma",
   "bajas": [],
-  "estado": "duda",
-  "fuente": "Diretta https://www.diretta.it/news/calcio-serie-a-bologna-roma-dove-vedere-la-partita-probabili-formazioni-e-quote/x2wf6aLj/",
+  "estado": "confirmada",
+  "fuente": "Fantacalcio https://www.fantacalcio.it/news/calcio-italia/03_12_2026/bologna-roma-conferenza-stampa-prepartita-gasperini-501493",
   "publicado": "2026-12-03",
-  "nota": "Malen en duda por un golpe en el tobillo; Pellegrini y Holm, bajas largas. Miranda y De Silvestri por valorar."
+  "nota": "Gasperini: Malen debería estar pese al corte en el talón; Koné sale de una gripe. Pellegrini y Holm, bajas largas."
  },
  {
   "liga": "F1",
@@ -202,26 +202,6 @@
   "fuente": "Türkiye Gazetesi https://www.turkiyegazetesi.com.tr/spor/samsunsporun-konugu-besiktas-3-sakat-var-6-oyuncu-da-ceza-sinirinda-1784908",
   "publicado": "2026-12-03",
   "nota": "Samsunspor sin Celil Yüksel; Fatih Kaya estaría listo. Del lado de Beşiktaş no hay parte reciente confiable."
- },
- {
-  "liga": "SAU",
-  "local": "Al Shabab",
-  "visitante": "Al Ettifaq",
-  "bajas": [],
-  "estado": "duda",
-  "fuente": "africasoccer.com https://africasoccer.com/yannick-carrasco-returns-to-al-shabab-squad-for-al-ettifaq-clash/",
-  "publicado": "2026-12-03",
-  "nota": "Regresa Carrasco con Al Shabab; el parte de Al Ettifaq (Dembélé, Larsson, Al-Otaibi) se contradice."
- },
- {
-  "liga": "SAU",
-  "local": "Al Taawoun",
-  "visitante": "Abha",
-  "bajas": [],
-  "estado": "duda",
-  "fuente": "ysscores https://www.ysscores.com/en/news/14111699/abha-receive-strong-boost-ahead-of-clash-with-al-taawoun",
-  "publicado": "2026-12-02",
-  "nota": "Abha recupera a Fekir y N'Koudou; Al Taawoun sin Saif Rajab (hombro)."
  },
  {
   "liga": "SAU",

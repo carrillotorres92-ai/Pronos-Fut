@@ -2999,7 +2999,7 @@
  "Monterrey|Chivas|2026-12-03": {
   "tag": "Rayados llega a la semifinal con varias bajas; Chivas, completo",
   "ctx": "Monterrey es 6.º con 27 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5). Chivas es 1.º con 33 puntos (3 victorias, 1 empates y 1 derrotas en sus últimos 5).",
-  "bajas": "Monterrey: Andrada, Orbelín Pineda, Erick Aguirre y Víctor Guzmán; Cuypers en duda; Orellano, Ocampos y Rossi por pruebas. Chivas: Bryan González.",
+  "bajas": "Monterrey: Andrada (operado, fuera el resto del año), Orbelín Pineda, Erick Aguirre y Víctor Guzmán; Cuypers en duda hasta el final; Orellano y Rossi no serían titulares. Chivas: Bryan González.",
   "lectura": "El modelo da 41% al local, 28% al empate y 31% a la visita, con 1.4 y 1.2 goles esperados. El resultado más probable favorece a Monterrey.",
   "riesgo": "Es partido de ida de eliminatoria: el modelo da 90 minutos y no considera el marcador global.",
   "rot": "baja",
@@ -3008,7 +3008,7 @@
   "visitante": "Chivas",
   "fecha": "2026-12-03",
   "escrito": "3 dic 2026",
-  "nov": "Rayados podría tener hasta ocho bajas para la ida; Chivas pierde a Bryan González."
+  "nov": "Cuypers sigue en duda y Orellano y Rossi irían a la banca por molestias."
  },
  "Al Khaleej|Al Ittihad|2026-12-04": {
   "tag": "Al Ittihad llega con seis jugadores entre bajas y recuperación",
@@ -3129,7 +3129,7 @@
   "visitante": "Fulham",
   "fecha": "2026-12-03",
   "escrito": "3 dic 2026",
-  "nov": "De Zerbi confirmó a Bergvall y Tosin disponibles; Maddison se valora tras el último partido."
+  "nov": "Maddison es duda tras jugar 71 minutos ante Sunderland; Gallagher podría ocupar su lugar."
  },
  "Al Nassr|Al Qadsiah|2026-12-04": {
   "tag": "Al Nassr sin Coman ante un Al Qadsiah que recupera a Retegui",
@@ -3217,11 +3217,11 @@
  "Bologna|Roma|2026-12-04": {
   "tag": "Roma visita Bologna con Malen en duda",
   "ctx": "Palladino dirige al Bologna y Gasperini a la Roma. Bologna tiene bajas largas en la banda derecha.",
-  "bajas": "Bologna: Holm (operado, marzo o abril), Happonen, Enem; Miranda y De Silvestri en duda. Roma: Pellegrini (semitendinoso, fin de diciembre o enero); Malen en duda por un golpe en el tobillo.",
+  "bajas": "Bologna: Holm (operado, marzo o abril), Happonen, Enem; Miranda y De Silvestri en duda. Roma: Pellegrini (semitendinoso, fin de diciembre o enero); Malen disponible pese a un corte en el talón; Koné sale de una gripe.",
   "lectura": "La Roma parte con 57 % de victoria, 23 % de empate y 20 % del Bologna. Se esperan 1.37 goles del Bologna y 1.52 de la Roma.",
   "riesgo": "Si Malen no llega, la Roma pierde a su referencia y el partido se cierra.",
   "rot": "baja: los dos con su once habitual salvo las dudas.",
-  "nov": "Malen salió con un golpe ante el Monza y es duda.",
+  "nov": "Gasperini espera contar con Malen, que lleva 26 goles en el año con la Roma.",
   "liga": "Serie A",
   "local": "Bologna",
   "visitante": "Roma",
