@@ -1,73 +1,5 @@
 [
  {
-  "liga": "D1",
-  "local": "Bayern Munich",
-  "visitante": "Paderborn",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Joshua Kimmich",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Jonas Urbig",
-    "rol": "portero"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "ran.de https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-kompany-klaert-die-torwartfrage-pressekonferenz-vor-paderborn-spiel-zum-nachlesen-226315",
-  "publicado": "2026-12-03",
-  "nota": "Kompany: sin Kimmich (sanción) ni Urbig (contusión); juega Ulreich. Gnabry y Davies siguen fuera; Upamecano en duda."
- },
- {
-  "liga": "I1",
-  "local": "Bologna",
-  "visitante": "Roma",
-  "bajas": [],
-  "estado": "confirmada",
-  "fuente": "Fantacalcio https://www.fantacalcio.it/news/calcio-italia/03_12_2026/bologna-roma-conferenza-stampa-prepartita-gasperini-501493",
-  "publicado": "2026-12-03",
-  "nota": "Gasperini: Malen debería estar pese al corte en el talón; Koné sale de una gripe. Pellegrini y Holm, bajas largas."
- },
- {
-  "liga": "F1",
-  "local": "Toulouse",
-  "visitante": "Paris SG",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Khvicha Kvaratskhelia",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Désiré Doué",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "But! Football Club https://butfootballclub.fr/1718438-psg-une-excellente-nouvelle-se-confirme-pour-luis-enrique-avant-toulouse",
-  "publicado": "2026-12-03",
-  "nota": "PSG sin Kvaratskhelia, Doué ni Longoni; vuelve Nuno Mendes. Toulouse sin Messali ni Nicolaisen."
- },
- {
-  "liga": "T1",
-  "local": "Galatasaray",
-  "visitante": "Rizespor",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Rafael Leão",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "GZT https://www.gzt.com/spor/okan-buruk-galatasaray-rizespor-macinda-kulubede-olacak-samsunspor-macinda-cezali-duruma-dusmustu-4285628",
-  "publicado": "2026-12-03",
-  "nota": "Leão lesionado; Osimhen sigue fuera; Torreira descansaría. Okan Buruk vuelve al banquillo."
- },
- {
   "liga": "T1",
   "local": "Besiktas",
   "visitante": "Samsunspor",
@@ -76,37 +8,6 @@
   "fuente": "Mynet https://www.mynet.com/besiktas-samsunspor-2026-12-06-maci-oncesi-analiz-528430-myspor",
   "publicado": "2026-12-03",
   "nota": "Samsunspor sin Celil Yüksel (baja larga) y sin sancionados según el club; Fatih Kaya en duda. Beşiktaş deja fuera a Semih Kılıçsoy y Mustafa Hekimoğlu."
- },
- {
-  "liga": "SAU",
-  "local": "Al Nassr",
-  "visitante": "Al Qadsiah",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Íñigo Martínez",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Kingsley Coman",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "World Soccer Talk https://worldsoccertalk.com/news/cristiano-ronaldos-al-nassr-receive-positive-inigo-martinez-injury-update-ahead-of-al-qadsiah-clash/",
-  "publicado": "2026-12-03",
-  "nota": "Parte médico de Al Nassr: Íñigo Martínez se pierde el partido; Coman sigue fuera."
- },
- {
-  "liga": "SP1",
-  "local": "Alaves",
-  "visitante": "Espanol",
-  "bajas": [],
-  "estado": "rumor",
-  "fuente": "Legalbet https://legalbet.es/centro-apuestas/alaves-espanyol-06-12-2026",
-  "publicado": "2026-12-03",
-  "nota": "Previa de apuestas: Alavés con varias bajas y Boyé en duda; Espanyol sin Urko González, Kike García ni Calatrava."
  },
  {
   "liga": "MEX",
@@ -222,5 +123,68 @@
   "fuente": "VAVEL https://www.vavel.com/es/futbol/2026/12/04/villarreal/1282112-villarreal-vs-real-sociedad-duelo-de-gigantes-dormidos.html",
   "publicado": "2026-12-04",
   "nota": "Villarreal sin Renato Veiga (rodilla) ni Alassane. La Real con bajas de Odriozola, Barrenetxea y Yangel Herrera según previas."
+ },
+ {
+  "liga": "E0",
+  "local": "Aston Villa",
+  "visitante": "Crystal Palace",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Amadou Onana",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Ismaila Sarr",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Read Aston Villa https://readastonvilla.com/2026/12/04/aston-villa-injury-news-kamara-ruggeri-palace/",
+  "publicado": "2026-12-04",
+  "nota": "Villa sin Onana (ligamento cruzado); Kamara en duda por la rodilla. Palace sin Ismaila Sarr ni Riad; Mitchell en duda."
+ },
+ {
+  "liga": "P1",
+  "local": "Nacional",
+  "visitante": "Benfica",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Jhon Durán",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Enzo Barrenechea",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Dia de Jogo https://diadejogo.pt/noticias/joao-henriques-garante-relvado-em-condicoes-para-benfica-2026-12-04",
+  "publicado": "2026-12-04",
+  "nota": "Convocatoria del Benfica sin Jhon Durán (contusión) ni Barrenechea (rodilla); Barreiro sigue fuera. Nacional sin Léo Santos ni Filipe Soares."
+ },
+ {
+  "liga": "D1",
+  "local": "Ein Frankfurt",
+  "visitante": "Werder Bremen",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Jens Stage",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Ritsu Doan",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Werder Bremen https://www.werder.de/news/maenner/2026-2027/vb-Frankfurt-041226",
+  "publicado": "2026-12-04",
+  "nota": "Werder sin Stage, Topp, Musah, Agu, Alvero, Ndiaye ni Njinmah; Stark enfermo y vuelve Grüll. Frankfurt sin Ngankam ni Højlund; Doan apunta a perderse el partido."
  }
 ]

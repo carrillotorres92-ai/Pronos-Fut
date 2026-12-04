@@ -1,9 +1,7 @@
 date,home,away,odds_h,odds_d,odds_a,hora,ou_o,ou_u
-2026-12-04,Al Ahli,Al Faisaly,1.2352941176470589,7.0,9.5,09:15,1.4088311496199355,3.4459975736429014
-2026-12-04,Al Nassr,Al Qadsiah,2.25,3.95,2.75,11:30,1.4874437076066325,3.051518943407925
 2026-12-05,Al Fayha,Al Fateh,2.35,3.65,2.8,06:15,1.765191297824456,2.30686274509804
-2026-12-05,Al Riyadh,Al Hazem,2.0,3.45,3.5,08:40,1.8915989159891602,2.121580547112462
-2026-12-07,Abha,Al Kholood,,,,07:40,,
+2026-12-05,Al Riyadh,Al Hazem,2.0,3.55,3.55,08:40,1.906191369606004,2.10351966873706
+2026-12-07,Abha,Al Kholood,3.15,3.45,2.15,07:40,1.8242220353238014,2.2132653061224494
 2026-12-10,Abha,Al Riyadh,,,,06:30,,
 2026-12-10,Al Faisaly,Al Khaleej,,,,08:45,,
 2026-12-10,Al Diriyah,Al Fayha,,,,11:30,,
@@ -11,8 +9,8 @@ date,home,away,odds_h,odds_d,odds_a,hora,ou_o,ou_u
 2026-12-11,Al Qadsiah,Al Fateh,,,,05:40,,
 2026-12-11,Al Kholood,Al Hilal,,,,08:50,,
 2026-12-12,Al Nassr,Al Shabab,,,,11:30,,
-2026-12-12,Neom SC,Al Taawoun,,,,06:40,,
 2026-12-12,Al Ettifaq,Al Hazem,,,,08:25,,
+2026-12-12,Neom SC,Al Taawoun,,,,06:40,,
 2026-12-15,Al Hazem,Al Qadsiah,,,,08:50,,
 2026-12-15,Al Ahli,Al Ettifaq,,,,11:30,,
 2026-12-16,Al Fateh,Al Kholood,,,,08:30,,

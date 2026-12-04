@@ -3409,5 +3409,83 @@
   "visitante": "Goztep",
   "fecha": "2026-12-07",
   "escrito": "4 dic 2026"
+ },
+ "Aston Villa|Crystal Palace|2026-12-05": {
+  "tag": "Villa sin Onana y con Kamara en duda ante Palace",
+  "ctx": "Aston Villa recibe a un Crystal Palace que llega abajo en la tabla. Emery pierde a Onana para lo que queda de temporada.",
+  "bajas": "Aston Villa: Onana (ligamento cruzado); Kamara en duda (rodilla). Crystal Palace: Ismaila Sarr y Riad (lesión); Mitchell en duda.",
+  "lectura": "El modelo da 57 % a Aston Villa, 23 % al empate y 20 % a Crystal Palace.",
+  "riesgo": "Sin Onana ni Kamara, el medio campo de Villa pierde contención.",
+  "rot": "baja",
+  "liga": "Premier League",
+  "local": "Aston Villa",
+  "visitante": "Crystal Palace",
+  "fecha": "2026-12-05",
+  "escrito": "4 dic 2026"
+ },
+ "Nacional|Benfica|2026-12-05": {
+  "tag": "Benfica viaja a Madeira sin Jhon Durán",
+  "ctx": "El Benfica visita al Nacional en la jornada 13. Durán no viajó por una contusión.",
+  "bajas": "Benfica: Jhon Durán (contusión), Barrenechea (rodilla) y Barreiro (lesión larga). Nacional: Léo Santos y Filipe Soares (lesión).",
+  "lectura": "El modelo da 5 % al Nacional, 11 % al empate y 84 % al Benfica.",
+  "riesgo": "Sin su delantero, el Benfica puede tardar en abrir el marcador.",
+  "rot": "baja",
+  "liga": "Primeira Liga",
+  "local": "Nacional",
+  "visitante": "Benfica",
+  "fecha": "2026-12-05",
+  "escrito": "4 dic 2026"
+ },
+ "Eintracht Fráncfort|Werder Bremen|2026-12-05": {
+  "tag": "Werder llega a Fráncfort con siete bajas",
+  "ctx": "Partido de la noche del sábado. Werder recupera a Grüll pero acumula ausencias. Frankfurt jugó copa entre semana.",
+  "bajas": "Werder Bremen: Stage, Topp, Musah, Agu, Alvero, Ndiaye y Njinmah (lesión); Stark enfermo. Eintracht: Ngankam y Højlund (lesión); Doan en duda.",
+  "lectura": "El modelo da 46 % al Eintracht, 24 % al empate y 30 % a Werder.",
+  "riesgo": "El cansancio de la copa puede pesar en el local.",
+  "rot": "media: Frankfurt viene de jugar copa.",
+  "liga": "Bundesliga",
+  "local": "Eintracht Fráncfort",
+  "visitante": "Werder Bremen",
+  "fecha": "2026-12-05",
+  "escrito": "4 dic 2026"
+ },
+ "Bournemouth|Hull|2026-12-05": {
+  "tag": "Hull sin McBurnie en la visita a Bournemouth",
+  "ctx": "Bournemouth recupera a Kluivert tras su sanción. Hull pierde a su delantero por acumulación de tarjetas.",
+  "bajas": "Hull: McBurnie (sanción); Stroud y Giles en duda. Bournemouth: Tóth, Araujo y Juanlu (lesión).",
+  "lectura": "El modelo da 70 % a Bournemouth, 18 % al empate y 12 % a Hull.",
+  "riesgo": "Hull llega con la defensa parchada y varias dudas.",
+  "rot": "baja",
+  "liga": "Premier League",
+  "local": "Bournemouth",
+  "visitante": "Hull",
+  "fecha": "2026-12-05",
+  "escrito": "4 dic 2026"
+ },
+ "Manchester United|Coventry|2026-12-05": {
+  "tag": "United recupera a Maguire ante Coventry",
+  "ctx": "Maguire vuelve tras cumplir sanción. Cunha y Mbeumo pelean por volver al once.",
+  "bajas": "Manchester United: Baleba, Ugarte, Rashford y Šeško (lesión); Mazraoui en duda (enfermedad). Coventry: Haji Wright (lesión); Awoniyi en duda.",
+  "lectura": "El modelo da 63 % al United, 20 % al empate y 16 % a Coventry.",
+  "riesgo": "Sin Šeško, el United depende de sus extremos para el gol.",
+  "rot": "baja",
+  "liga": "Premier League",
+  "local": "Manchester United",
+  "visitante": "Coventry",
+  "fecha": "2026-12-05",
+  "escrito": "4 dic 2026"
+ },
+ "Willem II|Feyenoord|2026-12-05": {
+  "tag": "Feyenoord sin Zechiël en Tilburgo",
+  "ctx": "Van Bronckhorst confirmó la baja de Zechiël por la rodilla. Willem II tiene varias dudas.",
+  "bajas": "Feyenoord: Zechiël, Bos, Zinhagel, Wessels, Beelen y St. Juste (lesión). Willem II: Hoogma y Lachkar (lesión); Stam, Van Aalst y Schuurman en duda.",
+  "lectura": "El modelo da 7 % a Willem II, 12 % al empate y 81 % a Feyenoord.",
+  "riesgo": "Feyenoord cambia su medio campo por las bajas.",
+  "rot": "media",
+  "liga": "Eredivisie",
+  "local": "Willem II",
+  "visitante": "Feyenoord",
+  "fecha": "2026-12-05",
+  "escrito": "4 dic 2026"
  }
 }
