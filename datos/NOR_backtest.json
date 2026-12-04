@@ -1,0 +1,11 @@
+{
+ "liga": "NOR",
+ "fecha": "2026-12-04",
+ "partidos": 223,
+ "rps_base": 0.2309,
+ "rps_modelo": 0.2053,
+ "rps_mercado": 0.1982,
+ "sim_apuestas": 138,
+ "sim_rendimiento": -0.1186,
+ "sim_peor_racha": -26.1
+}

@@ -27,7 +27,7 @@ from fd_common import DATA_DIR
 OUT_DEF = Path(r"C:\Users\cesar\Documents\Pronosticos Futbol\informes")
 ORDEN = ["LaLiga", "Premier League", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga",
          "Champions League", "Europa League", "Conference League", "Copa del Rey", "Carabao Cup",
-         "Superliga de Turquía", "Bundesliga de Austria", "Primera División de Bélgica",
+         "Superliga de Turquía", "Bundesliga de Austria", "Primera División de Bélgica", "2. Bundesliga", "Eliteserien",
          "Liga MX", "MLS", "Brasileirão", "Liga Profesional Argentina", "Saudi Pro League"]
 GRUPOS = ["Resultado", "Doble oportunidad", "Empate no válido", "Hándicap", "Goles", "Goles por equipo", "Ambos marcan",
           "Marcador exacto", "1er tiempo", "2º tiempo", "Descanso/final", "Tiros a puerta", "Córners", "Amarillas", "Jugadores"]

@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from espn import SLUGS  # noqa: E402
 from fd_common import DATA_DIR  # noqa: E402
 
-LIGAS = ["E0", "SP1", "I1", "D1", "F1", "N1", "P1", "B1", "T1", "AUT", "MEX", "USA", "BRA", "ARG", "SAU",
+LIGAS = ["E0", "SP1", "I1", "D1", "F1", "N1", "P1", "B1", "T1", "AUT", "D2", "NOR", "MEX", "USA", "BRA", "ARG", "SAU",
          "UCL", "UEL", "UECL", "CDR", "CRB", "UNL", "CNL"]
 SB = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={m}&limit=1000"  # por mes: los rangos devuelven 400
 SUM = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary?event={ev}"

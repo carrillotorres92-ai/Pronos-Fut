@@ -24,7 +24,7 @@ CRUCES = os.path.join(AQUI, "cruces.json")   # scripts/cruces.py proximos: incen
 # ORDEN solo fija cuáles van primero; las demás siguen en orden alfabético.
 ORDEN = ["LaLiga", "Premier League", "Champions League", "Liga MX", "Serie A", "Bundesliga", "Ligue 1",
          "Europa League", "Conference League", "MLS", "Brasileirão", "Liga Profesional Argentina", "Eredivisie",
-         "Primeira Liga", "Superliga de Turquía", "Primera División de Bélgica", "Bundesliga de Austria", "Saudi Pro League"]
+         "Primeira Liga", "Superliga de Turquía", "Primera División de Bélgica", "Bundesliga de Austria", "2. Bundesliga", "Eliteserien", "Saudi Pro League"]
 LIGAS_FUERA = {"Copa del Rey"}
 
 

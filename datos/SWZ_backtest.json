@@ -1,0 +1,11 @@
+{
+ "liga": "SWZ",
+ "fecha": "2026-12-04",
+ "partidos": 317,
+ "rps_base": 0.2386,
+ "rps_modelo": 0.2211,
+ "rps_mercado": 0.213,
+ "sim_apuestas": 194,
+ "sim_rendimiento": -0.0593,
+ "sim_peor_racha": -30.5
+}
