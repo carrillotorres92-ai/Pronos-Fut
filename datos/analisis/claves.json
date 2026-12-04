@@ -1,81 +1,83 @@
 {
  "general": [
   [
-   "Nuevo nivel Alta confianza",
-   "Cada partido muestra, cuando existe, una selección de 80 % a 90 % que supera lo típico de su liga. En la prueba fuera de muestra cumplió 84.6 % prometiendo 84.1 %."
+   "Semifinales de Liga MX",
+   "Toluca defiende el 2-1 sin Vega ni Paulinho; Monterrey llega a la vuelta muy diezmado ante Chivas."
   ],
   [
-   "Pagan poco",
-   "Un acierto de 85 % tiene cuota justa cercana a 1.19. Es un nivel de certeza, no de ganancia."
+   "Lesiones en los grandes",
+   "Barcelona sin Lamine Yamal, Napoli sin Meret ni Lobotka e Inter sin Bastoni ni Calhanoglu."
   ],
   [
-   "Copa del Rey fuera",
-   "La copa queda fuera de Alta confianza: sus selecciones altas cumplían bastante menos de lo prometido."
+   "Nuevas ligas",
+   "Desde hoy el modelo cubre la 2. Bundesliga y la Eliteserien noruega."
   ],
   [
-   "Bajas con cuotas",
-   "Con cuotas, las bajas solo se anotan: el mercado ya las refleja. En los partidos sin cuotas sí ajustan la probabilidad."
+   "Sábado cargado",
+   "Chelsea-Liverpool, AZ-PSV y Leverkusen-Gladbach encabezan una jornada de más de 40 partidos."
   ]
  ],
  "ligas": {
   "Liga MX": [
    [
-    "Semifinal con bajas",
-    "Monterrey llega a la ida con varias bajas, entre ellas Andrada y Orbelín Pineda."
+    "Cruz Azul debe remontar",
+    "Necesita ganar ante un Toluca sin sus dos atacantes principales."
    ],
    [
-    "Liga pareja",
-    "En Liga MX el resultado y la doble oportunidad necesitan 85 % para entrar en Alta confianza."
-   ]
-  ],
-  "Saudi Pro League": [
-   [
-    "Al Hilal sin Bounou",
-    "El líder recibe a Al Diriyah sin su portero titular ni Summerville."
-   ],
-   [
-    "Enfermería en Al Ittihad",
-    "Al Ittihad visita a Al Khaleej con media docena de lesionados, sobre todo en el medio campo."
+    "Chivas con plantilla completa",
+    "Monterrey espera recuperar a Cuypers y Pineda."
    ]
   ],
   "Premier League": [
    [
-    "Liga pareja",
-    "En la Premier el resultado y la doble oportunidad necesitan 85 % para entrar en Alta confianza."
+    "Chelsea-Liverpool",
+    "Ambos con bajas; el modelo inclina el partido hacia Liverpool."
    ],
    [
-    "Spurs recupera piezas",
-    "Bergvall y Tosin vuelven para recibir a Fulham."
-   ]
-  ],
-  "Superliga de Turquía": [
-   [
-    "Galatasaray sin delanteros",
-    "Leão y Osimhen no estarán ante Rizespor."
-   ],
-   [
-    "Beşiktaş sin cuotas",
-    "El partido ante Samsunspor aún no tiene cuotas y va solo con el modelo."
-   ]
-  ],
-  "Bundesliga": [
-   [
-    "Bayern sin Kimmich",
-    "Kimmich cumple sanción y Ulreich ocupa la portería ante Paderborn."
-   ]
-  ],
-  "Ligue 1": [
-   [
-    "PSG sin dos extremos",
-    "Kvaratskhelia y Doué no viajan a Toulouse."
+    "Brentford recupera a Thiago",
+    "Pero su defensa sigue muy tocada ante el City."
    ]
   ],
   "Serie A": [
    [
-    "Malen en duda",
-    "La Roma espera hasta el final por su delantero ante el Bologna."
+    "Napoli con portero suplente",
+    "Meret fuera y Allegri prueba un 4-4-2."
+   ],
+   [
+    "Inter sin su eje",
+    "Bastoni y Calhanoglu no viajan a Frosinone."
+   ]
+  ],
+  "LaLiga": [
+   [
+    "Barça sin Lamine",
+    "El Barcelona sigue amplio favorito ante el Celta."
+   ],
+   [
+    "Villarreal sin Veiga",
+    "Cambia su defensa ante la Real Sociedad."
+   ]
+  ],
+  "2. Bundesliga": [
+   [
+    "Liga nueva en el modelo",
+    "Prueba con partidos pasados: el modelo mejora 2.5 % sobre la referencia, pero el mercado sigue mejor, así que el 1X2 publicado usa momios."
+   ],
+   [
+    "Hertha tras la copa",
+    "Puede rotar en Hannover."
+   ]
+  ],
+  "Eliteserien": [
+   [
+    "Liga nueva en el modelo",
+    "Prueba con partidos pasados: mejora 11 % sobre la referencia."
+   ],
+   [
+    "Bodø/Glimt favorito",
+    "77 % en Aalesund según el modelo."
    ]
   ]
  },
- "escrito": "2026-12-03"
+ "escrito": "2026-12-04"
 }

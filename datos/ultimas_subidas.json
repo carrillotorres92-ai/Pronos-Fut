@@ -4,8 +4,8 @@
   "url": "/_blob/3f305750d5d47b45962d78ccd8b06e57"
  },
  "dashboard/analisis.json": {
-  "sha256": "90c2cf82d4d91df48938492a93e7869cfa1df922b6c056112ce1a90900946725",
-  "url": "/_blob/9233e519d1335de8e30e7b29dccb1e2d"
+  "sha256": "bda6644e165972d0a293abf2cae895285d2f37222b6b9dca420d3c93b3b68c09",
+  "url": "/_blob/876543b14b2a4208867cf0049d88471c"
  },
  "dashboard/logos_1.json": {
   "sha256": "6224cf114a42bcb3b34edf05a9196e7e5a29857ed96f5b05b96cb361f39267ee",
@@ -20,87 +20,87 @@
   "url": "/_blob/55b48b89420a745ddbeba114d3c5a92e"
  },
  "dashboard/dia.json": {
-  "sha256": "238188d84d2c1fe2c92027ef726da9c4ab6d8f98db030bafe23c21927042886b",
-  "url": "/_blob/5c45c3b9f8a0746b35165be7fdd21698"
+  "sha256": "47f1011c75312e61677d372c5d50c6d3ac9cd9b1ef9f9850165cc331cbe98054",
+  "url": "/_blob/2359c8490d6a2208190f4eaa88fb7e73"
  },
  "dashboard/posiciones.json": {
-  "sha256": "e452d5b7d2a78ca8a1a005c4ca8d86a69c2303521dc595499b2ec1321b7be0c1",
-  "url": "/_blob/b18e909b21deeee6f97c392247c31bac"
+  "sha256": "e753eb11aad86f697f873a38f45ec27466a21d82877b03abf3e42e7d7c51cbb3",
+  "url": "/_blob/3520604d4110117b4a27691678528d52"
  },
  "dashboard/calibracion.json": {
-  "sha256": "0668a07dfdc7b07739c2e931fc8d6f680ee2582c53dccb36ad2d2abee56c4c18",
-  "url": "/_blob/67f58e74ab97f41ce954fc1ad3621c00"
+  "sha256": "7b4638a9394d5016ea2f7f46dd1699775dd337b8dacb99d0048934755ff0d802",
+  "url": "/_blob/4d34dac8abd300049d680cc9fa95cc3d"
  },
  "dashboard/metricas.json": {
-  "sha256": "2735a66594780b1dd093ecfc166ada429ca6987ff0deb71a607185a85e421269",
-  "url": "/_blob/200a14d5b863a6f26b0f6f504e721cc8"
+  "sha256": "b997558d7f9cacc30d8a41362631ce242181c6a95ab4c0017384d50a4b04b412",
+  "url": "/_blob/3e98fc8a43473506147dea574499db26"
  },
  "dashboard/rendimiento.json": {
-  "sha256": "e0b65d4374f71a94c8ec0d1bd0bc8b384e77d66bb69ae4b73217bfb97344370a",
-  "url": "/_blob/af2f3de9eeb6a895ef1cb025e812f6ef"
+  "sha256": "f96235354ae54924b11a9bd4c82d77315b0b0001a9abe42cc21de729956cd845",
+  "url": "/_blob/59b4b2a3af4a2de32918f29b672912a9"
  },
  "evaluacion/evaluados.json": {
-  "sha256": "9f12626102159ab04e81344639a595b63ca455ba71322f93202e675e58d28124",
-  "url": "/_blob/a1ed95ae10b2f31c593f197cf0650ed2"
+  "sha256": "429fadc484a530f578c098ddfea6ed9f798b4958285b2143d165c5029320763c",
+  "url": "/_blob/8d6545d8ece77005893aa08f39373bc3"
  },
  "dashboard/mercados_8.json": {
-  "sha256": "d26d20a67c7716e37f204badbad208cb5a90f72e0ee18b66482e3e42ac405744",
-  "url": "/_blob/cb6d13eb4549f0d1e33b07124245dce6"
+  "sha256": "f37b9ce9ef40b15fe913c7a5eb2fb352d15e762c96571fe377d2b85bc744912a",
+  "url": "/_blob/51ff6a25cd7ed505253aa8ef2790335c"
  },
  "dashboard/mercados_7.json": {
-  "sha256": "2345aea97586f19ec429781215c6b1d97ca8607b35bbb06d6fd208537ffb1c64",
-  "url": "/_blob/d308373bc5d0d50dadbc1c08787c081d"
+  "sha256": "1f7d6663f5bce5c8362efd2747277a1838e581c3418246bd7c739b7bc71fbd50",
+  "url": "/_blob/1e0cf33179abc06d3009f673d9de4a57"
  },
  "dashboard/mercados_2.json": {
-  "sha256": "8579d3a0f522959fbebeb67aac4761d59a04e6f961360cc7ca39047ec5cb7902",
-  "url": "/_blob/8bc604eaee45a07589e9eba70462b9e3"
+  "sha256": "45496c935992eaa2df0247b5753443f87fc6186ab2eab2e36e6a5fd9c1f482f2",
+  "url": "/_blob/898d74d179156469ea088c1caef868e6"
  },
  "dashboard/mercados_4.json": {
-  "sha256": "9aa5561876558359ded77499e8265f4d2ed9295ec979c5dfb4b4b6d90ad98d3b",
-  "url": "/_blob/b2140f0d4f83a5bf0270e4477d96dfe7"
+  "sha256": "1fe7c2dc62fe6174492fd8922f0bafdf04082691d11839629fc83127e447a01f",
+  "url": "/_blob/05413db7cc66112a1f359e07fdda069a"
  },
  "dashboard/mercados_3.json": {
-  "sha256": "4694e8aa60eaff1a97ef3efe7dbbe2d066c59378b8fff8a9cbba3b9d421afb7e",
-  "url": "/_blob/0235df5efd682e141847e9481f161316"
+  "sha256": "b20ff27fdd46fc012f0b935d1424339b3b65596a309693851809be63df5cfaf0",
+  "url": "/_blob/4f8befd705e90051567d70c5902b854a"
  },
  "dashboard/tarjetas.json": {
-  "sha256": "62711db95d73ee5facc03c38c5080ed6fa0e4782659dfc6e262c55b2fd2775a1",
-  "url": "/_blob/ed4e169ad1c6a06564780e6c54f189b4"
+  "sha256": "58dbecc282ca36943d91ae69453ea11991a34f898902fd180ffe1c3711863383",
+  "url": "/_blob/ca1d4e5132facb007329aefb796b297f"
  },
  "dashboard/jugadores.json": {
-  "sha256": "b2009954501fdcf73bfc84cda55936f0b82139a3158c0e47e8b64d543b1627bf",
-  "url": "/_blob/9368108dadaa476d020283b6a6f31580"
+  "sha256": "eced6052fe612db421b2aa5bfc6ed843430424f37d5fbf2912ca154e336b16ed",
+  "url": "/_blob/ae9df46ee1b9a4a896acd3cbf6688ac0"
  },
  "dashboard/marcadores.json": {
-  "sha256": "d4b3d67710ae01e016c851e3658fed17da7d657f2dac8af01ff53288a07665e9",
-  "url": "/_blob/85beb0ffa1bb2bf1c3270405d92cfc44"
+  "sha256": "b72a8bcc2d2179f8b3428dfbb811db2b355bab9ae9e5829d324d204cef7f771d",
+  "url": "/_blob/e1d1dcf3ea194af0f8809f5d1978ff03"
  },
  "dashboard/partidos.json": {
-  "sha256": "4031abd60ca4c6beec1604de4bb6eaac1b42f5380d1cbe5b21683c7a3b21271c",
-  "url": "/_blob/23d8c567b7bc70c15410e50acd606654"
+  "sha256": "066af82bcdd08fccb6efd580a0cd6bb17547031e355577879ea3ee910476e166",
+  "url": "/_blob/541729033fdce7b83c4bc35842286beb"
  },
  "dashboard/mercados_6.json": {
-  "sha256": "8ef2c57f4f657b3f5de083e3ace492bf3620ebd3dfad411a043592aa089dd11a",
-  "url": "/_blob/c7eeb7bff83cc31b44aa7b3342f34ebd"
+  "sha256": "ba269c8c85605abcee16c79a4e5984d06a36ec11abe33756c925457899ccd464",
+  "url": "/_blob/833dc28853e211c980eb191648f30e05"
  },
  "dashboard/mercados_5.json": {
-  "sha256": "64eae23198309a03f3bd08762d8c81af0866249baed2c6554924ee1571994a51",
-  "url": "/_blob/28a3dea849071ecefca2484f8e53ef8f"
+  "sha256": "0d5520c20550cb7afc6be7e5cbda38d2819bad8cf6cb78d7531c70f3f76375fa",
+  "url": "/_blob/e9031f747c9eb831b6f7bc886a22ca0f"
  },
  "dashboard/fiabilidad.json": {
-  "sha256": "ce9a35e3dad6560efb848dda0a159b88af47989ac26de6320c0495d04e204c5c",
-  "url": "/_blob/89480cad2803a50df9da9b89ba32c94e"
+  "sha256": "462a7c4134633518705491070aacce9c277cda13ee28f2e153d6c3dcaae699c7",
+  "url": "/_blob/ced6d2da286b0b32a93bad164ddd8304"
  },
  "dashboard/recomendaciones.json": {
-  "sha256": "a17bc6e357d5cd94c61c342a0ab0a508698555ff453746060a4cffa945ab1ec3",
-  "url": "/_blob/ac09baca9b9851ecba415a2d653b7f6b"
+  "sha256": "9407ca1b6642c968145ec33fd57babebea0c024b0ae3a25c996119bd937e3ec3",
+  "url": "/_blob/d2d031c213147aa5b4bbcb16f3c3a57c"
  },
  "dashboard/mercados_1.json": {
-  "sha256": "92b2a042daca372289e580285b961bff7b83472f7a9b6c1fcf668a8a3b4a8983",
-  "url": "/_blob/e28194cbac8d75c57b4d35e04a47f843"
+  "sha256": "2cc0c214962763e7643f6077d0bb2cad0c140e55a2d33af778ea368044d39939",
+  "url": "/_blob/556641942136675c3e0d6d63cfaa5b0e"
  },
  "evaluacion/evaluacion_jugadores.json": {
-  "sha256": "b6c24b05eae6f1908a7082e655ef553a9ae70b7f288bf07c35392f3fa3c60fbf",
-  "url": "/_blob/153396ed61cfec5eb0b8e01314a1ec45"
+  "sha256": "b605683aec702c70aba4c4b8c92f50f3da0b116bd2c3164fc48ae9a65876bfbf",
+  "url": "/_blob/5d758975ca858b11220f2714066fa9d5"
  }
 }

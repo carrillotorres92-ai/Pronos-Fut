@@ -40,6 +40,14 @@
   "fecha": "2026-11-30"
  },
  {
+  "liga": "2. Bundesliga",
+  "rps_base": 0.2275,
+  "rps_modelo": 0.2218,
+  "rps_mercado": 0.2153,
+  "partidos": 417,
+  "fecha": "2026-12-04"
+ },
+ {
   "liga": "Ligue 1",
   "rps_base": 0.2312,
   "rps_modelo": 0.2049,
@@ -88,6 +96,14 @@
   "fecha": "2026-11-30"
  },
  {
+  "liga": "Eliteserien",
+  "rps_base": 0.2309,
+  "rps_modelo": 0.2053,
+  "rps_mercado": 0.1982,
+  "partidos": 223,
+  "fecha": "2026-12-04"
+ },
+ {
   "liga": "MLS",
   "rps_base": 0.2266,
   "rps_modelo": 0.2196,
@@ -134,14 +150,6 @@
   "rps_mercado": null,
   "partidos": 340,
   "fecha": "2026-11-30"
- },
- {
-  "liga": "Copa del Rey",
-  "rps_base": 0.1932,
-  "rps_modelo": 0.1804,
-  "rps_mercado": null,
-  "partidos": 241,
-  "fecha": "2026-11-28"
  },
  {
   "liga": "Carabao Cup",

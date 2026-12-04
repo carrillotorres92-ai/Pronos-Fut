@@ -1,6 +1,25 @@
 {
- "partidos": 0,
+ "partidos": 7,
+ "rps_sin": 0.1597,
+ "rps_con": 0.1668,
+ "diferencia": 0.00705,
+ "error_estandar": 0.00614,
+ "minimo": 200,
+ "por_grupo": [
+  {
+   "grupo": "publicado (sin cuotas)",
+   "partidos": 1,
+   "rps_sin": 0.026,
+   "rps_con": 0.0374
+  },
+  {
+   "grupo": "en sombra (con cuotas)",
+   "partidos": 6,
+   "rps_sin": 0.182,
+   "rps_con": 0.1883
+  }
+ ],
  "decision": "aplicar",
- "detalle": "sin partidos con ajuste evaluados",
- "actualizado": "2026-12-03T08:52"
+ "detalle": "7 de 200 partidos necesarios para decidir",
+ "actualizado": "2026-12-04T08:23"
 }

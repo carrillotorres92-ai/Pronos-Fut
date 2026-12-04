@@ -1,131 +1,5 @@
 [
  {
-  "liga": "CDR",
-  "local": "Atlético Paso",
-  "visitante": "Sevilla",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "equipo B",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Sevilla FC https://sevillafc.es/actualidad/noticias/convocatoria-copa-rey-atletico-paso-sevilla-fc-2026-2027",
-  "publicado": "2026-12-02",
-  "nota": "Lista oficial de 24 con siete canteranos; fuera Fofana, Guridi, Rubén Vargas (precaución), Castrín (descanso) y los lesionados largos."
- },
- {
-  "liga": "CDR",
-  "local": "Real Ávila",
-  "visitante": "Getafe",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "rotaciones",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "FútbolFantasy https://www.futbolfantasy.com/copa-del-rey/noticias/156115-bordalas-habla-de-la-copa-las-rotaciones-carvajal-andres-garcia-boselli-zaid-romero-uche-y-el",
-  "publicado": "2026-12-02",
-  "nota": "Bordalás anuncia minutos para los menos habituales; Carvajal, Juanmi y Uche lesionados, Abqar disponible."
- },
- {
-  "liga": "CDR",
-  "local": "Real Jaen CF",
-  "visitante": "Valencia",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Guido Rodríguez",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "ElDesmarque https://www.eldesmarque.com/futbol/copa-del-rey/20261202/titulares-valencia-cf-jaen-copa_18_020873700.html",
-  "publicado": "2026-12-02",
-  "nota": "Aguirre cita a 25 sin Guido Rodríguez (sancionado), Copete ni Dimitrievski; vuelven Sadiq y Foulquier."
- },
- {
-  "liga": "CDR",
-  "local": "Amorebieta",
-  "visitante": "Osasuna",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "rotaciones",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Osasuna https://www.osasuna.es/convocatoria-amorebietaosasuna-2026/27",
-  "publicado": "2026-12-02",
-  "nota": "Lista de 20: descansan Diego Rico, Rosier y Boyomo; lesionados Aitor Fernández, Bretones y Yeboah. Arrasate rota."
- },
- {
-  "liga": "CDR",
-  "local": "Coria",
-  "visitante": "Malaga",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "rotaciones",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "FútbolFantasy https://www.futbolfantasy.com/copa-del-rey/noticias/156188-alfonso-herrero-murillo-cajuste-y-joaquin-se-quedan-fuera-de-la-lista-del-malaga-para-coria",
-  "publicado": "2026-12-03",
-  "nota": "Funes deja fuera a Alfonso Herrero, Murillo, Cajuste y Joaquín; siguen lesionados Rafita, Ochoa y Lobete."
- },
- {
-  "liga": "CDR",
-  "local": "Zaragoza",
-  "visitante": "Burgos",
-  "bajas": [],
-  "estado": "confirmada",
-  "fuente": "SportAragón https://www.sportaragon.com/futbol-aragon/real-zaragoza/ibai-gomez-antes-real-zaragoza-burgos/20261202170521164053.html",
-  "publicado": "2026-12-02",
-  "nota": "Zaragoza sin Tachi ni Vadillo; Burgos sin David González y con duda de Brais Martínez. Se compensan."
- },
- {
-  "liga": "MEX",
-  "local": "Monterrey",
-  "visitante": "Guadalajara Chivas",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Esteban Andrada",
-    "rol": "portero"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Orbelín Pineda",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Bryan González",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Excélsior https://www.excelsior.com.mx/deportes/rayados-es-hospital-tendra-5-bajas-para-ida-semifinales-chivas",
-  "publicado": "2026-12-03",
-  "nota": "Rayados sin Andrada (operado, resto del año), Pineda, Erick Aguirre y Guzmán; Cuypers en duda hasta el último minuto; Orellano y Rossi no serían titulares. Chivas sin Bryan González."
- },
- {
-  "liga": "E0",
-  "local": "Tottenham",
-  "visitante": "Fulham",
-  "bajas": [],
-  "estado": "duda",
-  "fuente": "Spurs Web https://www.spurs-web.com/spurs-news/tottenham-injury-update-for-fulham-clash-three-out-maddison-doubt-two-returns/",
-  "publicado": "2026-12-02",
-  "nota": "De Zerbi recupera a Bergvall y Tosin; Maddison en duda tras 71 minutos ante Sunderland; Savio, Mudryk y Tel fuera."
- },
- {
   "liga": "D1",
   "local": "Bayern Munich",
   "visitante": "Paderborn",
@@ -199,56 +73,9 @@
   "visitante": "Samsunspor",
   "bajas": [],
   "estado": "duda",
-  "fuente": "Türkiye Gazetesi https://www.turkiyegazetesi.com.tr/spor/samsunsporun-konugu-besiktas-3-sakat-var-6-oyuncu-da-ceza-sinirinda-1784908",
+  "fuente": "Mynet https://www.mynet.com/besiktas-samsunspor-2026-12-06-maci-oncesi-analiz-528430-myspor",
   "publicado": "2026-12-03",
-  "nota": "Samsunspor sin Celil Yüksel; Fatih Kaya estaría listo. Del lado de Beşiktaş no hay parte reciente confiable."
- },
- {
-  "liga": "SAU",
-  "local": "Al Hilal",
-  "visitante": "Al Diriyah",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Yassine Bounou",
-    "rol": "portero"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Crysencio Summerville",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Al Hilal https://alhilal.com/en/news/comments-from-head-coach-simone-inzaghi-ahead-of-al-diriyah-match",
-  "publicado": "2026-12-02",
-  "nota": "Al Hilal sin Bounou (Premios CAF), Summerville, Al Habshi ni Bouabré; vuelven Salem Al-Dawsari y Rúben Neves."
- },
- {
-  "liga": "SAU",
-  "local": "Al Khaleej",
-  "visitante": "Al Ittihad",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Steven Bergwijn",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Richard Rios",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Mukhtar Ali",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Goal https://www.goal.com/en/news/major-injury-crisis-hits-al-ittihad-ahead-of-al-khaleej-clash-in-the-roshn-saudi-league/bltfe0ecee22156e62f",
-  "publicado": "2026-12-01",
-  "nota": "Al Ittihad sin Bergwijn, Mukhtar Ali, Rios, Al-Ghamdi ni Kadesh. Al Khaleej con duda de Fahad Al-Rashidi."
+  "nota": "Samsunspor sin Celil Yüksel (baja larga) y sin sancionados según el club; Fatih Kaya en duda. Beşiktaş deja fuera a Semih Kılıçsoy y Mustafa Hekimoğlu."
  },
  {
   "liga": "SAU",
@@ -280,5 +107,120 @@
   "fuente": "Legalbet https://legalbet.es/centro-apuestas/alaves-espanyol-06-12-2026",
   "publicado": "2026-12-03",
   "nota": "Previa de apuestas: Alavés con varias bajas y Boyé en duda; Espanyol sin Urko González, Kike García ni Calatrava."
+ },
+ {
+  "liga": "MEX",
+  "local": "Cruz Azul",
+  "visitante": "Toluca",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Paulinho",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Alexis Vega",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "El Informador https://www.informador.mx/deportes/cruz-azul-vs-toluca-en-vivo-horario-y-donde-ver-el-partido-de-vuelta-de-las-semifinales-del-apertura-2026-alineaciones-probables-20261203-0054.html",
+  "publicado": "2026-12-03",
+  "nota": "Vuelta de semifinal; Toluca gana 2-1 la serie. Toluca sin Alexis Vega ni Paulinho, que viajaron a Qatar. Cruz Azul con su once habitual."
+ },
+ {
+  "liga": "MEX",
+  "local": "Guadalajara Chivas",
+  "visitante": "Monterrey",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Estadio Deportes https://www.estadiodeportes.mx/ligamx/monterrey-es-un-hospital-las-bajas-que-complican-a-matias-almeyda-ante-chivas-20261203-0001.html",
+  "publicado": "2026-12-03",
+  "nota": "Vuelta de semifinal. Monterrey con muchas bajas en la ida (Andrada, Cuypers, Pineda, Guzmán, Aguirre); Pineda, Guzmán y Cuypers podrían volver para la vuelta. Chivas espera recuperar a Bryan González."
+ },
+ {
+  "liga": "D1",
+  "local": "Leverkusen",
+  "visitante": "M'gladbach",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Robert Andrich",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Berlin Morgen https://berlinmorgen.de/2026/12/04/leverkusen-will-starke-serie-gegen-borussia-moenchengladbach-fortsetzen/",
+  "publicado": "2026-12-04",
+  "nota": "Leverkusen sin Andrich (gemelo), Terrier ni Eichhorn. Gladbach sin Leopold, Ullrich, Hashioka ni Leszczyński; Hack en duda."
+ },
+ {
+  "liga": "I1",
+  "local": "Napoli",
+  "visitante": "Lecce",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Alex Meret",
+    "rol": "portero"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Stanislav Lobotka",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Alessandro Buongiorno",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Danilo Veiga",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sky Sport https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news",
+  "publicado": "2026-12-04",
+  "nota": "Napoli sin Meret, Buongiorno, Lobotka ni Vergara; De Bruyne en duda. Lecce sin Veiga (sanción), Ilic, Kaba ni Pierotti."
+ },
+ {
+  "liga": "I1",
+  "local": "Frosinone",
+  "visitante": "Inter",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Alessandro Bastoni",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Hakan Calhanoglu",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "SportItalia https://www.sportitalia.it/2026/12/03/serie-a-le-probabili-formazioni-della-14a-giornata-tutte-le-ultime-squadra-per-squadra/",
+  "publicado": "2026-12-03",
+  "nota": "Inter sin Bastoni ni Calhanoglu. Frosinone sin Birligea; Kvernadze en duda y Raimondo de vuelta."
+ },
+ {
+  "liga": "SP1",
+  "local": "Villarreal",
+  "visitante": "Sociedad",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Renato Veiga",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "VAVEL https://www.vavel.com/es/futbol/2026/12/04/villarreal/1282112-villarreal-vs-real-sociedad-duelo-de-gigantes-dormidos.html",
+  "publicado": "2026-12-04",
+  "nota": "Villarreal sin Renato Veiga (rodilla) ni Alassane. La Real con bajas de Odriozola, Barrenetxea y Yangel Herrera según previas."
  }
 ]
