@@ -82,6 +82,8 @@ E
     { $R $F --sport nfl --seasons 4; $R $F --sport nba nhl mlb lmp lmb ncaam ncaaw --seasons 3
       $R deportes_completar.py --dias 3; $R deportes_momios.py --dias 3
       $R jugadores.py --bajar   # box scores por jugador (NBA, NHL, NFL) para los props
+      if [ "$DOW" = 1 ]; then   # lunes: walk-forward de todas las opciones y calibración por mercado
+        $R deportes_wf.py; $R calibracion_mercados.py; $R jugadores.py --probar; fi
       $R deportes_export.py --hoy "$HOY"; $R deportes_menus.py --hoy "$HOY"
       $R deportes_analisis.py --hoy "$HOY"; $R partes.py; } > "$TMP/deportes.log" 2>&1
     grep -E "ERROR|Traceback|juegos próximos|próximos,|AVISO" "$TMP/deportes.log" | grep -v "hoopR\|pyarrow\|fastparquet"
