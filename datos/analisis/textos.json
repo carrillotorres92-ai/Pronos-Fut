@@ -3231,7 +3231,7 @@
  "Besiktas|Samsunspor|2026-12-06": {
   "tag": "Samsunspor visita Estambul sin Celil Yüksel",
   "ctx": "Beşiktaş recibe a Samsunspor en la jornada del fin de semana. Este partido no tiene cuotas y la probabilidad es solo del modelo.",
-  "bajas": "Samsunspor: Celil Yüksel (lesión, en tratamiento); Fatih Kaya con un golpe leve, estaría listo. Beşiktaş: sin parte reciente confiable.",
+  "bajas": "Beşiktaş: plantilla completa. Samsunspor: Celil Yüksel (en recuperación).",
   "lectura": "Beşiktaş tiene 69 % de victoria según el modelo, 18 % de empate y 12 % de Samsunspor. Se esperan 2.0 goles locales y 1.01 visitantes.",
   "riesgo": "Sin cuotas, la cifra depende solo del modelo y puede exagerar la ventaja local.",
   "rot": "baja: sin rotaciones anunciadas.",
@@ -3239,12 +3239,13 @@
   "local": "Besiktas",
   "visitante": "Samsunspor",
   "fecha": "2026-12-06",
-  "escrito": "3 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Topçu, Murillo, Salih Özcan y Trossard están al límite de amonestaciones antes de visitar al Gaziantep."
  },
  "Cruz Azul|Toluca|2026-12-05": {
   "tag": "Cruz Azul obligado a remontar ante un Toluca mermado",
   "ctx": "Vuelta de semifinal del Apertura 2026. Toluca ganó la ida 2-1. Cruz Azul necesita ganar para seguir con vida.",
-  "bajas": "Toluca: Alexis Vega y Paulinho (viajaron a Qatar). Cruz Azul: sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Toluca: nueve jugadores en Doha por la Copa Intercontinental, entre ellos Paulinho, Helinho, Alexis Vega, Nicolás Castro, Luan García y Santiago Simón; Everardo López en duda. Cruz Azul: Amaury Morales (ligamento cruzado), Mateo Levy (menisco).",
   "lectura": "El modelo da 67 % a Cruz Azul, 19 % al empate y 14 % a Toluca en los 90 minutos. Sin su delantero titular, Toluca pierde gol arriba.",
   "riesgo": "La necesidad de Cruz Azul puede abrir espacios para el contragolpe de Toluca.",
   "rot": "baja: Cruz Azul repite su once habitual; Toluca cambia por ausencias, no por descanso.",
@@ -3252,7 +3253,8 @@
   "local": "Cruz Azul",
   "visitante": "Toluca",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Toluca ganó 2-1 la ida. Sin gol de visitante como desempate, a Cruz Azul le basta ganar por cualquier marcador."
  },
  "Chivas|Monterrey|2026-12-06": {
   "tag": "Chivas en casa ante un Monterrey lleno de lesionados",
@@ -3265,7 +3267,8 @@
   "local": "Chivas",
   "visitante": "Monterrey",
   "fecha": "2026-12-06",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "La ida terminó 0-0; a Chivas le basta el empate en el Akron para llegar a la final."
  },
  "Chelsea|Liverpool|2026-12-05": {
   "tag": "Choque de grandes con enfermería llena en ambos lados",
@@ -3283,7 +3286,7 @@
  "Barcelona|Celta de Vigo|2026-12-05": {
   "tag": "Barça sin Lamine Yamal ni De Jong ante el Celta",
   "ctx": "El Barcelona recibe al Celta en la jornada 15. Llega con una lista larga de bajas. El Celta pierde a Miguel Román.",
-  "bajas": "Barcelona: Lamine Yamal, De Jong, Christensen, Bernal y Bardghji (lesión). Celta: Miguel Román (lesión).",
+  "bajas": "Barcelona: Lamine Yamal (isquiotibiales), Frenkie de Jong (gemelo), Andreas Christensen (muscular), Marc Bernal (cadera), Xavi Espart (tobillo), Roony Bardghji (rodilla). Celta: Miguel Román y Manu Sánchez (rodilla), Hugo González (muslo); Iago Aspas y Borja Iglesias en duda.",
   "lectura": "El modelo da 84 % al Barcelona, 10 % al empate y 6 % al Celta. Aun sin Lamine, el local es amplio favorito.",
   "riesgo": "Sin su extremo principal, el Barça puede tener menos desequilibrio por fuera.",
   "rot": "media: el once cambia por las bajas.",
@@ -3291,7 +3294,8 @@
   "local": "Barcelona",
   "visitante": "Celta de Vigo",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Flick convocó a 22 jugadores sin Yamal ni De Jong. Podría rotar pensando en la Champions del martes ante el Manchester City."
  },
  "Bayer Leverkusen|Borussia Mönchengladbach|2026-12-05": {
   "tag": "Leverkusen sin Andrich ante un Gladbach con cuatro bajas",
@@ -3309,7 +3313,7 @@
  "Napoli|Lecce|2026-12-05": {
   "tag": "Napoli con bajas en defensa ante un Lecce sin Veiga",
   "ctx": "Allegri prepara cambios, con Lucca y Hojlund como posible dupla. El Lecce llega con cuatro ausencias.",
-  "bajas": "Napoli: Meret, Buongiorno, Lobotka, Vergara y Alisson Santos (lesión); De Bruyne en duda. Lecce: Veiga (sanción), Ilic, Kaba y Pierotti (lesión).",
+  "bajas": "Napoli: Stanislav Lobotka, Alessandro Buongiorno, Alex Meret, Antonio Vergara; Kevin De Bruyne en duda (muslo). Lecce: Danilo Veiga (sanción), Santiago Pierotti, Ivan Ilić, Mohamed Kaba; Amar Fatah en duda.",
   "lectura": "El modelo da 73 % al Napoli, 17 % al empate y 10 % al Lecce.",
   "riesgo": "Un cambio de sistema y un portero suplente pueden dar algo de inestabilidad al local.",
   "rot": "media: varios titulares fuera en ambos equipos.",
@@ -3317,12 +3321,13 @@
   "local": "Napoli",
   "visitante": "Lecce",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Di Lorenzo vuelve a la convocatoria. De Bruyne entrenó por separado."
  },
  "Frosinone|Inter de Milán|2026-12-05": {
   "tag": "Inter sin Bastoni ni Calhanoglu en Frosinone",
   "ctx": "El Inter visita al Frosinone con dos bajas importantes. Chivu mantendría el 3-5-2 con Thuram y Lautaro.",
-  "bajas": "Inter: Bastoni y Calhanoglu (lesión). Frosinone: Birligea; Kvernadze en duda.",
+  "bajas": "Inter: Yann Bisseck (tobillo), Alessandro Bastoni, Hakan Çalhanoğlu; Lautaro Martínez en duda. Frosinone: Bîrligea (muslo), Kvernadze (muscular); Raimondo vuelve a la convocatoria.",
   "lectura": "El modelo da 18 % al Frosinone, 18 % al empate y 65 % al Inter.",
   "riesgo": "Sin Calhanoglu, el Inter pierde salida de balón ante un rival que presiona.",
   "rot": "baja: el Inter conserva su base.",
@@ -3330,12 +3335,13 @@
   "local": "Frosinone",
   "visitante": "Inter de Milán",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Bisseck se lesionó en el último entrenamiento y no viajó. Barella y Thuram regresan al once."
  },
  "Villarreal|Real Sociedad|2026-12-05": {
   "tag": "Villarreal sin Renato Veiga recibe a la Real",
   "ctx": "Duelo en La Cerámica entre dos equipos que buscan reactivarse. La Real recupera a Aramburu tras sanción.",
-  "bajas": "Villarreal: Renato Veiga (rodilla) y Alassane (molestias). Real Sociedad: Odriozola, Barrenetxea y Yangel Herrera (lesión); Óskarsson en duda.",
+  "bajas": "Villarreal: Juan Foyth, Ilias Akhomach, Nathan Saliba, Renato Veiga, Alassane Diatta. Real Sociedad: Ander Barrenetxea, Álvaro Odriozola, Yangel Herrera; Orri Óskarsson y Héctor Fort en duda.",
   "lectura": "El modelo da 54 % al Villarreal, 22 % al empate y 24 % a la Real Sociedad.",
   "riesgo": "La defensa local cambia por la baja de Veiga.",
   "rot": "baja: cambios por lesión, no por descanso.",
@@ -3343,12 +3349,12 @@
   "local": "Villarreal",
   "visitante": "Real Sociedad",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026"
  },
  "Brentford|Manchester City|2026-12-05": {
   "tag": "Brentford recupera a Igor Thiago ante el City",
   "ctx": "Brentford vuelve a tener a su goleador tras tres partidos de sanción. El City llega sin bajas confirmadas.",
-  "bajas": "Brentford: Collins, Hickey, Henry y Furo (lesión); Wilson y Milambo en duda. Manchester City: sin bajas confirmadas; Nunes y Anderson revisados.",
+  "bajas": "Brentford: Aaron Hickey (isquiotibiales, fin de diciembre), Nathan Collins, Rico Henry; Callum Wilson con molestias. Manchester City: plantilla completa.",
   "lectura": "El modelo da 28 % a Brentford, 24 % al empate y 48 % al City.",
   "riesgo": "La defensa local está muy diezmada.",
   "rot": "baja: el City vuelve a tener a Semenyo.",
@@ -3356,12 +3362,13 @@
   "local": "Brentford",
   "visitante": "Manchester City",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Vuelve Igor Thiago tras tres partidos de sanción. Semenyo regresa al City tras seis semanas fuera."
  },
  "AZ Alkmaar|PSV|2026-12-05": {
   "tag": "AZ sin Kees Smit en el clásico ante el PSV",
   "ctx": "AZ recibe al PSV en el partido grande de la jornada. AZ no tiene sancionados.",
-  "bajas": "AZ: Kees Smit, Schouten y Patati (lesión, hasta después del parón). PSV: sin bajas nuevas confirmadas en las fuentes consultadas.",
+  "bajas": "AZ: Kees Smit, Stije Resink, Lewis Schouten, Weslley Pinto; Jeroen Zoet y Jizz Hornkamp en duda. PSV: Jerdy Schouten (rodilla), Sami Ouaissa, Alassane Pléa, Mauro Júnior.",
   "lectura": "El modelo da 34 % al AZ, 24 % al empate y 42 % al PSV.",
   "riesgo": "Sin Smit, AZ pierde creación en el medio.",
   "rot": "baja: partido grande, cada uno con lo mejor disponible.",
@@ -3369,7 +3376,8 @@
   "local": "AZ Alkmaar",
   "visitante": "PSV",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026",
+  "nov": "Bosz confirmó que Perišić está recuperado y disponible."
  },
  "Santa Clara|Porto|2026-12-05": {
   "tag": "Porto viaja a Azores con Smalling y Vasco Sousa fuera",
@@ -3413,7 +3421,7 @@
  "Aston Villa|Crystal Palace|2026-12-05": {
   "tag": "Villa sin Onana y con Kamara en duda ante Palace",
   "ctx": "Aston Villa recibe a un Crystal Palace que llega abajo en la tabla. Emery pierde a Onana para lo que queda de temporada.",
-  "bajas": "Aston Villa: Onana (ligamento cruzado); Kamara en duda (rodilla). Crystal Palace: Ismaila Sarr y Riad (lesión); Mitchell en duda.",
+  "bajas": "Aston Villa: Amadou Onana (rodilla), Matteo Ruggeri (isquiotibiales); Boubacar Kamara en duda, Wan-Bissaka volvió a entrenar. Crystal Palace: Ismaïla Sarr (ingle), Chadi Riad (rodilla), Takehiro Tomiyasu (gemelo); Tyrick Mitchell se evalúa.",
   "lectura": "El modelo da 57 % a Aston Villa, 23 % al empate y 20 % a Crystal Palace.",
   "riesgo": "Sin Onana ni Kamara, el medio campo de Villa pierde contención.",
   "rot": "baja",
@@ -3421,7 +3429,7 @@
   "local": "Aston Villa",
   "visitante": "Crystal Palace",
   "fecha": "2026-12-05",
-  "escrito": "4 dic 2026"
+  "escrito": "5 dic 2026"
  },
  "Nacional|Benfica|2026-12-05": {
   "tag": "Benfica viaja a Madeira sin Jhon Durán",
@@ -3487,5 +3495,148 @@
   "visitante": "Feyenoord",
   "fecha": "2026-12-05",
   "escrito": "4 dic 2026"
+ },
+ "Tottenham|Arsenal|2026-12-06": {
+  "tag": "Derbi del norte de Londres con Arsenal sin Saka ni Zubimendi",
+  "ctx": "Tottenham recibe a Arsenal en el derbi del norte de Londres. Arsenal llega como favorito, pero con dos bajas importantes en su once. Tottenham tiene la enfermería llena en ataque.",
+  "bajas": "Arsenal: Bukayo Saka (muslo), Martín Zubimendi (isquiotibiales; ESPN lo da en duda). Tottenham: Xavi Simons, Mathys Tel (tobillo), Wilson Odobert (rodilla), Savio (isquiotibiales, dos meses), Mykhailo Mudryk. Tosin Adarabioyo en duda.",
+  "lectura": "El modelo da 49% a Arsenal, 27% al empate y 24% a Tottenham. Espera un partido de pocos goles para el local, con 1.0 de media frente a 1.7 del visitante.",
+  "riesgo": "Sin Saka y quizá sin Zubimendi, Arsenal pierde desequilibrio y control. Los derbis suelen romper los pronósticos.",
+  "rot": "baja: ambos con sus titulares disponibles salvo las bajas por lesión.",
+  "liga": "Premier League",
+  "local": "Tottenham",
+  "visitante": "Arsenal",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Athletic Club|Real Madrid|2026-12-06": {
+  "tag": "San Mamés recibe a un Madrid sin Rodrygo y con Bellingham de vuelta",
+  "ctx": "Real Madrid visita San Mamés con varias bajas en defensa y ataque. Bellingham regresa tras cumplir sanción. Athletic llega sin su delantero de referencia.",
+  "bajas": "Real Madrid: Rodrygo (rodilla), Raúl Asencio (fractura, enero), Endrick (ingle); Ibrahima Konaté en duda (muscular). Athletic: Gorka Guruzeta, Maroan Sannadi, Unai Egiluz (lesión); Iñigo Ruiz de Galarreta (sanción); Yuri Berchiche y Dani Vivian en duda.",
+  "lectura": "El modelo da 62% al Real Madrid, 20% al empate y 18% al Athletic. Proyecta 1.9 goles del visitante y 1.3 del local.",
+  "riesgo": "Las bajas de Guruzeta y Ruiz de Galarreta restan mucho al Athletic. En San Mamés el Madrid suele sufrir más de lo que dicen los números.",
+  "rot": "baja: el Madrid alinea a lo mejor disponible antes del parón de enero.",
+  "liga": "LaLiga",
+  "local": "Athletic Club",
+  "visitante": "Real Madrid",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Schalke 04|Borussia Dortmund|2026-12-06": {
+  "tag": "Vuelve el derbi del Ruhr con un Schalke muy castigado",
+  "ctx": "Schalke recibe al Dortmund en el regreso del derbi del Ruhr a la Bundesliga. El local tiene varias bajas en defensa y medio. Dortmund llega con casi todo su plantel.",
+  "bajas": "Schalke: Maximilian Wöber, Junior Dina Ebimbe (muslo), Emil Højlund y Bryan Lasme; Timo Becker en duda. Dortmund: Emre Can (enero), Giannis Konstantelias (mayo), Konstantinos Karetsas; Marcel Sabitzer en duda.",
+  "lectura": "El modelo da 59% al Dortmund, 22% al empate y 19% al Schalke. Espera 2.1 goles del visitante frente a 1.0 del local.",
+  "riesgo": "El ambiente del derbi puede igualar fuerzas. Si Sabitzer no llega, el medio del Dortmund pierde control.",
+  "rot": "baja: partido grande para los dos, sin señales de rotación.",
+  "liga": "Bundesliga",
+  "local": "Schalke 04",
+  "visitante": "Borussia Dortmund",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Lazio|Atalanta|2026-12-06": {
+  "tag": "Lazio y Atalanta con bajas en la portería y el ataque visitante",
+  "ctx": "Lazio recibe a Atalanta en el Olímpico en un duelo de la zona alta. Atalanta llega sin su portero titular ni Raspadori. Lazio tiene bajas en la defensa.",
+  "bajas": "Atalanta: Giacomo Raspadori (muslo), Marco Carnesecchi (ataja Sportiello), Thomas Pompei; Isak Hien y Odilon Kossounou en duda. Lazio: Adam Marusic (muscular), Alessio Furlanetto (ligamento cruzado); Kenneth Taylor en duda; Sutalo y Tavares cerca de volver.",
+  "lectura": "El modelo da 48% a Lazio, 24% al empate y 28% a Atalanta. Proyecta 1.7 goles del local y 1.5 del visitante.",
+  "riesgo": "Las dudas en la defensa de Atalanta pueden pesar. Con Sportiello en la portería, el visitante pierde seguridad.",
+  "rot": "baja: ambos alinean lo mejor disponible.",
+  "liga": "Serie A",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Atlético de Madrid|Betis|2026-12-06": {
+  "tag": "El Atlético recibe al Betis sin Lookman y con Sørloth en duda",
+  "ctx": "Atlético de Madrid recibe al Betis en el Metropolitano. Pubill vuelve tras su sanción para formar pareja con Hancko. Betis llega sin Lo Celso.",
+  "bajas": "Atlético: Ademola Lookman (rodilla, año nuevo), Cristian Romero (muscular); Alexander Sørloth en duda. Betis: Giovani Lo Celso (rodilla); Junior Firpo en duda.",
+  "lectura": "El modelo da 60% al Atlético, 21% al empate y 19% al Betis. Proyecta 2.0 goles del local y 1.2 del visitante.",
+  "riesgo": "Sin Lookman y quizá sin Sørloth, el Atlético pierde gol. Betis sin Lo Celso tiene menos creación.",
+  "rot": "baja: sin compromisos que obliguen a rotar.",
+  "liga": "LaLiga",
+  "local": "Atlético de Madrid",
+  "visitante": "Betis",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Newcastle|Sunderland|2026-12-06": {
+  "tag": "Derbi Tyne-Wear con Sunderland sin Xhaka ni Le Fée",
+  "ctx": "Newcastle recibe a Sunderland en el derbi del noreste. El visitante llega con cinco bajas, dos de ellas en el centro del campo. Newcastle espera por Joelinton.",
+  "bajas": "Sunderland: Granit Xhaka (gemelo), Enzo Le Fée (muscular), Thomas Meunier (sanción), Dan Ballard y Romaine Mundle; Brobbey, Diarra y Mukiele en duda. Newcastle: Ewen Jaouen (isquiotibiales); Joelinton en duda (muslo).",
+  "lectura": "El modelo da 54% al Newcastle, 25% al empate y 21% a Sunderland. Espera 1.7 goles del local y 1.1 del visitante.",
+  "riesgo": "Los derbis suelen ser cerrados y con tarjetas. Sin Xhaka, Sunderland pierde orden en el medio.",
+  "rot": "baja: ninguno de los dos guarda titulares.",
+  "liga": "Premier League",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Juventus|Udinese|2026-12-06": {
+  "tag": "Juventus sin Kolo Muani ni Locatelli ante Udinese",
+  "ctx": "Juventus recibe a Udinese con bajas sensibles en ataque y en el medio. Kolo Muani cumple sanción por la roja. Udinese llega sin su delantero titular.",
+  "bajas": "Juventus: Randal Kolo Muani (sanción), Manuel Locatelli (menisco), Khéphren Thuram (rodilla), Kamil Grabara (ligamento cruzado); Kenan Yildiz en duda. Udinese: Keinan Davis, Idrissa Gueye, Jakub Piotrowski, Nicolò Bertola; Enzo Ebosse y Matteo Palma en duda.",
+  "lectura": "El modelo da 68% a Juventus, 20% al empate y 12% a Udinese. Proyecta 1.9 goles del local y 0.9 del visitante.",
+  "riesgo": "Sin Kolo Muani y con Yildiz en duda, a Juventus le puede costar convertir su dominio en goles.",
+  "rot": "baja: Juventus alinea lo mejor disponible.",
+  "liga": "Serie A",
+  "local": "Juventus",
+  "visitante": "Udinese",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "AC Milan|Parma|2026-12-06": {
+  "tag": "Milan pierde a Gila y recupera a Modrić ante Parma",
+  "ctx": "Milan recibe a Parma en San Siro. El club confirmó la baja de Gila por una lesión de rodilla; Tomori ocupará su lugar. Modrić volvió a entrenar con el grupo.",
+  "bajas": "Milan: Mario Gila (rodilla), Matteo Gabbia (muslo), Samuel Chukwueze (cadera), Alexis Saelemaekers (tobillo), Nirash Perera (sanción). Parma: Sascha Britschgi (muslo), Lautaro Valenti, David Romero (hombro); Dominik Drobnic en duda.",
+  "lectura": "El modelo da 80% al Milan, 14% al empate y 6% a Parma. Espera 2.1 goles del local y 1.0 del visitante.",
+  "riesgo": "El Milan tiene varias bajas atrás; un gol temprano de Parma complicaría un partido que parece claro.",
+  "rot": "baja: vuelven Pavlović y Bartesaghi y Modrić podría ser titular.",
+  "liga": "Serie A",
+  "local": "AC Milan",
+  "visitante": "Parma",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Marseille|Nice|2026-12-06": {
+  "tag": "Marseille recibe a Nice con Kondogbia en duda",
+  "ctx": "Marseille recibe a Nice en el Vélodrome. El local tiene bajas en la defensa y una duda en el medio. Nice arrastra dos lesiones largas.",
+  "bajas": "Marseille: Derek Cornelius (cadera, año nuevo), Emerson (rodilla); Geoffrey Kondogbia en duda. Nice: Antoine Mendy y Laurent Abergel (ligamento cruzado); Moïse Bombito y Mohamed Abdelmonem en duda.",
+  "lectura": "El modelo da 48% a Marseille, 24% al empate y 27% a Nice. Proyecta 2.0 goles del local y 1.2 del visitante.",
+  "riesgo": "Si Kondogbia no juega, el medio del Marseille queda más expuesto a las transiciones de Nice.",
+  "rot": "baja: sin compromisos cercanos que obliguen a rotar.",
+  "liga": "Ligue 1",
+  "local": "Marseille",
+  "visitante": "Nice",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "River Plate|Independiente|2026-12-06": {
+  "tag": "River recibe a Independiente por un lugar en la final del Clausura",
+  "ctx": "River e Independiente juegan la semifinal del Torneo Clausura en el Monumental. Ponzio mantiene dos dudas en el once. Driussi y Fausto Vera entrenaron con el grupo.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas. River: Sebastián Driussi (golpe en el tobillo) y Fausto Vera llegan sin estar al 100%; Marcos Acuña con molestias.",
+  "lectura": "El modelo da 65% a River, 22% al empate y 13% a Independiente en los 90 minutos. Espera 1.6 goles del local y 0.9 del visitante.",
+  "riesgo": "Es partido único: un empate lleva a penales y puede romper cualquier pronóstico.",
+  "rot": "baja: semifinal, ambos con lo mejor disponible.",
+  "liga": "Liga Profesional Argentina",
+  "local": "River Plate",
+  "visitante": "Independiente",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
+ },
+ "Rosario Central|Boca Juniors|2026-12-06": {
+  "tag": "Central y Boca, semifinal del Clausura con dudas en las defensas",
+  "ctx": "Rosario Central recibe a Boca en el Gigante de Arroyito por un lugar en la final. Central tiene dudas en sus dos centrales. Boca llega tras ganar la Copa Argentina.",
+  "bajas": "Sin bajas confirmadas en las fuentes consultadas. Rosario Central: Ovando y Ávila en duda por golpes. Boca: Lautaro Blanco, Milton Delgado y Santiago Ascacíbar no están al 100%.",
+  "lectura": "El modelo da 31% a Central, 30% al empate y 38% a Boca en los 90 minutos. Espera un partido cerrado, con 1.2 goles de media para el local y 1.1 para el visitante.",
+  "riesgo": "Con tantas dudas físicas y un empate probable, los penales pueden decidir.",
+  "rot": "baja: semifinal, ambos con lo mejor disponible.",
+  "liga": "Liga Profesional Argentina",
+  "local": "Rosario Central",
+  "visitante": "Boca Juniors",
+  "fecha": "2026-12-06",
+  "escrito": "5 dic 2026"
  }
 }

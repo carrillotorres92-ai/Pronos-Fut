@@ -1,7 +1,4 @@
 date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
-2026-12-05,Kaiserslautern,Greuther Furth,,,,D2,1.89,3.59,3.55,1.89,3.59,3.55,1.66,2.1,1.66,2.1,,,,,,,,,,,,,,06:00
-2026-12-05,Karlsruhe,Holstein Kiel,,,,D2,2.57,3.53,2.41,2.57,3.53,2.41,1.58,2.23,1.58,2.23,,,,,,,,,,,,,,06:00
-2026-12-05,Nurnberg,Bochum,,,,D2,2.06,3.51,3.13,2.06,3.51,3.13,1.62,2.18,1.62,2.18,,,,,,,,,,,,,,06:00
 2026-12-05,Hannover,Hertha,,,,D2,2.83,3.5,2.22,2.83,3.5,2.22,1.57,2.27,1.57,2.27,,,,,,,,,,,,,,13:30
 2026-12-06,Darmstadt,Braunschweig,,,,D2,2.36,3.48,2.65,2.36,3.48,2.65,1.63,2.15,1.63,2.15,,,,,,,,,,,,,,06:30
 2026-12-06,St Pauli,Heidenheim,,,,D2,2.09,3.59,3.02,2.09,3.59,3.02,1.53,2.35,1.53,2.35,,,,,,,,,,,,,,06:30
@@ -10,10 +7,14 @@ date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_
 2026-12-11,Bielefeld,Kaiserslautern,,,,,,,,,,,,,,,,,,,,,,,,,,,,11:30
 2026-12-12,Hertha,Darmstadt,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
 2026-12-12,Holstein Kiel,Hannover,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
-2026-12-12,Braunschweig,Karlsruhe,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
 2026-12-12,Dresden,Cottbus,,,,,,,,,,,,,,,,,,,,,,,,,,,,13:30
+2026-12-12,Braunschweig,Karlsruhe,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
 2026-12-13,Greuther Furth,Wolfsburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:30
 2026-12-13,Bochum,Heidenheim,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:30
 2026-12-13,Osnabruck,St Pauli,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:30
 2026-12-18,Nurnberg,Osnabruck,,,,,,,,,,,,,,,,,,,,,,,,,,,,11:30
 2026-12-18,Cottbus,Holstein Kiel,,,,,,,,,,,,,,,,,,,,,,,,,,,,11:30
+2026-12-19,St Pauli,Hertha,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
+2026-12-19,Wolfsburg,Bielefeld,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
+2026-12-19,Karlsruhe,Dresden,,,,,,,,,,,,,,,,,,,,,,,,,,,,06:00
+2026-12-19,Bochum,Magdeburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,13:30

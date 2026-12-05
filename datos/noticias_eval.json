@@ -1,9 +1,9 @@
 {
- "partidos": 10,
- "rps_sin": 0.1569,
- "rps_con": 0.1627,
- "diferencia": 0.00585,
- "error_estandar": 0.00522,
+ "partidos": 12,
+ "rps_sin": 0.1365,
+ "rps_con": 0.1425,
+ "diferencia": 0.00599,
+ "error_estandar": 0.00431,
  "minimo": 200,
  "por_grupo": [
   {
@@ -14,12 +14,12 @@
   },
   {
    "grupo": "en sombra (con cuotas)",
-   "partidos": 9,
-   "rps_sin": 0.1714,
-   "rps_con": 0.1767
+   "partidos": 11,
+   "rps_sin": 0.1465,
+   "rps_con": 0.152
   }
  ],
  "decision": "aplicar",
- "detalle": "10 de 200 partidos necesarios para decidir",
- "actualizado": "2026-12-04T15:34"
+ "detalle": "12 de 200 partidos necesarios para decidir",
+ "actualizado": "2026-12-05T07:34"
 }

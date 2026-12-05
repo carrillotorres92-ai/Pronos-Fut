@@ -1,13 +1,71 @@
 [
  {
-  "liga": "T1",
-  "local": "Besiktas",
-  "visitante": "Samsunspor",
+  "liga": "SP1",
+  "local": "Barcelona",
+  "visitante": "Celta",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Lamine Yamal",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Frenkie de Jong",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "TribalFootball https://www.tribalfootball.com/article/soccer-laliga-barcelona-vs-celta-vigo-confirmed-team-news-as-flick-seeks-to-extend-lead-without-yamal-72fb6ec8-2d8b-425f-a229-49b9284fa85e",
+  "publicado": "2026-12-05",
+  "nota": "Barcelona sin Yamal (isquiotibiales), De Jong, Christensen, Bernal ni Bardghji según la convocatoria. Celta sin Román, Manu Sánchez ni Hugo González. Flick podría rotar antes de la Champions."
+ },
+ {
+  "liga": "E0",
+  "local": "Brentford",
+  "visitante": "Man City",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Nathan Collins",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Dave Sport https://dave.sport/daily-talking-points/man-city-talking-points-5-december-2026/",
+  "publicado": "2026-12-05",
+  "nota": "Brentford sin Hickey, Collins ni Henry; Callum Wilson con molestias. Vuelve Igor Thiago tras sanción. City con plantilla completa y el regreso de Semenyo."
+ },
+ {
+  "liga": "SP1",
+  "local": "Ath Bilbao",
+  "visitante": "Real Madrid",
   "bajas": [],
-  "estado": "duda",
-  "fuente": "Mynet https://www.mynet.com/besiktas-samsunspor-2026-12-06-maci-oncesi-analiz-528430-myspor",
-  "publicado": "2026-12-03",
-  "nota": "Samsunspor sin Celil Yüksel (baja larga) y sin sancionados según el club; Fatih Kaya en duda. Beşiktaş deja fuera a Semih Kılıçsoy y Mustafa Hekimoğlu."
+  "estado": "rumor",
+  "fuente": "tips.gg https://tips.gg/article/real-madrid-injury-news-04-12-2026/",
+  "publicado": "2026-12-04",
+  "nota": "Real Madrid sin Rodrygo, Asencio ni Endrick; Konaté en duda. Athletic sin Guruzeta, Sannadi ni Egiluz y con Ruiz de Galarreta sancionado. Vuelve Bellingham."
+ },
+ {
+  "liga": "E0",
+  "local": "Tottenham",
+  "visitante": "Arsenal",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Bukayo Saka",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Martín Zubimendi",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Arsenal.com https://www.arsenal.com/news/preview-tottenham-hotspur-v-arsenal-acqRx8o7Zy6O",
+  "publicado": "2026-12-05",
+  "nota": "Arsenal sin Saka ni Zubimendi según la previa del club (ESPN pone a Zubimendi en duda). Tottenham sin Simons, Tel, Odobert, Savio ni Mudryk; Maddison disponible."
  },
  {
   "liga": "MEX",
@@ -23,12 +81,17 @@
     "equipo": "visitante",
     "jugador": "Alexis Vega",
     "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Helinho",
+    "rol": "rotacion"
    }
   ],
   "estado": "probable",
-  "fuente": "El Informador https://www.informador.mx/deportes/cruz-azul-vs-toluca-en-vivo-horario-y-donde-ver-el-partido-de-vuelta-de-las-semifinales-del-apertura-2026-alineaciones-probables-20261203-0054.html",
-  "publicado": "2026-12-03",
-  "nota": "Vuelta de semifinal; Toluca gana 2-1 la serie. Toluca sin Alexis Vega ni Paulinho, que viajaron a Qatar. Cruz Azul con su once habitual."
+  "fuente": "Código Qro https://codigoqro.mx/nota/deportes/2026/12/04/cruz-azul-buscara-remontar-semifinal-ante-toluca-disminuido",
+  "publicado": "2026-12-04",
+  "nota": "Vuelta de semifinal; Toluca gana 2-1 la serie. Toluca con nueve bajas que viajaron a Doha para la Copa Intercontinental, entre ellas Paulinho, Helinho y Vega. Cruz Azul sin Amaury Morales ni Mateo Levy."
  },
  {
   "liga": "MEX",
@@ -36,9 +99,270 @@
   "visitante": "Monterrey",
   "bajas": [],
   "estado": "duda",
-  "fuente": "Estadio Deportes https://www.estadiodeportes.mx/ligamx/monterrey-es-un-hospital-las-bajas-que-complican-a-matias-almeyda-ante-chivas-20261203-0001.html",
+  "fuente": "Crónica https://www.cronica.com.mx/deportes/2026/12/03/monterrey-vs-chivas-analisis-pronostico-y-alineaciones-de-la-semifinal-de-ida/",
   "publicado": "2026-12-03",
-  "nota": "Vuelta de semifinal. Monterrey con muchas bajas en la ida (Andrada, Cuypers, Pineda, Guzmán, Aguirre); Pineda, Guzmán y Cuypers podrían volver para la vuelta. Chivas espera recuperar a Bryan González."
+  "nota": "Vuelta de semifinal tras el 0-0 de la ida; a Chivas le basta el empate. Bryan González en duda. Monterrey jugó la ida sin Andrada, Aguirre, Guzmán, Pineda ni Rossi."
+ },
+ {
+  "liga": "I1",
+  "local": "Napoli",
+  "visitante": "Lecce",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Stanislav Lobotka",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Alessandro Buongiorno",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "WhoScored https://www.whoscored.com/articles/Jq_SOzFwf0-i3afdxW26gQ/show/cng111-20261205-napoli-vs-lecce-prediction-1796471482",
+  "publicado": "2026-12-05",
+  "nota": "Napoli sin Lobotka, Buongiorno, Meret ni Vergara; De Bruyne en duda y vuelve Di Lorenzo. Lecce sin Veiga (sanción), Pierotti, Ilić ni Kaba."
+ },
+ {
+  "liga": "I1",
+  "local": "Frosinone",
+  "visitante": "Inter",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Alessandro Bastoni",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Hakan Çalhanoğlu",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Football Italia https://football-italia.net/serie-a-frosinone-vs-inter-probable-line-ups-2/",
+  "publicado": "2026-12-05",
+  "nota": "Inter sin Bisseck (tobillo en el entrenamiento), Bastoni ni Çalhanoğlu; Lautaro en duda. Vuelven Barella y Thuram. Frosinone sin Bîrligea ni Kvernadze."
+ },
+ {
+  "liga": "SP1",
+  "local": "Villarreal",
+  "visitante": "Sociedad",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Renato Veiga",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Ander Barrenetxea",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "WhoScored https://www.whoscored.com/articles/qAfpHEgMRUOPIf62ijxmrQ/show/cng111-20261205-villarreal-vs-real-sociedad-prediction-1796463394",
+  "publicado": "2026-12-05",
+  "nota": "Villarreal sin Foyth, Akhomach, Saliba, Veiga ni Diatta. Real Sociedad sin Barrenetxea, Odriozola ni Yangel Herrera; Óskarsson y Fort en duda."
+ },
+ {
+  "liga": "E0",
+  "local": "Aston Villa",
+  "visitante": "Crystal Palace",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Amadou Onana",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Ismaïla Sarr",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Last Word on Sports https://lastwordonsports.com/football/2026/12/04/aston-villa-vs-crystal-palace-predicted-lineups/",
+  "publicado": "2026-12-04",
+  "nota": "Villa sin Onana ni Ruggeri; Kamara en duda. Palace sin Sarr, Riad ni Tomiyasu; Mitchell se evalúa antes del partido."
+ },
+ {
+  "liga": "D1",
+  "local": "Schalke 04",
+  "visitante": "Dortmund",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Maximilian Wöber",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "The Hard Tackle https://thehardtackle.com/round-up/2026/12/05/schalke-vs-borussia-dortmund-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+  "publicado": "2026-12-05",
+  "nota": "Derbi del Ruhr. Schalke sin Wöber, Ebimbe, Højlund ni Lasme. Dortmund sin Emre Can ni Karetsas; Sabitzer apunta a estar."
+ },
+ {
+  "liga": "I1",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Giacomo Raspadori",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Marco Carnesecchi",
+    "rol": "portero"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/lazio/preview/lazio-vs-atalanta-prediction-team-news-lineups_610518.html",
+  "publicado": "2026-12-05",
+  "nota": "Atalanta sin Raspadori ni Carnesecchi (ataja Sportiello); Hien y Kossounou en duda. Lazio sin Marusic ni Furlanetto; Taylor en duda."
+ },
+ {
+  "liga": "SP1",
+  "local": "Ath Madrid",
+  "visitante": "Betis",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Ademola Lookman",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Giovani Lo Celso",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/atletico-madrid/race-for-the-la-liga-title/preview/atletico-vs-betis-prediction-team-news-lineups_610568.html",
+  "publicado": "2026-12-05",
+  "nota": "Atlético sin Lookman ni Cristian Romero; Sørloth en duda. Betis sin Lo Celso; Firpo en duda."
+ },
+ {
+  "liga": "E0",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Granit Xhaka",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Enzo Le Fée",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "The False 9 https://thefalse9.com/2026/12/newcastle-vs-sunderland-predicted-lineup-team-news-6-december.html",
+  "publicado": "2026-12-05",
+  "nota": "Derbi Tyne-Wear. Sunderland sin Xhaka, Le Fée, Meunier (sanción), Ballard ni Mundle. Newcastle decide a última hora por Joelinton."
+ },
+ {
+  "liga": "F1",
+  "local": "Marseille",
+  "visitante": "Nice",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Mightytips https://www.mightytips.com/football-predictions/marseille-vs-nice-prediction-06-12-2026/",
+  "publicado": "2026-12-05",
+  "nota": "Marseille sin Cornelius ni Emerson; Kondogbia en duda. Nice sin Mendy ni Abergel, bajas largas."
+ },
+ {
+  "liga": "N1",
+  "local": "AZ Alkmaar",
+  "visitante": "PSV Eindhoven",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Kees Smit",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Particle https://particle.news/story/psv-travel-to-az-with-perii-fit-and-five-point-lead",
+  "publicado": "2026-12-05",
+  "nota": "AZ sin Kees Smit, Resink, Schouten ni Weslley Pinto; Zoet y Hornkamp en duda. PSV recupera a Perišić; siguen fuera Jerdy Schouten, Ouaissa, Pléa y Mauro Júnior."
+ },
+ {
+  "liga": "T1",
+  "local": "Besiktas",
+  "visitante": "Samsunspor",
+  "bajas": [],
+  "estado": "confirmada",
+  "fuente": "A Spor https://www.aspor.com.tr/besiktas/2026/12/05/besiktasta-samsunspor-maci-oncesi-4-isim-ceza-sinirinda",
+  "publicado": "2026-12-05",
+  "nota": "Beşiktaş completo, con cuatro jugadores al límite de amonestaciones. Samsunspor solo sin Celil Yüksel."
+ },
+ {
+  "liga": "I1",
+  "local": "Juventus",
+  "visitante": "Udinese",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Randal Kolo Muani",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Manuel Locatelli",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Keinan Davis",
+    "rol": "goleador"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-udinese-prediction-team-news-lineups_610538.html",
+  "publicado": "2026-12-05",
+  "nota": "Juventus sin Kolo Muani (sanción), Locatelli, Khéphren Thuram ni Grabara; Yildiz en duda. Udinese sin Davis, Gueye, Piotrowski ni Bertola."
+ },
+ {
+  "liga": "I1",
+  "local": "Milan",
+  "visitante": "Parma",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Mario Gila",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Milan Reports https://milanreports.com/2026/12/05/modric-team-training-amorim/",
+  "publicado": "2026-12-05",
+  "nota": "Milan sin Gila (rodilla, confirmado por el club), Gabbia, Chukwueze ni Saelemaekers; vuelve Modrić. Parma sin Britschgi, Valenti ni Romero."
+ },
+ {
+  "liga": "ARG",
+  "local": "River Plate",
+  "visitante": "Independiente",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Los Andes https://www.losandes.com.ar/deportes/con-varias-dudas-river-plate-define-la-formacion-recibir-independiente-avellaneda-n6016487",
+  "publicado": "2026-12-05",
+  "nota": "Semifinal del Clausura. Driussi y Fausto Vera llegan tocados pero apuntan a jugar; duda entre Ortega y Acuña en el lateral."
+ },
+ {
+  "liga": "ARG",
+  "local": "Rosario Central",
+  "visitante": "Boca Juniors",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Los Andes https://www.losandes.com.ar/deportes/rosario-central-alerta-antes-boca-almiron-espera-dos-titulares-y-sigue-de-cerca-di-maria-n6016787",
+  "publicado": "2026-12-05",
+  "nota": "Semifinal del Clausura. Central con dudas en los dos centrales (Ovando y Ávila). Boca con Blanco, Delgado y Ascacíbar al límite físico."
  },
  {
   "liga": "D1",
@@ -55,95 +379,6 @@
   "fuente": "Berlin Morgen https://berlinmorgen.de/2026/12/04/leverkusen-will-starke-serie-gegen-borussia-moenchengladbach-fortsetzen/",
   "publicado": "2026-12-04",
   "nota": "Leverkusen sin Andrich (gemelo), Terrier ni Eichhorn. Gladbach sin Leopold, Ullrich, Hashioka ni Leszczyński; Hack en duda."
- },
- {
-  "liga": "I1",
-  "local": "Napoli",
-  "visitante": "Lecce",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Alex Meret",
-    "rol": "portero"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Stanislav Lobotka",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Alessandro Buongiorno",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Danilo Veiga",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Sky Sport https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news",
-  "publicado": "2026-12-04",
-  "nota": "Napoli sin Meret, Buongiorno, Lobotka ni Vergara; De Bruyne en duda. Lecce sin Veiga (sanción), Ilic, Kaba ni Pierotti."
- },
- {
-  "liga": "I1",
-  "local": "Frosinone",
-  "visitante": "Inter",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Alessandro Bastoni",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Hakan Calhanoglu",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "SportItalia https://www.sportitalia.it/2026/12/03/serie-a-le-probabili-formazioni-della-14a-giornata-tutte-le-ultime-squadra-per-squadra/",
-  "publicado": "2026-12-03",
-  "nota": "Inter sin Bastoni ni Calhanoglu. Frosinone sin Birligea; Kvernadze en duda y Raimondo de vuelta."
- },
- {
-  "liga": "SP1",
-  "local": "Villarreal",
-  "visitante": "Sociedad",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Renato Veiga",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "VAVEL https://www.vavel.com/es/futbol/2026/12/04/villarreal/1282112-villarreal-vs-real-sociedad-duelo-de-gigantes-dormidos.html",
-  "publicado": "2026-12-04",
-  "nota": "Villarreal sin Renato Veiga (rodilla) ni Alassane. La Real con bajas de Odriozola, Barrenetxea y Yangel Herrera según previas."
- },
- {
-  "liga": "E0",
-  "local": "Aston Villa",
-  "visitante": "Crystal Palace",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Amadou Onana",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Ismaila Sarr",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Read Aston Villa https://readastonvilla.com/2026/12/04/aston-villa-injury-news-kamara-ruggeri-palace/",
-  "publicado": "2026-12-04",
-  "nota": "Villa sin Onana (ligamento cruzado); Kamara en duda por la rodilla. Palace sin Ismaila Sarr ni Riad; Mitchell en duda."
  },
  {
   "liga": "P1",

@@ -1,83 +1,95 @@
 {
  "general": [
   [
-   "Semifinales de Liga MX",
-   "Toluca defiende el 2-1 sin Vega ni Paulinho; Monterrey llega a la vuelta muy diezmado ante Chivas."
+   "Semifinales en México y Argentina",
+   "Cruz Azul busca remontar a un Toluca con nueve bajas y Chivas defiende el 0-0 ante Monterrey. En Argentina, River recibe a Independiente y Rosario Central a Boca en partido único."
   ],
   [
-   "Lesiones en los grandes",
-   "Barcelona sin Lamine Yamal, Napoli sin Meret ni Lobotka e Inter sin Bastoni ni Calhanoglu."
+   "Derbis de domingo",
+   "Tottenham y Arsenal, Newcastle y Sunderland, y Schalke y Dortmund juegan sus derbis el mismo día. En los tres el modelo favorece al equipo con menos bajas."
   ],
   [
-   "Nuevas ligas",
-   "Desde hoy el modelo cubre la 2. Bundesliga y la Eliteserien noruega."
+   "Bajas que pesan",
+   "Barcelona sin Yamal ni De Jong, Arsenal sin Saka y Real Madrid sin Rodrygo. Inter llega a Frosinone sin Bastoni, Bisseck ni Çalhanoğlu."
   ],
   [
-   "Sábado cargado",
-   "Chelsea-Liverpool, AZ-PSV y Leverkusen-Gladbach encabezan una jornada de más de 40 partidos."
+   "Champions en el horizonte",
+   "Barcelona, Villarreal, Napoli, Manchester United y Aston Villa juegan el martes en Europa. Puede haber rotaciones parciales este fin de semana."
   ]
  ],
  "ligas": {
-  "Liga MX": [
+  "LaLiga": [
    [
-    "Cruz Azul debe remontar",
-    "Necesita ganar ante un Toluca sin sus dos atacantes principales."
+    "Barcelona sin Yamal",
+    "El líder recibe al Celta sin Yamal ni De Jong. El modelo le da 84% de victoria."
    ],
    [
-    "Chivas con plantilla completa",
-    "Monterrey espera recuperar a Cuypers y Pineda."
+    "Visita difícil para el Madrid",
+    "Real Madrid va a San Mamés sin Rodrygo y con Konaté en duda; Athletic no tendrá a Guruzeta."
    ]
   ],
   "Premier League": [
    [
-    "Chelsea-Liverpool",
-    "Ambos con bajas; el modelo inclina el partido hacia Liverpool."
+    "Derbi sin Saka",
+    "Arsenal visita a Tottenham sin Saka ni Zubimendi. El modelo da 49% al visitante."
    ],
    [
-    "Brentford recupera a Thiago",
-    "Pero su defensa sigue muy tocada ante el City."
+    "El City completo",
+    "Manchester City llega con todo su plantel a Brentford, que recupera a Igor Thiago."
    ]
   ],
   "Serie A": [
    [
-    "Napoli con portero suplente",
-    "Meret fuera y Allegri prueba un 4-4-2."
+    "Inter con la defensa diezmada",
+    "Sin Bastoni ni Bisseck, Inter visita al Frosinone. Vuelven Barella y Thuram."
    ],
    [
-    "Inter sin su eje",
-    "Bastoni y Calhanoglu no viajan a Frosinone."
+    "Napoli con dudas",
+    "De Bruyne está en duda y Lobotka sigue fuera para recibir al Lecce."
+   ],
+   [
+    "Juventus sin delantero titular",
+    "Kolo Muani cumple sanción ante Udinese y Yildiz está en duda."
    ]
   ],
-  "LaLiga": [
+  "Bundesliga": [
    [
-    "Barça sin Lamine",
-    "El Barcelona sigue amplio favorito ante el Celta."
+    "Regresa el derbi del Ruhr",
+    "Schalke recibe al Dortmund con cuatro bajas. El modelo da 59% al visitante."
    ],
    [
-    "Villarreal sin Veiga",
-    "Cambia su defensa ante la Real Sociedad."
+    "Leverkusen con bajas en el medio",
+    "Leverkusen recibe al Gladbach sin Andrich ni Terrier; el visitante tiene seis lesionados."
    ]
   ],
-  "2. Bundesliga": [
+  "Liga MX": [
    [
-    "Liga nueva en el modelo",
-    "Prueba con partidos pasados: el modelo mejora 2.5 % sobre la referencia, pero el mercado sigue mejor, así que el 1X2 publicado usa momios."
+    "Remontada en el Banorte",
+    "Toluca ganó 2-1 la ida, pero juega sin nueve jugadores que viajaron a Doha. A Cruz Azul le basta ganar."
    ],
    [
-    "Hertha tras la copa",
-    "Puede rotar en Hannover."
+    "Chivas con ventaja",
+    "El 0-0 de la ida deja a Chivas a un empate de la final."
    ]
   ],
-  "Eliteserien": [
+  "Liga Profesional Argentina": [
    [
-    "Liga nueva en el modelo",
-    "Prueba con partidos pasados: mejora 11 % sobre la referencia."
-   ],
+    "Semifinales del Clausura",
+    "River recibe a Independiente y Rosario Central a Boca. Ambos partidos se definen por penales si hay empate."
+   ]
+  ],
+  "Ligue 1": [
    [
-    "Bodø/Glimt favorito",
-    "77 % en Aalesund según el modelo."
+    "Marseille ante Nice",
+    "Marseille recibe a Nice con Kondogbia en duda. El modelo le da 48% de victoria."
+   ]
+  ],
+  "Eredivisie": [
+   [
+    "PSV recupera a Perišić",
+    "PSV visita a un AZ con seis bajas. El modelo da 43% al visitante."
    ]
   ]
  },
- "escrito": "2026-12-04"
+ "escrito": "2026-12-05"
 }
