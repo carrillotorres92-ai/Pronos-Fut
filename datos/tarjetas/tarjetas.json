@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T06:09",
+ "generado": "2026-12-06T08:54",
  "dias": [
   {
    "fecha": "2026-12-06",
@@ -9,31 +9,6 @@
      "partidos": [
       {
        "id": "SP1-01",
-       "hora": "07:00",
-       "local": "Osasuna",
-       "visitante": "Elche",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.5543,
-       "cuota_justa": 1.8,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Elche perdió 3 de sus últimos 5. Se esperan 9.0 tiros a puerta en total; la línea se cumple 55%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Osasuna va 14.º (16 pts, DG -10) y Elche 19.º (11 pts, DG -7).",
-        "Racha reciente: Osasuna PPEGE, Elche GPPEP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.1.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 55% (+7 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Convocatoria oficial de 22: fuera Moi Gómez (molestias), Aitor Fernández, Bretones y Rockson. Vuelve Catena tras sanción."
-       ]
-      },
-      {
-       "id": "SP1-02",
        "hora": "09:15",
        "local": "Athletic Club",
        "visitante": "Real Madrid",
@@ -58,7 +33,7 @@
        ]
       },
       {
-       "id": "SP1-03",
+       "id": "SP1-02",
        "hora": "11:30",
        "local": "Getafe",
        "visitante": "Valencia",
@@ -83,7 +58,7 @@
        ]
       },
       {
-       "id": "SP1-04",
+       "id": "SP1-03",
        "hora": "14:00",
        "local": "Atlético de Madrid",
        "visitante": "Betis",
@@ -108,12 +83,12 @@
        ]
       }
      ],
-     "n_selecciones": 4,
-     "prob_todas": 0.1173,
+     "n_selecciones": 3,
+     "prob_todas": 0.2116,
      "riesgos": {
       "Bajo": 0,
       "Medio": 1,
-      "Alto": 3
+      "Alto": 2
      }
     },
     {
@@ -121,56 +96,6 @@
      "partidos": [
       {
        "id": "E0-01",
-       "hora": "08:00",
-       "local": "Everton",
-       "visitante": "Fulham",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Menos de 3.5 goles",
-       "etiqueta": "MENOS DE 3.5 GOLES",
-       "grupo": "Goles",
-       "prob": 0.7227,
-       "cuota_justa": 1.38,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Fulham empató 4 de sus últimos 5. Se esperan 2.7 goles; la línea se cumple 72%. Ventaja clara.",
-       "peligro": "un gol tempranero que abra el partido",
-       "factores": [
-        "Everton va 13.º (17 pts, DG -3) y Fulham 16.º (12 pts, DG -3).",
-        "Racha reciente: Everton GGPEP, Fulham EEEPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.2.",
-        "En esta competición pasa 65% de las veces; aquí el modelo da 72% (+7 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Everton sin Tarkowski (último partido de sanción) ni Nørgaard. Fulham sin Bobb ni Lecomte; Smith Rowe y Andersen con prueba de última hora."
-       ]
-      },
-      {
-       "id": "E0-02",
-       "hora": "08:00",
-       "local": "Newcastle",
-       "visitante": "Sunderland",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Newcastle o empate",
-       "etiqueta": "NEWCASTLE O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7899,
-       "cuota_justa": 1.27,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Sunderland perdió 3 de sus últimos 5. Con el empate a favor, Newcastle solo pierde 21% de las veces. Muy por encima de lo típico en la competición (68%).",
-       "peligro": "una derrota de Newcastle (21%)",
-       "factores": [
-        "Newcastle va 11.º (19 pts, DG -1) y Sunderland 19.º (9 pts, DG -12).",
-        "Racha reciente: Newcastle PEEGG, Sunderland PGEPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.1.",
-        "En esta competición pasa 68% de las veces; aquí el modelo da 79% (+11 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Derbi Tyne-Wear. Sunderland sin Xhaka, Le Fée, Meunier (sanción), Ballard ni Mundle. Newcastle decide a última hora por Joelinton. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "E0-03",
        "hora": "10:30",
        "local": "Tottenham",
        "visitante": "Arsenal",
@@ -195,10 +120,10 @@
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.4334,
+     "n_selecciones": 1,
+     "prob_todas": 0.7592,
      "riesgos": {
-      "Bajo": 3,
+      "Bajo": 1,
       "Medio": 0,
       "Alto": 0
      }
@@ -208,31 +133,6 @@
      "partidos": [
       {
        "id": "I1-01",
-       "hora": "08:00",
-       "local": "Lazio",
-       "visitante": "Atalanta",
-       "jornada": "Jornada 14",
-       "solo_modelo": false,
-       "seleccion": "Ambos marcan: sí",
-       "etiqueta": "AMBOS ANOTAN",
-       "grupo": "Ambos marcan",
-       "prob": 0.6408,
-       "cuota_justa": 1.56,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Lazio lidera la tabla (35 pts, +20 DG). Lazio (1.7) y Atalanta (1.5) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
-       "peligro": "que uno de los dos no anote",
-       "factores": [
-        "Lazio va 1.º (35 pts, DG +20) y Atalanta 10.º (18 pts, DG -2).",
-        "Racha reciente: Lazio GGEGG, Atalanta EPGEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.5.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 64% (+14 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Atalanta sin Raspadori ni Carnesecchi (ataja Sportiello); Hien y Kossounou en duda. Lazio sin Marusic ni Furlanetto; Taylor en duda. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "I1-02",
        "hora": "11:00",
        "local": "Juventus",
        "visitante": "Udinese",
@@ -257,7 +157,7 @@
        ]
       },
       {
-       "id": "I1-03",
+       "id": "I1-02",
        "hora": "13:45",
        "local": "AC Milan",
        "visitante": "Parma",
@@ -282,11 +182,11 @@
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.3464,
+     "n_selecciones": 2,
+     "prob_todas": 0.5405,
      "riesgos": {
       "Bajo": 1,
-      "Medio": 2,
+      "Medio": 1,
       "Alto": 0
      }
     },
@@ -295,31 +195,6 @@
      "partidos": [
       {
        "id": "D1-01",
-       "hora": "08:30",
-       "local": "Schalke 04",
-       "visitante": "Borussia Dortmund",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Gana Borussia Dortmund",
-       "etiqueta": "GANA BORUSSIA DORTMUND",
-       "grupo": "Resultado",
-       "prob": 0.594,
-       "cuota_justa": 1.68,
-       "cuota_mercado": 1.61,
-       "riesgo": "Alto",
-       "analisis": "Schalke 04 perdió 3 de sus últimos 5. Borussia Dortmund gana 59% de las veces según modelo y casas; partido de goles (se esperan 3.1). Selección frágil: la tumba el empate (22%).",
-       "peligro": "el empate (22%)",
-       "factores": [
-        "Schalke 04 va 16.º (7 pts, DG -13) y Borussia Dortmund 4.º (24 pts, DG +9).",
-        "Racha reciente: Schalke 04 EPPEP, Borussia Dortmund GEGGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.0–2.1.",
-        "En esta competición pasa 32% de las veces; aquí el modelo da 59% (+27 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Derbi del Ruhr. Schalke sin Wöber, Ebimbe, Højlund ni Lasme. Dortmund sin Emre Can ni Karetsas; Sabitzer apunta a estar. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "D1-02",
        "hora": "10:30",
        "local": "Elversberg",
        "visitante": "Stuttgart",
@@ -343,12 +218,12 @@
        ]
       }
      ],
-     "n_selecciones": 2,
-     "prob_todas": 0.4369,
+     "n_selecciones": 1,
+     "prob_todas": 0.7356,
      "riesgos": {
       "Bajo": 1,
       "Medio": 0,
-      "Alto": 1
+      "Alto": 0
      }
     },
     {
@@ -356,31 +231,6 @@
      "partidos": [
       {
        "id": "F1-01",
-       "hora": "08:00",
-       "local": "Troyes",
-       "visitante": "Lyon",
-       "jornada": "Jornada 14",
-       "solo_modelo": false,
-       "seleccion": "Lyon o empate",
-       "etiqueta": "LYON O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7493,
-       "cuota_justa": 1.33,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Lyon perdió 3 de sus últimos 5. Con el empate a favor, Lyon solo pierde 25% de las veces. Muy por encima de lo típico en la competición (56%).",
-       "peligro": "una derrota de Lyon (25%)",
-       "factores": [
-        "Troyes va 16.º (11 pts, DG -11) y Lyon 8.º (20 pts, DG +5).",
-        "Racha reciente: Troyes EGPGP, Lyon PGPGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.2–1.5.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 75% (+19 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Lyon sin Openda, Morton, Bidstrup, Šulc, Duranville ni Mata. Troyes sin Gozzi, Titi ni Koné; Donkor muy en duda. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "F1-02",
        "hora": "10:15",
        "local": "Rennes",
        "visitante": "Brest",
@@ -404,7 +254,7 @@
        ]
       },
       {
-       "id": "F1-03",
+       "id": "F1-02",
        "hora": "13:45",
        "local": "Marseille",
        "visitante": "Nice",
@@ -429,10 +279,10 @@
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.3036,
+     "n_selecciones": 2,
+     "prob_todas": 0.4051,
      "riesgos": {
-      "Bajo": 1,
+      "Bajo": 0,
       "Medio": 2,
       "Alto": 0
      }
@@ -442,55 +292,6 @@
      "partidos": [
       {
        "id": "N1-01",
-       "hora": "07:30",
-       "local": "Ajax",
-       "visitante": "Utrecht",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Gana Ajax",
-       "etiqueta": "GANA AJAX",
-       "grupo": "Resultado",
-       "prob": 0.7304,
-       "cuota_justa": 1.37,
-       "cuota_mercado": 1.31,
-       "riesgo": "Bajo",
-       "analisis": "Utrecht perdió 3 de sus últimos 5. Ajax gana 73% de las veces según modelo y casas; partido de goles (se esperan 3.7). Muy por encima de lo típico en la competición (43%).",
-       "peligro": "el empate (15%)",
-       "factores": [
-        "Ajax va 3.º (29 pts, DG +20) y Utrecht 14.º (15 pts, DG -13).",
-        "Racha reciente: Ajax GGEGE, Utrecht EPPPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.3.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 73% (+30 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Ajax con Paes en portería por la lesión de Ter Stegen; sin Dolberg, Wijndal ni Caio Henrique; Blind duda. Vuelven Brandt, Berghuis y Gaaei. Utrecht sin Ohio ni Jonathans. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "N1-02",
-       "hora": "07:30",
-       "local": "Go Ahead Eagles",
-       "visitante": "Twente",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Gana Twente",
-       "etiqueta": "GANA TWENTE",
-       "grupo": "Resultado",
-       "prob": 0.6095,
-       "cuota_justa": 1.64,
-       "cuota_mercado": 1.56,
-       "riesgo": "Medio",
-       "analisis": "Go Ahead Eagles perdió 3 de sus últimos 5; Twente ganó 4 de sus últimos 5. Twente gana 61% de las veces según modelo y casas; partido de goles (se esperan 3.5). Riesgo medio: lo que la tumba es el empate (20%).",
-       "peligro": "el empate (20%)",
-       "factores": [
-        "Go Ahead Eagles va 9.º (17 pts, DG -8) y Twente 2.º (30 pts, DG +20).",
-        "Racha reciente: Go Ahead Eagles GPGPP, Twente GGEGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–2.1.",
-        "En esta competición pasa 32% de las veces; aquí el modelo da 61% (+29 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "N1-03",
        "hora": "09:45",
        "local": "Den Haag",
        "visitante": "Excelsior",
@@ -499,7 +300,7 @@
        "seleccion": "Más de 9.5 tiros a puerta",
        "etiqueta": "MÁS DE 9.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.5932,
+       "prob": 0.5934,
        "cuota_justa": 1.69,
        "cuota_mercado": null,
        "riesgo": "Alto",
@@ -508,17 +309,17 @@
        "factores": [
         "Den Haag va 17.º (9 pts, DG -13) y Excelsior 10.º (17 pts, DG -11).",
         "Racha reciente: Den Haag PPGPP, Excelsior PPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.4.",
+        "Goles esperados 1.6–1.5.",
         "En esta competición pasa 53% de las veces; aquí el modelo da 59% (+6 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.2641,
+     "n_selecciones": 1,
+     "prob_todas": 0.5934,
      "riesgos": {
-      "Bajo": 1,
-      "Medio": 1,
+      "Bajo": 0,
+      "Medio": 0,
       "Alto": 1
      }
     },
@@ -758,59 +559,10 @@
      "partidos": [
       {
        "id": "T1-01",
-       "hora": "07:00",
-       "local": "Besiktas",
-       "visitante": "Samsunspor",
-       "jornada": "Jornada 14",
-       "solo_modelo": false,
-       "seleccion": "Gana Besiktas",
-       "etiqueta": "GANA BESIKTAS",
-       "grupo": "Resultado",
-       "prob": 0.7798,
-       "cuota_justa": 1.28,
-       "cuota_mercado": 1.22,
-       "riesgo": "Bajo",
-       "analisis": "Samsunspor perdió 3 de sus últimos 5. Besiktas gana 78% de las veces según modelo y casas; partido de goles (se esperan 3.4). Muy por encima de lo típico en la competición (46%).",
-       "peligro": "el empate (14%)",
-       "factores": [
-        "Besiktas va 4.º (26 pts, DG +13) y Samsunspor 16.º (10 pts, DG -14).",
-        "Racha reciente: Besiktas GEGGE, Samsunspor PPGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.1.",
-        "En esta competición pasa 46% de las veces; aquí el modelo da 78% (+32 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Beşiktaş completo, con cuatro jugadores al límite de amonestaciones. Samsunspor solo sin Celil Yüksel."
-       ]
-      },
-      {
-       "id": "T1-02",
-       "hora": "07:00",
-       "local": "Genclerbirligi",
-       "visitante": "Eyupspor",
-       "jornada": "Jornada 14",
-       "solo_modelo": false,
-       "seleccion": "Gana Genclerbirligi",
-       "etiqueta": "GANA GENCLERBIRLIGI",
-       "grupo": "Resultado",
-       "prob": 0.6723,
-       "cuota_justa": 1.49,
-       "cuota_mercado": 1.41,
-       "riesgo": "Medio",
-       "analisis": "Genclerbirligi perdió 3 de sus últimos 5; Eyupspor es último (3 pts). Genclerbirligi gana 67% de las veces según modelo y casas; se esperan 2.7 goles. Riesgo medio: lo que la tumba es el empate (21%).",
-       "peligro": "el empate (21%)",
-       "factores": [
-        "Genclerbirligi va 13.º (14 pts, DG -10) y Eyupspor 18.º (3 pts, DG -32).",
-        "Racha reciente: Genclerbirligi PGPGP, Eyupspor PPPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 46% de las veces; aquí el modelo da 67% (+22 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "T1-03",
        "hora": "10:00",
        "local": "Trabzonspor",
        "visitante": "Corum",
-       "jornada": "Jornada 14",
+       "jornada": "Jornada 15",
        "solo_modelo": false,
        "seleccion": "Gana Trabzonspor",
        "etiqueta": "GANA TRABZONSPOR",
@@ -830,11 +582,11 @@
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.3606,
+     "n_selecciones": 1,
+     "prob_todas": 0.6879,
      "riesgos": {
-      "Bajo": 1,
-      "Medio": 2,
+      "Bajo": 0,
+      "Medio": 1,
       "Alto": 0
      }
     },
@@ -843,54 +595,6 @@
      "partidos": [
       {
        "id": "AUT-01",
-       "hora": "07:30",
-       "local": "Ried",
-       "visitante": "Tirol",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6236,
-       "cuota_justa": 1.6,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Ried empató 3 de sus últimos 5. Se esperan 8.5 tiros a puerta en total; la línea se cumple 62%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Ried va 5.º (20 pts, DG +0) y Tirol 8.º (16 pts, DG -3).",
-        "Racha reciente: Ried EEPGE, Tirol EPEPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.3.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 62% (+6 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "AUT-02",
-       "hora": "07:30",
-       "local": "Wolfsberger AC",
-       "visitante": "A. Lustenau",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6636,
-       "cuota_justa": 1.51,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Wolfsberger AC es último (6 pts); A. Lustenau perdió 3 de sus últimos 5. Se esperan 9.5 tiros a puerta en total; la línea se cumple 66%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Wolfsberger AC va 12.º (6 pts, DG -22) y A. Lustenau 10.º (14 pts, DG -15).",
-        "Racha reciente: Wolfsberger AC PEPPP, A. Lustenau PPGGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.9–1.2.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 66% (+10 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "AUT-03",
        "hora": "10:00",
        "local": "Sturm Graz",
        "visitante": "Austria Vienna",
@@ -914,96 +618,12 @@
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.319,
+     "n_selecciones": 1,
+     "prob_todas": 0.7708,
      "riesgos": {
       "Bajo": 1,
-      "Medio": 2,
+      "Medio": 0,
       "Alto": 0
-     }
-    },
-    {
-     "liga": "2. Bundesliga",
-     "partidos": [
-      {
-       "id": "D2-01",
-       "hora": "06:30",
-       "local": "Darmstadt",
-       "visitante": "Braunschweig",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6398,
-       "cuota_justa": 1.56,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Darmstadt va 17.º y Braunschweig 11.º. Se esperan 9.7 tiros a puerta en total; la línea se cumple 64%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Darmstadt va 17.º (12 pts, DG -12) y Braunschweig 11.º (15 pts, DG -1).",
-        "Racha reciente: Darmstadt EEPGP, Braunschweig GPEGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.3.",
-        "En esta competición pasa 58% de las veces; aquí el modelo da 64% (+6 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "D2-02",
-       "hora": "06:30",
-       "local": "St Pauli",
-       "visitante": "Heidenheim",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 9.5 tiros a puerta",
-       "etiqueta": "MÁS DE 9.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.5843,
-       "cuota_justa": 1.71,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "St Pauli perdió 3 de sus últimos 5. Se esperan 10.8 tiros a puerta en total; la línea se cumple 58%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "St Pauli va 12.º (15 pts, DG -2) y Heidenheim 8.º (19 pts, DG -1).",
-        "Racha reciente: St Pauli EPPGP, Heidenheim EPEPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.9–1.3.",
-        "En esta competición pasa 48% de las veces; aquí el modelo da 58% (+11 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "D2-03",
-       "hora": "06:30",
-       "local": "Wolfsburg",
-       "visitante": "Magdeburg",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 9.5 tiros a puerta",
-       "etiqueta": "MÁS DE 9.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.604,
-       "cuota_justa": 1.66,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Magdeburg ganó 4 de sus últimos 5. Se esperan 11.3 tiros a puerta en total; la línea se cumple 60%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Wolfsburg va 5.º (23 pts, DG +13) y Magdeburg 2.º (26 pts, DG +13).",
-        "Racha reciente: Wolfsburg EGPGE, Magdeburg GEGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.1–1.3.",
-        "En esta competición pasa 48% de las veces; aquí el modelo da 60% (+13 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      }
-     ],
-     "n_selecciones": 3,
-     "prob_todas": 0.2258,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 2,
-      "Alto": 1
      }
     },
     {
@@ -1011,30 +631,6 @@
      "partidos": [
       {
        "id": "NOR-01",
-       "hora": "07:30",
-       "local": "Sarpsborg 08",
-       "visitante": "Brann",
-       "jornada": "Jornada 29",
-       "solo_modelo": false,
-       "seleccion": "Ambos marcan: sí",
-       "etiqueta": "AMBOS ANOTAN",
-       "grupo": "Ambos marcan",
-       "prob": 0.7165,
-       "cuota_justa": 1.4,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Sarpsborg 08 perdió 4 de sus últimos 5. Sarpsborg 08 (1.9) y Brann (1.9) tienen con qué anotar. Muy por encima de lo típico en la competición (57%).",
-       "peligro": "que uno de los dos no anote",
-       "factores": [
-        "Sarpsborg 08 va 10.º (31 pts, DG -13) y Brann 7.º (39 pts, DG +6).",
-        "Racha reciente: Sarpsborg 08 GPPPP, Brann PGEGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.9–1.9.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 72% (+15 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "NOR-02",
        "hora": "10:00",
        "local": "KFUM Oslo",
        "visitante": "Fredrikstad",
@@ -1058,7 +654,7 @@
        ]
       },
       {
-       "id": "NOR-03",
+       "id": "NOR-02",
        "hora": "10:00",
        "local": "Kristiansund",
        "visitante": "Lillestrom",
@@ -1082,7 +678,7 @@
        ]
       },
       {
-       "id": "NOR-04",
+       "id": "NOR-03",
        "hora": "10:00",
        "local": "Tromso",
        "visitante": "Start",
@@ -1100,13 +696,13 @@
        "factores": [
         "Tromso va 6.º (44 pts, DG +4) y Start 16.º (25 pts, DG -30).",
         "Racha reciente: Tromso PPPGE, Start GPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.2–1.0.",
+        "Goles esperados 2.3–1.0.",
         "En esta competición pasa 68% de las veces; aquí el modelo da 83% (+15 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "NOR-05",
+       "id": "NOR-04",
        "hora": "12:15",
        "local": "HamKam",
        "visitante": "Sandefjord",
@@ -1124,16 +720,16 @@
        "factores": [
         "HamKam va 11.º (31 pts, DG -17) y Sandefjord 13.º (30 pts, DG -8).",
         "Racha reciente: HamKam PEGEP, Sandefjord PGEEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.5.",
+        "Goles esperados 1.5–1.5.",
         "En esta competición pasa 52% de las veces; aquí el modelo da 62% (+9 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
-     "n_selecciones": 5,
-     "prob_todas": 0.1421,
+     "n_selecciones": 4,
+     "prob_todas": 0.1983,
      "riesgos": {
-      "Bajo": 2,
+      "Bajo": 1,
       "Medio": 3,
       "Alto": 0
      }
@@ -1155,7 +751,7 @@
        "cuota_justa": 1.54,
        "cuota_mercado": 1.46,
        "riesgo": "Medio",
-       "analisis": "River Plate ganó 4 de sus últimos 5. River Plate gana 65% de las veces según modelo y casas; se esperan 2.5 goles. Riesgo medio: lo que la tumba es el empate (22%).",
+       "analisis": "River Plate ganó 4 de sus últimos 5. River Plate gana 65% de las veces según modelo y casas; se esperan 2.6 goles. Riesgo medio: lo que la tumba es el empate (22%).",
        "peligro": "el empate (22%)",
        "factores": [
         "River Plate va 4.º (26 pts, DG +7) y Independiente 7.º (23 pts, DG -1).",
