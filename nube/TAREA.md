@@ -163,6 +163,13 @@ Cuaderno: `ArtifactData` list de la colección `datos` (versiones de `partidos` 
 
 ## 7. Publicar en el sitio y guardar
 
+**Parlay del día (regla del usuario, 5-dic-2026):** el parlay del día es el que arma la PRIMERA corrida del día
+(fecha de México). Las corridas posteriores del mismo día (mediodía, tarde o a mano) publican ese mismo parlay sin
+cambios, aunque sus partidos ya hayan empezado. `publicar_web.py` lo congela solo en
+`pronos/herramientas/parlays_del_dia/<hoy>.json`; no borres ni edites ese archivo. Si la primera corrida no pudo
+armar ninguno, la siguiente lo intenta.
+
+
 1. `bash nube/corrida.sh web` (fútbol y deportes al bucket de Supabase). Cada línea debe terminar en `ok`. Omite
    esta fase si aplicaste un ALTO a fútbol o a deportes.
 2. `bash nube/corrida.sh guardar` (commit y push de los tres repositorios). Los registros `datos/registro_*.csv` y
