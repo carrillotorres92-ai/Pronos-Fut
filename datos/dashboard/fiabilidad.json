@@ -121,11 +121,11 @@
  },
  {
   "liga": "Saudi Pro League",
-  "rps_base": 0.2341,
-  "rps_modelo": 0.1741,
+  "rps_base": 0.234,
+  "rps_modelo": 0.1743,
   "rps_mercado": null,
-  "partidos": 415,
-  "fecha": "2026-11-28"
+  "partidos": 425,
+  "fecha": "2026-12-06"
  },
  {
   "liga": "Champions League",
@@ -153,11 +153,11 @@
  },
  {
   "liga": "Copa del Rey",
-  "rps_base": 0.1932,
-  "rps_modelo": 0.1804,
+  "rps_base": 0.1961,
+  "rps_modelo": 0.1889,
   "rps_mercado": null,
-  "partidos": 241,
-  "fecha": "2026-11-28"
+  "partidos": 269,
+  "fecha": "2026-12-06"
  },
  {
   "liga": "Carabao Cup",
@@ -165,6 +165,6 @@
   "rps_modelo": 0.2033,
   "rps_mercado": null,
   "partidos": 265,
-  "fecha": "2026-11-28"
+  "fecha": "2026-12-06"
  }
 ]

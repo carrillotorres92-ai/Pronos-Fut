@@ -1,8 +1,8 @@
 {
  "liga": "SAU",
- "fecha": "2026-11-28",
- "partidos": 415,
- "rps_base": 0.2341,
- "rps_modelo": 0.1741,
+ "fecha": "2026-12-06",
+ "partidos": 425,
+ "rps_base": 0.234,
+ "rps_modelo": 0.1743,
  "rps_mercado": null
 }
