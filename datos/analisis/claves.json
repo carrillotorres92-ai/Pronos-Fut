@@ -1,95 +1,235 @@
 {
  "general": [
   [
-   "Semifinales en México y Argentina",
-   "Cruz Azul busca remontar a un Toluca con nueve bajas y Chivas defiende el 0-0 ante Monterrey. En Argentina, River recibe a Independiente y Rosario Central a Boca en partido único."
+   "El favorito más claro de hoy",
+   "AC Milan en AC Milan vs Parma, con 80% de victoria."
   ],
   [
-   "Derbis de domingo",
-   "Tottenham y Arsenal, Newcastle y Sunderland, y Schalke y Dortmund juegan sus derbis el mismo día. En los tres el modelo favorece al equipo con menos bajas."
+   "El partido más parejo",
+   "Estrela vs Gil Vicente: 34%, 29% y 38%."
   ],
   [
-   "Bajas que pesan",
-   "Barcelona sin Yamal ni De Jong, Arsenal sin Saka y Real Madrid sin Rodrygo. Inter llega a Frosinone sin Bastoni, Bisseck ni Çalhanoğlu."
+   "Más goles esperados",
+   "Sarpsborg 08 vs Brann, con 3.8 goles esperados entre los dos."
   ],
   [
-   "Champions en el horizonte",
-   "Barcelona, Villarreal, Napoli, Manchester United y Aston Villa juegan el martes en Europa. Puede haber rotaciones parciales este fin de semana."
+   "Liguilla en Guadalajara",
+   "Chivas y Monterrey definen su semifinal en la vuelta tras el 0-0 de la ida."
+  ],
+  [
+   "Noticias de bajas",
+   "Las bajas confirmadas en las previas de hoy ya están aplicadas en las probabilidades."
   ]
  ],
  "ligas": {
+  "2. Bundesliga": [
+   [
+    "Favorito",
+    "Wolfsburg ante Magdeburg, con 55%."
+   ],
+   [
+    "Más parejo",
+    "Darmstadt vs Braunschweig, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Wolfsburg vs Magdeburg es el de más goles esperados (3.4)."
+   ]
+  ],
   "LaLiga": [
    [
-    "Barcelona sin Yamal",
-    "El líder recibe al Celta sin Yamal ni De Jong. El modelo le da 84% de victoria."
+    "Favorito",
+    "Sevilla ante Málaga, con 68%."
    ],
    [
-    "Visita difícil para el Madrid",
-    "Real Madrid va a San Mamés sin Rodrygo y con Konaté en duda; Athletic no tendrá a Guruzeta."
-   ]
-  ],
-  "Premier League": [
-   [
-    "Derbi sin Saka",
-    "Arsenal visita a Tottenham sin Saka ni Zubimendi. El modelo da 49% al visitante."
+    "Más parejo",
+    "Getafe vs Valencia, sin un favorito claro."
    ],
    [
-    "El City completo",
-    "Manchester City llega con todo su plantel a Brentford, que recupera a Igor Thiago."
+    "Goles",
+    "Athletic Club vs Real Madrid es el de más goles esperados (3.2)."
    ]
   ],
-  "Serie A": [
+  "Superliga de Turquía": [
    [
-    "Inter con la defensa diezmada",
-    "Sin Bastoni ni Bisseck, Inter visita al Frosinone. Vuelven Barella y Thuram."
+    "Favorito",
+    "Besiktas ante Samsunspor, con 78%."
    ],
    [
-    "Napoli con dudas",
-    "De Bruyne está en duda y Lobotka sigue fuera para recibir al Lecce."
+    "Más parejo",
+    "Kasimpasa vs Goztep, sin un favorito claro."
    ],
    [
-    "Juventus sin delantero titular",
-    "Kolo Muani cumple sanción ante Udinese y Yildiz está en duda."
-   ]
-  ],
-  "Bundesliga": [
-   [
-    "Regresa el derbi del Ruhr",
-    "Schalke recibe al Dortmund con cuatro bajas. El modelo da 59% al visitante."
-   ],
-   [
-    "Leverkusen con bajas en el medio",
-    "Leverkusen recibe al Gladbach sin Andrich ni Terrier; el visitante tiene seis lesionados."
-   ]
-  ],
-  "Liga MX": [
-   [
-    "Remontada en el Banorte",
-    "Toluca ganó 2-1 la ida, pero juega sin nueve jugadores que viajaron a Doha. A Cruz Azul le basta ganar."
-   ],
-   [
-    "Chivas con ventaja",
-    "El 0-0 de la ida deja a Chivas a un empate de la final."
-   ]
-  ],
-  "Liga Profesional Argentina": [
-   [
-    "Semifinales del Clausura",
-    "River recibe a Independiente y Rosario Central a Boca. Ambos partidos se definen por penales si hay empate."
-   ]
-  ],
-  "Ligue 1": [
-   [
-    "Marseille ante Nice",
-    "Marseille recibe a Nice con Kondogbia en duda. El modelo le da 48% de victoria."
+    "Goles",
+    "Besiktas vs Samsunspor es el de más goles esperados (3.4)."
    ]
   ],
   "Eredivisie": [
    [
-    "PSV recupera a Perišić",
-    "PSV visita a un AZ con seis bajas. El modelo da 43% al visitante."
+    "Favorito",
+    "Ajax ante Utrecht, con 73%."
+   ],
+   [
+    "Más parejo",
+    "Den Haag vs Excelsior, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Ajax vs Utrecht es el de más goles esperados (3.7)."
+   ]
+  ],
+  "Bundesliga de Austria": [
+   [
+    "Favorito",
+    "Sturm Graz ante Austria Vienna, con 53%."
+   ],
+   [
+    "Más parejo",
+    "Ried vs Tirol, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Wolfsberger AC vs A. Lustenau es el de más goles esperados (3.0)."
+   ]
+  ],
+  "Eliteserien": [
+   [
+    "Favorito",
+    "Tromso ante Start, con 62%."
+   ],
+   [
+    "Más parejo",
+    "KFUM Oslo vs Fredrikstad, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Sarpsborg 08 vs Brann es el de más goles esperados (3.8)."
+   ]
+  ],
+  "Premier League": [
+   [
+    "Favorito",
+    "Newcastle ante Sunderland, con 54%."
+   ],
+   [
+    "Más parejo",
+    "Everton vs Fulham, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Newcastle vs Sunderland es el de más goles esperados (2.8)."
+   ]
+  ],
+  "Serie A": [
+   [
+    "Favorito",
+    "AC Milan ante Parma, con 80%."
+   ],
+   [
+    "Más parejo",
+    "Venezia vs Sassuolo, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Lazio vs Atalanta es el de más goles esperados (3.2)."
+   ]
+  ],
+  "Ligue 1": [
+   [
+    "Favorito",
+    "Lyon ante Troyes, con 49%."
+   ],
+   [
+    "Más parejo",
+    "Rennes vs Brest, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Marseille vs Nice es el de más goles esperados (3.2)."
+   ]
+  ],
+  "Bundesliga": [
+   [
+    "Favorito",
+    "Borussia Dortmund ante Schalke 04, con 59%."
+   ],
+   [
+    "Más parejo",
+    "Elversberg vs Stuttgart, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Elversberg vs Stuttgart es el de más goles esperados (3.6)."
+   ]
+  ],
+  "Primeira Liga": [
+   [
+    "Favorito",
+    "Alverca ante Moreirense, con 49%."
+   ],
+   [
+    "Más parejo",
+    "Estrela vs Gil Vicente, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Estoril vs Vitória de Guimarães es el de más goles esperados (2.8)."
+   ]
+  ],
+  "MLS": [
+   [
+    "Favorito",
+    "Vancouver Whitecaps ante San Jose Earthquakes, con 69%."
+   ],
+   [
+    "Más parejo",
+    "Charlotte vs FC Cincinnati, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Charlotte vs FC Cincinnati es el de más goles esperados (3.3)."
+   ]
+  ],
+  "Liga Profesional Argentina": [
+   [
+    "Favorito",
+    "River Plate ante Independiente, con 65%."
+   ],
+   [
+    "Más parejo",
+    "Rosario Central vs Boca Juniors, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "River Plate vs Independiente es el de más goles esperados (2.5)."
+   ]
+  ],
+  "Liga MX": [
+   [
+    "Favorito",
+    "Chivas ante Monterrey, con 44%."
+   ]
+  ],
+  "Saudi Pro League": [
+   [
+    "Favorito",
+    "Al Kholood ante Abha, con 42%."
+   ]
+  ],
+  "Champions League": [
+   [
+    "Favorito",
+    "Bayern Múnich ante Slavia Prague, con 84%."
+   ],
+   [
+    "Más parejo",
+    "AEK vs Galatasaray, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Villarreal vs Sabah FK es el de más goles esperados (4.0)."
    ]
   ]
  },
- "escrito": "2026-12-05"
+ "escrito": "2026-12-06"
 }
