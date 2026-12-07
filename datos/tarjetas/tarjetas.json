@@ -1,130 +1,43 @@
 {
- "generado": "2026-12-06T08:54",
+ "generado": "2026-12-07T07:56",
  "dias": [
   {
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "ligas": [
     {
      "liga": "LaLiga",
      "partidos": [
       {
        "id": "SP1-01",
-       "hora": "09:15",
-       "local": "Athletic Club",
-       "visitante": "Real Madrid",
+       "hora": "14:00",
+       "local": "Sevilla",
+       "visitante": "Málaga",
        "jornada": "Jornada 16",
        "solo_modelo": false,
-       "seleccion": "Gana Real Madrid",
-       "etiqueta": "GANA REAL MADRID",
+       "seleccion": "Gana Sevilla",
+       "etiqueta": "GANA SEVILLA",
        "grupo": "Resultado",
-       "prob": 0.6211,
-       "cuota_justa": 1.61,
-       "cuota_mercado": 1.54,
+       "prob": 0.6753,
+       "cuota_justa": 1.48,
+       "cuota_mercado": 1.42,
        "riesgo": "Medio",
-       "analisis": "Real Madrid ganó 4 de sus últimos 5. Real Madrid gana 62% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (20%).",
+       "analisis": "Málaga sigue sin victorias. Sevilla gana 68% de las veces según modelo y casas; se esperan 2.8 goles. Riesgo medio: lo que la tumba es el empate (20%).",
        "peligro": "el empate (20%)",
        "factores": [
-        "Athletic Club va 10.º (19 pts, DG +4) y Real Madrid 2.º (36 pts, DG +25).",
-        "Racha reciente: Athletic Club GGEPG, Real Madrid GGGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.3–1.9.",
-        "En esta competición pasa 29% de las veces; aquí el modelo da 62% (+33 pts).",
+        "Sevilla va 5.º (22 pts, DG +0) y Málaga 20.º (5 pts, DG -16).",
+        "Racha reciente: Sevilla GPEEG, Málaga EPPPP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.9–0.9.",
+        "En esta competición pasa 45% de las veces; aquí el modelo da 68% (+22 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Athletic sin Galarreta (sanción), Vivian casi descartado y Guruzeta lesionado; Sannadi duda. Madrid sin Rodrygo, Asencio ni Endrick; Konaté duda. Vuelven Bellingham, Alexander-Arnold y Mendy. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "SP1-02",
-       "hora": "11:30",
-       "local": "Getafe",
-       "visitante": "Valencia",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Ambos marcan: no",
-       "etiqueta": "NO ANOTAN AMBOS",
-       "grupo": "Ambos marcan",
-       "prob": 0.5692,
-       "cuota_justa": 1.76,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Getafe perdió 3 de sus últimos 5. Se cumple 57% de las veces según modelo y casas. Selección frágil: la tumba la sorpresa.",
-       "peligro": "la sorpresa",
-       "factores": [
-        "Getafe va 17.º (13 pts, DG -13) y Valencia 16.º (13 pts, DG -11).",
-        "Racha reciente: Getafe PGPPE, Valencia PGPGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.2–1.0.",
-        "En esta competición pasa 46% de las veces; aquí el modelo da 57% (+11 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Valencia sin Guido Rodríguez (sanción), Dieng y Vázquez; vuelven Dimitrievski y Copete. Getafe sin Carvajal, Juanmi ni Uche; Mario Martín duda, vuelve Djené. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "SP1-03",
-       "hora": "14:00",
-       "local": "Atlético de Madrid",
-       "visitante": "Betis",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Gana Atlético de Madrid",
-       "etiqueta": "GANA ATLÉTICO DE MADRID",
-       "grupo": "Resultado",
-       "prob": 0.5984,
-       "cuota_justa": 1.67,
-       "cuota_mercado": 1.6,
-       "riesgo": "Alto",
-       "analisis": "Atlético de Madrid va 3.º y Betis 4.º. Atlético de Madrid gana 60% de las veces según modelo y casas; partido de goles (se esperan 3.2). Selección frágil: la tumba el empate (21%).",
-       "peligro": "el empate (21%)",
-       "factores": [
-        "Atlético de Madrid va 3.º (34 pts, DG +16) y Betis 4.º (27 pts, DG +4).",
-        "Racha reciente: Atlético de Madrid GPGGP, Betis EGGEP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.2.",
-        "En esta competición pasa 45% de las veces; aquí el modelo da 60% (+15 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Atlético sin Lookman ni Cristian Romero; Sørloth en duda. Betis sin Lo Celso; Firpo en duda. (sin confirmar: probable)"
-       ]
-      }
-     ],
-     "n_selecciones": 3,
-     "prob_todas": 0.2116,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 1,
-      "Alto": 2
-     }
-    },
-    {
-     "liga": "Premier League",
-     "partidos": [
-      {
-       "id": "E0-01",
-       "hora": "10:30",
-       "local": "Tottenham",
-       "visitante": "Arsenal",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Arsenal o empate",
-       "etiqueta": "ARSENAL O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7592,
-       "cuota_justa": 1.32,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Arsenal lidera la tabla (30 pts, +10 DG). Con el empate a favor, Arsenal solo pierde 24% de las veces. Muy por encima de lo típico en la competición (57%).",
-       "peligro": "una derrota de Arsenal (24%)",
-       "factores": [
-        "Tottenham va 10.º (19 pts, DG +3) y Arsenal 1.º (30 pts, DG +10).",
-        "Racha reciente: Tottenham GPGGE, Arsenal GGEEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.0–1.7.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 76% (+19 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Arsenal sin Saka ni Zubimendi según la previa del club (ESPN pone a Zubimendi en duda). Tottenham sin Simons, Tel, Odobert, Savio ni Mudryk; Maddison disponible."
+        "Noticias: Sevilla solo sin Sierra, Alfon y Carmona (larga duración); Fofana, Vargas y Guridi entrenan normal. Málaga sin Lobete, Ochoa, Dotor (duda) y deja fuera a Aznou, Pastor y Haitam por decisión técnica. (sin confirmar: probable)"
        ]
       }
      ],
      "n_selecciones": 1,
-     "prob_todas": 0.7592,
+     "prob_todas": 0.6753,
      "riesgos": {
-      "Bajo": 1,
-      "Medio": 0,
+      "Bajo": 0,
+      "Medio": 1,
       "Alto": 0
      }
     },
@@ -133,194 +46,61 @@
      "partidos": [
       {
        "id": "I1-01",
-       "hora": "11:00",
-       "local": "Juventus",
-       "visitante": "Udinese",
-       "jornada": "Jornada 14",
+       "hora": "11:30",
+       "local": "Venezia",
+       "visitante": "Sassuolo",
+       "jornada": "Jornada 15",
        "solo_modelo": false,
-       "seleccion": "Gana Juventus",
-       "etiqueta": "GANA JUVENTUS",
-       "grupo": "Resultado",
-       "prob": 0.676,
-       "cuota_justa": 1.48,
-       "cuota_mercado": 1.42,
-       "riesgo": "Medio",
-       "analisis": "Juventus va 8.º y Udinese 17.º. Juventus gana 68% de las veces según modelo y casas; se esperan 2.8 goles. Riesgo medio: lo que la tumba es el empate (20%).",
-       "peligro": "el empate (20%)",
+       "seleccion": "Más de 8.5 tiros a puerta",
+       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
+       "grupo": "Tiros a puerta",
+       "prob": 0.5891,
+       "cuota_justa": 1.7,
+       "cuota_mercado": null,
+       "riesgo": "Alto",
+       "analisis": "Venezia es último (7 pts); Sassuolo perdió 4 de sus últimos 5. Se esperan 9.8 tiros a puerta en total; la línea se cumple 59%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
+       "peligro": "un partido trabado, con pocas llegadas",
        "factores": [
-        "Juventus va 8.º (21 pts, DG +4) y Udinese 17.º (9 pts, DG -12).",
-        "Racha reciente: Juventus PGEGP, Udinese EPPEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.9–0.9.",
-        "En esta competición pasa 41% de las veces; aquí el modelo da 68% (+27 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Juventus sin Kolo Muani (sanción), Locatelli, Khéphren Thuram ni Grabara; Yildiz en duda. Udinese sin Davis, Gueye, Piotrowski ni Bertola. (sin confirmar: probable)"
+        "Venezia va 20.º (7 pts, DG -17) y Sassuolo 17.º (9 pts, DG -15).",
+        "Racha reciente: Venezia PPGPE, Sassuolo PPPPE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.4–1.4.",
+        "En esta competición pasa 46% de las veces; aquí el modelo da 59% (+13 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Venezia sin Sverko ni Franjic; Correia duda. Sassuolo sin Koné, Leysen, Boloca, Adzic ni Turati. Sin sancionados. (sin confirmar: probable)"
        ]
       },
       {
        "id": "I1-02",
        "hora": "13:45",
-       "local": "AC Milan",
-       "visitante": "Parma",
-       "jornada": "Jornada 14",
+       "local": "Fiorentina",
+       "visitante": "Cagliari",
+       "jornada": "Jornada 15",
        "solo_modelo": false,
-       "seleccion": "Gana AC Milan",
-       "etiqueta": "GANA AC MILAN",
+       "seleccion": "Gana Fiorentina",
+       "etiqueta": "GANA FIORENTINA",
        "grupo": "Resultado",
-       "prob": 0.7996,
-       "cuota_justa": 1.25,
-       "cuota_mercado": 1.21,
-       "riesgo": "Bajo",
-       "analisis": "AC Milan ganó 4 de sus últimos 5; Parma perdió 3 de sus últimos 5. AC Milan gana 80% de las veces según modelo y casas; partido de goles (se esperan 3.1). Muy por encima de lo típico en la competición (41%).",
-       "peligro": "el empate (14%)",
-       "factores": [
-        "AC Milan va 4.º (30 pts, DG +15) y Parma 19.º (8 pts, DG -15).",
-        "Racha reciente: AC Milan PGGGG, Parma EGPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.1–1.0.",
-        "En esta competición pasa 41% de las veces; aquí el modelo da 80% (+39 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Milan sin Gila (rodilla, confirmado por el club), Gabbia, Chukwueze ni Saelemaekers; vuelve Modrić. Parma sin Britschgi, Valenti ni Romero."
-       ]
-      }
-     ],
-     "n_selecciones": 2,
-     "prob_todas": 0.5405,
-     "riesgos": {
-      "Bajo": 1,
-      "Medio": 1,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "Bundesliga",
-     "partidos": [
-      {
-       "id": "D1-01",
-       "hora": "10:30",
-       "local": "Elversberg",
-       "visitante": "Stuttgart",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Stuttgart o empate",
-       "etiqueta": "STUTTGART O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7356,
-       "cuota_justa": 1.36,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Elversberg perdió 4 de sus últimos 5. Con el empate a favor, Stuttgart solo pierde 26% de las veces. Muy por encima de lo típico en la competición (57%).",
-       "peligro": "una derrota de Stuttgart (26%)",
-       "factores": [
-        "Elversberg va 15.º (13 pts, DG -7) y Stuttgart 11.º (14 pts, DG +0).",
-        "Racha reciente: Elversberg PGPPP, Stuttgart PGGEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.9.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 74% (+16 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      }
-     ],
-     "n_selecciones": 1,
-     "prob_todas": 0.7356,
-     "riesgos": {
-      "Bajo": 1,
-      "Medio": 0,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "Ligue 1",
-     "partidos": [
-      {
-       "id": "F1-01",
-       "hora": "10:15",
-       "local": "Rennes",
-       "visitante": "Brest",
-       "jornada": "Jornada 14",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6252,
-       "cuota_justa": 1.6,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Rennes perdió 3 de sus últimos 5; Brest ganó 4 de sus últimos 5. Se esperan 9.8 tiros a puerta en total; la línea se cumple 63%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Rennes va 12.º (17 pts, DG -1) y Brest 6.º (21 pts, DG +8).",
-        "Racha reciente: Rennes GPPEP, Brest PGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.3.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 63% (+8 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "F1-02",
-       "hora": "13:45",
-       "local": "Marseille",
-       "visitante": "Nice",
-       "jornada": "Jornada 14",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.648,
-       "cuota_justa": 1.54,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Marseille ganó 4 de sus últimos 5; Nice ganó 4 de sus últimos 5. Se esperan 10.3 tiros a puerta en total; la línea se cumple 65%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Marseille va 5.º (21 pts, DG +9) y Nice 7.º (20 pts, DG +5).",
-        "Racha reciente: Marseille GGGPG, Nice GGGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.2.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 65% (+10 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Niza confirma la baja de Diop; Bombito duda. Bajas del OM sin confirmar entre fuentes (Emerson; Kondogbia duda, según rumor). (sin confirmar: probable)"
-       ]
-      }
-     ],
-     "n_selecciones": 2,
-     "prob_todas": 0.4051,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 2,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "Eredivisie",
-     "partidos": [
-      {
-       "id": "N1-01",
-       "hora": "09:45",
-       "local": "Den Haag",
-       "visitante": "Excelsior",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Más de 9.5 tiros a puerta",
-       "etiqueta": "MÁS DE 9.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.5934,
-       "cuota_justa": 1.69,
-       "cuota_mercado": null,
+       "prob": 0.5805,
+       "cuota_justa": 1.72,
+       "cuota_mercado": 1.65,
        "riesgo": "Alto",
-       "analisis": "Den Haag perdió 4 de sus últimos 5; Excelsior perdió 3 de sus últimos 5. Se esperan 10.4 tiros a puerta en total; la línea se cumple 59%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
+       "analisis": "Cagliari perdió 4 de sus últimos 5. Fiorentina gana 58% de las veces según modelo y casas; se esperan 2.9 goles. Selección frágil: la tumba el empate (23%).",
+       "peligro": "el empate (23%)",
        "factores": [
-        "Den Haag va 17.º (9 pts, DG -13) y Excelsior 10.º (17 pts, DG -11).",
-        "Racha reciente: Den Haag PPGPP, Excelsior PPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.5.",
-        "En esta competición pasa 53% de las veces; aquí el modelo da 59% (+6 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Fiorentina va 16.º (9 pts, DG -12) y Cagliari 12.º (16 pts, DG -8).",
+        "Racha reciente: Fiorentina EGEPP, Cagliari PPGPP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.7–1.2.",
+        "En esta competición pasa 41% de las veces; aquí el modelo da 58% (+17 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Fiorentina sin Parisi, Pongracic ni Viery. Cagliari sin Felici, Liteta ni Kofler; Mina en estudio. (sin confirmar: duda)"
        ]
       }
      ],
-     "n_selecciones": 1,
-     "prob_todas": 0.5934,
+     "n_selecciones": 2,
+     "prob_todas": 0.342,
      "riesgos": {
       "Bajo": 0,
       "Medio": 0,
-      "Alto": 1
+      "Alto": 2
      }
     },
     {
@@ -328,298 +108,31 @@
      "partidos": [
       {
        "id": "P1-01",
-       "hora": "09:30",
-       "local": "Estrela",
-       "visitante": "Gil Vicente",
-       "jornada": "Jornada 13",
+       "hora": "14:15",
+       "local": "Alverca",
+       "visitante": "Moreirense",
+       "jornada": "Jornada 14",
        "solo_modelo": false,
-       "seleccion": "Gil Vicente o empate",
-       "etiqueta": "GIL VICENTE O EMPATE",
+       "seleccion": "Alverca o empate",
+       "etiqueta": "ALVERCA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6645,
-       "cuota_justa": 1.5,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Estrela perdió 4 de sus últimos 5. Con el empate a favor, Gil Vicente solo pierde 34% de las veces. Riesgo medio: lo que la tumba es una derrota de Gil Vicente (34%).",
-       "peligro": "una derrota de Gil Vicente (34%)",
-       "factores": [
-        "Estrela va 13.º (11 pts, DG -5) y Gil Vicente 5.º (21 pts, DG +5).",
-        "Racha reciente: Estrela PPPPE, Gil Vicente GPEGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.1–1.4.",
-        "En esta competición pasa 58% de las veces; aquí el modelo da 66% (+9 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "P1-02",
-       "hora": "09:30",
-       "local": "Rio Ave",
-       "visitante": "Casa Pia",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6436,
-       "cuota_justa": 1.55,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Rio Ave perdió 3 de sus últimos 5. Se esperan 8.7 tiros a puerta en total; la línea se cumple 64%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Rio Ave va 17.º (8 pts, DG -15) y Casa Pia 15.º (9 pts, DG -14).",
-        "Racha reciente: Rio Ave GPPPE, Casa Pia PGPEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.1.",
-        "En esta competición pasa 59% de las veces; aquí el modelo da 64% (+6 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "P1-03",
-       "hora": "12:00",
-       "local": "Estoril",
-       "visitante": "Vitória de Guimarães",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Vitória de Guimarães o empate",
-       "etiqueta": "VITÓRIA DE GUIMARÃES O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7247,
-       "cuota_justa": 1.38,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Estoril sigue sin victorias. Con el empate a favor, Vitória de Guimarães solo pierde 28% de las veces. Muy por encima de lo típico en la competición (58%).",
-       "peligro": "una derrota de Vitória de Guimarães (28%)",
-       "factores": [
-        "Estoril va 18.º (2 pts, DG -17) y Vitória de Guimarães 14.º (10 pts, DG -1).",
-        "Racha reciente: Estoril PPPPP, Vitória de Guimarães PGEPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.5.",
-        "En esta competición pasa 58% de las veces; aquí el modelo da 72% (+15 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "P1-04",
-       "hora": "14:30",
-       "local": "Famalicão",
-       "visitante": "Académico de Viseu",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Famalicão o empate",
-       "etiqueta": "FAMALICÃO O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7542,
-       "cuota_justa": 1.33,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Famalicão perdió 3 de sus últimos 5. Con el empate a favor, Famalicão solo pierde 25% de las veces. El empate es buen colchón.",
-       "peligro": "una derrota de Famalicão (25%)",
-       "factores": [
-        "Famalicão va 11.º (13 pts, DG -3) y Académico de Viseu 8.º (20 pts, DG +1).",
-        "Racha reciente: Famalicão PGPGP, Académico de Viseu GGGPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.1.",
-        "En esta competición pasa 68% de las veces; aquí el modelo da 75% (+8 pts).",
-        "Las casas movieron la cuota hacia Académico de Viseu (21% → 25%).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      }
-     ],
-     "n_selecciones": 4,
-     "prob_todas": 0.2338,
-     "riesgos": {
-      "Bajo": 2,
-      "Medio": 2,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "Liga MX",
-     "partidos": [
-      {
-       "id": "MEX-01",
-       "hora": "20:07",
-       "local": "Chivas",
-       "visitante": "Monterrey",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6484,
-       "cuota_justa": 1.54,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Chivas lidera la tabla (33 pts, +12 DG). Se esperan 9.9 tiros a puerta en total; la línea se cumple 65%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Chivas va 1.º (33 pts, DG +12) y Monterrey 6.º (27 pts, DG +4).",
-        "Racha reciente: Chivas EGPGE, Monterrey GGEGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.1.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 65% (+9 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Vuelta de semifinal tras 0-0 en la ida, en el Akron. Monterrey sin Andrada ni Guzmán; Chivas recuperó a casi todos (Bryan González con molestias). (sin confirmar: probable)"
-       ]
-      }
-     ],
-     "n_selecciones": 1,
-     "prob_todas": 0.6484,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 1,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "MLS",
-     "partidos": [
-      {
-       "id": "USA-01",
-       "hora": "11:00",
-       "local": "Charlotte",
-       "visitante": "FC Cincinnati",
-       "jornada": "Jornada 37",
-       "solo_modelo": false,
-       "seleccion": "Más de 9.5 tiros a puerta",
-       "etiqueta": "MÁS DE 9.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.59,
-       "cuota_justa": 1.69,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Charlotte ganó 4 de sus últimos 5; FC Cincinnati ganó 4 de sus últimos 5. Se esperan 11.3 tiros a puerta en total; la línea se cumple 59%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Charlotte va 5.º del conferencia este (54 pts, DG +15) y FC Cincinnati 9.º (46 pts, DG -8).",
-        "Racha reciente: Charlotte GGEGG, FC Cincinnati GPGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.8–1.5.",
-        "En esta competición pasa 45% de las veces; aquí el modelo da 59% (+14 pts).",
-        "Las casas movieron la cuota en contra de Charlotte (48% → 45%).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "USA-02",
-       "hora": "14:30",
-       "local": "FC Dallas",
-       "visitante": "St. Louis City",
-       "jornada": "Jornada 37",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6584,
-       "cuota_justa": 1.52,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "FC Dallas va 2.º y St. Louis City 3.º. Se esperan 10.1 tiros a puerta en total; la línea se cumple 66%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "FC Dallas va 2.º del conferencia oeste (58 pts, DG +11) y St. Louis City 3.º (54 pts, DG +11).",
-        "Racha reciente: FC Dallas PEGGE, St. Louis City PGGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.3.",
-        "En esta competición pasa 58% de las veces; aquí el modelo da 66% (+8 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "USA-03",
-       "hora": "17:30",
-       "local": "Vancouver Whitecaps",
-       "visitante": "San Jose Earthquakes",
-       "jornada": "Jornada 37",
-       "solo_modelo": false,
-       "seleccion": "Gana Vancouver Whitecaps",
-       "etiqueta": "GANA VANCOUVER WHITECAPS",
-       "grupo": "Resultado",
-       "prob": 0.6919,
-       "cuota_justa": 1.45,
-       "cuota_mercado": 1.37,
-       "riesgo": "Medio",
-       "analisis": "Vancouver Whitecaps lidera el grupo (64 pts, +40 DG). Vancouver Whitecaps gana 69% de las veces según modelo y casas; partido de goles (se esperan 3.3). Riesgo medio: lo que la tumba es el empate (18%).",
-       "peligro": "el empate (18%)",
-       "factores": [
-        "Vancouver Whitecaps va 1.º del conferencia oeste (64 pts, DG +40) y San Jose Earthquakes 4.º (52 pts, DG +6).",
-        "Racha reciente: Vancouver Whitecaps GGGGG, San Jose Earthquakes GPGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.0.",
-        "En esta competición pasa 46% de las veces; aquí el modelo da 69% (+23 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      }
-     ],
-     "n_selecciones": 3,
-     "prob_todas": 0.2688,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 2,
-      "Alto": 1
-     }
-    },
-    {
-     "liga": "Superliga de Turquía",
-     "partidos": [
-      {
-       "id": "T1-01",
-       "hora": "10:00",
-       "local": "Trabzonspor",
-       "visitante": "Corum",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Gana Trabzonspor",
-       "etiqueta": "GANA TRABZONSPOR",
-       "grupo": "Resultado",
-       "prob": 0.6879,
-       "cuota_justa": 1.45,
-       "cuota_mercado": 1.38,
-       "riesgo": "Medio",
-       "analisis": "Trabzonspor ganó 5 de sus últimos 5; Corum perdió 4 de sus últimos 5. Trabzonspor gana 69% de las veces según modelo y casas; partido de goles (se esperan 3.4). Riesgo medio: lo que la tumba es el empate (18%).",
-       "peligro": "el empate (18%)",
-       "factores": [
-        "Trabzonspor va 2.º (31 pts, DG +20) y Corum 11.º (16 pts, DG -3).",
-        "Racha reciente: Trabzonspor GGGGG, Corum PGPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.1–1.3.",
-        "En esta competición pasa 46% de las veces; aquí el modelo da 69% (+23 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      }
-     ],
-     "n_selecciones": 1,
-     "prob_todas": 0.6879,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 1,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "Bundesliga de Austria",
-     "partidos": [
-      {
-       "id": "AUT-01",
-       "hora": "10:00",
-       "local": "Sturm Graz",
-       "visitante": "Austria Vienna",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Sturm Graz o empate",
-       "etiqueta": "STURM GRAZ O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7708,
+       "prob": 0.7676,
        "cuota_justa": 1.3,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Sturm Graz perdió 3 de sus últimos 5. Con el empate a favor, Sturm Graz solo pierde 23% de las veces. El empate es buen colchón.",
-       "peligro": "una derrota de Sturm Graz (23%)",
+       "analisis": "Moreirense perdió 3 de sus últimos 5. Con el empate a favor, Alverca solo pierde 23% de las veces. El empate es buen colchón.",
+       "peligro": "una derrota de Alverca (23%)",
        "factores": [
-        "Sturm Graz va 6.º (19 pts, DG +3) y Austria Vienna 9.º (14 pts, DG -8).",
-        "Racha reciente: Sturm Graz EEPPP, Austria Vienna PPEGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.1.",
-        "En esta competición pasa 67% de las veces; aquí el modelo da 77% (+10 pts).",
+        "Alverca va 10.º (15 pts, DG +0) y Moreirense 11.º (14 pts, DG -7).",
+        "Racha reciente: Alverca GPPEG, Moreirense PGGPP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.4–1.1.",
+        "En esta competición pasa 68% de las veces; aquí el modelo da 77% (+9 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
      "n_selecciones": 1,
-     "prob_todas": 0.7708,
+     "prob_todas": 0.7676,
      "riesgos": {
       "Bajo": 1,
       "Medio": 0,
@@ -627,173 +140,38 @@
      }
     },
     {
-     "liga": "Eliteserien",
+     "liga": "Superliga de Turquía",
      "partidos": [
       {
-       "id": "NOR-01",
-       "hora": "10:00",
-       "local": "KFUM Oslo",
-       "visitante": "Fredrikstad",
-       "jornada": "Jornada 29",
+       "id": "T1-01",
+       "hora": "11:00",
+       "local": "Kasimpasa",
+       "visitante": "Goztep",
+       "jornada": "Jornada 15",
        "solo_modelo": false,
-       "seleccion": "Fredrikstad o empate",
-       "etiqueta": "FREDRIKSTAD O EMPATE",
+       "seleccion": "Goztep o empate",
+       "etiqueta": "GOZTEP O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6201,
-       "cuota_justa": 1.61,
+       "prob": 0.6285,
+       "cuota_justa": 1.59,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "KFUM Oslo perdió 3 de sus últimos 5. Con el empate a favor, Fredrikstad solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Fredrikstad (38%).",
-       "peligro": "una derrota de Fredrikstad (38%)",
+       "analisis": "Kasimpasa va 8.º y Goztep 10.º. Con el empate a favor, Goztep solo pierde 37% de las veces. Riesgo medio: lo que la tumba es una derrota de Goztep (37%).",
+       "peligro": "una derrota de Goztep (37%)",
        "factores": [
-        "KFUM Oslo va 12.º (31 pts, DG -20) y Fredrikstad 8.º (34 pts, DG -14).",
-        "Racha reciente: KFUM Oslo EEPPP, Fredrikstad PPEEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.4.",
-        "En esta competición pasa 52% de las veces; aquí el modelo da 62% (+10 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "NOR-02",
-       "hora": "10:00",
-       "local": "Kristiansund",
-       "visitante": "Lillestrom",
-       "jornada": "Jornada 29",
-       "solo_modelo": false,
-       "seleccion": "Lillestrom o empate",
-       "etiqueta": "LILLESTROM O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6242,
-       "cuota_justa": 1.6,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Lillestrom ganó 5 de sus últimos 5. Con el empate a favor, Lillestrom solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Lillestrom (38%).",
-       "peligro": "una derrota de Lillestrom (38%)",
-       "factores": [
-        "Kristiansund va 14.º (27 pts, DG -23) y Lillestrom 4.º (51 pts, DG +8).",
-        "Racha reciente: Kristiansund EGGEP, Lillestrom GGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.6.",
-        "En esta competición pasa 52% de las veces; aquí el modelo da 62% (+10 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "NOR-03",
-       "hora": "10:00",
-       "local": "Tromso",
-       "visitante": "Start",
-       "jornada": "Jornada 29",
-       "solo_modelo": false,
-       "seleccion": "Tromso o empate",
-       "etiqueta": "TROMSO O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.8289,
-       "cuota_justa": 1.21,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Tromso perdió 3 de sus últimos 5; Start es último (25 pts). Con el empate a favor, Tromso solo pierde 17% de las veces. Muy por encima de lo típico en la competición (68%).",
-       "peligro": "una derrota de Tromso (17%)",
-       "factores": [
-        "Tromso va 6.º (44 pts, DG +4) y Start 16.º (25 pts, DG -30).",
-        "Racha reciente: Tromso PPPGE, Start GPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.0.",
-        "En esta competición pasa 68% de las veces; aquí el modelo da 83% (+15 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "NOR-04",
-       "hora": "12:15",
-       "local": "HamKam",
-       "visitante": "Sandefjord",
-       "jornada": "Jornada 29",
-       "solo_modelo": false,
-       "seleccion": "Sandefjord o empate",
-       "etiqueta": "SANDEFJORD O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6182,
-       "cuota_justa": 1.62,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Sandefjord empató 3 de sus últimos 5. Con el empate a favor, Sandefjord solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Sandefjord (38%).",
-       "peligro": "una derrota de Sandefjord (38%)",
-       "factores": [
-        "HamKam va 11.º (31 pts, DG -17) y Sandefjord 13.º (30 pts, DG -8).",
-        "Racha reciente: HamKam PEGEP, Sandefjord PGEEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.5.",
-        "En esta competición pasa 52% de las veces; aquí el modelo da 62% (+9 pts).",
+        "Kasimpasa va 8.º (23 pts, DG +6) y Goztep 10.º (18 pts, DG +3).",
+        "Racha reciente: Kasimpasa GEGGP, Goztep GGPGP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.4–1.4.",
+        "En esta competición pasa 54% de las veces; aquí el modelo da 63% (+9 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
-     "n_selecciones": 4,
-     "prob_todas": 0.1983,
-     "riesgos": {
-      "Bajo": 1,
-      "Medio": 3,
-      "Alto": 0
-     }
-    },
-    {
-     "liga": "Liga Profesional Argentina",
-     "partidos": [
-      {
-       "id": "ARG-01",
-       "hora": "16:00",
-       "local": "River Plate",
-       "visitante": "Independiente",
-       "jornada": "Jornada 34",
-       "solo_modelo": false,
-       "seleccion": "Gana River Plate",
-       "etiqueta": "GANA RIVER PLATE",
-       "grupo": "Resultado",
-       "prob": 0.6498,
-       "cuota_justa": 1.54,
-       "cuota_mercado": 1.46,
-       "riesgo": "Medio",
-       "analisis": "River Plate ganó 4 de sus últimos 5. River Plate gana 65% de las veces según modelo y casas; se esperan 2.6 goles. Riesgo medio: lo que la tumba es el empate (22%).",
-       "peligro": "el empate (22%)",
-       "factores": [
-        "River Plate va 4.º (26 pts, DG +7) y Independiente 7.º (23 pts, DG -1).",
-        "Racha reciente: River Plate GPGGG, Independiente PEGGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–0.9.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 65% (+22 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Semifinal del Clausura. Driussi y Fausto Vera llegan tocados pero apuntan a jugar; duda entre Ortega y Acuña en el lateral. (sin confirmar: duda)"
-       ]
-      },
-      {
-       "id": "ARG-02",
-       "hora": "19:00",
-       "local": "Rosario Central",
-       "visitante": "Boca Juniors",
-       "jornada": "Jornada 34",
-       "solo_modelo": false,
-       "seleccion": "Boca Juniors o empate",
-       "etiqueta": "BOCA JUNIORS O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.687,
-       "cuota_justa": 1.46,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Rosario Central lidera el grupo (34 pts, +14 DG); Boca Juniors ganó 4 de sus últimos 5. Con el empate a favor, Boca Juniors solo pierde 31% de las veces. Riesgo medio: lo que la tumba es una derrota de Boca Juniors (31%).",
-       "peligro": "una derrota de Boca Juniors (31%)",
-       "factores": [
-        "Rosario Central va 1.º (34 pts, DG +14) y Boca Juniors 2.º (33 pts, DG +10).",
-        "Racha reciente: Rosario Central GGGGE, Boca Juniors GGGGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.1–1.1.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 69% (+11 pts).",
-        "Las casas movieron la cuota hacia Boca Juniors (34% → 38%).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Semifinal del Clausura. Central con dudas en los dos centrales (Ovando y Ávila). Boca con Blanco, Delgado y Ascacíbar al límite físico. (sin confirmar: duda)"
-       ]
-      }
-     ],
-     "n_selecciones": 2,
-     "prob_todas": 0.4464,
+     "n_selecciones": 1,
+     "prob_todas": 0.6285,
      "riesgos": {
       "Bajo": 0,
-      "Medio": 2,
+      "Medio": 1,
       "Alto": 0
      }
     }

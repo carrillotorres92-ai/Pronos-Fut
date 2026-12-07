@@ -2,19 +2,19 @@
  "general": [
   [
    "El favorito más claro de hoy",
-   "AC Milan en AC Milan vs Parma, con 80% de victoria."
+   "Sevilla en Sevilla vs Málaga, con 68% de victoria."
   ],
   [
    "El partido más parejo",
-   "Estrela vs Gil Vicente: 34%, 29% y 38%."
+   "Kasimpasa vs Goztep: 37%, 27% y 36%."
   ],
   [
    "Más goles esperados",
-   "Sarpsborg 08 vs Brann, con 3.8 goles esperados entre los dos."
+   "Fiorentina vs Cagliari, con 2.9 goles esperados entre los dos."
   ],
   [
-   "Liguilla en Guadalajara",
-   "Chivas y Monterrey definen su semifinal en la vuelta tras el 0-0 de la ida."
+   "Semana de Champions",
+   "Barcelona recibe al Manchester City sin Lamine Yamal ni Pedri; el PSG visita a Aston Villa sin Kvaratskhelia ni Doué."
   ],
   [
    "Noticias de bajas",
@@ -22,18 +22,24 @@
   ]
  ],
  "ligas": {
-  "2. Bundesliga": [
+  "Superliga de Turquía": [
    [
     "Favorito",
-    "Wolfsburg ante Magdeburg, con 55%."
+    "Kasimpasa ante Goztep, con 37%."
+   ]
+  ],
+  "Serie A": [
+   [
+    "Favorito",
+    "Fiorentina ante Cagliari, con 58%."
    ],
    [
     "Más parejo",
-    "Darmstadt vs Braunschweig, sin un favorito claro."
+    "Venezia vs Sassuolo, sin un favorito claro."
    ],
    [
     "Goles",
-    "Wolfsburg vs Magdeburg es el de más goles esperados (3.4)."
+    "Fiorentina vs Cagliari es el de más goles esperados (2.9)."
    ]
   ],
   "LaLiga": [
@@ -43,183 +49,23 @@
    ],
    [
     "Más parejo",
-    "Getafe vs Valencia, sin un favorito claro."
+    "Rayo Vallecano vs Athletic Club, sin un favorito claro."
    ],
    [
     "Goles",
-    "Athletic Club vs Real Madrid es el de más goles esperados (3.2)."
-   ]
-  ],
-  "Superliga de Turquía": [
-   [
-    "Favorito",
-    "Besiktas ante Samsunspor, con 78%."
-   ],
-   [
-    "Más parejo",
-    "Kasimpasa vs Goztep, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Besiktas vs Samsunspor es el de más goles esperados (3.4)."
-   ]
-  ],
-  "Eredivisie": [
-   [
-    "Favorito",
-    "Ajax ante Utrecht, con 73%."
-   ],
-   [
-    "Más parejo",
-    "Den Haag vs Excelsior, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Ajax vs Utrecht es el de más goles esperados (3.7)."
-   ]
-  ],
-  "Bundesliga de Austria": [
-   [
-    "Favorito",
-    "Sturm Graz ante Austria Vienna, con 53%."
-   ],
-   [
-    "Más parejo",
-    "Ried vs Tirol, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Wolfsberger AC vs A. Lustenau es el de más goles esperados (3.0)."
-   ]
-  ],
-  "Eliteserien": [
-   [
-    "Favorito",
-    "Tromso ante Start, con 62%."
-   ],
-   [
-    "Más parejo",
-    "KFUM Oslo vs Fredrikstad, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Sarpsborg 08 vs Brann es el de más goles esperados (3.8)."
-   ]
-  ],
-  "Premier League": [
-   [
-    "Favorito",
-    "Newcastle ante Sunderland, con 54%."
-   ],
-   [
-    "Más parejo",
-    "Everton vs Fulham, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Newcastle vs Sunderland es el de más goles esperados (2.8)."
-   ]
-  ],
-  "Serie A": [
-   [
-    "Favorito",
-    "AC Milan ante Parma, con 80%."
-   ],
-   [
-    "Más parejo",
-    "Venezia vs Sassuolo, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Lazio vs Atalanta es el de más goles esperados (3.2)."
-   ]
-  ],
-  "Ligue 1": [
-   [
-    "Favorito",
-    "Lyon ante Troyes, con 49%."
-   ],
-   [
-    "Más parejo",
-    "Rennes vs Brest, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Marseille vs Nice es el de más goles esperados (3.2)."
-   ]
-  ],
-  "Bundesliga": [
-   [
-    "Favorito",
-    "Borussia Dortmund ante Schalke 04, con 59%."
-   ],
-   [
-    "Más parejo",
-    "Elversberg vs Stuttgart, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Elversberg vs Stuttgart es el de más goles esperados (3.6)."
+    "Sevilla vs Málaga es el de más goles esperados (2.8)."
    ]
   ],
   "Primeira Liga": [
    [
     "Favorito",
     "Alverca ante Moreirense, con 49%."
-   ],
-   [
-    "Más parejo",
-    "Estrela vs Gil Vicente, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Estoril vs Vitória de Guimarães es el de más goles esperados (2.8)."
-   ]
-  ],
-  "MLS": [
-   [
-    "Favorito",
-    "Vancouver Whitecaps ante San Jose Earthquakes, con 69%."
-   ],
-   [
-    "Más parejo",
-    "Charlotte vs FC Cincinnati, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Charlotte vs FC Cincinnati es el de más goles esperados (3.3)."
-   ]
-  ],
-  "Liga Profesional Argentina": [
-   [
-    "Favorito",
-    "River Plate ante Independiente, con 65%."
-   ],
-   [
-    "Más parejo",
-    "Rosario Central vs Boca Juniors, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "River Plate vs Independiente es el de más goles esperados (2.5)."
-   ]
-  ],
-  "Liga MX": [
-   [
-    "Favorito",
-    "Chivas ante Monterrey, con 44%."
-   ]
-  ],
-  "Saudi Pro League": [
-   [
-    "Favorito",
-    "Al Kholood ante Abha, con 42%."
    ]
   ],
   "Champions League": [
    [
     "Favorito",
-    "Bayern Múnich ante Slavia Prague, con 84%."
+    "Bayern Múnich ante Slavia Prague, con 85%."
    ],
    [
     "Más parejo",
@@ -227,9 +73,51 @@
    ],
    [
     "Goles",
-    "Villarreal vs Sabah FK es el de más goles esperados (4.0)."
+    "Bayern Múnich vs Slavia Prague es el de más goles esperados (4.2)."
+   ]
+  ],
+  "Saudi Pro League": [
+   [
+    "Favorito",
+    "Al Diriyah ante Al Fayha, con 50%."
+   ],
+   [
+    "Más parejo",
+    "Abha vs Al Riyadh, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Al Diriyah vs Al Fayha es el de más goles esperados (2.9)."
+   ]
+  ],
+  "Conference League": [
+   [
+    "Favorito",
+    "Getafe ante Inter D'Escaldes, con 81%."
+   ],
+   [
+    "Más parejo",
+    "Mjällby AIF vs Pafos, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Lincoln Red Imps vs Midtjylland es el de más goles esperados (3.4)."
+   ]
+  ],
+  "Europa League": [
+   [
+    "Favorito",
+    "Benfica ante OFI Crete, con 86%."
+   ],
+   [
+    "Más parejo",
+    "Lech Poznan vs Ferencvaros, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Benfica vs OFI Crete es el de más goles esperados (3.9)."
    ]
   ]
  },
- "escrito": "2026-12-06"
+ "escrito": "2026-12-07"
 }
