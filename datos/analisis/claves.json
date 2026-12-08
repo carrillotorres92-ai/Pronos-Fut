@@ -2,15 +2,15 @@
  "general": [
   [
    "El favorito más claro de hoy",
-   "Sevilla en Sevilla vs Málaga, con 68% de victoria."
+   "Bayern Múnich en Bayern Múnich vs Slavia Prague, con 84% de victoria."
   ],
   [
    "El partido más parejo",
-   "Kasimpasa vs Goztep: 37%, 27% y 36%."
+   "AEK vs Galatasaray: 37%, 27% y 37%."
   ],
   [
    "Más goles esperados",
-   "Fiorentina vs Cagliari, con 2.9 goles esperados entre los dos."
+   "Villarreal vs Sabah FK, con 4.1 goles esperados entre los dos."
   ],
   [
    "Semana de Champions",
@@ -22,50 +22,10 @@
   ]
  ],
  "ligas": {
-  "Superliga de Turquía": [
-   [
-    "Favorito",
-    "Kasimpasa ante Goztep, con 37%."
-   ]
-  ],
-  "Serie A": [
-   [
-    "Favorito",
-    "Fiorentina ante Cagliari, con 58%."
-   ],
-   [
-    "Más parejo",
-    "Venezia vs Sassuolo, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Fiorentina vs Cagliari es el de más goles esperados (2.9)."
-   ]
-  ],
-  "LaLiga": [
-   [
-    "Favorito",
-    "Sevilla ante Málaga, con 68%."
-   ],
-   [
-    "Más parejo",
-    "Rayo Vallecano vs Athletic Club, sin un favorito claro."
-   ],
-   [
-    "Goles",
-    "Sevilla vs Málaga es el de más goles esperados (2.8)."
-   ]
-  ],
-  "Primeira Liga": [
-   [
-    "Favorito",
-    "Alverca ante Moreirense, con 49%."
-   ]
-  ],
   "Champions League": [
    [
     "Favorito",
-    "Bayern Múnich ante Slavia Prague, con 85%."
+    "Bayern Múnich ante Slavia Prague, con 84%."
    ],
    [
     "Más parejo",
@@ -73,7 +33,13 @@
    ],
    [
     "Goles",
-    "Bayern Múnich vs Slavia Prague es el de más goles esperados (4.2)."
+    "Villarreal vs Sabah FK es el de más goles esperados (4.1)."
+   ]
+  ],
+  "LaLiga": [
+   [
+    "Favorito",
+    "Athletic Club ante Rayo Vallecano, con 40%."
    ]
   ],
   "Saudi Pro League": [
@@ -83,7 +49,7 @@
    ],
    [
     "Más parejo",
-    "Abha vs Al Riyadh, sin un favorito claro."
+    "Al Faisaly vs Al Khaleej, sin un favorito claro."
    ],
    [
     "Goles",
@@ -93,7 +59,7 @@
   "Conference League": [
    [
     "Favorito",
-    "Getafe ante Inter D'Escaldes, con 81%."
+    "Getafe ante Inter D'Escaldes, con 82%."
    ],
    [
     "Más parejo",
@@ -107,15 +73,21 @@
   "Europa League": [
    [
     "Favorito",
-    "Benfica ante OFI Crete, con 86%."
+    "Benfica ante OFI Crete, con 85%."
    ],
    [
     "Más parejo",
-    "Lech Poznan vs Ferencvaros, sin un favorito claro."
+    "Anderlecht vs Hoffenheim, sin un favorito claro."
    ],
    [
     "Goles",
     "Benfica vs OFI Crete es el de más goles esperados (3.9)."
+   ]
+  ],
+  "Liga MX": [
+   [
+    "Favorito",
+    "Cruz Azul ante Chivas, con 45%."
    ]
   ]
  },

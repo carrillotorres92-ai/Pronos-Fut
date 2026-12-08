@@ -1,45 +1,77 @@
 [
  {
-  "liga": "SP1",
-  "local": "Sevilla",
-  "visitante": "Malaga",
-  "bajas": [],
-  "estado": "probable",
-  "fuente": "El Español https://www.elespanol.com/malaga/deporte/malaga-c-f/20261207/sevilla-fc-vs-malaga-cf-primera-division-fecha-horario-ver-seguir-partido-online/1003744486090_0.html",
-  "publicado": "2026-12-07",
-  "nota": "Sevilla solo sin Sierra, Alfon y Carmona (larga duración); Fofana, Vargas y Guridi entrenan normal. Málaga sin Lobete, Ochoa, Dotor (duda) y deja fuera a Aznou, Pastor y Haitam por decisión técnica."
- },
- {
-  "liga": "I1",
-  "local": "Fiorentina",
-  "visitante": "Cagliari",
+  "liga": "UCL",
+  "local": "Viking",
+  "visitante": "Feyenoord",
   "bajas": [
    {
-    "equipo": "visitante",
-    "jugador": "Yerry Mina",
-    "rol": "clave"
-   }
-  ],
-  "estado": "duda",
-  "fuente": "Isola Online 24 https://www.isolaonline24.it/2026/12/07/cagliari-esame-fiorentina-i-rossoblu-cercano-il-bis-nel-2026/",
-  "publicado": "2026-12-07",
-  "nota": "Fiorentina sin Parisi, Pongracic ni Viery. Cagliari sin Felici, Liteta ni Kofler; Mina en estudio."
- },
- {
-  "liga": "I1",
-  "local": "Venezia",
-  "visitante": "Sassuolo",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Koné",
+    "equipo": "local",
+    "jugador": "Henrik Falchener",
     "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "Tuttosport https://www.tuttosport.com/news/calcio/serie-a/2026/12/07-153047204/venezia-sassuolo_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming",
+  "fuente": "PlayMakerStats https://www.playmakerstats.com/news/preview-viking-vs-feyenoord-team-news-lineups-predictions-champions-league-08-12/1280792",
+  "publicado": "2026-12-08",
+  "nota": "Viking sin Falchener (sanción); Roseth y Bjørshol en duda. Feyenoord sigue sin Beelen, St. Juste, Nieuwkoop, Bos y Wessels (bajas largas) y suma a Zechiël."
+ },
+ {
+  "liga": "UCL",
+  "local": "AEK",
+  "visitante": "Galatasaray",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Victor Osimhen",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Rafael Leão",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Aboubakary Koita",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Fotomaç https://www.fotomac.com.tr/galatasaray/2026/12/07/galatasaray-aek-maci-kadrosu-sakatlar-cezalilar-ve-muhtemel-11ler",
   "publicado": "2026-12-07",
-  "nota": "Venezia sin Sverko ni Franjic; Correia duda. Sassuolo sin Koné, Leysen, Boloca, Adzic ni Turati. Sin sancionados."
+  "nota": "Galatasaray viaja sin Osimhen ni Leão (lista oficial de 22). AEK sin Koita (sanción, lo dijo Nikolic), Zubkov ni Arriaga; Varga en duda."
+ },
+ {
+  "liga": "UCL",
+  "local": "Roma",
+  "visitante": "Sp Lisbon",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Wesley",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Sky Sport https://sport.sky.it/calcio/champions-league/2026/12/07/roma-sporting-cp-probabili-formazioni-6-giornata",
+  "publicado": "2026-12-07",
+  "nota": "Roma sin Wesley ni Rensch: Lulli y Molina por fuera. Gasperini con su 3-4-2-1 y Malen arriba."
+ },
+ {
+  "liga": "UCL",
+  "local": "Aston Villa",
+  "visitante": "Paris SG",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Fabián Ruiz",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "The False 9 https://thefalse9.com/2026/12/aston-villa-vs-psg-lineups-team-news-mbaye-8-december.html",
+  "publicado": "2026-12-07",
+  "nota": "PSG sigue sin Kvaratskhelia ni Doué (fuera toda la temporada) y Fabián Ruiz no viajó. Villa sin Onana (larga) ni Ruggeri; Mings en duda (75%)."
  },
  {
   "liga": "UCL",
@@ -58,35 +90,30 @@
    }
   ],
   "estado": "confirmada",
-  "fuente": "beIN Sports https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/injuries-complicate-barcelona-s-preparations-ahead-of-manchester-city-clash-2026-12-06",
-  "publicado": "2026-12-06",
-  "nota": "Barça sin Yamal (isquiotibial, resto del año) ni Pedri (aductor); Cancelo duda, vuelve Bernal a entrenar. En el City, Kovačić y Matheus Nunes en duda."
+  "fuente": "Madrid-Barcelona https://www.madrid-barcelona.com/articulo/champions-fc-barcelona/alineacion-probable-lamine-yamal-ni-pedri-fc-barcelona-manchester-city-champions-league/20261207090000038589.html",
+  "publicado": "2026-12-07",
+  "nota": "Flick confirma que no tendrá a Yamal ni a Pedri; también fuera De Jong y Christensen. Vuelven Bernal y Cancelo. En el City, Kovačić es la única baja."
  },
  {
   "liga": "UCL",
-  "local": "Aston Villa",
-  "visitante": "Paris SG",
+  "local": "Bayern Munich",
+  "visitante": "Slavia Prague",
   "bajas": [
    {
     "equipo": "local",
-    "jugador": "Amadou Onana",
-    "rol": "clave"
+    "jugador": "Harry Kane",
+    "rol": "goleador"
    },
    {
-    "equipo": "visitante",
-    "jugador": "Khvicha Kvaratskhelia",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Désiré Doué",
-    "rol": "clave"
+    "equipo": "local",
+    "jugador": "Manuel Neuer",
+    "rol": "portero"
    }
   ],
-  "estado": "probable",
-  "fuente": "The False 9 https://thefalse9.com/2026/12/aston-villa-vs-psg-predicted-lineup-team-news-8-december.html",
-  "publicado": "2026-12-06",
-  "nota": "Villa sin Onana ni Ruggeri; Mings duda. PSG sin Kvaratskhelia ni Doué (cruzado); Fabián Ruiz duda."
+  "estado": "rumor",
+  "fuente": "Archysport https://www.archysport.com/2026/12/kompany-warns-bayern-of-slavias-unbelievable-running-statistics-ahead-of-decisive-champions-league-match/",
+  "publicado": "2026-12-07",
+  "nota": "Bayern sin Kane, Neuer, Musiala, Gnabry, Laimer ni Saibari; Upamecano y Urbig podrían estar. Kimmich sí puede jugar en Champions."
  },
  {
   "liga": "UCL",
@@ -102,33 +129,12 @@
     "equipo": "local",
     "jugador": "Youri Tielemans",
     "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Manuel Ugarte",
-    "rol": "clave"
    }
   ],
   "estado": "probable",
   "fuente": "The False 9 https://thefalse9.com/2026/12/man-utd-vs-rb-leipzig-predicted-lineup-team-news-8-december.html",
-  "publicado": "2026-12-06",
-  "nota": "United sin Sesko, Baleba, Ugarte y Tielemans (sanción); Yoro, Maguire y Shaw en duda. Leipzig sin Ouédraogo ni Guiu; Estève y Seiwald por evaluar."
- },
- {
-  "liga": "UCL",
-  "local": "Roma",
-  "visitante": "Sp Lisbon",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Wesley",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "A Bola https://www.abola.pt/noticias/atencao-sporting-baixa-confirmada-na-roma-para-duelo-da-champions-2026120616141855912",
-  "publicado": "2026-12-06",
-  "nota": "Roma sin Wesley (aductor, unas cuatro semanas) ni Pellegrini; Koné y Dybala disponibles según Gasperini."
+  "publicado": "2026-12-07",
+  "nota": "United sin Sesko, Yoro, Baleba ni Tielemans (sanción); vuelven Cunha y Mainoo, Maguire y Shaw disponibles. Leipzig sin Guiu ni Ouédraogo; Seiwald y Estève en duda."
  },
  {
   "liga": "UCL",
@@ -151,10 +157,31 @@
     "rol": "clave"
    }
   ],
-  "estado": "rumor",
-  "fuente": "bet365 Nieuws https://news.bet365.nl/nl-nl/article/napoli-club-brugge-in-uefa-champions-league-blessures-opstellingen-tv-gids-vorm-h2h-voorspellingen-en-meer/2026120618444940435",
-  "publicado": "2026-12-06",
-  "nota": "Napoli con varias bajas (Meret, Lobotka, Buongiorno, Vergara); De Bruyne duda. Brujas solo sin Ordóñez."
+  "estado": "probable",
+  "fuente": "Napoli Magazine https://www.napolimagazine.com/in-evidenza/articolo/champions-napoli-club-brugge-le-probabili-formazioni-le-scelte-di-max-allegri-07-12-2026",
+  "publicado": "2026-12-07",
+  "nota": "Napoli con Milinkovic-Savic en la portería; sin Meret, Lobotka, Buongiorno ni Vergara; Neres en duda y De Bruyne podría volver de titular. Brujas solo sin Ordóñez."
+ },
+ {
+  "liga": "UCL",
+  "local": "Liverpool",
+  "visitante": "Porto",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Cody Gakpo",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Ryan Gravenberch",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Khel Now https://khelnow.com/football/liverpool-vs-fc-porto-preview-champions-league-202612",
+  "publicado": "2026-12-07",
+  "nota": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda."
  },
  {
   "liga": "UCL",
@@ -168,41 +195,25 @@
    },
    {
     "equipo": "visitante",
-    "jugador": "Rodrygo",
-    "rol": "rotacion"
+    "jugador": "Ibrahima Konaté",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Raúl Asencio",
+    "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "Wisevoter https://wisevoter.com/world/2026/12/06/real-madrid-arsenal-champions-league-injury-news",
-  "publicado": "2026-12-06",
-  "nota": "Arsenal sin Saka; Zubimendi duda. Madrid sin Rodrygo; Mbappé (muslo) y Konaté en duda."
- },
- {
-  "liga": "UCL",
-  "local": "Liverpool",
-  "visitante": "Porto",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Hugo Ekitike",
-    "rol": "goleador"
-   }
-  ],
-  "estado": "rumor",
-  "fuente": "tips.gg https://tips.gg/article/liverpool-vs-fc-porto-2026-12-09-lineups/",
-  "publicado": "2026-12-07",
-  "nota": "Liverpool sin Ekitike; Gakpo, Gravenberch y Frimpong en duda. Porto con Santiago Giménez en duda por el tobillo."
+  "fuente": "Mundiario https://www.mundiario.com/deportes/champions-league-mbappe-es-duda-real-madrid-visitar-arsenal/20261208040038457252.html",
+  "publicado": "2026-12-08",
+  "nota": "Mbappé en duda por el muslo (Mourinho no lo garantiza). Madrid sin Konaté, Asencio ni Rodrygo. Arsenal sin Saka; Zubimendi en duda."
  },
  {
   "liga": "UCL",
   "local": "Dortmund",
   "visitante": "Inter",
   "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Emre Can",
-    "rol": "clave"
-   },
    {
     "equipo": "visitante",
     "jugador": "Alessandro Bastoni",
@@ -214,9 +225,9 @@
     "rol": "clave"
    }
   ],
-  "estado": "rumor",
-  "fuente": "tips.gg https://tips.gg/article/borussia-dortmund-vs-inter-milan-2026-12-09-lineups/",
+  "estado": "probable",
+  "fuente": "Khel Now https://khelnow.com/football/borussia-dortmund-vs-inter-milan-preview-champions-league-202612",
   "publicado": "2026-12-07",
-  "nota": "Dortmund con ocho bajas según la previa (Can, Anton, Svensson entre ellas). Inter sin Bastoni ni Çalhanoğlu."
+  "nota": "Inter sin Bastoni, Çalhanoğlu (sanción) ni Carlos Augusto; vuelve Bisseck. Dortmund sin Can (larga), Reggiani ni Karetsas; Ryerson y Svensson en duda."
  }
 ]
