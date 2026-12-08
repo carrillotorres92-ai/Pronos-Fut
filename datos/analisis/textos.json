@@ -4136,8 +4136,8 @@
  "Roma|Sporting de Lisboa|2026-12-08": {
   "tag": "Roma parte como claro favorito",
   "ctx": "Jornada de la fase de liga de la Champions League. Roma recibe a Sporting de Lisboa. El modelo espera 1.9 goles del local y 1.5 del visitante.",
-  "bajas": "Roma sin Wesley ni Rensch: Lulli y Molina por fuera. Gasperini con su 3-4-2-1 y Malen arriba.",
-  "lectura": "Victoria de Roma 64%, empate 20% y victoria de Sporting de Lisboa 16%. Se espera un partido con goles.",
+  "bajas": "Roma: Wesley, Pellegrini y Rensch (lesión); Dybala empieza en la banca.",
+  "lectura": "Roma 65%, empate 19% y Sporting 15%. El modelo espera 1.9 goles del local y 1.6 del visitante.",
   "riesgo": "Aun como favorito, Roma pierde o empata en 36% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4145,13 +4145,13 @@
   "visitante": "Sporting de Lisboa",
   "fecha": "2026-12-08",
   "escrito": "8 dic 2026",
-  "nov": "Roma sin Wesley ni Rensch: Lulli y Molina por fuera. Gasperini con su 3-4-2-1 y Malen arriba."
+  "nov": "Formaciones oficiales: Malen de nueve con Soulé y Mora detrás; Dybala y Mancini en la banca."
  },
  "Aston Villa|PSG|2026-12-08": {
   "tag": "PSG llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Aston Villa recibe a PSG. El modelo espera 1.5 goles del local y 1.8 del visitante.",
-  "bajas": "Fabián Ruiz queda fuera de la lista oficial del PSG por el muslo; Zaïre-Emery o Mayulu entrarían. Siguen fuera Kvaratskhelia y Doué. Villa sin Onana; Mings en duda.",
-  "lectura": "Victoria de Aston Villa 25%, empate 23% y victoria de PSG 52%. Se espera un partido con goles.",
+  "bajas": "PSG: Fabián Ruiz (muslo), Kvaratskhelia y Doué fuera; Marquinhos en la banca. Aston Villa: Cash en la banca.",
+  "lectura": "PSG 47%, empate 26% y Aston Villa 27%. Se esperan 1.9 goles del visitante y 1.6 del local.",
   "riesgo": "Aun como favorito, PSG pierde o empata en 48% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4159,13 +4159,13 @@
   "visitante": "PSG",
   "fecha": "2026-12-08",
   "escrito": "8 dic 2026",
-  "nov": "Fabián Ruiz queda fuera de la lista oficial del PSG por el muslo; Zaïre-Emery o Mayulu entrarían. Siguen fuera Kvaratskhelia y Doué. Villa sin Onana; Mings en duda."
+  "nov": "Alineaciones confirmadas: Zaïre-Emery entra por Fabián Ruiz; Villa recupera a Kamara y Goretzka y sale con Jackson de nueve."
  },
  "Barcelona|Manchester City|2026-12-08": {
   "tag": "Barcelona llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Barcelona recibe a Manchester City. El modelo espera 2.2 goles del local y 1.9 del visitante.",
-  "bajas": "Flick confirma que no tendrá a Yamal ni a Pedri; también fuera De Jong y Christensen. Vuelven Bernal y Cancelo. En el City, Kovačić es la única baja.",
-  "lectura": "Victoria de Barcelona 52%, empate 20% y victoria de Manchester City 28%. Se espera un partido con goles.",
+  "bajas": "Barcelona: Lamine Yamal, Pedri y Frenkie de Jong (lesión), además de Christensen. Manchester City: Foden y Cherki empiezan en la banca.",
+  "lectura": "Barcelona 48%, empate 22% y City 29%. El modelo espera un partido abierto, con 2.0 goles del local y 1.7 del visitante.",
   "riesgo": "Aun como favorito, Barcelona pierde o empata en 48% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4173,7 +4173,7 @@
   "visitante": "Manchester City",
   "fecha": "2026-12-08",
   "escrito": "8 dic 2026",
-  "nov": "Flick confirma que no tendrá a Yamal ni a Pedri; también fuera De Jong y Christensen. Vuelven Bernal y Cancelo. En el City, Kovačić es la única baja."
+  "nov": "Alineaciones confirmadas: Barcelona juega sin Yamal, Pedri ni De Jong; City sale con Haaland, Doku y Ndiaye arriba."
  },
  "Bayern Múnich|Slavia Prague|2026-12-08": {
   "tag": "Bayern Múnich parte como claro favorito",
@@ -4192,8 +4192,8 @@
  "Manchester United|RB Leipzig|2026-12-08": {
   "tag": "Manchester United llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Manchester United recibe a RB Leipzig. El modelo espera 2.2 goles del local y 1.5 del visitante.",
-  "bajas": "United sin Sesko, Tielemans (sanción), Ugarte, Baleba, Yoro ni Lisandro Martínez; Pochettino dice que Maguire puede jugar y Mainoo se recupera. Leipzig sin Seiwald. (sin confirmar: probable)",
-  "lectura": "Victoria de Manchester United 48%, empate 22% y victoria de RB Leipzig 30%. Se espera un partido con goles.",
+  "bajas": "Manchester United: Tielemans (sanción) y Mainoo (enfermedad). RB Leipzig: Seiwald fuera del once.",
+  "lectura": "United 48%, empate 22% y Leipzig 30%. El modelo espera 2.3 goles del local y 1.5 del visitante.",
   "riesgo": "Aun como favorito, Manchester United pierde o empata en 52% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4201,13 +4201,13 @@
   "visitante": "RB Leipzig",
   "fecha": "2026-12-08",
   "escrito": "8 dic 2026",
-  "nov": "United sin Sesko, Tielemans (sanción), Ugarte, Baleba, Yoro ni Lisandro Martínez; Pochettino dice que Maguire puede jugar y Mainoo se recupera. Leipzig sin Seiwald. (sin confirmar: probable)"
+  "nov": "Once confirmado de United: Cunha de nueve con Mbeumo, Fernandes y Zirkzee detrás; Mainoo no se arriesga."
  },
  "Napoli|Brujas|2026-12-08": {
   "tag": "Napoli llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Napoli recibe a Brujas. El modelo espera 2.0 goles del local y 1.5 del visitante.",
-  "bajas": "Allegri confirmó a De Bruyne de titular. Napoli sigue sin Meret, Lobotka, Buongiorno ni Neres; Milinković-Savić en la portería. (sin confirmar: probable)",
-  "lectura": "Victoria de Napoli 55%, empate 22% y victoria de Brujas 24%. Se espera un partido con goles.",
+  "bajas": "Napoli: Meret y Buongiorno fuera; Lobotka y Anguissa en la banca.",
+  "lectura": "Napoli 56%, empate 22% y Brujas 23%. Se esperan 2.1 goles del local y 1.6 del visitante.",
   "riesgo": "Aun como favorito, Napoli pierde o empata en 45% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4215,20 +4215,21 @@
   "visitante": "Brujas",
   "fecha": "2026-12-08",
   "escrito": "8 dic 2026",
-  "nov": "Allegri confirmó a De Bruyne de titular. Napoli sigue sin Meret, Lobotka, Buongiorno ni Neres; Milinković-Savić en la portería. (sin confirmar: probable)"
+  "nov": "Formación oficial: De Bruyne y Badiashile titulares; Højlund arriba con Politano y Lang."
  },
  "Betis|Como|2026-12-09": {
   "tag": "Partido parejo entre Betis y Como",
   "ctx": "Jornada de la fase de liga de la Champions League. Betis recibe a Como. El modelo espera 1.5 goles del local y 1.7 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Betis 36%, empate 25% y victoria de Como 40%. Se espera un partido con goles.",
+  "bajas": "Betis: Bellerín (molestias) y Lo Celso (rodilla). Como: Kean, Milla y Jesús Rodríguez; Diao y Baturina no están al cien.",
+  "lectura": "Betis 38%, empate 25% y Como 38%. El modelo espera 1.6 goles del local y 1.7 del visitante.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
   "local": "Betis",
   "visitante": "Como",
   "fecha": "2026-12-09",
-  "escrito": "6 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Pellegrini cita a 24 y confirma la baja de Bellerín. El Como llega con dos derrotas seguidas sin marcar."
  },
  "Slovan Bratislava|Shakhtar Donetsk|2026-12-09": {
   "tag": "Shakhtar Donetsk llega con ventaja en el modelo",
@@ -4246,8 +4247,8 @@
  "Liverpool|Porto|2026-12-09": {
   "tag": "Liverpool parte como claro favorito",
   "ctx": "Jornada de la fase de liga de la Champions League. Liverpool recibe a Porto. El modelo espera 2.2 goles del local y 1.2 del visitante.",
-  "bajas": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda. Porto deja fuera de la convocatoria a Santiago Giménez (tobillo); Samu y André Silva como delanteros. (sin confirmar: probable)",
-  "lectura": "Victoria de Liverpool 64%, empate 20% y victoria de Porto 16%. Se espera un partido con goles.",
+  "bajas": "Liverpool: Gravenberch (talón), Frimpong (enfermedad), Bradley, Leoni y Ekitiké; Gakpo en duda. Porto: Smalling y Vasco Sousa; Giménez con golpe en el tobillo.",
+  "lectura": "Liverpool 65%, empate 19% y Porto 15%. El modelo espera 2.1 goles del local y 1.1 del visitante.",
   "riesgo": "Aun como favorito, Liverpool pierde o empata en 36% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4255,7 +4256,7 @@
   "visitante": "Porto",
   "fecha": "2026-12-09",
   "escrito": "8 dic 2026",
-  "nov": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda. Porto deja fuera de la convocatoria a Santiago Giménez (tobillo); Samu y André Silva como delanteros. (sin confirmar: probable)"
+  "nov": "Iraola dice que Gakpo vuelve a entrenar; Gomez apunta al lateral derecho por Frimpong."
  },
  "PSV|Atlético de Madrid|2026-12-09": {
   "tag": "Atlético de Madrid llega con ventaja en el modelo",
@@ -4274,8 +4275,8 @@
  "Arsenal|Real Madrid|2026-12-09": {
   "tag": "Partido parejo entre Arsenal y Real Madrid",
   "ctx": "Jornada de la fase de liga de la Champions League. Arsenal recibe a Real Madrid. El modelo espera 2.0 goles del local y 1.2 del visitante.",
-  "bajas": "Mbappé en duda por el muslo (Mourinho no lo garantiza). Madrid sin Konaté, Asencio ni Rodrygo. Arsenal sin Saka; Zubimendi en duda. (sin confirmar: probable)",
-  "lectura": "Victoria de Arsenal 43%, empate 24% y victoria de Real Madrid 33%. Se espera un partido con goles.",
+  "bajas": "Arsenal: Saka (muslo) y Zubimendi; Ødegaard tocado por enfermedad. Real Madrid: Rodrygo y Asencio fuera; Mbappé en la lista tras molestias.",
+  "lectura": "Arsenal 45%, empate 24% y Real Madrid 31%. Se esperan 2.0 goles del local y 1.1 del visitante.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4283,13 +4284,13 @@
   "visitante": "Real Madrid",
   "fecha": "2026-12-09",
   "escrito": "8 dic 2026",
-  "nov": "Mbappé en duda por el muslo (Mourinho no lo garantiza). Madrid sin Konaté, Asencio ni Rodrygo. Arsenal sin Saka; Zubimendi en duda. (sin confirmar: probable)"
+  "nov": "Arteta descarta a Zubimendi aunque ya entrena en parte. Rüdiger y Konaté sí entran en la lista del Madrid."
  },
  "Borussia Dortmund|Inter de Milán|2026-12-09": {
   "tag": "Partido parejo entre Borussia Dortmund y Inter de Milán",
   "ctx": "Jornada de la fase de liga de la Champions League. Borussia Dortmund recibe a Inter de Milán. El modelo espera 1.8 goles del local y 1.8 del visitante.",
-  "bajas": "Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson. (sin confirmar: probable)",
-  "lectura": "Victoria de Borussia Dortmund 38%, empate 24% y victoria de Inter de Milán 38%. Se espera un partido con goles.",
+  "bajas": "Dortmund: Karetsas, Reggiani, Emre Can, Lerma y Konstantelias; Svensson, Anton y Beier en duda. Inter: Bastoni y Calhanoglu.",
+  "lectura": "Dortmund 38%, empate 25% e Inter 37%. Se esperan 1.7 goles por lado.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
@@ -4297,7 +4298,7 @@
   "visitante": "Inter de Milán",
   "fecha": "2026-12-09",
   "escrito": "8 dic 2026",
-  "nov": "Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson. (sin confirmar: probable)"
+  "nov": "Kovac reconoce problemas en la defensa: Svensson sigue con dolor en la cadera y Anton y Beier están enfermos. Ryerson vuelve a entrenar."
  },
  "LASK|Fenerbahce|2026-12-09": {
   "tag": "Partido parejo entre LASK y Fenerbahce",

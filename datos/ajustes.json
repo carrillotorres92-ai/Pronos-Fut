@@ -1,27 +1,6 @@
 [
  {
   "liga": "UCL",
-  "local": "Viking",
-  "visitante": "Feyenoord",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Anis Hadj Moussa",
-    "rol": "goleador"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Henrik Falchener",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Goal https://www.goal.com/en/news/predicted-feyenoord-line-up-van-bronckhorst-picks-hadj-moussa-replacement/blt8108495172fba03f",
-  "publicado": "2026-12-07",
-  "nota": "Van Bronckhorst confirmó en rueda de prensa que su máximo goleador Hadj Moussa no juega. Viking sin Falchener por sanción."
- },
- {
-  "liga": "UCL",
   "local": "AEK",
   "visitante": "Galatasaray",
   "bajas": [
@@ -55,12 +34,22 @@
     "equipo": "local",
     "jugador": "Wesley",
     "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Lorenzo Pellegrini",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Paulo Dybala",
+    "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "Sky Sport https://sport.sky.it/calcio/champions-league/2026/12/07/roma-sporting-cp-probabili-formazioni-6-giornata",
-  "publicado": "2026-12-07",
-  "nota": "Roma sin Wesley ni Rensch: Lulli y Molina por fuera. Gasperini con su 3-4-2-1 y Malen arriba."
+  "fuente": "Gianluca Di Marzio (formazioni ufficiali) https://www.gianlucadimarzio.com/news-calcio/roma-sporting-formazioni-ufficiali-dove-vedere-champions-league-2026-2027-500451",
+  "publicado": "2026-12-08",
+  "nota": "Formaciones oficiales: Dybala empieza en la banca; Roma sin Wesley, Pellegrini ni Rensch. Malen de nueve con Soulé y Mora detrás."
  },
  {
   "liga": "UCL",
@@ -71,12 +60,22 @@
     "equipo": "visitante",
     "jugador": "Fabián Ruiz",
     "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Khvicha Kvaratskhelia",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Désiré Doué",
+    "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "Vipsg (lista oficial del PSG) https://www.vipsg.fr/ligue-des-champions/aston-villa-psg-le-groupe-officiel-fabian-ruiz-forfait-301091/",
+  "fuente": "UEFA (alineaciones) https://www.uefa.com/uefachampionsleague/match/2049646--aston-villa-vs-paris/",
   "publicado": "2026-12-08",
-  "nota": "Fabián Ruiz queda fuera de la lista oficial del PSG por el muslo; Zaïre-Emery o Mayulu entrarían. Siguen fuera Kvaratskhelia y Doué. Villa sin Onana; Mings en duda."
+  "nota": "Alineaciones confirmadas: Zaïre-Emery entra por Fabián Ruiz; Marquinhos en la banca; sin Kvaratskhelia ni Doué. Villa con Kamara y Goretzka de vuelta y Jackson arriba."
  },
  {
   "liga": "UCL",
@@ -92,12 +91,17 @@
     "equipo": "local",
     "jugador": "Pedri",
     "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Frenkie de Jong",
+    "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "Madrid-Barcelona https://www.madrid-barcelona.com/articulo/champions-fc-barcelona/alineacion-probable-lamine-yamal-ni-pedri-fc-barcelona-manchester-city-champions-league/20261207090000038589.html",
-  "publicado": "2026-12-07",
-  "nota": "Flick confirma que no tendrá a Yamal ni a Pedri; también fuera De Jong y Christensen. Vuelven Bernal y Cancelo. En el City, Kovačić es la única baja."
+  "fuente": "101 Great Goals (alineaciones confirmadas) https://www.101greatgoals.com/football/champions-league/barcelona-v-manchester-city-confirmed-team-news-line-ups-champions-league/",
+  "publicado": "2026-12-08",
+  "nota": "Alineaciones confirmadas: Barcelona sin Lamine Yamal, Pedri ni Frenkie de Jong. City con Haaland arriba; Foden y Cherki en la banca."
  },
  {
   "liga": "UCL",
@@ -128,12 +132,17 @@
     "equipo": "visitante",
     "jugador": "Nicolas Seiwald",
     "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Kobbie Mainoo",
+    "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Last Word on Sports https://lastwordonsports.com/football/2026/12/08/manchester-united-vs-rb-leipzig-predicted-lineups/",
+  "estado": "confirmada",
+  "fuente": "Sports Mole (once confirmado) https://www.sportsmole.co.uk/football/man-utd/champions-league/news/maguire-mainoo-shaw-decisions-poch-confirms-man-utd-xi-for-leipzig-showdown_610787.html",
   "publicado": "2026-12-08",
-  "nota": "United sin Sesko, Tielemans (sanción), Ugarte, Baleba, Yoro ni Lisandro Martínez; Pochettino dice que Maguire puede jugar y Mainoo se recupera. Leipzig sin Seiwald."
+  "nota": "Once confirmado: United sin Mainoo (enfermedad) ni Tielemans (sanción); Cunha de nueve. Leipzig sin Seiwald en el once."
  },
  {
   "liga": "UCL",
@@ -154,23 +163,23 @@
     "equipo": "local",
     "jugador": "Alessandro Buongiorno",
     "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Frank Anguissa",
+    "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Napoli Magazine https://www.napolimagazine.com/in-evidenza/articolo/champions-napoli-club-brugge-le-probabili-formazioni-le-scelte-di-max-allegri-07-12-2026",
+  "estado": "confirmada",
+  "fuente": "Napoli Magazine (formación oficial) https://www.napolimagazine.com/in-evidenza/articolo/champions-napoli-la-formazione-ufficiale-con-il-club-brugge-de-bruyne-e-badiashile-dal-1-08-12-2026",
   "publicado": "2026-12-08",
-  "nota": "Allegri confirmó a De Bruyne de titular. Napoli sigue sin Meret, Lobotka, Buongiorno ni Neres; Milinković-Savić en la portería."
+  "nota": "Formación oficial: De Bruyne y Badiashile titulares; Lobotka y Anguissa en la banca; Milinković-Savić en la portería."
  },
  {
   "liga": "UCL",
   "local": "Liverpool",
   "visitante": "Porto",
   "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Cody Gakpo",
-    "rol": "clave"
-   },
    {
     "equipo": "local",
     "jugador": "Ryan Gravenberch",
@@ -180,12 +189,17 @@
     "equipo": "visitante",
     "jugador": "Santiago Giménez",
     "rol": "goleador"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Jeremie Frimpong",
+    "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "Dia de Jogo https://diadejogo.pt/noticias/fc-porto-viaja-para-liverpool-sem-gimenez-2026-12-08",
+  "fuente": "Liverpool FC (parte médico) https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto",
   "publicado": "2026-12-08",
-  "nota": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda. Porto deja fuera de la convocatoria a Santiago Giménez (tobillo); Samu y André Silva como delanteros."
+  "nota": "Gravenberch fuera por el talón y Frimpong enfermo; Gakpo vuelve a entrenar y es duda. Porto sin Smalling ni Vasco Sousa; Giménez con golpe en el tobillo."
  },
  {
   "liga": "UCL",
@@ -198,8 +212,13 @@
     "rol": "clave"
    },
    {
+    "equipo": "local",
+    "jugador": "Martín Zubimendi",
+    "rol": "clave"
+   },
+   {
     "equipo": "visitante",
-    "jugador": "Ibrahima Konaté",
+    "jugador": "Rodrygo",
     "rol": "clave"
    },
    {
@@ -208,10 +227,10 @@
     "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Mundiario https://www.mundiario.com/deportes/champions-league-mbappe-es-duda-real-madrid-visitar-arsenal/20261208040038457252.html",
+  "estado": "confirmada",
+  "fuente": "Sports Mole (conferencia de Arteta) https://www.sportsmole.co.uk/football/arsenal/champions-league/news/bad-and-great-news-for-arsenal-as-arteta-gives-zubimendi-update_610772.html",
   "publicado": "2026-12-08",
-  "nota": "Mbappé en duda por el muslo (Mourinho no lo garantiza). Madrid sin Konaté, Asencio ni Rodrygo. Arsenal sin Saka; Zubimendi en duda."
+  "nota": "Arteta descarta a Zubimendi; Saka fuera por el muslo; Ødegaard tocado por enfermedad. Mbappé entra en la lista del Madrid tras molestias; sin Rodrygo ni Asencio; Rüdiger y Konaté sí viajan."
  },
  {
   "liga": "UCL",
@@ -227,22 +246,17 @@
     "equipo": "visitante",
     "jugador": "Hakan Calhanoglu",
     "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Konstantinos Karetsas",
+    "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "Calciomercato https://www.calciomercato.it/2026/12/08/inter-thuram-o-lautaro-fuori-in-champions-le-scelte-pre-borussia-di-chivu-video-cm/",
+  "fuente": "Sky Sport DE https://sport.sky.de/fussball/artikel/bvb-vor-inter-duell-in-der-champions-league-mit-grosser-personalnot/13621540/35311",
   "publicado": "2026-12-08",
-  "nota": "Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson."
- },
- {
-  "liga": "UCL",
-  "local": "Villarreal",
-  "visitante": "Sabah FK",
-  "bajas": [],
-  "estado": "probable",
-  "fuente": "Goal https://www.goal.com/es/noticias/villarreal-sabah-fk-movistar-pluso-orange-tv/blt1d1208acdde5c790",
-  "publicado": "2026-12-07",
-  "nota": "Villarreal sin Diatta ni Saliba; Veiga, Foyth y Akhomach en duda. Sabah sin el sancionado McCarthy. Nada que cambie el favoritismo."
+  "nota": "Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson. Dortmund sin Karetsas; Svensson (cadera), Anton y Beier (enfermos) en duda."
  },
  {
   "liga": "UCL",
@@ -327,5 +341,36 @@
   "fuente": "El Futbolero https://www.elfutbolero.com.mx/ligamx/chivas/gabriel-milito-tendra-dos-bajas-para-la-final-de-ida-de-chivas-ante-cruz-azul-20261208.html",
   "publicado": "2026-12-08",
   "nota": "Chivas pierde a sus dos laterales titulares para la ida; Castillo con molestias. Cruz Azul sin Levy, Morales ni Cristian Jiménez."
+ },
+ {
+  "liga": "UCL",
+  "local": "Betis",
+  "visitante": "Como",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Héctor Bellerín",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Moise Kean",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Luis Milla",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Jesús Rodríguez",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "MundoBetis https://mundobetis.com/2026/12/08/convocatoria-betis-como-once-probable/",
+  "publicado": "2026-12-08",
+  "nota": "Pellegrini confirma la baja de Bellerín; Lo Celso sigue fuera. Como sin Kean, Milla ni Jesús Rodríguez en principio; Diao y Baturina no están al cien."
  }
 ]
