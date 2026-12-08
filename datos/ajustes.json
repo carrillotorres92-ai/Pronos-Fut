@@ -5,15 +5,20 @@
   "visitante": "Feyenoord",
   "bajas": [
    {
+    "equipo": "visitante",
+    "jugador": "Anis Hadj Moussa",
+    "rol": "goleador"
+   },
+   {
     "equipo": "local",
     "jugador": "Henrik Falchener",
     "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "PlayMakerStats https://www.playmakerstats.com/news/preview-viking-vs-feyenoord-team-news-lineups-predictions-champions-league-08-12/1280792",
-  "publicado": "2026-12-08",
-  "nota": "Viking sin Falchener (sanción); Roseth y Bjørshol en duda. Feyenoord sigue sin Beelen, St. Juste, Nieuwkoop, Bos y Wessels (bajas largas) y suma a Zechiël."
+  "estado": "confirmada",
+  "fuente": "Goal https://www.goal.com/en/news/predicted-feyenoord-line-up-van-bronckhorst-picks-hadj-moussa-replacement/blt8108495172fba03f",
+  "publicado": "2026-12-07",
+  "nota": "Van Bronckhorst confirmó en rueda de prensa que su máximo goleador Hadj Moussa no juega. Viking sin Falchener por sanción."
  },
  {
   "liga": "UCL",
@@ -71,7 +76,7 @@
   "estado": "probable",
   "fuente": "The False 9 https://thefalse9.com/2026/12/aston-villa-vs-psg-lineups-team-news-mbaye-8-december.html",
   "publicado": "2026-12-07",
-  "nota": "PSG sigue sin Kvaratskhelia ni Doué (fuera toda la temporada) y Fabián Ruiz no viajó. Villa sin Onana (larga) ni Ruggeri; Mings en duda (75%)."
+  "nota": "PSG con Fabián Ruiz en duda por molestias en el muslo; Kvaratskhelia y Doué siguen fuera. Villa sin Onana; Mings en duda."
  },
  {
   "liga": "UCL",
@@ -98,22 +103,11 @@
   "liga": "UCL",
   "local": "Bayern Munich",
   "visitante": "Slavia Prague",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Harry Kane",
-    "rol": "goleador"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Manuel Neuer",
-    "rol": "portero"
-   }
-  ],
-  "estado": "rumor",
-  "fuente": "Archysport https://www.archysport.com/2026/12/kompany-warns-bayern-of-slavias-unbelievable-running-statistics-ahead-of-decisive-champions-league-match/",
+  "bajas": [],
+  "estado": "confirmada",
+  "fuente": "Goal https://www.goal.com/en/news/slavia-prague-boss-harry-kane-manuel-neuer-absences-bayern-munich-clash/blte0f71db32629278a",
   "publicado": "2026-12-07",
-  "nota": "Bayern sin Kane, Neuer, Musiala, Gnabry, Laimer ni Saibari; Upamecano y Urbig podrían estar. Kimmich sí puede jugar en Champions."
+  "nota": "Kane y Neuer siguen fuera, igual que Musiala, Davies y Gnabry. Son bajas largas que ya pesaban en la forma reciente, por eso no mueven el número."
  },
  {
   "liga": "UCL",
@@ -129,12 +123,17 @@
     "equipo": "local",
     "jugador": "Youri Tielemans",
     "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Nicolas Seiwald",
+    "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "The False 9 https://thefalse9.com/2026/12/man-utd-vs-rb-leipzig-predicted-lineup-team-news-8-december.html",
-  "publicado": "2026-12-07",
-  "nota": "United sin Sesko, Yoro, Baleba ni Tielemans (sanción); vuelven Cunha y Mainoo, Maguire y Shaw disponibles. Leipzig sin Guiu ni Ouédraogo; Seiwald y Estève en duda."
+  "fuente": "Last Word on Sports https://lastwordonsports.com/football/2026/12/08/manchester-united-vs-rb-leipzig-predicted-lineups/",
+  "publicado": "2026-12-08",
+  "nota": "United sin Sesko, Tielemans (sanción), Ugarte y Baleba; Yoro lesionado. Leipzig sin Seiwald; Esteve en duda."
  },
  {
   "liga": "UCL",
@@ -229,5 +228,99 @@
   "fuente": "Khel Now https://khelnow.com/football/borussia-dortmund-vs-inter-milan-preview-champions-league-202612",
   "publicado": "2026-12-07",
   "nota": "Inter sin Bastoni, Çalhanoğlu (sanción) ni Carlos Augusto; vuelve Bisseck. Dortmund sin Can (larga), Reggiani ni Karetsas; Ryerson y Svensson en duda."
+ },
+ {
+  "liga": "UCL",
+  "local": "Villarreal",
+  "visitante": "Sabah FK",
+  "bajas": [],
+  "estado": "probable",
+  "fuente": "Goal https://www.goal.com/es/noticias/villarreal-sabah-fk-movistar-pluso-orange-tv/blt1d1208acdde5c790",
+  "publicado": "2026-12-07",
+  "nota": "Villarreal sin Diatta ni Saliba; Veiga, Foyth y Akhomach en duda. Sabah sin el sancionado McCarthy. Nada que cambie el favoritismo."
+ },
+ {
+  "liga": "UCL",
+  "local": "PSV Eindhoven",
+  "visitante": "Ath Madrid",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Cristian Romero",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Ademola Lookman",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "El Desmarque https://www.eldesmarque.com/futbol/champions-league/20261208/altas-bajas-atletico-madrid-psv-champions_18_020914098.html",
+  "publicado": "2026-12-08",
+  "nota": "Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados."
+ },
+ {
+  "liga": "UCL",
+  "local": "Stuttgart",
+  "visitante": "Lille",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Jeff Chabot",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/stuttgart/champions-league/preview/stuttgart-vs-lille-prediction-team-news-lineups_610704.html",
+  "publicado": "2026-12-07",
+  "nota": "Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos."
+ },
+ {
+  "liga": "UCL",
+  "local": "Lens",
+  "visitante": "Bodo/Glimt",
+  "bajas": [],
+  "estado": "rumor",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/lens/champions-league/preview/lens-vs-bodoglimt-prediction-team-news-lineups_610701.html",
+  "publicado": "2026-12-07",
+  "nota": "Lens sin Nawrocki y probablemente sin Aguilar; Édouard en duda. Versiones distintas sobre sanciones."
+ },
+ {
+  "liga": "UCL",
+  "local": "LASK",
+  "visitante": "Fenerbahce",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Marco Asensio",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Anadolu https://aa.com.tr/tr/spor/fenerbahce-uefa-sampiyonlar-liginde-yarin-laska-konuk-olacak/4151278",
+  "publicado": "2026-12-08",
+  "nota": "Fenerbahçe viaja sin Asensio; Oosterwolde en duda según otras fuentes. LASK sin Andrade."
+ },
+ {
+  "liga": "MEX",
+  "local": "Cruz Azul",
+  "visitante": "Guadalajara Chivas",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Richard Ledezma",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Bryan González",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "El Futbolero https://www.elfutbolero.com.mx/ligamx/chivas/gabriel-milito-tendra-dos-bajas-para-la-final-de-ida-de-chivas-ante-cruz-azul-20261208.html",
+  "publicado": "2026-12-08",
+  "nota": "Chivas pierde a sus dos laterales titulares para la ida; Castillo con molestias. Cruz Azul sin Levy, Morales ni Cristian Jiménez."
  }
 ]

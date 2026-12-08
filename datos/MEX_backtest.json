@@ -1,11 +1,11 @@
 {
  "liga": "MEX",
- "fecha": "2026-11-30",
- "partidos": 160,
- "rps_base": 0.2384,
- "rps_modelo": 0.2318,
- "rps_mercado": 0.2207,
- "sim_apuestas": 92,
- "sim_rendimiento": -0.2084,
- "sim_peor_racha": -31.7
+ "fecha": "2026-12-08",
+ "partidos": 164,
+ "rps_base": 0.2367,
+ "rps_modelo": 0.2302,
+ "rps_mercado": 0.2186,
+ "sim_apuestas": 96,
+ "sim_rendimiento": -0.2414,
+ "sim_peor_racha": -32.5
 }

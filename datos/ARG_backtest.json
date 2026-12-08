@@ -1,11 +1,11 @@
 {
  "liga": "ARG",
- "fecha": "2026-11-30",
- "partidos": 501,
- "rps_base": 0.2222,
- "rps_modelo": 0.2099,
+ "fecha": "2026-12-08",
+ "partidos": 505,
+ "rps_base": 0.2217,
+ "rps_modelo": 0.2096,
  "rps_mercado": 0.2042,
- "sim_apuestas": 302,
- "sim_rendimiento": -0.1453,
+ "sim_apuestas": 310,
+ "sim_rendimiento": -0.129,
  "sim_peor_racha": -53.5
 }

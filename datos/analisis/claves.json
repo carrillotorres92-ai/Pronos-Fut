@@ -2,15 +2,15 @@
  "general": [
   [
    "El favorito más claro de hoy",
-   "Bayern Múnich en Bayern Múnich vs Slavia Prague, con 84% de victoria."
+   "Villarreal en Villarreal vs Sabah FK, con 84% de victoria."
   ],
   [
    "El partido más parejo",
-   "AEK vs Galatasaray: 37%, 27% y 37%."
+   "AEK vs Galatasaray: 38%, 27% y 35%."
   ],
   [
    "Más goles esperados",
-   "Villarreal vs Sabah FK, con 4.1 goles esperados entre los dos."
+   "Bayern Múnich vs Slavia Prague, con 4.0 goles esperados entre los dos."
   ],
   [
    "Semana de Champions",
@@ -25,27 +25,35 @@
   "Champions League": [
    [
     "Favorito",
-    "Bayern Múnich ante Slavia Prague, con 84%."
+    "Villarreal ante Sabah FK, con 84%."
    ],
    [
     "Más parejo",
-    "AEK vs Galatasaray, sin un favorito claro."
+    "Betis vs Como, sin un favorito claro."
    ],
    [
     "Goles",
-    "Villarreal vs Sabah FK es el de más goles esperados (4.1)."
+    "Bayern Múnich vs Slavia Prague es el de más goles esperados (4.0)."
    ]
   ],
   "LaLiga": [
    [
     "Favorito",
-    "Athletic Club ante Rayo Vallecano, con 40%."
+    "Sevilla ante Elche, con 45%."
+   ],
+   [
+    "Más parejo",
+    "Rayo Vallecano vs Athletic Club, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Elche vs Sevilla es el de más goles esperados (2.6)."
    ]
   ],
   "Saudi Pro League": [
    [
     "Favorito",
-    "Al Diriyah ante Al Fayha, con 50%."
+    "Al Qadsiah ante Al Fateh, con 78%."
    ],
    [
     "Más parejo",
@@ -53,7 +61,7 @@
    ],
    [
     "Goles",
-    "Al Diriyah vs Al Fayha es el de más goles esperados (2.9)."
+    "Al Qadsiah vs Al Fateh es el de más goles esperados (3.9)."
    ]
   ],
   "Conference League": [
@@ -87,9 +95,65 @@
   "Liga MX": [
    [
     "Favorito",
-    "Cruz Azul ante Chivas, con 45%."
+    "Cruz Azul ante Chivas, con 43%."
+   ]
+  ],
+  "Superliga de Turquía": [
+   [
+    "Favorito",
+    "Amedspor ante Corum, con 36%."
+   ]
+  ],
+  "2. Bundesliga": [
+   [
+    "Favorito",
+    "Magdeburg ante Nurnberg, con 48%."
+   ],
+   [
+    "Más parejo",
+    "Bielefeld vs Kaiserslautern, sin un favorito claro."
+   ],
+   [
+    "Goles",
+    "Magdeburg vs Nurnberg es el de más goles esperados (3.4)."
+   ]
+  ],
+  "Bundesliga de Austria": [
+   [
+    "Favorito",
+    "Hartberg ante A. Lustenau, con 46%."
+   ]
+  ],
+  "Bundesliga": [
+   [
+    "Favorito",
+    "Hamburg ante Schalke 04, con 41%."
+   ]
+  ],
+  "Serie A": [
+   [
+    "Favorito",
+    "Frosinone ante Udinese, con 46%."
+   ]
+  ],
+  "Ligue 1": [
+   [
+    "Favorito",
+    "Toulouse ante Auxerre, con 52%."
+   ]
+  ],
+  "Primera División de Bélgica": [
+   [
+    "Favorito",
+    "Genk ante Oud-Heverlee Leuven, con 62%."
+   ]
+  ],
+  "Primeira Liga": [
+   [
+    "Favorito",
+    "Arouca ante Académico de Viseu, con 37%."
    ]
   ]
  },
- "escrito": "2026-12-07"
+ "escrito": "2026-12-08"
 }

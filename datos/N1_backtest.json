@@ -1,11 +1,11 @@
 {
  "liga": "N1",
- "fecha": "2026-11-30",
- "partidos": 428,
- "rps_base": 0.2312,
- "rps_modelo": 0.1983,
- "rps_mercado": 0.1991,
- "sim_apuestas": 309,
- "sim_rendimiento": 0.124,
+ "fecha": "2026-12-08",
+ "partidos": 437,
+ "rps_base": 0.2313,
+ "rps_modelo": 0.1993,
+ "rps_mercado": 0.1999,
+ "sim_apuestas": 318,
+ "sim_rendimiento": 0.106,
  "sim_peor_racha": -15.8
 }

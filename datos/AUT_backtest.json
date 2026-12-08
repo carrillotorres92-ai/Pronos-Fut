@@ -1,11 +1,11 @@
 {
  "liga": "AUT",
- "fecha": "2026-11-30",
- "partidos": 275,
- "rps_base": 0.2331,
- "rps_modelo": 0.2263,
- "rps_mercado": 0.2154,
- "sim_apuestas": 216,
- "sim_rendimiento": -0.1598,
- "sim_peor_racha": -45.8
+ "fecha": "2026-12-08",
+ "partidos": 281,
+ "rps_base": 0.2338,
+ "rps_modelo": 0.2262,
+ "rps_mercado": 0.2157,
+ "sim_apuestas": 221,
+ "sim_rendimiento": -0.1641,
+ "sim_peor_racha": -48.8
 }

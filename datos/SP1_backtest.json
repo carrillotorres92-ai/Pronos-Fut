@@ -1,11 +1,11 @@
 {
  "liga": "SP1",
- "fecha": "2026-11-30",
- "partidos": 512,
- "rps_base": 0.2277,
- "rps_modelo": 0.1994,
- "rps_mercado": 0.1941,
- "sim_apuestas": 397,
- "sim_rendimiento": -0.1588,
- "sim_peor_racha": -86.9
+ "fecha": "2026-12-08",
+ "partidos": 148,
+ "rps_base": 0.2374,
+ "rps_modelo": 0.1955,
+ "rps_mercado": 0.1874,
+ "sim_apuestas": 133,
+ "sim_rendimiento": -0.2342,
+ "sim_peor_racha": -42.9
 }

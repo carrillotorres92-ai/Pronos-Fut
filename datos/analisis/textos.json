@@ -4094,7 +4094,7 @@
  "Viking|Feyenoord|2026-12-08": {
   "tag": "Partido parejo entre Viking y Feyenoord",
   "ctx": "Jornada de la fase de liga de la Champions League. Viking recibe a Feyenoord. El modelo espera 1.9 goles del local y 1.8 del visitante.",
-  "bajas": "Viking sin Falchener (sanción); Roseth y Bjørshol en duda. Feyenoord sigue sin Beelen, St. Juste, Nieuwkoop, Bos y Wessels (bajas largas) y suma a Zechiël. (sin confirmar: probable)",
+  "bajas": "Van Bronckhorst confirmó en rueda de prensa que su máximo goleador Hadj Moussa no juega. Viking sin Falchener por sanción.",
   "lectura": "Victoria de Viking 37%, empate 24% y victoria de Feyenoord 39%. Se espera un partido con goles.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4102,13 +4102,13 @@
   "local": "Viking",
   "visitante": "Feyenoord",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
-  "nov": "Viking sin Falchener (sanción); Roseth y Bjørshol en duda. Feyenoord sigue sin Beelen, St. Juste, Nieuwkoop, Bos y Wessels (bajas largas) y suma a Zechiël. (sin confirmar: probable)"
+  "escrito": "8 dic 2026",
+  "nov": "Van Bronckhorst confirmó en rueda de prensa que su máximo goleador Hadj Moussa no juega. Viking sin Falchener por sanción."
  },
  "Villarreal|Sabah FK|2026-12-08": {
   "tag": "Villarreal parte como claro favorito",
   "ctx": "Jornada de la fase de liga de la Champions League. Villarreal recibe a Sabah FK. El modelo espera 3.1 goles del local y 0.9 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Villarreal sin Diatta ni Saliba; Veiga, Foyth y Akhomach en duda. Sabah sin el sancionado McCarthy. Nada que cambie el favoritismo. (sin confirmar: probable)",
   "lectura": "Victoria de Villarreal 82%, empate 11% y victoria de Sabah FK 7%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, Villarreal pierde o empata en 18% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4116,7 +4116,8 @@
   "local": "Villarreal",
   "visitante": "Sabah FK",
   "fecha": "2026-12-08",
-  "escrito": "6 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Villarreal sin Diatta ni Saliba; Veiga, Foyth y Akhomach en duda. Sabah sin el sancionado McCarthy. Nada que cambie el favoritismo. (sin confirmar: probable)"
  },
  "AEK|Galatasaray|2026-12-08": {
   "tag": "Partido parejo entre AEK y Galatasaray",
@@ -4129,7 +4130,7 @@
   "local": "AEK",
   "visitante": "Galatasaray",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Galatasaray viaja sin Osimhen ni Leão (lista oficial de 22). AEK sin Koita (sanción, lo dijo Nikolic), Zubkov ni Arriaga; Varga en duda."
  },
  "Roma|Sporting de Lisboa|2026-12-08": {
@@ -4143,13 +4144,13 @@
   "local": "Roma",
   "visitante": "Sporting de Lisboa",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Roma sin Wesley ni Rensch: Lulli y Molina por fuera. Gasperini con su 3-4-2-1 y Malen arriba."
  },
  "Aston Villa|PSG|2026-12-08": {
   "tag": "PSG llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Aston Villa recibe a PSG. El modelo espera 1.5 goles del local y 1.8 del visitante.",
-  "bajas": "PSG sigue sin Kvaratskhelia ni Doué (fuera toda la temporada) y Fabián Ruiz no viajó. Villa sin Onana (larga) ni Ruggeri; Mings en duda (75%). (sin confirmar: probable)",
+  "bajas": "PSG con Fabián Ruiz en duda por molestias en el muslo; Kvaratskhelia y Doué siguen fuera. Villa sin Onana; Mings en duda. (sin confirmar: probable)",
   "lectura": "Victoria de Aston Villa 25%, empate 23% y victoria de PSG 52%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, PSG pierde o empata en 48% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4157,8 +4158,8 @@
   "local": "Aston Villa",
   "visitante": "PSG",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
-  "nov": "PSG sigue sin Kvaratskhelia ni Doué (fuera toda la temporada) y Fabián Ruiz no viajó. Villa sin Onana (larga) ni Ruggeri; Mings en duda (75%). (sin confirmar: probable)"
+  "escrito": "8 dic 2026",
+  "nov": "PSG con Fabián Ruiz en duda por molestias en el muslo; Kvaratskhelia y Doué siguen fuera. Villa sin Onana; Mings en duda. (sin confirmar: probable)"
  },
  "Barcelona|Manchester City|2026-12-08": {
   "tag": "Barcelona llega con ventaja en el modelo",
@@ -4171,13 +4172,13 @@
   "local": "Barcelona",
   "visitante": "Manchester City",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Flick confirma que no tendrá a Yamal ni a Pedri; también fuera De Jong y Christensen. Vuelven Bernal y Cancelo. En el City, Kovačić es la única baja."
  },
  "Bayern Múnich|Slavia Prague|2026-12-08": {
   "tag": "Bayern Múnich parte como claro favorito",
   "ctx": "Jornada de la fase de liga de la Champions League. Bayern Múnich recibe a Slavia Prague. El modelo espera 3.3 goles del local y 0.8 del visitante.",
-  "bajas": "Bayern sin Kane, Neuer, Musiala, Gnabry, Laimer ni Saibari; Upamecano y Urbig podrían estar. Kimmich sí puede jugar en Champions. (sin confirmar: rumor)",
+  "bajas": "Kane y Neuer siguen fuera, igual que Musiala, Davies y Gnabry. Son bajas largas que ya pesaban en la forma reciente, por eso no mueven el número.",
   "lectura": "Victoria de Bayern Múnich 84%, empate 10% y victoria de Slavia Prague 6%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, Bayern Múnich pierde o empata en 16% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4185,13 +4186,13 @@
   "local": "Bayern Múnich",
   "visitante": "Slavia Prague",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
-  "nov": "Bayern sin Kane, Neuer, Musiala, Gnabry, Laimer ni Saibari; Upamecano y Urbig podrían estar. Kimmich sí puede jugar en Champions. (sin confirmar: rumor)"
+  "escrito": "8 dic 2026",
+  "nov": "Kane y Neuer siguen fuera, igual que Musiala, Davies y Gnabry. Son bajas largas que ya pesaban en la forma reciente, por eso no mueven el número."
  },
  "Manchester United|RB Leipzig|2026-12-08": {
   "tag": "Manchester United llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Manchester United recibe a RB Leipzig. El modelo espera 2.2 goles del local y 1.5 del visitante.",
-  "bajas": "United sin Sesko, Yoro, Baleba ni Tielemans (sanción); vuelven Cunha y Mainoo, Maguire y Shaw disponibles. Leipzig sin Guiu ni Ouédraogo; Seiwald y Estève en duda. (sin confirmar: probable)",
+  "bajas": "United sin Sesko, Tielemans (sanción), Ugarte y Baleba; Yoro lesionado. Leipzig sin Seiwald; Esteve en duda. (sin confirmar: probable)",
   "lectura": "Victoria de Manchester United 48%, empate 22% y victoria de RB Leipzig 30%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, Manchester United pierde o empata en 52% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4199,8 +4200,8 @@
   "local": "Manchester United",
   "visitante": "RB Leipzig",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
-  "nov": "United sin Sesko, Yoro, Baleba ni Tielemans (sanción); vuelven Cunha y Mainoo, Maguire y Shaw disponibles. Leipzig sin Guiu ni Ouédraogo; Seiwald y Estève en duda. (sin confirmar: probable)"
+  "escrito": "8 dic 2026",
+  "nov": "United sin Sesko, Tielemans (sanción), Ugarte y Baleba; Yoro lesionado. Leipzig sin Seiwald; Esteve en duda. (sin confirmar: probable)"
  },
  "Napoli|Brujas|2026-12-08": {
   "tag": "Napoli llega con ventaja en el modelo",
@@ -4213,7 +4214,7 @@
   "local": "Napoli",
   "visitante": "Brujas",
   "fecha": "2026-12-08",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Napoli con Milinkovic-Savic en la portería; sin Meret, Lobotka, Buongiorno ni Vergara; Neres en duda y De Bruyne podría volver de titular. Brujas solo sin Ordóñez. (sin confirmar: probable)"
  },
  "Betis|Como|2026-12-09": {
@@ -4253,13 +4254,13 @@
   "local": "Liverpool",
   "visitante": "Porto",
   "fecha": "2026-12-09",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda. (sin confirmar: probable)"
  },
  "PSV|Atlético de Madrid|2026-12-09": {
   "tag": "Atlético de Madrid llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. PSV recibe a Atlético de Madrid. El modelo espera 1.7 goles del local y 1.8 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados.",
   "lectura": "Victoria de PSV 28%, empate 23% y victoria de Atlético de Madrid 49%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, Atlético de Madrid pierde o empata en 51% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4267,7 +4268,8 @@
   "local": "PSV",
   "visitante": "Atlético de Madrid",
   "fecha": "2026-12-09",
-  "escrito": "6 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados."
  },
  "Arsenal|Real Madrid|2026-12-09": {
   "tag": "Partido parejo entre Arsenal y Real Madrid",
@@ -4280,7 +4282,7 @@
   "local": "Arsenal",
   "visitante": "Real Madrid",
   "fecha": "2026-12-09",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Mbappé en duda por el muslo (Mourinho no lo garantiza). Madrid sin Konaté, Asencio ni Rodrygo. Arsenal sin Saka; Zubimendi en duda. (sin confirmar: probable)"
  },
  "Borussia Dortmund|Inter de Milán|2026-12-09": {
@@ -4294,13 +4296,13 @@
   "local": "Borussia Dortmund",
   "visitante": "Inter de Milán",
   "fecha": "2026-12-09",
-  "escrito": "7 dic 2026",
+  "escrito": "8 dic 2026",
   "nov": "Inter sin Bastoni, Çalhanoğlu (sanción) ni Carlos Augusto; vuelve Bisseck. Dortmund sin Can (larga), Reggiani ni Karetsas; Ryerson y Svensson en duda. (sin confirmar: probable)"
  },
  "LASK|Fenerbahce|2026-12-09": {
   "tag": "Partido parejo entre LASK y Fenerbahce",
   "ctx": "Jornada de la fase de liga de la Champions League. LASK recibe a Fenerbahce. El modelo espera 1.5 goles del local y 1.9 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Fenerbahçe viaja sin Asensio; Oosterwolde en duda según otras fuentes. LASK sin Andrade. (sin confirmar: probable)",
   "lectura": "Victoria de LASK 34%, empate 25% y victoria de Fenerbahce 41%. Se espera un partido con goles.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4308,12 +4310,13 @@
   "local": "LASK",
   "visitante": "Fenerbahce",
   "fecha": "2026-12-09",
-  "escrito": "6 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Fenerbahçe viaja sin Asensio; Oosterwolde en duda según otras fuentes. LASK sin Andrade. (sin confirmar: probable)"
  },
  "Lens|Bodo/Glimt|2026-12-09": {
   "tag": "Partido parejo entre Lens y Bodo/Glimt",
   "ctx": "Jornada de la fase de liga de la Champions League. Lens recibe a Bodo/Glimt. El modelo espera 2.0 goles del local y 1.5 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Lens sin Nawrocki y probablemente sin Aguilar; Édouard en duda. Versiones distintas sobre sanciones. (sin confirmar: rumor)",
   "lectura": "Victoria de Lens 42%, empate 24% y victoria de Bodo/Glimt 34%. Se espera un partido con goles.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4321,12 +4324,13 @@
   "local": "Lens",
   "visitante": "Bodo/Glimt",
   "fecha": "2026-12-09",
-  "escrito": "6 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Lens sin Nawrocki y probablemente sin Aguilar; Édouard en duda. Versiones distintas sobre sanciones. (sin confirmar: rumor)"
  },
  "Stuttgart|Lille|2026-12-09": {
   "tag": "Stuttgart llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Stuttgart recibe a Lille. El modelo espera 1.9 goles del local y 1.4 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos. (sin confirmar: probable)",
   "lectura": "Victoria de Stuttgart 56%, empate 22% y victoria de Lille 22%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, Stuttgart pierde o empata en 44% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4334,7 +4338,8 @@
   "local": "Stuttgart",
   "visitante": "Lille",
   "fecha": "2026-12-09",
-  "escrito": "6 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos. (sin confirmar: probable)"
  },
  "Rayo Vallecano|Athletic Club|2026-12-09": {
   "tag": "Partido parejo entre Rayo Vallecano y Athletic Club",
@@ -4859,7 +4864,7 @@
  "Cruz Azul|Chivas|2026-12-10": {
   "tag": "Cruz Azul llega con ventaja en el modelo",
   "ctx": "Partido de Liga MX. Cruz Azul es 2º con 32 puntos en 17 partidos; Chivas es 1º con 33 puntos en 17 partidos. El modelo espera 1.5 goles del local y 1.0 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Chivas pierde a sus dos laterales titulares para la ida; Castillo con molestias. Cruz Azul sin Levy, Morales ni Cristian Jiménez.",
   "lectura": "Victoria de Cruz Azul 45%, empate 28% y victoria de Chivas 27%. La cantidad de goles esperada está en la media.",
   "riesgo": "El empate tiene un 28%, alto para este tipo de partido.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4867,6 +4872,176 @@
   "local": "Cruz Azul",
   "visitante": "Chivas",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "8 dic 2026",
+  "nov": "Chivas pierde a sus dos laterales titulares para la ida; Castillo con molestias. Cruz Azul sin Levy, Morales ni Cristian Jiménez."
+ },
+ "Al Qadsiah|Al Fateh|2026-12-11": {
+  "tag": "Al Qadsiah parte como claro favorito",
+  "ctx": "Partido de Saudi Pro League. Al Qadsiah es 3º con 31 puntos en 14 partidos; Al Fateh es 16º con 9 puntos en 14 partidos. El modelo espera 2.8 goles del local y 1.2 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Al Qadsiah 78%, empate 13% y victoria de Al Fateh 10%. Se espera un partido con goles.",
+  "riesgo": "Aun como favorito, Al Qadsiah pierde o empata en 22% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Saudi Pro League",
+  "local": "Al Qadsiah",
+  "visitante": "Al Fateh",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Al Kholood|Al Hilal|2026-12-11": {
+  "tag": "Al Hilal parte como claro favorito",
+  "ctx": "Partido de Saudi Pro League. Al Kholood es 9º con 19 puntos en 14 partidos; Al Hilal es 1º con 36 puntos en 13 partidos. El modelo espera 0.9 goles del local y 2.6 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Al Kholood 9%, empate 14% y victoria de Al Hilal 77%. Se espera un partido con goles.",
+  "riesgo": "Aun como favorito, Al Hilal pierde o empata en 23% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Saudi Pro League",
+  "local": "Al Kholood",
+  "visitante": "Al Hilal",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Corum|Amedspor|2026-12-11": {
+  "tag": "Partido parejo entre Corum y Amedspor",
+  "ctx": "Partido de Superliga de Turquía. Corum es 11º con 16 puntos en 14 partidos; Amedspor es 4º con 27 puntos en 14 partidos. El modelo espera 1.4 goles del local y 1.4 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Corum 36%, empate 28% y victoria de Amedspor 36%. La cantidad de goles esperada está en la media.",
+  "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Superliga de Turquía",
+  "local": "Corum",
+  "visitante": "Amedspor",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Magdeburg|Nurnberg|2026-12-11": {
+  "tag": "Magdeburg llega con ventaja en el modelo",
+  "ctx": "Partido de 2. Bundesliga. Magdeburg es 2º con 29 puntos en 14 partidos; Nurnberg es 4º con 24 puntos en 14 partidos. El modelo espera 2.0 goles del local y 1.4 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Magdeburg 48%, empate 24% y victoria de Nurnberg 27%. Se espera un partido con goles.",
+  "riesgo": "Aun como favorito, Magdeburg pierde o empata en 52% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "2. Bundesliga",
+  "local": "Magdeburg",
+  "visitante": "Nurnberg",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Bielefeld|Kaiserslautern|2026-12-11": {
+  "tag": "Bielefeld llega con ventaja en el modelo",
+  "ctx": "Partido de 2. Bundesliga. Bielefeld es 7º con 19 puntos en 14 partidos; Kaiserslautern es 3º con 25 puntos en 14 partidos. El modelo espera 1.6 goles del local y 1.1 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Bielefeld 48%, empate 27% y victoria de Kaiserslautern 25%. La cantidad de goles esperada está en la media.",
+  "riesgo": "Aun como favorito, Bielefeld pierde o empata en 52% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "2. Bundesliga",
+  "local": "Bielefeld",
+  "visitante": "Kaiserslautern",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Al Ittihad|Al Ahli|2026-12-11": {
+  "tag": "Partido parejo entre Al Ittihad y Al Ahli",
+  "ctx": "Partido de Saudi Pro League. Al Ittihad es 5º con 28 puntos en 13 partidos; Al Ahli es 4º con 30 puntos en 14 partidos. El modelo espera 1.4 goles del local y 1.9 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Al Ittihad 31%, empate 24% y victoria de Al Ahli 44%. Se espera un partido con goles.",
+  "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Saudi Pro League",
+  "local": "Al Ittihad",
+  "visitante": "Al Ahli",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "A. Lustenau|Hartberg|2026-12-11": {
+  "tag": "Hartberg llega con ventaja en el modelo",
+  "ctx": "Partido de Bundesliga de Austria. A. Lustenau es 10º con 14 puntos en 15 partidos; Hartberg es 6º con 21 puntos en 15 partidos. El modelo espera 1.4 goles del local y 1.6 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de A. Lustenau 29%, empate 25% y victoria de Hartberg 46%. Se espera un partido con goles.",
+  "riesgo": "Aun como favorito, Hartberg pierde o empata en 54% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Bundesliga de Austria",
+  "local": "A. Lustenau",
+  "visitante": "Hartberg",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Hamburg|Schalke 04|2026-12-11": {
+  "tag": "Partido parejo entre Hamburg y Schalke 04",
+  "ctx": "Partido de Bundesliga. Hamburg es 11º con 16 puntos en 12 partidos; Schalke 04 es 16º con 7 puntos en 12 partidos. El modelo espera 1.9 goles del local y 1.0 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Hamburg 41%, empate 27% y victoria de Schalke 04 32%. La cantidad de goles esperada está en la media.",
+  "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Bundesliga",
+  "local": "Hamburg",
+  "visitante": "Schalke 04",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Udinese|Frosinone|2026-12-11": {
+  "tag": "Frosinone llega con ventaja en el modelo",
+  "ctx": "Partido de Serie A. Udinese es 19º con 9 puntos en 14 partidos; Frosinone es 6º con 24 puntos en 14 partidos. El modelo espera 1.5 goles del local y 1.8 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Udinese 30%, empate 24% y victoria de Frosinone 46%. Se espera un partido con goles.",
+  "riesgo": "Aun como favorito, Frosinone pierde o empata en 54% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Serie A",
+  "local": "Udinese",
+  "visitante": "Frosinone",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Auxerre|Toulouse|2026-12-11": {
+  "tag": "Toulouse llega con ventaja en el modelo",
+  "ctx": "Partido de Ligue 1. Auxerre es 15º con 12 puntos en 13 partidos; Toulouse es 12º con 17 puntos en 13 partidos. El modelo espera 1.3 goles del local y 1.5 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Auxerre 23%, empate 25% y victoria de Toulouse 52%. La cantidad de goles esperada está en la media.",
+  "riesgo": "Aun como favorito, Toulouse pierde o empata en 48% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Ligue 1",
+  "local": "Auxerre",
+  "visitante": "Toulouse",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Genk|Oud-Heverlee Leuven|2026-12-11": {
+  "tag": "Genk parte como claro favorito",
+  "ctx": "Partido de Primera División de Bélgica. Genk es 7º con 19 puntos en 13 partidos; Oud-Heverlee Leuven es 14º con 13 puntos en 13 partidos. El modelo espera 2.2 goles del local y 1.1 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Genk 62%, empate 20% y victoria de Oud-Heverlee Leuven 18%. Se espera un partido con goles.",
+  "riesgo": "Aun como favorito, Genk pierde o empata en 38% de los casos según el modelo.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Primera División de Bélgica",
+  "local": "Genk",
+  "visitante": "Oud-Heverlee Leuven",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Elche|Sevilla|2026-12-11": {
+  "tag": "Sevilla llega con ventaja en el modelo",
+  "ctx": "Partido de LaLiga. Elche es 19º con 11 puntos en 15 partidos; Sevilla es 5º con 25 puntos en 15 partidos. El modelo espera 1.4 goles del local y 1.2 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Elche 27%, empate 28% y victoria de Sevilla 45%. La cantidad de goles esperada está en la media.",
+  "riesgo": "El empate tiene un 28%, alto para este tipo de partido.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "LaLiga",
+  "local": "Elche",
+  "visitante": "Sevilla",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
+ },
+ "Académico de Viseu|Arouca|2026-12-11": {
+  "tag": "Partido parejo entre Académico de Viseu y Arouca",
+  "ctx": "Partido de Primeira Liga. Académico de Viseu es 8º con 20 puntos en 13 partidos; Arouca es 7º con 21 puntos en 13 partidos. El modelo espera 1.4 goles del local y 1.3 del visitante.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Victoria de Académico de Viseu 34%, empate 29% y victoria de Arouca 37%. La cantidad de goles esperada está en la media.",
+  "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
+  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "liga": "Primeira Liga",
+  "local": "Académico de Viseu",
+  "visitante": "Arouca",
+  "fecha": "2026-12-11",
+  "escrito": "8 dic 2026"
  }
 }
