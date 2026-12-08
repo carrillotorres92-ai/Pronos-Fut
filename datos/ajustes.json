@@ -73,10 +73,10 @@
     "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "The False 9 https://thefalse9.com/2026/12/aston-villa-vs-psg-lineups-team-news-mbaye-8-december.html",
-  "publicado": "2026-12-07",
-  "nota": "PSG con Fabián Ruiz en duda por molestias en el muslo; Kvaratskhelia y Doué siguen fuera. Villa sin Onana; Mings en duda."
+  "estado": "confirmada",
+  "fuente": "Vipsg (lista oficial del PSG) https://www.vipsg.fr/ligue-des-champions/aston-villa-psg-le-groupe-officiel-fabian-ruiz-forfait-301091/",
+  "publicado": "2026-12-08",
+  "nota": "Fabián Ruiz queda fuera de la lista oficial del PSG por el muslo; Zaïre-Emery o Mayulu entrarían. Siguen fuera Kvaratskhelia y Doué. Villa sin Onana; Mings en duda."
  },
  {
   "liga": "UCL",
@@ -133,7 +133,7 @@
   "estado": "probable",
   "fuente": "Last Word on Sports https://lastwordonsports.com/football/2026/12/08/manchester-united-vs-rb-leipzig-predicted-lineups/",
   "publicado": "2026-12-08",
-  "nota": "United sin Sesko, Tielemans (sanción), Ugarte y Baleba; Yoro lesionado. Leipzig sin Seiwald; Esteve en duda."
+  "nota": "United sin Sesko, Tielemans (sanción), Ugarte, Baleba, Yoro ni Lisandro Martínez; Pochettino dice que Maguire puede jugar y Mainoo se recupera. Leipzig sin Seiwald."
  },
  {
   "liga": "UCL",
@@ -158,8 +158,8 @@
   ],
   "estado": "probable",
   "fuente": "Napoli Magazine https://www.napolimagazine.com/in-evidenza/articolo/champions-napoli-club-brugge-le-probabili-formazioni-le-scelte-di-max-allegri-07-12-2026",
-  "publicado": "2026-12-07",
-  "nota": "Napoli con Milinkovic-Savic en la portería; sin Meret, Lobotka, Buongiorno ni Vergara; Neres en duda y De Bruyne podría volver de titular. Brujas solo sin Ordóñez."
+  "publicado": "2026-12-08",
+  "nota": "Allegri confirmó a De Bruyne de titular. Napoli sigue sin Meret, Lobotka, Buongiorno ni Neres; Milinković-Savić en la portería."
  },
  {
   "liga": "UCL",
@@ -175,12 +175,17 @@
     "equipo": "local",
     "jugador": "Ryan Gravenberch",
     "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Santiago Giménez",
+    "rol": "goleador"
    }
   ],
   "estado": "probable",
-  "fuente": "Khel Now https://khelnow.com/football/liverpool-vs-fc-porto-preview-champions-league-202612",
-  "publicado": "2026-12-07",
-  "nota": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda."
+  "fuente": "Dia de Jogo https://diadejogo.pt/noticias/fc-porto-viaja-para-liverpool-sem-gimenez-2026-12-08",
+  "publicado": "2026-12-08",
+  "nota": "Liverpool sin Ekitike (larga), Gakpo, Gravenberch, Frimpong, Leoni ni Bradley. Porto sin Smalling ni Vasco Sousa; Santiago Giménez en duda. Porto deja fuera de la convocatoria a Santiago Giménez (tobillo); Samu y André Silva como delanteros."
  },
  {
   "liga": "UCL",
@@ -225,9 +230,9 @@
    }
   ],
   "estado": "probable",
-  "fuente": "Khel Now https://khelnow.com/football/borussia-dortmund-vs-inter-milan-preview-champions-league-202612",
-  "publicado": "2026-12-07",
-  "nota": "Inter sin Bastoni, Çalhanoğlu (sanción) ni Carlos Augusto; vuelve Bisseck. Dortmund sin Can (larga), Reggiani ni Karetsas; Ryerson y Svensson en duda."
+  "fuente": "Calciomercato https://www.calciomercato.it/2026/12/08/inter-thuram-o-lautaro-fuori-in-champions-le-scelte-pre-borussia-di-chivu-video-cm/",
+  "publicado": "2026-12-08",
+  "nota": "Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson."
  },
  {
   "liga": "UCL",

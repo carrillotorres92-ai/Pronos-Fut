@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T05:55",
+ "generado": "2026-12-08T10:29",
  "dias": [
   {
    "fecha": "2026-12-08",
@@ -17,8 +17,8 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.7182,
-       "cuota_justa": 1.39,
+       "prob": 0.7156,
+       "cuota_justa": 1.4,
        "cuota_mercado": null,
        "riesgo": "Bajo",
        "analisis": "Viking perdió 3 de sus últimos 5; Feyenoord perdió 4 de sus últimos 5. Viking (1.9) y Feyenoord (1.8) tienen con qué anotar. Muy por encima de lo típico en la competición (57%).",
@@ -28,7 +28,7 @@
         "Racha reciente: Viking PEPGP, Feyenoord PGPPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.8.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 72% (+15 pts).",
-        "Las casas movieron la cuota hacia Viking (35% → 45%).",
+        "Las casas movieron la cuota hacia Viking (35% → 46%).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
         "Noticias: Van Bronckhorst confirmó en rueda de prensa que su máximo goleador Hadj Moussa no juega. Viking sin Falchener por sanción."
        ]
@@ -43,18 +43,17 @@
        "seleccion": "Gana Villarreal",
        "etiqueta": "GANA VILLARREAL",
        "grupo": "Resultado",
-       "prob": 0.836,
-       "cuota_justa": 1.2,
-       "cuota_mercado": 1.1666666666666667,
+       "prob": 0.8243,
+       "cuota_justa": 1.21,
+       "cuota_mercado": 1.181818181818182,
        "riesgo": "Bajo",
-       "analisis": "Villarreal perdió 3 de sus últimos 5; Sabah FK perdió 4 de sus últimos 5. Villarreal gana 84% de las veces según modelo y casas; partido de goles (se esperan 4.0). Las casas la reforzaron (80% → 84%).",
-       "peligro": "el empate (10%)",
+       "analisis": "Villarreal perdió 3 de sus últimos 5; Sabah FK perdió 4 de sus últimos 5. Villarreal gana 82% de las veces según modelo y casas; partido de goles (se esperan 4.0). Muy por encima de lo típico en la competición (50%).",
+       "peligro": "el empate (11%)",
        "factores": [
         "Villarreal va 24.º del fase de liga (6 pts, DG -5) y Sabah FK 33.º (3 pts, DG -9).",
         "Racha reciente: Villarreal PGPPG, Sabah FK PGPPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 3.1–0.9.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 84% (+33 pts).",
-        "Las casas movieron la cuota hacia Villarreal (80% → 84%).",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 82% (+32 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Villarreal sin Diatta ni Saliba; Veiga, Foyth y Akhomach en duda. Sabah sin el sancionado McCarthy. Nada que cambie el favoritismo. (sin confirmar: probable)"
        ]
@@ -69,17 +68,17 @@
        "seleccion": "Galatasaray o empate",
        "etiqueta": "GALATASARAY O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6157,
-       "cuota_justa": 1.62,
+       "prob": 0.6096,
+       "cuota_justa": 1.64,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "AEK perdió 4 de sus últimos 5. Con el empate a favor, Galatasaray solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Galatasaray (38%).",
-       "peligro": "una derrota de Galatasaray (38%)",
+       "analisis": "AEK perdió 4 de sus últimos 5. Con el empate a favor, Galatasaray solo pierde 39% de las veces. Riesgo medio: lo que la tumba es una derrota de Galatasaray (39%).",
+       "peligro": "una derrota de Galatasaray (39%)",
        "factores": [
         "AEK va 31.º del fase de liga (3 pts, DG -7) y Galatasaray 14.º (9 pts, DG +0).",
         "Racha reciente: AEK GPPPP, Galatasaray PPGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.4.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 62% (+12 pts).",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 61% (+11 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Galatasaray viaja sin Osimhen ni Leão (lista oficial de 22). AEK sin Koita (sanción, lo dijo Nikolic), Zubkov ni Arriaga; Varga en duda."
        ]
@@ -94,17 +93,17 @@
        "seleccion": "Roma o empate",
        "etiqueta": "ROMA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.8382,
-       "cuota_justa": 1.19,
+       "prob": 0.8244,
+       "cuota_justa": 1.21,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Roma va 25.º y Sporting de Lisboa 9.º. Con el empate a favor, Roma solo pierde 16% de las veces. Muy por encima de lo típico en la competición (67%).",
-       "peligro": "una derrota de Roma (16%)",
+       "analisis": "Roma va 25.º y Sporting de Lisboa 9.º. Con el empate a favor, Roma solo pierde 18% de las veces. Muy por encima de lo típico en la competición (67%).",
+       "peligro": "una derrota de Roma (18%)",
        "factores": [
         "Roma va 25.º del fase de liga (5 pts, DG +2) y Sporting de Lisboa 9.º (10 pts, DG +4).",
         "Racha reciente: Roma EPGPE, Sporting de Lisboa GGPGE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.6.",
-        "En esta competición pasa 67% de las veces; aquí el modelo da 84% (+17 pts).",
+        "En esta competición pasa 67% de las veces; aquí el modelo da 82% (+15 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Roma sin Wesley ni Rensch: Lulli y Molina por fuera. Gasperini con su 3-4-2-1 y Malen arriba."
        ]
@@ -128,10 +127,10 @@
        "factores": [
         "Aston Villa va 11.º del fase de liga (9 pts, DG +5) y PSG 2.º (13 pts, DG +15).",
         "Racha reciente: Aston Villa GGGPP, PSG GGGGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.8.",
+        "Goles esperados 1.5–1.8.",
         "En esta competición pasa 50% de las veces; aquí el modelo da 74% (+24 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: PSG con Fabián Ruiz en duda por molestias en el muslo; Kvaratskhelia y Doué siguen fuera. Villa sin Onana; Mings en duda. (sin confirmar: probable)"
+        "Noticias: Fabián Ruiz queda fuera de la lista oficial del PSG por el muslo; Zaïre-Emery o Mayulu entrarían. Siguen fuera Kvaratskhelia y Doué. Villa sin Onana; Mings en duda."
        ]
       },
       {
@@ -170,11 +169,11 @@
        "seleccion": "Gana Bayern Múnich",
        "etiqueta": "GANA BAYERN MÚNICH",
        "grupo": "Resultado",
-       "prob": 0.8181,
-       "cuota_justa": 1.22,
-       "cuota_mercado": 1.1904761904761905,
+       "prob": 0.8243,
+       "cuota_justa": 1.21,
+       "cuota_mercado": 1.181818181818182,
        "riesgo": "Bajo",
-       "analisis": "Slavia Prague sigue sin victorias. Bayern Múnich gana 82% de las veces según modelo y casas; partido de goles (se esperan 4.0). Muy por encima de lo típico en la competición (50%).",
+       "analisis": "Slavia Prague sigue sin victorias. Bayern Múnich gana 82% de las veces según modelo y casas; partido de goles (se esperan 4.1). Muy por encima de lo típico en la competición (50%).",
        "peligro": "el empate (11%)",
        "factores": [
         "Bayern Múnich va 15.º del fase de liga (8 pts, DG +6) y Slavia Prague 35.º (1 pts, DG -5).",
@@ -195,20 +194,20 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.7005,
-       "cuota_justa": 1.43,
+       "prob": 0.7137,
+       "cuota_justa": 1.4,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "RB Leipzig perdió 3 de sus últimos 5. Manchester United (2.2) y RB Leipzig (1.5) tienen con qué anotar. Muy por encima de lo típico en la competición (57%).",
+       "analisis": "RB Leipzig perdió 3 de sus últimos 5. Manchester United (2.3) y RB Leipzig (1.6) tienen con qué anotar. Muy por encima de lo típico en la competición (57%).",
        "peligro": "que uno de los dos no anote",
        "factores": [
         "Manchester United va 19.º del fase de liga (7 pts, DG +0) y RB Leipzig 23.º (6 pts, DG -4).",
         "Racha reciente: Manchester United GPPGE, RB Leipzig PGPPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.2–1.5.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 70% (+13 pts).",
-        "Las casas movieron la cuota en contra de Manchester United (56% → 48%).",
+        "Goles esperados 2.3–1.6.",
+        "En esta competición pasa 57% de las veces; aquí el modelo da 71% (+15 pts).",
+        "Las casas movieron la cuota en contra de Manchester United (56% → 47%).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: United sin Sesko, Tielemans (sanción), Ugarte y Baleba; Yoro lesionado. Leipzig sin Seiwald; Esteve en duda. (sin confirmar: probable)"
+        "Noticias: United sin Sesko, Tielemans (sanción), Ugarte, Baleba, Yoro ni Lisandro Martínez; Pochettino dice que Maguire puede jugar y Mainoo se recupera. Leipzig sin Seiwald. (sin confirmar: probable)"
        ]
       },
       {
@@ -233,12 +232,12 @@
         "Goles esperados 2.1–1.6.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 71% (+15 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Napoli con Milinkovic-Savic en la portería; sin Meret, Lobotka, Buongiorno ni Vergara; Neres en duda y De Bruyne podría volver de titular. Brujas solo sin Ordóñez. (sin confirmar: probable)"
+        "Noticias: Allegri confirmó a De Bruyne de titular. Napoli sigue sin Meret, Lobotka, Buongiorno ni Neres; Milinković-Savić en la portería. (sin confirmar: probable)"
        ]
       }
      ],
      "n_selecciones": 9,
-     "prob_todas": 0.0668,
+     "prob_todas": 0.0656,
      "riesgos": {
       "Bajo": 8,
       "Medio": 1,
