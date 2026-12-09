@@ -25,7 +25,7 @@ from scipy.stats import nbinom
 from fd_common import DATA_DIR
 
 DASH = DATA_DIR / "dashboard"
-ENTRENO = ["E0", "SP1", "I1", "D1", "F1", "N1", "P1", "T1", "AUT", "B1", "G1", "DNK", "MEX", "USA", "BRA", "ARG", "SAU"]
+ENTRENO = ["E0", "SP1", "I1", "D1", "F1", "N1", "P1", "T1", "AUT", "B1", "G1", "DNK", "E1", "E2", "E3", "MEX", "USA", "BRA", "ARG", "SAU"]
 N, MIN_PARTIDOS = 10, 6
 COLS = ["cf", "ca", "sf", "sa", "tf", "ta"]
 LINEAS = (2.5, 3.5, 4.5, 5.5, 6.5, 7.5)

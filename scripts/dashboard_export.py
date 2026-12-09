@@ -52,7 +52,7 @@ import perfil_partido as PERF
 
 LABEL = {"MEX": "Liga MX", "SP1": "LaLiga", "E0": "Premier League", "I1": "Serie A", "D1": "Bundesliga",
          "F1": "Ligue 1", "N1": "Eredivisie", "P1": "Primeira Liga", "UCL": "Champions League", "UEL": "Europa League", "UECL": "Conference League", "USA": "MLS",
-         "SAU": "Saudi Pro League", "BRA": "Brasileirão", "ARG": "Liga Profesional Argentina", "CDR": "Copa del Rey", "CRB": "Carabao Cup",
+         "SAU": "Saudi Pro League", "BRA": "Brasileirão", "ARG": "Liga Profesional Argentina", "CDR": "Copa del Rey", "CRB": "Carabao Cup", "CIT": "Copa Italia", "FAC": "FA Cup", "SCC": "Copa de Escocia", "E1": "Championship", "E2": "League One", "E3": "League Two",
          "UNL": "Liga de Naciones UEFA", "CNL": "Liga de Naciones Concacaf",
          "T1": "Superliga de Turquía", "AUT": "Bundesliga de Austria", "G1": "Superliga de Grecia", "DNK": "Superliga de Dinamarca", "B1": "Primera División de Bélgica",
          "D2": "2. Bundesliga", "NOR": "Eliteserien"}  # D2 y NOR desde 4-dic-2026
@@ -133,7 +133,7 @@ REGISTRO_JUGADORES = "registro_jugadores.csv"
 # las sobrevalora: el Elo de clubes no separa bien a las selecciones (México 1549 ≈ Jamaica 1537).
 SOLO_CON_CUOTAS = {"UNL", "CNL"}
 JUG_LIGAS = ("E0", "SP1", "I1", "D1", "F1", "N1", "P1", "MEX", "USA", "UCL", "UEL", "UECL", "SAU",
-             "T1", "B1", "AUT", "BRA", "ARG", "G1", "DNK")
+             "T1", "B1", "AUT", "BRA", "ARG", "G1", "DNK", "E1", "E2", "E3")
 # Ligas que el usuario quitó del modelo y del dashboard (31-oct-2026): se omiten aunque se pidan.
 LIGAS_EXCLUIDAS: set[str] = set()  # BRA y ARG volvieron el 22-nov-2026 a pedido del usuario
 REGISTRO_ANALISTA = "registro_analista.csv"

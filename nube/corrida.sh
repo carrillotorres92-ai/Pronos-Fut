@@ -18,7 +18,7 @@ HOY=$(TZ=America/Mexico_City date +%F)
 AYER=$(TZ=America/Mexico_City date -d "$HOY -1 day" +%F)
 HORA=$(TZ=America/Mexico_City date +%H)
 DOW=$(TZ=America/Mexico_City date +%u)   # 1 = lunes
-LIGAS="MEX SP1 E0 I1 D1 D2 F1 N1 P1 T1 AUT B1 NOR G1 DNK USA BRA ARG SAU UCL UEL UECL CDR CRB UNL CNL"
+LIGAS="MEX SP1 E0 I1 D1 D2 F1 N1 P1 T1 AUT B1 NOR G1 DNK E1 E2 E3 USA BRA ARG SAU UCL UEL UECL CDR CRB CIT FAC SCC UNL CNL"
 R="python3 $NUBE/https_run.py"
 
 fase="${1:-}"; shift || true
@@ -61,7 +61,7 @@ for l in sys.argv[1].split():
 E
     echo "ligas a recalcular: $(tr '\n' ' ' < "$TMP/viejas.txt")"
     mkdir -p datos/backtest_dump
-    xargs -a "$TMP/viejas.txt" -P 4 -I{} sh -c 'case {} in UCL|UEL|UECL|CDR|CRB|UNL|CNL) x="--refit-days 14";; *) x="";; esac; python3 scripts/backtest.py --league {} --json --dump datos/backtest_dump/bt_{}.csv $x > /tmp/tarea/bt_{}.log 2>&1 && echo "ok {}" || echo "FALLÓ {}"'
+    xargs -a "$TMP/viejas.txt" -P 4 -I{} sh -c 'case {} in UCL|UEL|UECL|CDR|CRB|CIT|FAC|SCC|UNL|CNL) x="--refit-days 14";; *) x="";; esac; python3 scripts/backtest.py --league {} --json --dump datos/backtest_dump/bt_{}.csv $x > /tmp/tarea/bt_{}.log 2>&1 && echo "ok {}" || echo "FALLÓ {}"'
     ;;
   futbol_final)      # exportación con ajustes, evaluación y menús
     cd "$FUT"

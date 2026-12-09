@@ -67,7 +67,7 @@ FACTOR_TRAS_FIFA = 0.80
 # 30-nov-2026: recalculado sobre la nueva tabla de liga con todo el registro de copas (oct–nov 2026): real / previsto
 # Copa del Rey 0.11/0.71, Carabao 0.40/0.76, Champions 0.59/0.67, Europa League 0.52/0.65, Conference 0.61/0.66
 # (la Conference no tenía factor).
-FACTOR_TITULAR = {"CDR": 0.15, "CRB": 0.55, "UCL": 0.89, "UEL": 0.80, "UECL": 0.92}
+FACTOR_TITULAR = {"CDR": 0.15, "CRB": 0.55, "CIT": 0.60, "FAC": 0.60, "SCC": 0.70, "UCL": 0.89, "UEL": 0.80, "UECL": 0.92}
 
 # Tiros por jugador (30-nov-2026): en el registro en vivo (4,844 titulares, oct–nov 2026) el modelo esperaba 1.75 tiros
 # y hubo 1.89, y la dispersión es mayor que la de Poisson. Validación cruzada por semanas: escala ×1.08 y binomial

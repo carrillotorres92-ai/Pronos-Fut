@@ -21,7 +21,7 @@ RASGOS = (("goles", "muchos goles", "pocos goles"), ("empate", "muchos empates",
           ("faltas", "muchas faltas", "pocas faltas"), ("amarillas", "muchas tarjetas", "pocas tarjetas"),
           ("est_rojas", "muchas expulsiones", "pocas expulsiones"),
           ("est_pct_largos", "juego directo", "juego elaborado"), ("desv_puntos", "liga desigual", "liga pareja"))
-COPAS = {"UCL", "UEL", "UECL", "CDR", "CRB", "UNL", "CNL"}
+COPAS = {"UCL", "UEL", "UECL", "CDR", "CRB", "CIT", "FAC", "SCC", "UNL", "CNL"}
 
 
 @lru_cache(maxsize=1)

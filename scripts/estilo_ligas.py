@@ -30,7 +30,7 @@ NOMBRE_DASH = {  # nombre de liga en evaluados.json -> código
     "Ligue 1": "F1", "Eredivisie": "N1", "Primeira Liga": "P1", "Pro League": "B1", "Süper Lig": "T1",
     "Liga MX": "MEX", "MLS": "USA", "Brasileirão": "BRA", "Serie A (Brasil)": "BRA", "Liga Profesional": "ARG",
     "Saudi Pro League": "SAU", "Champions League": "UCL", "Europa League": "UEL", "Conference League": "UECL",
-    "Copa del Rey": "CDR", "Carabao Cup": "CRB", "Liga de Naciones UEFA": "UNL", "Liga de Naciones Concacaf": "CNL",
+    "Copa del Rey": "CDR", "Carabao Cup": "CRB", "Copa Italia": "CIT", "FA Cup": "FAC", "Copa de Escocia": "SCC", "Championship": "E1", "League One": "E2", "League Two": "E3", "Liga de Naciones UEFA": "UNL", "Liga de Naciones Concacaf": "CNL",
     "Liga Profesional Argentina": "ARG", "Superliga de Turquía": "T1", "Primera División de Bélgica": "B1",
     "Bundesliga de Austria": "AUT", "Superliga de Grecia": "G1", "Superliga de Dinamarca": "DNK", "2. Bundesliga": "D2", "Eliteserien": "NOR",
 }
@@ -72,7 +72,7 @@ def historico(code: str) -> dict:
         t["pts"] = np.select([t.gf > t.gc, t.gf == t.gc], [3, 1], 0)
         pts.append(t)
     pts = pd.concat(pts)
-    if code not in {"UCL", "UEL", "UECL", "CDR", "CRB", "UNL", "CNL"}:
+    if code not in {"UCL", "UEL", "UECL", "CDR", "CRB", "CIT", "FAC", "SCC", "UNL", "CNL"}:
         temporadas = pts.season.value_counts()
         temp = temporadas[temporadas >= temporadas.max() * 0.8].index
         ppp = pts[pts.season.isin(temp)].groupby(["season", "eq"]).pts.mean()

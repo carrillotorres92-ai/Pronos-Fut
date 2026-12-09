@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-LIGAS = {"UCL", "UEL", "UECL", "CNL", "UNL", "MEX", "CDR", "CRB"}
+LIGAS = {"UCL", "UEL", "UECL", "CNL", "UNL", "MEX", "CDR", "CRB", "CIT", "FAC", "SCC"}
 DIAS = 10
 FACTORES = {  # ventaja del local de la vuelta en la ida -> (local, empate, visitante)
     "visita+2": (1.021, 0.870, 1.069),

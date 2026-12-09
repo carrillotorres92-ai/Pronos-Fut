@@ -30,13 +30,14 @@ ESPN_SLUGS = {
 # Ligas principales: football-data ya trae las estadísticas; ESPN solo se usa para el
 # calendario de próximos partidos cuando football-data aún no lo publica.
 MAIN_SLUGS = {
-    "E0": "eng.1", "E1": "eng.2", "E2": "eng.3", "E3": "eng.4", "SC0": "sco.1", "D1": "ger.1",
+    "E0": "eng.1", "E1": "eng.2", "E2": "eng.3", "E3": "eng.4", "SC0": "sco.1", "SC1": "sco.2", "SC2": "sco.3", "SC3": "sco.4", "D1": "ger.1",
     "D2": "ger.2", "SP1": "esp.1", "SP2": "esp.2", "I1": "ita.1", "I2": "ita.2", "F1": "fra.1",
     "F2": "fra.2", "N1": "ned.1", "B1": "bel.1", "P1": "por.1", "T1": "tur.1", "G1": "gre.1",
 }
 # Competiciones que no están en football-data: todo (resultados y estadísticas) sale de ESPN.
 ESPN_ONLY = {"SAU": "ksa.1", "UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf",
              "CDR": "esp.copa_del_rey", "CRB": "eng.league_cup",
+             "CIT": "ita.coppa_italia", "FAC": "eng.fa", "SCC": "sco.tennents",
              # selecciones (11-nov-2026): se pronostican UNL y CNL; el resto solo alimenta su conjunto (europa.SELECCIONES)
              "UNL": "uefa.nations", "CNL": "concacaf.nations.league", "AMI": "fifa.friendly",
              "WCQE": "fifa.worldq.uefa", "WCQC": "fifa.worldq.concacaf", "WCQS": "fifa.worldq.conmebol",

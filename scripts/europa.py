@@ -24,7 +24,9 @@ POOL = ["E0", "SP1", "I1", "D1", "F1", "N1", "P1", "B1", "T1", "SC0", "G1", "AUT
 CUPS = ["UCL", "UEL", "UECL"]
 # copas que se pronostican con un conjunto propio: (ligas domésticas, competiciones de ESPN)
 COPAS_POOL = {"UCL": (POOL, CUPS), "UEL": (POOL, CUPS), "UECL": (POOL, CUPS), "CDR": (["SP1", "SP2"], ["CDR"]),
-              "CRB": (["E0", "E1", "E2", "E3"], ["CRB"])}  # Carabao Cup: solo los 92 clubes de la EFL
+              "CRB": (["E0", "E1", "E2", "E3"], ["CRB"]),
+              # 9-dic-2026: Copa Italia, FA Cup y Copa de Escocia (equipos sin liga en el conjunto -> «Categoría inferior»)
+              "CIT": (["I1", "I2"], ["CIT"]), "FAC": (["E0", "E1", "E2", "E3"], ["FAC"]), "SCC": (["SC0", "SC1", "SC2", "SC3"], ["SCC"])}  # Carabao Cup: solo los 92 clubes de la EFL
 # En la Copa del Rey juegan cientos de equipos de Primera RFEF y categorías regionales sin
 # datos de liga: todos los que no están en las ligas del conjunto se modelan como un solo
 # equipo, "Categoría inferior", estimado con sus partidos de copa (un amateur sin historial
@@ -35,7 +37,7 @@ COPAS_POOL = {"UCL": (POOL, CUPS), "UEL": (POOL, CUPS), "UECL": (POOL, CUPS), "C
 SELECCIONES = ["UNL", "CNL", "AMI", "WCQE", "WCQC", "WCQS", "EUR", "EURQ", "ORO", "MUN", "CAM"]
 COPAS_POOL.update({"UNL": ([], SELECCIONES), "CNL": ([], SELECCIONES)})
 INFERIOR = "Categoría inferior"
-CON_INFERIOR = {"CDR"}
+CON_INFERIOR = {"CDR", "CIT", "FAC", "SCC"}
 
 
 def a_inferior(df: pd.DataFrame, dom: set) -> pd.DataFrame:

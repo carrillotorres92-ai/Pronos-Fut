@@ -41,7 +41,7 @@ from stat_models import W_TOTALS, calibrar, w_market
 NOMBRE = {"E0": "Premier League", "SP1": "LaLiga", "I1": "Serie A", "D1": "Bundesliga", "F1": "Ligue 1",
           "N1": "Eredivisie", "P1": "Primeira Liga", "UCL": "Champions League", "UEL": "Europa League",
           "UECL": "Conference League", "MEX": "Liga MX", "USA": "MLS", "SAU": "Saudi Pro League",
-          "CDR": "Copa del Rey", "CRB": "Carabao Cup", "UNL": "Liga de Naciones UEFA", "CNL": "Liga de Naciones Concacaf",
+          "CDR": "Copa del Rey", "CRB": "Carabao Cup", "CIT": "Copa Italia", "FAC": "FA Cup", "SCC": "Copa de Escocia", "E1": "Championship", "E2": "League One", "E3": "League Two", "UNL": "Liga de Naciones UEFA", "CNL": "Liga de Naciones Concacaf",
           "BRA": "Brasileirão", "ARG": "Liga Profesional Argentina", "T1": "Superliga de Turquía", "AUT": "Bundesliga de Austria", "G1": "Superliga de Grecia", "DNK": "Superliga de Dinamarca", "B1": "Primera División de Bélgica",
           "D2": "2. Bundesliga", "NOR": "Eliteserien"}
 EXCLUIDAS: set[str] = set()  # BRA y ARG volvieron el 22-nov-2026

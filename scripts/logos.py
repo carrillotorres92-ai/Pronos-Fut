@@ -28,7 +28,7 @@ from fd_common import DATA_DIR
 
 TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams"
 HEADERS = {"User-Agent": "Mozilla/5.0 futbol-predictor"}
-LIGAS = ["MEX", "SP1", "E0", "I1", "D1", "F1", "N1", "P1", "T1", "AUT", "B1", "D2", "NOR", "G1", "DNK", "USA", "BRA", "ARG", "SAU", "UCL", "UEL", "UECL", "CDR", "CRB", "UNL", "CNL"]
+LIGAS = ["MEX", "SP1", "E0", "I1", "D1", "F1", "N1", "P1", "T1", "AUT", "B1", "D2", "NOR", "G1", "DNK", "E1", "E2", "E3", "USA", "BRA", "ARG", "SAU", "UCL", "UEL", "UECL", "CDR", "CRB", "CIT", "FAC", "SCC", "UNL", "CNL"]
 # ligas cuyos equipos pueden aparecer (las copas traen equipos de estas)
 SLUG_CODES = sorted(set(LIGAS) | set(POOL) | {"E1", "E2", "E3", "SP2"})
 LADO = 48
@@ -88,7 +88,7 @@ def main():
         code = t["code"]
         fd = names_map(code).get(t["espn"])
         if fd is None:
-            cands = fd_teams(code) if code not in ("UCL", "UEL", "UECL", "CDR", "CRB", "UNL", "CNL") else set()
+            cands = fd_teams(code) if code not in ("UCL", "UEL", "UECL", "CDR", "CRB", "CIT", "FAC", "SCC", "UNL", "CNL") else set()
             best = max(cands, key=lambda c: _sim(c, t["espn"]), default=None)
             fd = best if best is not None and _sim(best, t["espn"]) >= 0.6 else t["espn"]
         claves = {NOMBRES.get(fd, fd)}
