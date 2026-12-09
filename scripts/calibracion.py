@@ -36,7 +36,7 @@ import pandas as pd
 from fd_common import DATA_DIR, load_league
 from registro_util import ultima_previa
 from models import implied_probs, markets, score_matrix_from
-from stat_models import W_TOTALS, calibrar, w_market
+from stat_models import W_TOTALS, a_sin_cuotas, calibrar, w_market
 
 NOMBRE = {"E0": "Premier League", "SP1": "LaLiga", "I1": "Serie A", "D1": "Bundesliga", "F1": "Ligue 1",
           "N1": "Eredivisie", "P1": "Primeira Liga", "UCL": "Champions League", "UEL": "Europa League",
@@ -136,7 +136,7 @@ def historico():
         mkt = D[["mkt_1", "mkt_x", "mkt_2"]].to_numpy(float)
         wm = w_market(code)
         con = np.isfinite(mkt).all(1)
-        mod_cal = np.array([calibrar(r) for r in mod])  # sin cuotas se publica el modelo recalibrado
+        mod_cal = np.array([calibrar(r, a_sin_cuotas(code)) for r in mod])  # sin cuotas se publica el modelo recalibrado
         pub = np.where(con[:, None], wm * mkt + (1 - wm) * mod, mod_cal)
         pub = pub / pub.sum(1, keepdims=True)
         y = D.y.to_numpy(int)

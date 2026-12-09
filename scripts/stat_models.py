@@ -65,6 +65,19 @@ W_MARKET_OU = 0.9
 # loss; 1X2 +0.00013 de RPS). Escalar los goles esperados tampoco (óptimo 1.00). Se queda Dixon-Coles con Poisson.
 
 
+# Potencia por copa (9-dic-2026, a pedido del usuario; scratchpad copas.py sobre backtest_dump): entrenada antes de
+# jul-2025 y probada después contra la potencia general 1.2. Champions: k 1.31 entrenada (1.49 con todo), RPS −0.0015
+# (ee 0.0007, 277 partidos). Europa League −0.0002, Conference +0.0001, Carabao −0.0005 (ee 0.0005), Copa del Rey
+# −0.0017 (ee 0.0017), Liga de Naciones 0.0000: ruido, se quedan con 1.2. FA Cup: la potencia entrenada (0.60) empeoró
+# +0.0152. Copa Italia y Copa de Escocia: pocos partidos. Solo Champions, con 1.4 (entre la entrenada y la de todo).
+CALIB_COPA = {"UCL": 1.4}
+
+
+def a_sin_cuotas(code: str | None) -> float:
+    """Potencia de la recalibración sin cuotas para una competición."""
+    return CALIB_COPA.get(str(code or "").upper(), CALIB_SIN_CUOTAS)
+
+
 def calibrar(p, a: float = CALIB_SIN_CUOTAS) -> list[float]:
     q = [max(float(x), 1e-9) ** a for x in p]
     s = sum(q)

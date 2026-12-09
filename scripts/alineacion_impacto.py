@@ -49,7 +49,11 @@ def cargar_liga(slug):
             r = json.load(open(p))
             if r:
                 plant[e] = r
-    return ev[ev.eid.isin(plant)].sort_values("ko"), plant
+    ev = ev[ev.eid.isin(plant)].copy()
+    # orden cronológico por fecha: las cachés de 2023-2025 no traen hora ("ko"), y ordenar por ella ponía
+    # 2026 antes que los años anteriores (corregido el 9-dic-2026)
+    ev["ko"] = ev.get("ko", pd.Series(index=ev.index, dtype=object)).fillna(ev.date + "T12:00Z")
+    return ev.sort_values(["date", "ko"], kind="stable"), plant
 
 
 def indices(ev, plant):

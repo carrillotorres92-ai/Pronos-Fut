@@ -227,7 +227,7 @@ def load_all(codes, cache_root, years=None) -> pd.DataFrame:
     partidos de liga y de copa europea (ESPN usa el mismo nombre y los mismos ids de jugador)."""
     import alineaciones as al
     years = years or range(pd.Timestamp.now().year - 3, pd.Timestamp.now().year + 1)
-    frames = [al.load_lineups(c, years, cache_root) for c in codes]
+    frames = [al.load_lineups(c, years, cache_root).assign(comp=c) for c in codes]
     frames = [f for f in frames if len(f)]
     return pd.concat(frames, ignore_index=True).drop_duplicates(["eid", "pid"]) if frames else pd.DataFrame()
 

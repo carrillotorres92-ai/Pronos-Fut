@@ -234,7 +234,9 @@ def alineacion_confirmada(slug: str, eid: str) -> dict | None:
     for r in j.get("rosters", []):
         st = [(str(pl.get("athlete", {}).get("id")), (pl.get("position") or {}).get("abbreviation", ""))
               for pl in r.get("roster", []) if pl.get("starter")]
-        out[r.get("homeAway")] = {"team": r.get("team", {}).get("displayName"), "titulares": st}
+        conv = [str(pl.get("athlete", {}).get("id")) for pl in r.get("roster", [])]
+        out[r.get("homeAway")] = {"team": r.get("team", {}).get("displayName"), "titulares": st,
+                                  "convocados": conv}
     if set(out) != {"home", "away"} or any(not 10 <= len(v["titulares"]) <= 11 for v in out.values()):
         return None
     return out
@@ -263,6 +265,76 @@ def factores_goles(ih: dict, ia: dict) -> tuple[float, float]:
     la = A_PROPIO * ia["d_ataque"] + D_PROPIO * ia["d_defensa"] + A_RIVAL * ih["d_ataque"] + D_RIVAL * ih["d_defensa"]
     f = lambda x: float(np.clip(np.exp(x), 1 - TOPE_FACTOR, 1 + TOPE_FACTOR))
     return f(lh), f(la)
+
+
+# ---------------------------------------------------------------------------------------------
+# Bajas de la alineación confirmada → ajuste del 1X2 del modelo (9-dic-2026, scripts/alineacion_impacto.py).
+# 25,803 partidos de 23 ligas (2023-2026). Por equipo, con solo partidos anteriores:
+#   top3_fuera_lista: de sus 3 jugadores más productivos (goles + 0.7·asist + 0.2·tiros a puerta, con
+#                     decaimiento; que jugaron en alguno de los últimos 5), cuántos no están en la lista
+#                     del partido (lesión o sanción). Dejarlos en la banca (rotación) no tuvo efecto.
+#   xi_aus:           de los 11 más titulares en los últimos 10 partidos, cuántos no son titulares hoy.
+# Logística con offset, por equipo, sobre la diferencia (propio − rival), frente al modelo walk-forward:
+#   B_FL_MODELO·dif_top3_fuera_lista + B_XI_MODELO·dif_xi_aus (z −2.7 y −5.3 con todo).
+# Fuera de muestra (entrenado antes de la última temporada, probado en ella, 2,726 partidos): RPS del modelo
+# −1.07/1000 (ee 0.35). Frente a la cuota de cierre el efecto es pequeño y no se sostiene fuera de muestra
+# (top 3 fuera de la lista: RPS −0.16/1000, ee 0.10): la cuota no se toca; el desplazamiento que tendría
+# (B_FL_MERCADO_SOMBRA) se guarda en partidos.json para medirlo con partidos nuevos.
+# Jugar fuera de posición, defensa improvisada y portero suplente: ya están en la cuota y no agregan al modelo.
+B_FL_MODELO, B_XI_MODELO = -0.058, -0.048
+B_FL_MERCADO_SOMBRA = -0.035
+TOPE_LOGIT = 0.35
+MIN_PARTIDOS_BAJAS = 8
+
+
+def bajas_equipo(L: pd.DataFrame, team: str, titulares, convocados, fecha, comp: str | None = None) -> dict | None:
+    """top3_fuera_lista y xi_aus de un equipo para un partido (como alineacion_impacto.indices). `titulares` y
+    `convocados` son ids de jugador; si la lista de convocados no trae suplentes (≤ 11), top3_fuera_lista es 0.
+    Usa el historial de la competición `comp` cuando tiene 8 partidos o más (así se midió: solo liga).
+    None si el equipo tiene menos de 8 partidos con alineación."""
+    g = L[(L.team_es == team) & (pd.to_datetime(L.date) < pd.Timestamp(fecha))]
+    if comp and "comp" in g and g[g.comp == comp].eid.nunique() >= MIN_PARTIDOS_BAJAS:
+        g = g[g.comp == comp]
+    orden = g.groupby("eid").date.first().sort_values()
+    if len(orden) < MIN_PARTIDOS_BAJAS:
+        return None
+    ref = pd.Timestamp(fecha)
+    g = g.assign(prod=g.g + W_AST * g.a + W_SOT * g.sot, jugo=g.starter | g.sub_in,
+                 w=np.exp(-XI * (ref - pd.to_datetime(g.date)).dt.days))
+    share = (g.w * g["prod"]).groupby(g.pid).sum()
+    share = share / (share.sum() or 1e-9)
+    ult10, ult5 = set(orden.index[-10:]), set(orden.index[-5:])
+    # empates en el orden de primera aparición (del partido más viejo al más nuevo), como en el análisis
+    g = g.assign(_o=g.eid.map({e: k for k, e in enumerate(orden.index)})).sort_values("_o", kind="stable")
+    share = share.reindex(pd.unique(g.pid))
+    r10 = g[g.eid.isin(ult10)]
+    reg = r10.groupby("pid", sort=False).starter.sum().reindex(pd.unique(r10.pid)) / 10
+    recientes = set(g[g.eid.isin(ult5) & g.jugo].pid)
+    top = [p for p in share.sort_values(ascending=False, kind="stable").index if p in recientes][:3]
+    xi = list(reg.sort_values(ascending=False, kind="stable").index[:11])
+    tit, conv = {str(p) for p in titulares}, {str(p) for p in convocados}
+    hay_lista = len(conv) > 11
+    nombres = g.drop_duplicates("pid").set_index("pid")["name"] if "name" in g else pd.Series(dtype=str)
+    fuera = [p for p in top if hay_lista and str(p) not in conv]
+    return {"top3_fuera_lista": len(fuera), "xi_aus": sum(str(p) not in tit for p in xi),
+            "fuera_lista": [str(nombres.get(p, p)) for p in fuera], "con_lista": hay_lista}
+
+
+def desplazamiento(bh: dict, ba: dict, sombra_mercado: bool = False) -> float:
+    """Cambio en logit de la probabilidad de que gane el local (el visitante recibe el opuesto). Con
+    sombra_mercado, el que tendría la cuota (solo se registra, no se aplica)."""
+    dfl = bh["top3_fuera_lista"] - ba["top3_fuera_lista"]
+    s = B_FL_MERCADO_SOMBRA * dfl if sombra_mercado else B_FL_MODELO * dfl + B_XI_MODELO * (bh["xi_aus"] - ba["xi_aus"])
+    return float(np.clip(s, -TOPE_LOGIT, TOPE_LOGIT))
+
+
+def ajustar_1x2(p, s: float) -> list[float]:
+    """1X2 con el logit del local movido s y el del visitante −s; el empate es el resto (mínimo 2%)."""
+    lg = lambda x: np.log(np.clip(x, 1e-4, 1 - 1e-4) / (1 - np.clip(x, 1e-4, 1 - 1e-4)))
+    sg = lambda x: 1 / (1 + np.exp(-x))
+    q1, q2 = sg(lg(float(p[0])) + s), sg(lg(float(p[2])) - s)
+    q = [q1, max(1 - q1 - q2, 0.02), q2]
+    return [float(v / sum(q)) for v in q]
 
 
 def main():

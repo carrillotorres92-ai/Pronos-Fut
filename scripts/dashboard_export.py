@@ -38,7 +38,7 @@ import pandas as pd
 from fd_common import DATA_DIR, league_name, load_league, p_over_mercado, played
 from models import implied_probs, score_matrix_from
 from predict import predict_match
-from stat_models import MODEL_VERSION, MatchModel, calibrar, w_market, xi_for
+from stat_models import MODEL_VERSION, MatchModel, a_sin_cuotas, calibrar, w_market, xi_for
 import contexto as C
 import europa
 import compromisos
@@ -564,7 +564,7 @@ def main():
                 sin_not, con_not = (aj, NOT.aplicar(aj, delta)) if any(delta) else (None, None)
                 fuente, delta = "mercado", [0, 0, 0]
             else:
-                cal = calibrar(ELIM.ajustar(p["final"], vuelta))  # sin cuotas: vuelta de eliminatoria + recalibración
+                cal = calibrar(ELIM.ajustar(p["final"], vuelta), a_sin_cuotas(code))  # sin cuotas: vuelta de eliminatoria + recalibración
                 cal = [v / sum(cal) for v in cal]
                 sin_not, con_not = (cal, NOT.aplicar(cal, delta)) if any(delta) else (None, None)
                 if not aplicar_noticias:

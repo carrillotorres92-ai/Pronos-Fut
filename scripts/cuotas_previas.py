@@ -20,6 +20,14 @@ derivados de la matriz (hándicap, empate no válido, goles por equipo, marcador
 partido sin cuotas también se actualiza si tiene alineación. Campos nuevos en partidos.json:
 alineacion_hora, alin_factor_local, alin_factor_visita.
 
+Bajas de la alineación (9-dic-2026): en todas las ligas de JUG_LIGAS, con la alineación confirmada se cuentan,
+por equipo, los jugadores del top 3 ofensivo que no están en la lista y los del XI habitual que no son titulares
+(alineaciones.bajas_equipo) y se mueve el 1X2 del modelo (alineaciones.ajustar_1x2). En las 7 ligas con ajuste de goles, el 1X2 del modelo se mueve
+solo por las bajas (no se suma el de la matriz de goles, que mide casi lo mismo). La cuota no se toca (frente al
+cierre no mejoró fuera de muestra); con cuotas, lo publicado solo cambia en la parte del modelo (w_market < 1).
+Campos nuevos: alin_bajas_local/visita, alin_xi_aus_local/visita, alin_fuera_lista, alin_logit_modelo y
+alin_logit_mercado_sombra (lo que movería la cuota; solo para medirlo).
+
 No hace nada si la actualización completa escribió partidos.json hace menos de 25 minutos (para no
 cruzarse con ella) o si ningún partido entra en la ventana. Sale con código 0 y dice si hay algo
 que subir ("ACTUALIZADOS: n").
@@ -42,7 +50,7 @@ from espn import SLUGS, URL, _fd_namer, _odds_scoreboard, _odds_summary, names_t
 from europa import COPAS_POOL
 from fd_common import DATA_DIR, load_league
 from models import implied_probs, score_matrix_from
-from stat_models import W_TOTALS, calibrar, w_market
+from stat_models import W_TOTALS, a_sin_cuotas, calibrar, w_market
 import alineaciones as AL
 
 JUG_LIGAS = ("E0", "SP1", "I1", "D1", "F1", "N1", "P1", "MEX", "USA", "UCL", "UEL", "UECL", "SAU",
@@ -166,23 +174,39 @@ def refrescar(vmin: int, vmax: int) -> int:
         if not np.isfinite(odds[0]):
             odds = _odds_summary(SLUGS[code], ev["id"])
         con_cuotas = bool(np.isfinite(odds[0]))
-        # alineación confirmada
+        # alineación confirmada: goles (7 ligas) y bajas del 1X2 (todas las ligas con alineaciones)
         fh = fa = None
-        if code in AL.LIGAS_ALINEACION and not p.get("alineacion_hora"):
+        s_mod = None
+        if code in JUG_LIGAS and not p.get("alineacion_hora"):
             al = AL.alineacion_confirmada(SLUGS[code], ev["id"])
             if al:
                 if L is None:
                     import jugadores as J
                     L = J.load_all(JUG_LIGAS, DATA_DIR)
                 ko = f"{p['fecha']} {p['hora']}"
-                ih = AL.indices_partido(L, al["home"]["team"], al["home"]["titulares"], ko)
-                ia = AL.indices_partido(L, al["away"]["team"], al["away"]["titulares"], ko)
-                if ih and ia:
-                    fh, fa = AL.factores_goles(ih, ia)
-        if not con_cuotas and fh is None:
+                if code in AL.LIGAS_ALINEACION:
+                    ih = AL.indices_partido(L, al["home"]["team"], al["home"]["titulares"], ko)
+                    ia = AL.indices_partido(L, al["away"]["team"], al["away"]["titulares"], ko)
+                    if ih and ia:
+                        fh, fa = AL.factores_goles(ih, ia)
+                bh, ba = (AL.bajas_equipo(L, al[k]["team"], [t for t, _ in al[k]["titulares"]], al[k]["convocados"],
+                                          ko, comp=code) for k in ("home", "away"))
+                if bh and ba:
+                    s_mod = AL.desplazamiento(bh, ba)
+                    p.update({"alin_bajas_local": bh["top3_fuera_lista"], "alin_bajas_visita": ba["top3_fuera_lista"],
+                              "alin_xi_aus_local": bh["xi_aus"], "alin_xi_aus_visita": ba["xi_aus"],
+                              "alin_fuera_lista": ", ".join(bh["fuera_lista"] + ba["fuera_lista"]),
+                              "alin_logit_modelo": round(s_mod, 4),
+                              "alin_logit_mercado_sombra": round(AL.desplazamiento(bh, ba, sombra_mercado=True), 4)})
+                    if fh is None:
+                        p["alineacion_hora"] = ahora.strftime("%H:%M")
+        if not con_cuotas and fh is None and s_mod is None:
             continue
         antes = [p["p_local_aj"], p["p_empate_aj"], p["p_visita_aj"]]
         model = [float(p["p_local"]), float(p["p_empate"]), float(p["p_visita"])]
+        m_old = model
+        if s_mod is not None:   # bajas de la alineación (en las 7 ligas sustituye al 1X2 de la matriz de goles)
+            model = AL.ajustar_1x2(model, s_mod)
         lam0, mu0 = float(p["goles_local"]), float(p["goles_visita"])
         lam1, mu1 = lam0, mu0
         M1 = None
@@ -190,9 +214,9 @@ def refrescar(vmin: int, vmax: int) -> int:
             lam1, mu1 = lam0 * fh, mu0 * fa
             M0, r0 = _mk(lam0, mu0)
             M1, r1 = _mk(lam1, mu1)
-            m_old = model
-            model = [max(model[k] + r1["p1x2"][k] - r0["p1x2"][k], 0.01) for k in range(3)]
-            model = [v / sum(model) for v in model]
+            if s_mod is None:   # sin ajuste por bajas, el 1X2 del modelo se mueve con la matriz de goles
+                model = [max(model[k] + r1["p1x2"][k] - r0["p1x2"][k], 0.01) for k in range(3)]
+                model = [v / sum(model) for v in model]
             # totales publicados (40% modelo + 60% frecuencia): se mueven con el peso del modelo
             dlt = lambda a, b: W_TOTALS * (a - b)
             for ln, f in ((1.5, "over_1_5"), (2.5, "over_2_5"), (3.5, "over_3_5")):
@@ -209,6 +233,8 @@ def refrescar(vmin: int, vmax: int) -> int:
                       "alin_factor_visita": round(fa, 4)})
             p["_delta_tot"] = {"goles": {ln: dlt(r1["over"][ln], r0["over"][ln]) for ln in (1.5, 2.5, 3.5)},
                                "btts": dlt(r1["btts"], r0["btts"])}
+        if s_mod is not None and fh is None:
+            p.update({"p_local": model[0], "p_empate": model[1], "p_visita": model[2]})
         if con_cuotas:
             mkt = implied_probs(*odds)
             wm = w_market(code)
@@ -221,7 +247,7 @@ def refrescar(vmin: int, vmax: int) -> int:
             wm = w_market(code)
             aj = [wm * mkt[k] + (1 - wm) * model[k] for k in range(3)]
         else:                                # sin cuotas: se conserva el ajuste por noticias
-            c0, c1 = calibrar(m_old), calibrar(model)
+            c0, c1 = calibrar(m_old, a_sin_cuotas(code)), calibrar(model, a_sin_cuotas(code))
             aj = [max(antes[k] + c1[k] - c0[k], 0.01) for k in range(3)]
         s_ = sum(aj)
         aj = [v / s_ for v in aj]
@@ -285,7 +311,7 @@ def refrescar(vmin: int, vmax: int) -> int:
         f["p_final_l"], f["p_final_e"], f["p_final_v"] = aj
         if np.isfinite(odds[0]):
             f["cuota_l"], f["cuota_e"], f["cuota_v"] = odds
-        if p.get("alineacion_hora"):
+        if p.get("alineacion_hora") or p.get("alin_logit_modelo") is not None:
             f["p_modelo_l"], f["p_modelo_e"], f["p_modelo_v"] = p["p_local"], p["p_empate"], p["p_visita"]
             f["xg_l"], f["xg_v"] = p["goles_local"], p["goles_visita"]
             f["over_2_5"], f["btts"] = p.get("over_2_5", f["over_2_5"]), p.get("ambos_marcan", f["btts"])
@@ -298,6 +324,9 @@ def refrescar(vmin: int, vmax: int) -> int:
         pd.concat([R, pd.DataFrame(nuevas)], ignore_index=True).to_csv(REGISTRO, index=False)
     for p, code, *_, aj, antes, M1 in cambios:
         al = f"  · alineación: goles ×{p['alin_factor_local']:.2f} / ×{p['alin_factor_visita']:.2f}" if M1 is not None else ""
+        if p.get("alin_logit_modelo") is not None:
+            al += (f"  · bajas top 3 {p['alin_bajas_local']}-{p['alin_bajas_visita']}, XI {p['alin_xi_aus_local']}-"
+                   f"{p['alin_xi_aus_visita']}" + (f" ({p['alin_fuera_lista']})" if p.get("alin_fuera_lista") else ""))
         print(f"  {p['liga']}: {p['local']} – {p['visitante']} {p['hora']}  "
               f"{'/'.join(f'{x:.0%}' for x in antes)} → {'/'.join(f'{x:.0%}' for x in aj)}{al}")
     print(f"ACTUALIZADOS: {len(cambios)}")
