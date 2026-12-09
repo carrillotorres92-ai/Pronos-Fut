@@ -1,182 +1,6 @@
 [
  {
   "liga": "UCL",
-  "local": "AEK",
-  "visitante": "Galatasaray",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Victor Osimhen",
-    "rol": "goleador"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Rafael Leão",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Aboubakary Koita",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Fotomaç https://www.fotomac.com.tr/galatasaray/2026/12/07/galatasaray-aek-maci-kadrosu-sakatlar-cezalilar-ve-muhtemel-11ler",
-  "publicado": "2026-12-07",
-  "nota": "Galatasaray viaja sin Osimhen ni Leão (lista oficial de 22). AEK sin Koita (sanción, lo dijo Nikolic), Zubkov ni Arriaga; Varga en duda."
- },
- {
-  "liga": "UCL",
-  "local": "Roma",
-  "visitante": "Sp Lisbon",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Wesley",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Lorenzo Pellegrini",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Paulo Dybala",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Gianluca Di Marzio (formazioni ufficiali) https://www.gianlucadimarzio.com/news-calcio/roma-sporting-formazioni-ufficiali-dove-vedere-champions-league-2026-2027-500451",
-  "publicado": "2026-12-08",
-  "nota": "Formaciones oficiales: Dybala empieza en la banca; Roma sin Wesley, Pellegrini ni Rensch. Malen de nueve con Soulé y Mora detrás."
- },
- {
-  "liga": "UCL",
-  "local": "Aston Villa",
-  "visitante": "Paris SG",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Fabián Ruiz",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Khvicha Kvaratskhelia",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Désiré Doué",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "UEFA (alineaciones) https://www.uefa.com/uefachampionsleague/match/2049646--aston-villa-vs-paris/",
-  "publicado": "2026-12-08",
-  "nota": "Alineaciones confirmadas: Zaïre-Emery entra por Fabián Ruiz; Marquinhos en la banca; sin Kvaratskhelia ni Doué. Villa con Kamara y Goretzka de vuelta y Jackson arriba."
- },
- {
-  "liga": "UCL",
-  "local": "Barcelona",
-  "visitante": "Man City",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Lamine Yamal",
-    "rol": "goleador"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Pedri",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Frenkie de Jong",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "101 Great Goals (alineaciones confirmadas) https://www.101greatgoals.com/football/champions-league/barcelona-v-manchester-city-confirmed-team-news-line-ups-champions-league/",
-  "publicado": "2026-12-08",
-  "nota": "Alineaciones confirmadas: Barcelona sin Lamine Yamal, Pedri ni Frenkie de Jong. City con Haaland arriba; Foden y Cherki en la banca."
- },
- {
-  "liga": "UCL",
-  "local": "Bayern Munich",
-  "visitante": "Slavia Prague",
-  "bajas": [],
-  "estado": "confirmada",
-  "fuente": "Goal https://www.goal.com/en/news/slavia-prague-boss-harry-kane-manuel-neuer-absences-bayern-munich-clash/blte0f71db32629278a",
-  "publicado": "2026-12-07",
-  "nota": "Kane y Neuer siguen fuera, igual que Musiala, Davies y Gnabry. Son bajas largas que ya pesaban en la forma reciente, por eso no mueven el número."
- },
- {
-  "liga": "UCL",
-  "local": "Man United",
-  "visitante": "RB Leipzig",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Benjamin Sesko",
-    "rol": "goleador"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Youri Tielemans",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Nicolas Seiwald",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Kobbie Mainoo",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Sports Mole (once confirmado) https://www.sportsmole.co.uk/football/man-utd/champions-league/news/maguire-mainoo-shaw-decisions-poch-confirms-man-utd-xi-for-leipzig-showdown_610787.html",
-  "publicado": "2026-12-08",
-  "nota": "Once confirmado: United sin Mainoo (enfermedad) ni Tielemans (sanción); Cunha de nueve. Leipzig sin Seiwald en el once."
- },
- {
-  "liga": "UCL",
-  "local": "Napoli",
-  "visitante": "Club Brugge",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Alex Meret",
-    "rol": "portero"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Stanislav Lobotka",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Alessandro Buongiorno",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Frank Anguissa",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Napoli Magazine (formación oficial) https://www.napolimagazine.com/in-evidenza/articolo/champions-napoli-la-formazione-ufficiale-con-il-club-brugge-de-bruyne-e-badiashile-dal-1-08-12-2026",
-  "publicado": "2026-12-08",
-  "nota": "Formación oficial: De Bruyne y Badiashile titulares; Lobotka y Anguissa en la banca; Milinković-Savić en la portería."
- },
- {
-  "liga": "UCL",
   "local": "Liverpool",
   "visitante": "Porto",
   "bajas": [
@@ -249,14 +73,14 @@
    },
    {
     "equipo": "local",
-    "jugador": "Konstantinos Karetsas",
+    "jugador": "Emre Can",
     "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "Sky Sport DE https://sport.sky.de/fussball/artikel/bvb-vor-inter-duell-in-der-champions-league-mit-grosser-personalnot/13621540/35311",
+  "fuente": "Yahoo Sports https://sports.yahoo.com/soccer/articles/mixed-injury-news-borussia-dortmund-110300982.html",
   "publicado": "2026-12-08",
-  "nota": "Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson. Dortmund sin Karetsas; Svensson (cadera), Anton y Beier (enfermos) en duda."
+  "nota": "Inter sin Bastoni ni Carlos Augusto; Calhanoglu baja según una fuente y Bisseck en duda. Dortmund sin Emre Can, Konstantelias e Inácio; Anton, Svensson y Karetsas en duda; Ryerson vuelve y Guirassy está apto."
  },
  {
   "liga": "UCL",
@@ -300,10 +124,10 @@
   "local": "Lens",
   "visitante": "Bodo/Glimt",
   "bajas": [],
-  "estado": "rumor",
+  "estado": "duda",
   "fuente": "Sports Mole https://www.sportsmole.co.uk/football/lens/champions-league/preview/lens-vs-bodoglimt-prediction-team-news-lineups_610701.html",
-  "publicado": "2026-12-07",
-  "nota": "Lens sin Nawrocki y probablemente sin Aguilar; Édouard en duda. Versiones distintas sobre sanciones."
+  "publicado": "2026-12-08",
+  "nota": "Lens sin Nawrocki ni Édouard; versiones contradictorias de sanciones (Jourdren, Diarra, Chávez). Bodø sin Mikkelsen y con Evjen en duda."
  },
  {
   "liga": "UCL",
@@ -314,12 +138,17 @@
     "equipo": "visitante",
     "jugador": "Marco Asensio",
     "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Jayden Oosterwolde",
+    "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Anadolu https://aa.com.tr/tr/spor/fenerbahce-uefa-sampiyonlar-liginde-yarin-laska-konuk-olacak/4151278",
+  "estado": "confirmada",
+  "fuente": "Ajansspor https://ajansspor.com/haber/fenerbahcenin-lask-kafilesi-aciklandi-oosterwolde-740285",
   "publicado": "2026-12-08",
-  "nota": "Fenerbahçe viaja sin Asensio; Oosterwolde en duda según otras fuentes. LASK sin Andrade."
+  "nota": "Fenerbahçe viaja a Linz sin Asensio, Oosterwolde ni Mimovic; Mert Hakan, Fall y Diouf suspendidos. LASK sin Andrade y con Cheikne y Smakaj suspendidos."
  },
  {
   "liga": "MEX",
@@ -355,22 +184,219 @@
    {
     "equipo": "visitante",
     "jugador": "Moise Kean",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Jesús Rodríguez",
     "rol": "clave"
    },
    {
     "equipo": "visitante",
     "jugador": "Luis Milla",
     "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "VAVEL https://www.vavel.com/es/futbol/2026/12/08/betis/1282775-pellegrini-con-todo-a-por-el-como.html",
+  "publicado": "2026-12-08",
+  "nota": "Pellegrini confirmó la baja de Bellerín; Lo Celso sigue lesionado hasta 2027. Como sin Kean, Jesús Rodríguez ni Milla."
+ },
+ {
+  "liga": "UEL",
+  "local": "Milan",
+  "visitante": "Sunderland",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Adrien Rabiot",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Alexis Saelemaekers",
+    "rol": "clave"
    },
    {
     "equipo": "visitante",
-    "jugador": "Jesús Rodríguez",
+    "jugador": "Granit Xhaka",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Daniel Ballard",
     "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "MundoBetis https://mundobetis.com/2026/12/08/convocatoria-betis-como-once-probable/",
+  "fuente": "Milan Reports https://milanreports.com/2026/12/08/milan-sunderland-amorim-prepares/",
   "publicado": "2026-12-08",
-  "nota": "Pellegrini confirma la baja de Bellerín; Lo Celso sigue fuera. Como sin Kean, Milla ni Jesús Rodríguez en principio; Diao y Baturina no están al cien."
+  "nota": "Milan sin Rabiot y con varias bajas atrás (Gabbia, Gila); vuelven Modric, Pavlovic y Bartesaghi. Sunderland sin Xhaka ni Ballard; Meunier disponible en Europa."
+ },
+ {
+  "liga": "UEL",
+  "local": "Leverkusen",
+  "visitante": "Besiktas",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Robert Andrich",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Dusan Vlahovic",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Emmanuel Agbadou",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/bayer-leverkusen/europa-league/preview/b-leverkusen-vs-besiktas-prediction-team-news-lineups_610785.html",
+  "publicado": "2026-12-08",
+  "nota": "Leverkusen sin Andrich y con Terrier en duda. Besiktas sin Vlahovic, Murillo ni Agbadou; Oh Hyeon-gyu jugaría arriba."
+ },
+ {
+  "liga": "UEL",
+  "local": "Marseille",
+  "visitante": "Celta",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Derek Cornelius",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Iago Aspas",
+    "rol": "goleador"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-celta-vigo-prediction-team-news-lineups_610766.html",
+  "publicado": "2026-12-08",
+  "nota": "Marsella sin Cornelius, Emerson ni Koum; partido a puerta cerrada por sanción de la UEFA. Celta sin Aspas, Álvaro Núñez ni Miguel Román; Hugo González en duda."
+ },
+ {
+  "liga": "UEL",
+  "local": "Hapoel Be'er",
+  "visitante": "Juventus",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Ofir Marciano",
+    "rol": "portero"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Kenan Yildiz",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Manuel Locatelli",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Khéphren Thuram",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Nick Woltemade",
+    "rol": "goleador"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/hapoel-beer-sheva/europa-league/preview/h-beer-sheva-vs-juventus-prediction-team-news-lineups_610779.html",
+  "publicado": "2026-12-08",
+  "nota": "Juventus sin Yildiz, Locatelli, Thuram, Cabal ni Grabara; Woltemade fuera por molestias en la rodilla. Hapoel sin su portero Marciano. Se juega en Bucarest."
+ },
+ {
+  "liga": "UEL",
+  "local": "Jagiellonia Bialystok",
+  "visitante": "Crystal Palace",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/jagiellonia-bialystok/europa-league/preview/jagiellonia-vs-crystal-palace-prediction-team-news-lineups_610730.html",
+  "publicado": "2026-12-08",
+  "nota": "Palace sin Riad y con Yéremy Pino suspendido según varias fuentes; Mitchell, Sarr y Tomiyasu en duda; posible descanso para Mateta y Wharton. Jagiellonia completo."
+ },
+ {
+  "liga": "UEL",
+  "local": "Lyon",
+  "visitante": "St. Gilloise",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Mads Bidstrup",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Tyler Morton",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/lyon/europa-league/preview/lyon-vs-union-sg-prediction-team-news-lineups_610807.html",
+  "publicado": "2026-12-08",
+  "nota": "El Lyon confirmó la baja de Bidstrup; también fuera Morton, Sulc y Ouédraogo. Union sin Mac Allister ni Biondic y con Kevin Rodríguez en duda."
+ },
+ {
+  "liga": "UECL",
+  "local": "Brighton",
+  "visitante": "Monaco",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Kaoru Mitoma",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Matt O'Riley",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Ansu Fati",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Paris Brunner",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Khel Now https://khelnow.com/football/brighton-vs-as-monaco-preview-conference-league-202612",
+  "publicado": "2026-12-08",
+  "nota": "Brighton sin Mitoma, O'Riley, Ferguson ni Yalcouyé, y Dunk en duda. Mónaco sin Brunner ni Ansu Fati; Golovin en duda."
+ },
+ {
+  "liga": "SAU",
+  "local": "Al Ittihad",
+  "visitante": "Al Ahli",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Hamed Al-Ghamdi",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Hassan Kadish",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Khel Now https://khelnow.com/football/al-ittihad-vs-al-ahli-preview-saudi-pro-league-202612",
+  "publicado": "2026-12-08",
+  "nota": "Al Ittihad sin Al-Ghamdi y Kadish; versiones distintas sobre Mukhtar Ali y Roger Fernandes. Al Ahli prácticamente completo."
  }
 ]

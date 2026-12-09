@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T22:22",
+ "generado": "2026-12-09T08:31",
  "dias": [
   {
    "fecha": "2026-12-09",
@@ -53,19 +53,19 @@
        "seleccion": "Como o empate",
        "etiqueta": "COMO O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6179,
-       "cuota_justa": 1.62,
+       "prob": 0.6376,
+       "cuota_justa": 1.57,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Betis ganó 4 de sus últimos 5; Como ganó 4 de sus últimos 5. Con el empate a favor, Como solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Como (38%).",
-       "peligro": "una derrota de Como (38%)",
+       "analisis": "Betis ganó 4 de sus últimos 5; Como ganó 4 de sus últimos 5. Con el empate a favor, Como solo pierde 36% de las veces. Riesgo medio: lo que la tumba es una derrota de Como (36%).",
+       "peligro": "una derrota de Como (36%)",
        "factores": [
         "Betis va 6.º del fase de liga (12 pts, DG +4) y Como 4.º (12 pts, DG +14).",
         "Racha reciente: Betis GGGPG, Como GPGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.7.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 62% (+12 pts).",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 64% (+14 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Pellegrini confirma la baja de Bellerín; Lo Celso sigue fuera. Como sin Kean, Milla ni Jesús Rodríguez en principio; Diao y Baturina no están al cien. (sin confirmar: probable)"
+        "Noticias: Pellegrini confirmó la baja de Bellerín; Lo Celso sigue lesionado hasta 2027. Como sin Kean, Jesús Rodríguez ni Milla."
        ]
       },
       {
@@ -78,17 +78,17 @@
        "seleccion": "Shakhtar Donetsk o empate",
        "etiqueta": "SHAKHTAR DONETSK O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.8136,
-       "cuota_justa": 1.23,
+       "prob": 0.822,
+       "cuota_justa": 1.22,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Slovan Bratislava sigue sin victorias; Shakhtar Donetsk perdió 3 de sus últimos 5. Con el empate a favor, Shakhtar Donetsk solo pierde 19% de las veces. Muy por encima de lo típico en la competición (50%).",
-       "peligro": "una derrota de Shakhtar Donetsk (19%)",
+       "analisis": "Slovan Bratislava sigue sin victorias; Shakhtar Donetsk perdió 3 de sus últimos 5. Con el empate a favor, Shakhtar Donetsk solo pierde 18% de las veces. Muy por encima de lo típico en la competición (50%).",
+       "peligro": "una derrota de Shakhtar Donetsk (18%)",
        "factores": [
         "Slovan Bratislava va 36.º del fase de liga (0 pts, DG -18) y Shakhtar Donetsk 28.º (4 pts, DG -1).",
         "Racha reciente: Slovan Bratislava PPPPP, Shakhtar Donetsk EGPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 0.9–2.0.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 81% (+32 pts).",
+        "Goles esperados 0.9–1.9.",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 82% (+32 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -102,17 +102,18 @@
        "seleccion": "Atlético de Madrid o empate",
        "etiqueta": "ATLÉTICO DE MADRID O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7366,
-       "cuota_justa": 1.36,
+       "prob": 0.75,
+       "cuota_justa": 1.33,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "PSV perdió 3 de sus últimos 5. Con el empate a favor, Atlético de Madrid solo pierde 26% de las veces. Muy por encima de lo típico en la competición (50%).",
-       "peligro": "una derrota de Atlético de Madrid (26%)",
+       "analisis": "PSV perdió 3 de sus últimos 5. Con el empate a favor, Atlético de Madrid solo pierde 25% de las veces. Las casas la reforzaron (48% → 52%).",
+       "peligro": "una derrota de Atlético de Madrid (25%)",
        "factores": [
         "PSV va 31.º del fase de liga (4 pts, DG -5) y Atlético de Madrid 20.º (7 pts, DG +1).",
         "Racha reciente: PSV EPGPP, Atlético de Madrid PGEPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.7.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 74% (+24 pts).",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 75% (+25 pts).",
+        "Las casas movieron la cuota en contra de PSV (29% → 25%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados."
        ]
@@ -127,18 +128,18 @@
        "seleccion": "Real Madrid o empate",
        "etiqueta": "REAL MADRID O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.5622,
-       "cuota_justa": 1.78,
+       "prob": 0.573,
+       "cuota_justa": 1.75,
        "cuota_mercado": null,
        "riesgo": "Alto",
-       "analisis": "Real Madrid ganó 5 de sus últimos 5. Con el empate a favor, Real Madrid solo pierde 44% de las veces. Selección frágil: la tumba una derrota de Real Madrid (44%).",
-       "peligro": "una derrota de Real Madrid (44%)",
+       "analisis": "Real Madrid ganó 5 de sus últimos 5. Con el empate a favor, Real Madrid solo pierde 43% de las veces. Selección frágil: la tumba una derrota de Real Madrid (43%).",
+       "peligro": "una derrota de Real Madrid (43%)",
        "factores": [
         "Arsenal va 7.º del fase de liga (11 pts, DG +5) y Real Madrid 2.º (15 pts, DG +10).",
         "Racha reciente: Arsenal GGEGE, Real Madrid GGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.1.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 56% (+6 pts).",
-        "Las casas movieron la cuota hacia Real Madrid (27% → 32%).",
+        "Goles esperados 1.9–1.1.",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 57% (+7 pts).",
+        "Las casas movieron la cuota en contra de Arsenal (49% → 43%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Arteta descarta a Zubimendi; Saka fuera por el muslo; Ødegaard tocado por enfermedad. Mbappé entra en la lista del Madrid tras molestias; sin Rodrygo ni Asencio; Rüdiger y Konaté sí viajan."
        ]
@@ -153,19 +154,19 @@
        "seleccion": "Inter de Milán o empate",
        "etiqueta": "INTER DE MILÁN O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6154,
-       "cuota_justa": 1.62,
+       "prob": 0.6534,
+       "cuota_justa": 1.53,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Borussia Dortmund va 11.º y Inter de Milán 13.º. Con el empate a favor, Inter de Milán solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Inter de Milán (38%).",
-       "peligro": "una derrota de Inter de Milán (38%)",
+       "analisis": "Borussia Dortmund va 11.º y Inter de Milán 13.º. Con el empate a favor, Inter de Milán solo pierde 35% de las veces. Riesgo medio: lo que la tumba es una derrota de Inter de Milán (35%).",
+       "peligro": "una derrota de Inter de Milán (35%)",
        "factores": [
         "Borussia Dortmund va 11.º del fase de liga (10 pts, DG +2) y Inter de Milán 13.º (9 pts, DG +4).",
         "Racha reciente: Borussia Dortmund GPGGE, Inter de Milán PPGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.7.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 62% (+12 pts).",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 65% (+16 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Inter sin Bastoni, Calhanoglu ni Carlos Augusto; Bisseck recuperado. Dortmund sin Anton, Svensson ni Karetsas; vuelve Ryerson. Dortmund sin Karetsas; Svensson (cadera), Anton y Beier (enfermos) en duda. (sin confirmar: probable)"
+        "Noticias: Inter sin Bastoni ni Carlos Augusto; Calhanoglu baja según una fuente y Bisseck en duda. Dortmund sin Emre Can, Konstantelias e Inácio; Anton, Svensson y Karetsas en duda; Ryerson vuelve y Guirassy está apto. (sin confirmar: probable)"
        ]
       },
       {
@@ -178,19 +179,19 @@
        "seleccion": "Fenerbahce o empate",
        "etiqueta": "FENERBAHCE O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6635,
-       "cuota_justa": 1.51,
+       "prob": 0.6694,
+       "cuota_justa": 1.49,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "LASK perdió 3 de sus últimos 5. Con el empate a favor, Fenerbahce solo pierde 34% de las veces. Riesgo medio: lo que la tumba es una derrota de Fenerbahce (34%).",
-       "peligro": "una derrota de Fenerbahce (34%)",
+       "analisis": "LASK perdió 3 de sus últimos 5. Con el empate a favor, Fenerbahce solo pierde 33% de las veces. Riesgo medio: lo que la tumba es una derrota de Fenerbahce (33%).",
+       "peligro": "una derrota de Fenerbahce (33%)",
        "factores": [
         "LASK va 26.º del fase de liga (6 pts, DG +0) y Fenerbahce 18.º (8 pts, DG -4).",
         "Racha reciente: LASK PPGGP, Fenerbahce EPEGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.5–1.9.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 66% (+17 pts).",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 67% (+17 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Fenerbahçe viaja sin Asensio; Oosterwolde en duda según otras fuentes. LASK sin Andrade. (sin confirmar: probable)"
+        "Noticias: Fenerbahçe viaja a Linz sin Asensio, Oosterwolde ni Mimovic; Mert Hakan, Fall y Diouf suspendidos. LASK sin Andrade y con Cheikne y Smakaj suspendidos."
        ]
       },
       {
@@ -203,19 +204,19 @@
        "seleccion": "Bodo/Glimt o empate",
        "etiqueta": "BODO/GLIMT O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.601,
-       "cuota_justa": 1.66,
+       "prob": 0.6088,
+       "cuota_justa": 1.64,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Lens perdió 4 de sus últimos 5. Con el empate a favor, Bodo/Glimt solo pierde 40% de las veces. Riesgo medio: lo que la tumba es una derrota de Bodo/Glimt (40%).",
-       "peligro": "una derrota de Bodo/Glimt (40%)",
+       "analisis": "Lens perdió 4 de sus últimos 5. Con el empate a favor, Bodo/Glimt solo pierde 39% de las veces. Riesgo medio: lo que la tumba es una derrota de Bodo/Glimt (39%).",
+       "peligro": "una derrota de Bodo/Glimt (39%)",
        "factores": [
         "Lens va 35.º del fase de liga (3 pts, DG -14) y Bodo/Glimt 24.º (7 pts, DG -4).",
         "Racha reciente: Lens GPPPP, Bodo/Glimt PGPEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.5.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 60% (+10 pts).",
+        "Goles esperados 1.9–1.5.",
+        "En esta competición pasa 50% de las veces; aquí el modelo da 61% (+11 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Lens sin Nawrocki y probablemente sin Aguilar; Édouard en duda. Versiones distintas sobre sanciones. (sin confirmar: rumor)"
+        "Noticias: Lens sin Nawrocki ni Édouard; versiones contradictorias de sanciones (Jourdren, Diarra, Chávez). Bodø sin Mikkelsen y con Evjen en duda. (sin confirmar: duda)"
        ]
       },
       {
@@ -228,17 +229,17 @@
        "seleccion": "Liverpool o empate",
        "etiqueta": "LIVERPOOL O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.8469,
-       "cuota_justa": 1.18,
+       "prob": 0.8392,
+       "cuota_justa": 1.19,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Liverpool ganó 4 de sus últimos 5; Porto perdió 3 de sus últimos 5. Con el empate a favor, Liverpool solo pierde 15% de las veces. Muy por encima de lo típico en la competición (67%).",
-       "peligro": "una derrota de Liverpool (15%)",
+       "analisis": "Liverpool ganó 4 de sus últimos 5; Porto perdió 3 de sus últimos 5. Con el empate a favor, Liverpool solo pierde 16% de las veces. Muy por encima de lo típico en la competición (67%).",
+       "peligro": "una derrota de Liverpool (16%)",
        "factores": [
         "Liverpool va 5.º del fase de liga (12 pts, DG +7) y Porto 27.º (6 pts, DG +0).",
         "Racha reciente: Liverpool GGGPG, Porto PPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.1–1.1.",
-        "En esta competición pasa 67% de las veces; aquí el modelo da 85% (+17 pts).",
+        "Goles esperados 2.2–1.2.",
+        "En esta competición pasa 67% de las veces; aquí el modelo da 84% (+17 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Gravenberch fuera por el talón y Frimpong enfermo; Gakpo vuelve a entrenar y es duda. Porto sin Smalling ni Vasco Sousa; Giménez con golpe en el tobillo. (sin confirmar: probable)"
        ]
@@ -253,8 +254,8 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.6415,
-       "cuota_justa": 1.56,
+       "prob": 0.6523,
+       "cuota_justa": 1.53,
        "cuota_mercado": null,
        "riesgo": "Medio",
        "analisis": "Lille perdió 3 de sus últimos 5. Stuttgart (1.9) y Lille (1.4) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
@@ -263,15 +264,15 @@
         "Stuttgart va 19.º del fase de liga (7 pts, DG +1) y Lille 30.º (4 pts, DG -5).",
         "Racha reciente: Stuttgart GGEPP, Lille PPPEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.4.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 64% (+7 pts).",
-        "Las casas movieron la cuota en contra de Stuttgart (56% → 50%).",
+        "En esta competición pasa 57% de las veces; aquí el modelo da 65% (+8 pts).",
+        "Las casas movieron la cuota en contra de Stuttgart (56% → 47%).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
         "Noticias: Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos. (sin confirmar: probable)"
        ]
       }
      ],
      "n_selecciones": 9,
-     "prob_todas": 0.0278,
+     "prob_todas": 0.0328,
      "riesgos": {
       "Bajo": 3,
       "Medio": 5,
