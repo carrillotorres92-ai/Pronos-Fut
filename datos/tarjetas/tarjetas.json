@@ -1,99 +1,14 @@
 {
- "generado": "2026-12-09T08:31",
+ "generado": "2026-12-09T13:42",
  "dias": [
   {
    "fecha": "2026-12-09",
    "ligas": [
     {
-     "liga": "LaLiga",
-     "partidos": [
-      {
-       "id": "SP1-01",
-       "hora": "13:00",
-       "local": "Rayo Vallecano",
-       "visitante": "Athletic Club",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Athletic Club o empate",
-       "etiqueta": "ATHLETIC CLUB O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6892,
-       "cuota_justa": 1.45,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Rayo Vallecano va 13.º y Athletic Club 8.º. Con el empate a favor, Athletic Club solo pierde 31% de las veces. Riesgo medio: lo que la tumba es una derrota de Athletic Club (31%).",
-       "peligro": "una derrota de Athletic Club (31%)",
-       "factores": [
-        "Rayo Vallecano va 13.º (18 pts, DG -5) y Athletic Club 8.º (20 pts, DG +4).",
-        "Racha reciente: Rayo Vallecano GPPGG, Athletic Club GEPGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.1.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 69% (+14 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      }
-     ],
-     "n_selecciones": 1,
-     "prob_todas": 0.6892,
-     "riesgos": {
-      "Bajo": 0,
-      "Medio": 1,
-      "Alto": 0
-     }
-    },
-    {
      "liga": "Champions League",
      "partidos": [
       {
        "id": "UCL-01",
-       "hora": "11:45",
-       "local": "Betis",
-       "visitante": "Como",
-       "jornada": "Jornada 6",
-       "solo_modelo": false,
-       "seleccion": "Como o empate",
-       "etiqueta": "COMO O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6376,
-       "cuota_justa": 1.57,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Betis ganó 4 de sus últimos 5; Como ganó 4 de sus últimos 5. Con el empate a favor, Como solo pierde 36% de las veces. Riesgo medio: lo que la tumba es una derrota de Como (36%).",
-       "peligro": "una derrota de Como (36%)",
-       "factores": [
-        "Betis va 6.º del fase de liga (12 pts, DG +4) y Como 4.º (12 pts, DG +14).",
-        "Racha reciente: Betis GGGPG, Como GPGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.7.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 64% (+14 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Pellegrini confirmó la baja de Bellerín; Lo Celso sigue lesionado hasta 2027. Como sin Kean, Jesús Rodríguez ni Milla."
-       ]
-      },
-      {
-       "id": "UCL-02",
-       "hora": "11:45",
-       "local": "Slovan Bratislava",
-       "visitante": "Shakhtar Donetsk",
-       "jornada": "Jornada 6",
-       "solo_modelo": false,
-       "seleccion": "Shakhtar Donetsk o empate",
-       "etiqueta": "SHAKHTAR DONETSK O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.822,
-       "cuota_justa": 1.22,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Slovan Bratislava sigue sin victorias; Shakhtar Donetsk perdió 3 de sus últimos 5. Con el empate a favor, Shakhtar Donetsk solo pierde 18% de las veces. Muy por encima de lo típico en la competición (50%).",
-       "peligro": "una derrota de Shakhtar Donetsk (18%)",
-       "factores": [
-        "Slovan Bratislava va 36.º del fase de liga (0 pts, DG -18) y Shakhtar Donetsk 28.º (4 pts, DG -1).",
-        "Racha reciente: Slovan Bratislava PPPPP, Shakhtar Donetsk EGPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 0.9–1.9.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 82% (+32 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "UCL-03",
        "hora": "14:00",
        "local": "PSV",
        "visitante": "Atlético de Madrid",
@@ -109,17 +24,17 @@
        "analisis": "PSV perdió 3 de sus últimos 5. Con el empate a favor, Atlético de Madrid solo pierde 25% de las veces. Las casas la reforzaron (48% → 52%).",
        "peligro": "una derrota de Atlético de Madrid (25%)",
        "factores": [
-        "PSV va 31.º del fase de liga (4 pts, DG -5) y Atlético de Madrid 20.º (7 pts, DG +1).",
+        "PSV va 31.º del fase de liga (4 pts, DG -5) y Atlético de Madrid 21.º (7 pts, DG +1).",
         "Racha reciente: PSV EPGPP, Atlético de Madrid PGEPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.7.",
         "En esta competición pasa 50% de las veces; aquí el modelo da 75% (+25 pts).",
         "Las casas movieron la cuota en contra de PSV (29% → 25%).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados."
+        "Noticias: Alineaciones confirmadas: vuelven Le Normand, Koke, Grimaldo y Julián Álvarez al once del Atlético; Hancko, David y Lee Kang-in en el banco. Sin Romero, Sørloth ni Lookman. PSV sin Ouaissa, Pléa ni Mauro Júnior."
        ]
       },
       {
-       "id": "UCL-04",
+       "id": "UCL-02",
        "hora": "14:00",
        "local": "Arsenal",
        "visitante": "Real Madrid",
@@ -141,11 +56,11 @@
         "En esta competición pasa 50% de las veces; aquí el modelo da 57% (+7 pts).",
         "Las casas movieron la cuota en contra de Arsenal (49% → 43%).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Arteta descarta a Zubimendi; Saka fuera por el muslo; Ødegaard tocado por enfermedad. Mbappé entra en la lista del Madrid tras molestias; sin Rodrygo ni Asencio; Rüdiger y Konaté sí viajan."
+        "Noticias: Alineaciones confirmadas: Arsenal sin Saka ni Zubimendi, con Gyökeres de 9 y cinco cambios. Real Madrid con Mbappé y Konaté de titulares; Vinícius y Alexander-Arnold en el banco; sin Rodrygo ni Asencio."
        ]
       },
       {
-       "id": "UCL-05",
+       "id": "UCL-03",
        "hora": "14:00",
        "local": "Borussia Dortmund",
        "visitante": "Inter de Milán",
@@ -166,11 +81,11 @@
         "Goles esperados 1.7–1.7.",
         "En esta competición pasa 50% de las veces; aquí el modelo da 65% (+16 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Inter sin Bastoni ni Carlos Augusto; Calhanoglu baja según una fuente y Bisseck en duda. Dortmund sin Emre Can, Konstantelias e Inácio; Anton, Svensson y Karetsas en duda; Ryerson vuelve y Guirassy está apto. (sin confirmar: probable)"
+        "Noticias: Alineaciones confirmadas: Inter sin Bastoni ni Calhanoglu, con Bisseck de titular y Lautaro y Thuram arriba. Dortmund sin Emre Can, con Guirassy de 9 y Ryerson de titular."
        ]
       },
       {
-       "id": "UCL-06",
+       "id": "UCL-04",
        "hora": "14:00",
        "local": "LASK",
        "visitante": "Fenerbahce",
@@ -186,16 +101,16 @@
        "analisis": "LASK perdió 3 de sus últimos 5. Con el empate a favor, Fenerbahce solo pierde 33% de las veces. Riesgo medio: lo que la tumba es una derrota de Fenerbahce (33%).",
        "peligro": "una derrota de Fenerbahce (33%)",
        "factores": [
-        "LASK va 26.º del fase de liga (6 pts, DG +0) y Fenerbahce 18.º (8 pts, DG -4).",
+        "LASK va 27.º del fase de liga (6 pts, DG +0) y Fenerbahce 18.º (8 pts, DG -4).",
         "Racha reciente: LASK PPGGP, Fenerbahce EPEGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.5–1.9.",
         "En esta competición pasa 50% de las veces; aquí el modelo da 67% (+17 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Fenerbahçe viaja a Linz sin Asensio, Oosterwolde ni Mimovic; Mert Hakan, Fall y Diouf suspendidos. LASK sin Andrade y con Cheikne y Smakaj suspendidos."
+        "Noticias: Once del Fenerbahçe confirmado, sin Asensio ni Oosterwolde: Ederson; Mert Müldür, Skriniar, Ake, Brown; İsmail, Kanté, Guendouzi; Greenwood, Nene, Muriqi. El once del LASK solo aparece como probable."
        ]
       },
       {
-       "id": "UCL-07",
+       "id": "UCL-05",
        "hora": "14:00",
        "local": "Lens",
        "visitante": "Bodo/Glimt",
@@ -211,16 +126,16 @@
        "analisis": "Lens perdió 4 de sus últimos 5. Con el empate a favor, Bodo/Glimt solo pierde 39% de las veces. Riesgo medio: lo que la tumba es una derrota de Bodo/Glimt (39%).",
        "peligro": "una derrota de Bodo/Glimt (39%)",
        "factores": [
-        "Lens va 35.º del fase de liga (3 pts, DG -14) y Bodo/Glimt 24.º (7 pts, DG -4).",
+        "Lens va 35.º del fase de liga (3 pts, DG -14) y Bodo/Glimt 25.º (7 pts, DG -4).",
         "Racha reciente: Lens GPPPP, Bodo/Glimt PGPEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.5.",
         "En esta competición pasa 50% de las veces; aquí el modelo da 61% (+11 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Lens sin Nawrocki ni Édouard; versiones contradictorias de sanciones (Jourdren, Diarra, Chávez). Bodø sin Mikkelsen y con Evjen en duda. (sin confirmar: duda)"
+        "Noticias: Alineaciones confirmadas: Lens sin Nawrocki ni Édouard, con Baidoo de vuelta y Thauvin, Ivanović y Sotoca arriba. Bodø/Glimt sin Evjen ni Mikkelsen en el once; Hauge, Brynhildsen y Blomberg en ataque."
        ]
       },
       {
-       "id": "UCL-08",
+       "id": "UCL-06",
        "hora": "14:00",
        "local": "Liverpool",
        "visitante": "Porto",
@@ -236,16 +151,16 @@
        "analisis": "Liverpool ganó 4 de sus últimos 5; Porto perdió 3 de sus últimos 5. Con el empate a favor, Liverpool solo pierde 16% de las veces. Muy por encima de lo típico en la competición (67%).",
        "peligro": "una derrota de Liverpool (16%)",
        "factores": [
-        "Liverpool va 5.º del fase de liga (12 pts, DG +7) y Porto 27.º (6 pts, DG +0).",
+        "Liverpool va 5.º del fase de liga (12 pts, DG +7) y Porto 28.º (6 pts, DG +0).",
         "Racha reciente: Liverpool GGGPG, Porto PPPGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.2–1.2.",
         "En esta competición pasa 67% de las veces; aquí el modelo da 84% (+17 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Gravenberch fuera por el talón y Frimpong enfermo; Gakpo vuelve a entrenar y es duda. Porto sin Smalling ni Vasco Sousa; Giménez con golpe en el tobillo. (sin confirmar: probable)"
+        "Noticias: Alineación confirmada: Iraola hace cinco cambios y Van Dijk no está en la convocatoria. Isak y Gakpo empiezan en el banco; Koumas, Nyoni y Ngumoha son titulares. Porto con Samu Aghehowa arriba y sin Giménez."
        ]
       },
       {
-       "id": "UCL-09",
+       "id": "UCL-07",
        "hora": "14:00",
        "local": "Stuttgart",
        "visitante": "Lille",
@@ -261,21 +176,21 @@
        "analisis": "Lille perdió 3 de sus últimos 5. Stuttgart (1.9) y Lille (1.4) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
        "peligro": "que uno de los dos no anote",
        "factores": [
-        "Stuttgart va 19.º del fase de liga (7 pts, DG +1) y Lille 30.º (4 pts, DG -5).",
+        "Stuttgart va 20.º del fase de liga (7 pts, DG +1) y Lille 30.º (4 pts, DG -5).",
         "Racha reciente: Stuttgart GGEPP, Lille PPPEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.4.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 65% (+8 pts).",
         "Las casas movieron la cuota en contra de Stuttgart (56% → 47%).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos. (sin confirmar: probable)"
+        "Noticias: Alineaciones de la UEFA: Stuttgart sin Chabot, con Undav de titular y Leweling en el banco; Nartey por Prömel. Lille con cambios en la defensa (Ngoy, Cossier y Perraud)."
        ]
       }
      ],
-     "n_selecciones": 9,
-     "prob_todas": 0.0328,
+     "n_selecciones": 7,
+     "prob_todas": 0.0626,
      "riesgos": {
-      "Bajo": 3,
-      "Medio": 5,
+      "Bajo": 2,
+      "Medio": 4,
       "Alto": 1
      }
     },

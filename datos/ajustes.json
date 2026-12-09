@@ -6,24 +6,29 @@
   "bajas": [
    {
     "equipo": "local",
+    "jugador": "Virgil van Dijk",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
     "jugador": "Ryan Gravenberch",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Jeremie Frimpong",
     "rol": "clave"
    },
    {
     "equipo": "visitante",
     "jugador": "Santiago Giménez",
     "rol": "goleador"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Jeremie Frimpong",
-    "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Liverpool FC (parte médico) https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto",
-  "publicado": "2026-12-08",
-  "nota": "Gravenberch fuera por el talón y Frimpong enfermo; Gakpo vuelve a entrenar y es duda. Porto sin Smalling ni Vasco Sousa; Giménez con golpe en el tobillo."
+  "estado": "confirmada",
+  "fuente": "This Is Anfield (alineación confirmada) https://www.thisisanfield.com/2026/12/confirmed-liverpool-xi-vs-porto-team-news/",
+  "publicado": "2026-12-09",
+  "nota": "Alineación confirmada: Iraola hace cinco cambios y Van Dijk no está en la convocatoria. Isak y Gakpo empiezan en el banco; Koumas, Nyoni y Ngumoha son titulares. Porto con Samu Aghehowa arriba y sin Giménez."
  },
  {
   "liga": "UCL",
@@ -52,9 +57,9 @@
    }
   ],
   "estado": "confirmada",
-  "fuente": "Sports Mole (conferencia de Arteta) https://www.sportsmole.co.uk/football/arsenal/champions-league/news/bad-and-great-news-for-arsenal-as-arteta-gives-zubimendi-update_610772.html",
-  "publicado": "2026-12-08",
-  "nota": "Arteta descarta a Zubimendi; Saka fuera por el muslo; Ødegaard tocado por enfermedad. Mbappé entra en la lista del Madrid tras molestias; sin Rodrygo ni Asencio; Rüdiger y Konaté sí viajan."
+  "fuente": "Last Word on Football (alineaciones confirmadas) https://lastwordonsports.com/football/2026/12/09/arsenal-vs-real-madrid-confirmed-lineups/",
+  "publicado": "2026-12-09",
+  "nota": "Alineaciones confirmadas: Arsenal sin Saka ni Zubimendi, con Gyökeres de 9 y cinco cambios. Real Madrid con Mbappé y Konaté de titulares; Vinícius y Alexander-Arnold en el banco; sin Rodrygo ni Asencio."
  },
  {
   "liga": "UCL",
@@ -77,10 +82,10 @@
     "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Yahoo Sports https://sports.yahoo.com/soccer/articles/mixed-injury-news-borussia-dortmund-110300982.html",
-  "publicado": "2026-12-08",
-  "nota": "Inter sin Bastoni ni Carlos Augusto; Calhanoglu baja según una fuente y Bisseck en duda. Dortmund sin Emre Can, Konstantelias e Inácio; Anton, Svensson y Karetsas en duda; Ryerson vuelve y Guirassy está apto."
+  "estado": "confirmada",
+  "fuente": "Goal (alineaciones confirmadas) https://www.goal.com/en/news/borussia-dortmund-vs-inter-live-confirmed-line-ups-pio-esposito-and-bellingham-benched-thuram-and-diouf-start/bltab1ce8e1b768596c",
+  "publicado": "2026-12-09",
+  "nota": "Alineaciones confirmadas: Inter sin Bastoni ni Calhanoglu, con Bisseck de titular y Lautaro y Thuram arriba. Dortmund sin Emre Can, con Guirassy de 9 y Ryerson de titular."
  },
  {
   "liga": "UCL",
@@ -96,12 +101,17 @@
     "equipo": "visitante",
     "jugador": "Ademola Lookman",
     "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Alexander Sørloth",
+    "rol": "goleador"
    }
   ],
   "estado": "confirmada",
-  "fuente": "El Desmarque https://www.eldesmarque.com/futbol/champions-league/20261208/altas-bajas-atletico-madrid-psv-champions_18_020914098.html",
-  "publicado": "2026-12-08",
-  "nota": "Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados."
+  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/09/le-normand-koke-grimaldo-y-julian-alvarez-regresan-al-once-titular-en-eindhoven/",
+  "publicado": "2026-12-09",
+  "nota": "Alineaciones confirmadas: vuelven Le Normand, Koke, Grimaldo y Julián Álvarez al once del Atlético; Hancko, David y Lee Kang-in en el banco. Sin Romero, Sørloth ni Lookman. PSV sin Ouaissa, Pléa ni Mauro Júnior."
  },
  {
   "liga": "UCL",
@@ -114,20 +124,36 @@
     "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/stuttgart/champions-league/preview/stuttgart-vs-lille-prediction-team-news-lineups_610704.html",
-  "publicado": "2026-12-07",
-  "nota": "Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos."
+  "estado": "confirmada",
+  "fuente": "UEFA (alineaciones) https://www.uefa.com/uefachampionsleague/match/2049658--stuttgart-vs-lille/",
+  "publicado": "2026-12-09",
+  "nota": "Alineaciones de la UEFA: Stuttgart sin Chabot, con Undav de titular y Leweling en el banco; Nartey por Prömel. Lille con cambios en la defensa (Ngoy, Cossier y Perraud)."
  },
  {
   "liga": "UCL",
   "local": "Lens",
   "visitante": "Bodo/Glimt",
-  "bajas": [],
-  "estado": "duda",
-  "fuente": "Sports Mole https://www.sportsmole.co.uk/football/lens/champions-league/preview/lens-vs-bodoglimt-prediction-team-news-lineups_610701.html",
-  "publicado": "2026-12-08",
-  "nota": "Lens sin Nawrocki ni Édouard; versiones contradictorias de sanciones (Jourdren, Diarra, Chávez). Bodø sin Mikkelsen y con Evjen en duda."
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Maik Nawrocki",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Odsonne Édouard",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Håkon Evjen",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Foot Mercato (compositions officielles) https://www.footmercato.net/a4875196890924416538-lens-bodo-glimt-les-compositions-officielles",
+  "publicado": "2026-12-09",
+  "nota": "Alineaciones confirmadas: Lens sin Nawrocki ni Édouard, con Baidoo de vuelta y Thauvin, Ivanović y Sotoca arriba. Bodø/Glimt sin Evjen ni Mikkelsen en el once; Hauge, Brynhildsen y Blomberg en ataque."
  },
  {
   "liga": "UCL",
@@ -146,9 +172,9 @@
    }
   ],
   "estado": "confirmada",
-  "fuente": "Ajansspor https://ajansspor.com/haber/fenerbahcenin-lask-kafilesi-aciklandi-oosterwolde-740285",
-  "publicado": "2026-12-08",
-  "nota": "Fenerbahçe viaja a Linz sin Asensio, Oosterwolde ni Mimovic; Mert Hakan, Fall y Diouf suspendidos. LASK sin Andrade y con Cheikne y Smakaj suspendidos."
+  "fuente": "Dünya (ilk 11'ler) https://www.dunya.com/spor/lask-linz-fenerbahce-macinin-ilk-11leri-belli-oldu-haberi-850468",
+  "publicado": "2026-12-09",
+  "nota": "Once del Fenerbahçe confirmado, sin Asensio ni Oosterwolde: Ederson; Mert Müldür, Skriniar, Ake, Brown; İsmail, Kanté, Guendouzi; Greenwood, Nene, Muriqi. El once del LASK solo aparece como probable."
  },
  {
   "liga": "MEX",

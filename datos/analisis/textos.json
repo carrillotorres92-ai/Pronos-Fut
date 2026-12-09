@@ -4247,49 +4247,49 @@
  "Liverpool|Porto|2026-12-09": {
   "tag": "Liverpool parte como claro favorito",
   "ctx": "Jornada de la fase de liga de la Champions League. Liverpool recibe a Porto. El modelo espera 2.2 goles del local y 1.2 del visitante.",
-  "bajas": "Liverpool: Gravenberch (talón), Frimpong (enfermedad), Bradley, Leoni y Ekitiké; Gakpo en duda. Porto: Smalling y Vasco Sousa; Giménez con golpe en el tobillo.",
-  "lectura": "Liverpool 65%, empate 19% y Porto 15%. El modelo espera 2.1 goles del local y 1.1 del visitante.",
+  "bajas": "Liverpool: Virgil van Dijk (fuera de la convocatoria), Ryan Gravenberch (talón), Jeremie Frimpong (enfermedad). Porto: Santiago Giménez (tobillo), Chris Smalling y Vasco Sousa.",
+  "lectura": "Liverpool 63%, empate 21% y Porto 16%. El modelo espera 2.2 goles del Liverpool y 1.2 del Porto.",
   "riesgo": "Aun como favorito, Liverpool pierde o empata en 36% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
   "local": "Liverpool",
   "visitante": "Porto",
   "fecha": "2026-12-09",
-  "escrito": "8 dic 2026",
-  "nov": "Iraola dice que Gakpo vuelve a entrenar; Gomez apunta al lateral derecho por Frimpong."
+  "escrito": "9 dic 2026",
+  "nov": "Iraola hace cinco cambios: Koumas, Nyoni y Ngumoha son titulares, e Isak y Gakpo empiezan en el banco. Porto juega con Samu Aghehowa en punta."
  },
  "PSV|Atlético de Madrid|2026-12-09": {
   "tag": "Atlético de Madrid llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. PSV recibe a Atlético de Madrid. El modelo espera 1.7 goles del local y 1.8 del visitante.",
-  "bajas": "Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados.",
-  "lectura": "Victoria de PSV 28%, empate 23% y victoria de Atlético de Madrid 49%. Se espera un partido con goles.",
+  "bajas": "Atlético: Cristian Romero (motivos personales), Alexander Sørloth y Ademola Lookman (lesión). PSV: Ouaissa, Pléa y Mauro Júnior.",
+  "lectura": "PSV 25%, empate 23% y Atlético 52%. Se esperan 1.7 goles por lado.",
   "riesgo": "Aun como favorito, Atlético de Madrid pierde o empata en 51% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
   "local": "PSV",
   "visitante": "Atlético de Madrid",
   "fecha": "2026-12-09",
-  "escrito": "8 dic 2026",
-  "nov": "Simeone deja fuera a Romero por motivos personales; Sørloth y Lookman siguen lesionados."
+  "escrito": "9 dic 2026",
+  "nov": "Simeone devuelve al once a Le Normand, Koke, Grimaldo y Julián Álvarez; Hancko, David y Lee Kang-in van al banco. Bosz pone a Pepi en punta."
  },
  "Arsenal|Real Madrid|2026-12-09": {
   "tag": "Partido parejo entre Arsenal y Real Madrid",
   "ctx": "Jornada de la fase de liga de la Champions League. Arsenal recibe a Real Madrid. El modelo espera 2.0 goles del local y 1.2 del visitante.",
-  "bajas": "Arsenal: Saka (muslo) y Zubimendi; Ødegaard tocado por enfermedad. Real Madrid: Rodrygo y Asencio fuera; Mbappé en la lista tras molestias.",
-  "lectura": "Arsenal 45%, empate 24% y Real Madrid 31%. Se esperan 2.0 goles del local y 1.1 del visitante.",
+  "bajas": "Arsenal: Bukayo Saka (muslo) y Martín Zubimendi. Real Madrid: Rodrygo y Raúl Asencio.",
+  "lectura": "Arsenal 43%, empate 24% y Real Madrid 33%. El modelo espera 1.9 goles del Arsenal y 1.1 del Real Madrid.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
   "local": "Arsenal",
   "visitante": "Real Madrid",
   "fecha": "2026-12-09",
-  "escrito": "8 dic 2026",
-  "nov": "Arteta descarta a Zubimendi aunque ya entrena en parte. Rüdiger y Konaté sí entran en la lista del Madrid."
+  "escrito": "9 dic 2026",
+  "nov": "Arteta hace cinco cambios y pone a Gyökeres de 9. Mbappé y Konaté son titulares; Vinícius y Alexander-Arnold empiezan en el banco."
  },
  "Borussia Dortmund|Inter de Milán|2026-12-09": {
   "tag": "Partido parejo entre Borussia Dortmund y Inter de Milán",
   "ctx": "Jornada de la fase de liga de la Champions League. Borussia Dortmund recibe a Inter de Milán. El modelo espera 1.8 goles del local y 1.8 del visitante.",
-  "bajas": "Inter: Alessandro Bastoni y Carlos Augusto (lesión); Hakan Calhanoglu baja según una fuente; Yann Bisseck en duda. Dortmund: Emre Can, Giannis Konstantelias y Samuele Inácio (lesión); Waldemar Anton, Daniel Svensson y Konstantinos Karetsas en duda.",
+  "bajas": "Inter: Alessandro Bastoni, Hakan Calhanoglu y Carlos Augusto. Dortmund: Emre Can, Giannis Konstantelias y Samuele Inácio.",
   "lectura": "Dortmund 35%, empate 25% e Inter 40%. Se esperan 1.7 goles por lado.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4298,12 +4298,12 @@
   "visitante": "Inter de Milán",
   "fecha": "2026-12-09",
   "escrito": "9 dic 2026",
-  "nov": "Ryerson vuelve a la convocatoria del Dortmund y Guirassy está apto para jugar."
+  "nov": "Alineaciones confirmadas: Bisseck es titular en la defensa del Inter, con Lautaro y Thuram arriba. Guirassy es el 9 del Dortmund y Ryerson vuelve al once."
  },
  "LASK|Fenerbahce|2026-12-09": {
   "tag": "Partido parejo entre LASK y Fenerbahce",
   "ctx": "Jornada de la fase de liga de la Champions League. LASK recibe a Fenerbahce. El modelo espera 1.5 goles del local y 1.9 del visitante.",
-  "bajas": "Fenerbahce: Marco Asensio (rodilla), Jayden Oosterwolde (lesión), Ognjen Mimovic (fuera de la lista); Mert Hakan Yandaş, Abdou Aziz Fall y Amara Diouf (sanción). LASK: Andrés Andrade (lesión); Cheikne Kebe y Art Smakaj (sanción).",
+  "bajas": "Fenerbahce: Marco Asensio (rodilla), Jayden Oosterwolde (lesión), Ognjen Mimovic; Mert Hakan Yandaş, Abdou Aziz Fall y Amara Diouf (sanción). LASK: Andrés Andrade; Cheikne Kebe y Art Smakaj (sanción).",
   "lectura": "LASK 33%, empate 25% y Fenerbahce 42%. El modelo espera 1.5 goles del LASK y 1.9 del Fenerbahce.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4312,12 +4312,12 @@
   "visitante": "Fenerbahce",
   "fecha": "2026-12-09",
   "escrito": "9 dic 2026",
-  "nov": "Fenerbahce viajó a Linz con 22 jugadores, sin Asensio ni Oosterwolde."
+  "nov": "Once del Fenerbahce confirmado con Kanté, Guendouzi, Greenwood y Muriqi. El once del LASK solo aparece como probable."
  },
  "Lens|Bodo/Glimt|2026-12-09": {
   "tag": "Partido parejo entre Lens y Bodo/Glimt",
   "ctx": "Jornada de la fase de liga de la Champions League. Lens recibe a Bodo/Glimt. El modelo espera 2.0 goles del local y 1.5 del visitante.",
-  "bajas": "Lens: Maik Nawrocki (ligamento cruzado), Odsonne Édouard (ingle); las fuentes no coinciden sobre sanciones. Bodo/Glimt: August Mikkelsen (ingle) y Håkon Evjen (rodilla) en duda.",
+  "bajas": "Lens: Maik Nawrocki (ligamento cruzado) y Odsonne Édouard (ingle). Bodo/Glimt: Håkon Evjen y August Mikkelsen fuera del once.",
   "lectura": "Lens 39%, empate 25% y Bodo/Glimt 36%. El modelo espera 1.9 goles del Lens y 1.5 del Bodo/Glimt.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4326,21 +4326,21 @@
   "visitante": "Bodo/Glimt",
   "fecha": "2026-12-09",
   "escrito": "9 dic 2026",
-  "nov": "Lens sin Nawrocki y probablemente sin Aguilar; Édouard en duda. Versiones distintas sobre sanciones. (sin confirmar: rumor)"
+  "nov": "Alineaciones confirmadas: Baidoo vuelve tras su enfermedad y Thauvin, Ivanović y Sotoca forman el ataque del Lens. Hauge, Brynhildsen y Blomberg atacan por el Bodo/Glimt."
  },
  "Stuttgart|Lille|2026-12-09": {
   "tag": "Stuttgart llega con ventaja en el modelo",
   "ctx": "Jornada de la fase de liga de la Champions League. Stuttgart recibe a Lille. El modelo espera 1.9 goles del local y 1.4 del visitante.",
-  "bajas": "Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos. (sin confirmar: probable)",
-  "lectura": "Victoria de Stuttgart 56%, empate 22% y victoria de Lille 22%. Se espera un partido con goles.",
+  "bajas": "Stuttgart: Jeff Chabot. Lille: Nianzou y Tiago Santos.",
+  "lectura": "Stuttgart 47%, empate 25% y Lille 28%. El modelo espera 2.0 goles del Stuttgart y 1.4 del Lille.",
   "riesgo": "Aun como favorito, Stuttgart pierde o empata en 44% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Champions League",
   "local": "Stuttgart",
   "visitante": "Lille",
   "fecha": "2026-12-09",
-  "escrito": "8 dic 2026",
-  "nov": "Stuttgart sin Chabot; Mittelstädt y Jeltsch en duda. Lille sin Nianzou ni Tiago Santos. (sin confirmar: probable)"
+  "escrito": "9 dic 2026",
+  "nov": "Undav es titular y Leweling empieza en el banco; Nartey entra por Prömel. Lille cambia la defensa con Ngoy, Cossier y Perraud."
  },
  "Rayo Vallecano|Athletic Club|2026-12-09": {
   "tag": "Partido parejo entre Rayo Vallecano y Athletic Club",

@@ -240,248 +240,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-01|260740",
+  "jid": "SP1-01|320648",
   "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Rayo Vallecano",
-  "lado": "Local",
-  "jugador": "Jorge de Frutos",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.855,
-  "tiros": 1.7528,
-  "tiros_puerta": 0.784,
-  "p_tiro_puerta": 0.5434,
-  "p_2_tiros_puerta": 0.1855,
-  "p_anota": 0.22,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5085,
-  "p_3_tiros": 0.2604
- },
- {
-  "jid": "SP1-01|125200",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Rayo Vallecano",
-  "lado": "Local",
-  "jugador": "Álvaro García",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.71,
-  "tiros": 1.8808,
-  "tiros_puerta": 0.7135,
-  "p_tiro_puerta": 0.5101,
-  "p_2_tiros_puerta": 0.1605,
-  "p_anota": 0.183,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5437,
-  "p_3_tiros": 0.2928
- },
- {
-  "jid": "SP1-01|264197",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Rayo Vallecano",
-  "lado": "Local",
-  "jugador": "Isi Palazón",
-  "posicion": "Delantero",
-  "duda": false,
-  "p_titular": 0.555,
-  "tiros": 2.0287,
-  "tiros_puerta": 0.6882,
-  "p_tiro_puerta": 0.4975,
-  "p_2_tiros_puerta": 0.1517,
-  "p_anota": 0.1654,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5818,
-  "p_3_tiros": 0.3301
- },
- {
-  "jid": "SP1-01|264078",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Rayo Vallecano",
-  "lado": "Local",
-  "jugador": "Pedro Díaz",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.555,
-  "tiros": 2.1783,
-  "tiros_puerta": 0.4031,
-  "p_tiro_puerta": 0.3318,
-  "p_2_tiros_puerta": 0.0624,
-  "p_anota": 0.0672,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.6175,
-  "p_3_tiros": 0.3674
- },
- {
-  "jid": "SP1-01|207834",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Rayo Vallecano",
-  "lado": "Local",
-  "jugador": "Emil Audero",
-  "posicion": "Portero",
-  "duda": false,
-  "p_titular": 0.85,
-  "tiros": null,
-  "tiros_puerta": null,
-  "p_tiro_puerta": null,
-  "p_2_tiros_puerta": null,
-  "p_anota": null,
-  "atajadas": 2.8381,
-  "p_atajadas_mas_2_5": 0.5396,
-  "p_atajadas_mas_3_5": 0.3165,
-  "p_2_tiros": null,
-  "p_3_tiros": null
- },
- {
-  "jid": "SP1-01|214412",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Athletic Club",
-  "lado": "Visitante",
-  "jugador": "Iñaki Williams",
-  "posicion": "Delantero",
-  "duda": false,
-  "p_titular": 0.855,
-  "tiros": 2.0731,
-  "tiros_puerta": 0.7415,
-  "p_tiro_puerta": 0.5236,
-  "p_2_tiros_puerta": 0.1704,
-  "p_anota": 0.1778,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5927,
-  "p_3_tiros": 0.3412
- },
- {
-  "jid": "SP1-01|312146",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Athletic Club",
-  "lado": "Visitante",
-  "jugador": "Nico Williams",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.71,
-  "tiros": 2.0283,
-  "tiros_puerta": 0.6504,
-  "p_tiro_puerta": 0.4782,
-  "p_2_tiros_puerta": 0.1388,
-  "p_anota": 0.1717,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5817,
-  "p_3_tiros": 0.33
- },
- {
-  "jid": "SP1-01|209579",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Athletic Club",
-  "lado": "Visitante",
-  "jugador": "Álex Berenguer",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.855,
-  "tiros": 1.7315,
-  "tiros_puerta": 0.6062,
-  "p_tiro_puerta": 0.4546,
-  "p_2_tiros_puerta": 0.1239,
-  "p_anota": 0.1703,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5025,
-  "p_3_tiros": 0.255
- },
- {
-  "jid": "SP1-01|388805",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Athletic Club",
-  "lado": "Visitante",
-  "jugador": "Peio Canales",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.71,
-  "tiros": 0.9381,
-  "tiros_puerta": 0.2473,
-  "p_tiro_puerta": 0.2191,
-  "p_2_tiros_puerta": 0.026,
-  "p_anota": 0.0503,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.2421,
-  "p_3_tiros": 0.0755
- },
- {
-  "jid": "SP1-01|222375",
-  "id": "SP1-01",
-  "liga": "LaLiga",
-  "fecha": "2026-12-09",
-  "hora": "13:00",
-  "partido": "Rayo Vallecano – Athletic Club",
-  "equipo": "Athletic Club",
-  "lado": "Visitante",
-  "jugador": "Unai Simón",
-  "posicion": "Portero",
-  "duda": false,
-  "p_titular": 0.85,
-  "tiros": null,
-  "tiros_puerta": null,
-  "p_tiro_puerta": null,
-  "p_2_tiros_puerta": null,
-  "p_anota": null,
-  "atajadas": 3.6244,
-  "p_atajadas_mas_2_5": 0.7016,
-  "p_atajadas_mas_3_5": 0.49,
-  "p_2_tiros": null,
-  "p_3_tiros": null
- },
- {
-  "jid": "SP1-02|320648",
-  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -504,8 +264,8 @@
   "p_3_tiros": 0.5002
  },
  {
-  "jid": "SP1-02|301684",
-  "id": "SP1-02",
+  "jid": "SP1-01|301684",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -528,8 +288,8 @@
   "p_3_tiros": 0.399
  },
  {
-  "jid": "SP1-02|190291",
-  "id": "SP1-02",
+  "jid": "SP1-01|190291",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -552,8 +312,8 @@
   "p_3_tiros": 0.1063
  },
  {
-  "jid": "SP1-02|273424",
-  "id": "SP1-02",
+  "jid": "SP1-01|273424",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -576,8 +336,8 @@
   "p_3_tiros": 0.0639
  },
  {
-  "jid": "SP1-02|173749",
-  "id": "SP1-02",
+  "jid": "SP1-01|173749",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -600,8 +360,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-02|259513",
-  "id": "SP1-02",
+  "jid": "SP1-01|259513",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -624,8 +384,8 @@
   "p_3_tiros": 0.2396
  },
  {
-  "jid": "SP1-02|323033",
-  "id": "SP1-02",
+  "jid": "SP1-01|323033",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -648,8 +408,8 @@
   "p_3_tiros": 0.3091
  },
  {
-  "jid": "SP1-02|277307",
-  "id": "SP1-02",
+  "jid": "SP1-01|277307",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -672,8 +432,8 @@
   "p_3_tiros": 0.1914
  },
  {
-  "jid": "SP1-02|288900",
-  "id": "SP1-02",
+  "jid": "SP1-01|288900",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -696,8 +456,8 @@
   "p_3_tiros": 0.1597
  },
  {
-  "jid": "SP1-02|159135",
-  "id": "SP1-02",
+  "jid": "SP1-01|159135",
+  "id": "SP1-01",
   "liga": "LaLiga",
   "fecha": "2026-12-11",
   "hora": "14:00",
@@ -720,8 +480,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-03|311054",
-  "id": "SP1-03",
+  "jid": "SP1-02|311054",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -744,8 +504,8 @@
   "p_3_tiros": 0.355
  },
  {
-  "jid": "SP1-03|267591",
-  "id": "SP1-03",
+  "jid": "SP1-02|267591",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -768,8 +528,8 @@
   "p_3_tiros": 0.4508
  },
  {
-  "jid": "SP1-03|362752",
-  "id": "SP1-03",
+  "jid": "SP1-02|362752",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -792,8 +552,8 @@
   "p_3_tiros": 0.2004
  },
  {
-  "jid": "SP1-03|339195",
-  "id": "SP1-03",
+  "jid": "SP1-02|339195",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -816,8 +576,8 @@
   "p_3_tiros": 0.2745
  },
  {
-  "jid": "SP1-03|141438",
-  "id": "SP1-03",
+  "jid": "SP1-02|141438",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -840,8 +600,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-03|207236",
-  "id": "SP1-03",
+  "jid": "SP1-02|207236",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -864,8 +624,8 @@
   "p_3_tiros": 0.4264
  },
  {
-  "jid": "SP1-03|181757",
-  "id": "SP1-03",
+  "jid": "SP1-02|181757",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -888,8 +648,8 @@
   "p_3_tiros": 0.4954
  },
  {
-  "jid": "SP1-03|374621",
-  "id": "SP1-03",
+  "jid": "SP1-02|374621",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -912,8 +672,8 @@
   "p_3_tiros": 0.1581
  },
  {
-  "jid": "SP1-03|163068",
-  "id": "SP1-03",
+  "jid": "SP1-02|163068",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -936,8 +696,8 @@
   "p_3_tiros": 0.0258
  },
  {
-  "jid": "SP1-03|200910",
-  "id": "SP1-03",
+  "jid": "SP1-02|200910",
+  "id": "SP1-02",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "07:00",
@@ -960,8 +720,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-04|373542",
-  "id": "SP1-04",
+  "jid": "SP1-03|373542",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -984,8 +744,8 @@
   "p_3_tiros": 0.543
  },
  {
-  "jid": "SP1-04|388602",
-  "id": "SP1-04",
+  "jid": "SP1-03|388602",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1008,8 +768,8 @@
   "p_3_tiros": 0.5118
  },
  {
-  "jid": "SP1-04|297828",
-  "id": "SP1-04",
+  "jid": "SP1-03|297828",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1032,8 +792,8 @@
   "p_3_tiros": 0.1682
  },
  {
-  "jid": "SP1-04|271151",
-  "id": "SP1-04",
+  "jid": "SP1-03|271151",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1056,8 +816,8 @@
   "p_3_tiros": 0.133
  },
  {
-  "jid": "SP1-04|240624",
-  "id": "SP1-04",
+  "jid": "SP1-03|240624",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1080,8 +840,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-04|231050",
-  "id": "SP1-04",
+  "jid": "SP1-03|231050",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1104,8 +864,8 @@
   "p_3_tiros": 0.6486
  },
  {
-  "jid": "SP1-04|268782",
-  "id": "SP1-04",
+  "jid": "SP1-03|268782",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1128,8 +888,8 @@
   "p_3_tiros": 0.4938
  },
  {
-  "jid": "SP1-04|354334",
-  "id": "SP1-04",
+  "jid": "SP1-03|354334",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1152,8 +912,8 @@
   "p_3_tiros": 0.4689
  },
  {
-  "jid": "SP1-04|274913",
-  "id": "SP1-04",
+  "jid": "SP1-03|274913",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1176,8 +936,8 @@
   "p_3_tiros": 0.5015
  },
  {
-  "jid": "SP1-04|297362",
-  "id": "SP1-04",
+  "jid": "SP1-03|297362",
+  "id": "SP1-03",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "11:30",
@@ -1200,8 +960,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-05|281558",
-  "id": "SP1-05",
+  "jid": "SP1-04|281558",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1224,8 +984,8 @@
   "p_3_tiros": 0.7495
  },
  {
-  "jid": "SP1-05|300912",
-  "id": "SP1-05",
+  "jid": "SP1-04|300912",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1248,8 +1008,8 @@
   "p_3_tiros": 0.7014
  },
  {
-  "jid": "SP1-05|143564",
-  "id": "SP1-05",
+  "jid": "SP1-04|143564",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1272,8 +1032,8 @@
   "p_3_tiros": 0.4969
  },
  {
-  "jid": "SP1-05|322908",
-  "id": "SP1-05",
+  "jid": "SP1-04|322908",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1296,8 +1056,8 @@
   "p_3_tiros": 0.5663
  },
  {
-  "jid": "SP1-05|283892",
-  "id": "SP1-05",
+  "jid": "SP1-04|283892",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1320,8 +1080,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-05|390389",
-  "id": "SP1-05",
+  "jid": "SP1-04|390389",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1344,8 +1104,8 @@
   "p_3_tiros": 0.6026
  },
  {
-  "jid": "SP1-05|125383",
-  "id": "SP1-05",
+  "jid": "SP1-04|125383",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1368,8 +1128,8 @@
   "p_3_tiros": 0.4674
  },
  {
-  "jid": "SP1-05|417258",
-  "id": "SP1-05",
+  "jid": "SP1-04|417258",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1392,8 +1152,8 @@
   "p_3_tiros": 0.2819
  },
  {
-  "jid": "SP1-05|284699",
-  "id": "SP1-05",
+  "jid": "SP1-04|284699",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1416,8 +1176,8 @@
   "p_3_tiros": 0.0647
  },
  {
-  "jid": "SP1-05|323970",
-  "id": "SP1-05",
+  "jid": "SP1-04|323970",
+  "id": "SP1-04",
   "liga": "LaLiga",
   "fecha": "2026-12-12",
   "hora": "14:00",
@@ -1440,8 +1200,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-06|277206",
-  "id": "SP1-06",
+  "jid": "SP1-05|277206",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1464,8 +1224,8 @@
   "p_3_tiros": 0.6486
  },
  {
-  "jid": "SP1-06|166396",
-  "id": "SP1-06",
+  "jid": "SP1-05|166396",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1488,8 +1248,8 @@
   "p_3_tiros": 0.3485
  },
  {
-  "jid": "SP1-06|297373",
-  "id": "SP1-06",
+  "jid": "SP1-05|297373",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1512,8 +1272,8 @@
   "p_3_tiros": 0.414
  },
  {
-  "jid": "SP1-06|274197",
-  "id": "SP1-06",
+  "jid": "SP1-05|274197",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1536,8 +1296,8 @@
   "p_3_tiros": 0.2998
  },
  {
-  "jid": "SP1-06|149622",
-  "id": "SP1-06",
+  "jid": "SP1-05|149622",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1560,8 +1320,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-06|231618",
-  "id": "SP1-06",
+  "jid": "SP1-05|231618",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1584,8 +1344,8 @@
   "p_3_tiros": 0.2568
  },
  {
-  "jid": "SP1-06|211770",
-  "id": "SP1-06",
+  "jid": "SP1-05|211770",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1608,8 +1368,8 @@
   "p_3_tiros": 0.1603
  },
  {
-  "jid": "SP1-06|16340",
-  "id": "SP1-06",
+  "jid": "SP1-05|16340",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1632,8 +1392,8 @@
   "p_3_tiros": 0.1314
  },
  {
-  "jid": "SP1-06|231603",
-  "id": "SP1-06",
+  "jid": "SP1-05|231603",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1656,8 +1416,8 @@
   "p_3_tiros": 0.045
  },
  {
-  "jid": "SP1-06|165334",
-  "id": "SP1-06",
+  "jid": "SP1-05|165334",
+  "id": "SP1-05",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "07:00",
@@ -1680,8 +1440,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-07|229018",
-  "id": "SP1-07",
+  "jid": "SP1-06|229018",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1704,8 +1464,8 @@
   "p_3_tiros": 0.4946
  },
  {
-  "jid": "SP1-07|341367",
-  "id": "SP1-07",
+  "jid": "SP1-06|341367",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1728,8 +1488,8 @@
   "p_3_tiros": 0.4646
  },
  {
-  "jid": "SP1-07|306263",
-  "id": "SP1-07",
+  "jid": "SP1-06|306263",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1752,8 +1512,8 @@
   "p_3_tiros": 0.403
  },
  {
-  "jid": "SP1-07|213141",
-  "id": "SP1-07",
+  "jid": "SP1-06|213141",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1776,8 +1536,8 @@
   "p_3_tiros": 0.4013
  },
  {
-  "jid": "SP1-07|217319",
-  "id": "SP1-07",
+  "jid": "SP1-06|217319",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1800,8 +1560,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-07|284854",
-  "id": "SP1-07",
+  "jid": "SP1-06|284854",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1824,8 +1584,8 @@
   "p_3_tiros": 0.3614
  },
  {
-  "jid": "SP1-07|218122",
-  "id": "SP1-07",
+  "jid": "SP1-06|218122",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1848,8 +1608,8 @@
   "p_3_tiros": 0.1647
  },
  {
-  "jid": "SP1-07|309838",
-  "id": "SP1-07",
+  "jid": "SP1-06|309838",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1872,8 +1632,8 @@
   "p_3_tiros": 0.1557
  },
  {
-  "jid": "SP1-07|357147",
-  "id": "SP1-07",
+  "jid": "SP1-06|357147",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1896,8 +1656,8 @@
   "p_3_tiros": 0.0795
  },
  {
-  "jid": "SP1-07|196339",
-  "id": "SP1-07",
+  "jid": "SP1-06|196339",
+  "id": "SP1-06",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "11:30",
@@ -1920,8 +1680,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-08|231388",
-  "id": "SP1-08",
+  "jid": "SP1-07|231388",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -1944,8 +1704,8 @@
   "p_3_tiros": 0.8807
  },
  {
-  "jid": "SP1-08|252107",
-  "id": "SP1-08",
+  "jid": "SP1-07|252107",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -1968,8 +1728,8 @@
   "p_3_tiros": 0.6913
  },
  {
-  "jid": "SP1-08|291281",
-  "id": "SP1-08",
+  "jid": "SP1-07|291281",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -1992,8 +1752,8 @@
   "p_3_tiros": 0.5006
  },
  {
-  "jid": "SP1-08|310452",
-  "id": "SP1-08",
+  "jid": "SP1-07|310452",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2016,8 +1776,8 @@
   "p_3_tiros": 0.3795
  },
  {
-  "jid": "SP1-08|134283",
-  "id": "SP1-08",
+  "jid": "SP1-07|134283",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2040,8 +1800,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-08|207288",
-  "id": "SP1-08",
+  "jid": "SP1-07|207288",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2064,8 +1824,8 @@
   "p_3_tiros": 0.4429
  },
  {
-  "jid": "SP1-08|303906",
-  "id": "SP1-08",
+  "jid": "SP1-07|303906",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2088,8 +1848,8 @@
   "p_3_tiros": 0.0972
  },
  {
-  "jid": "SP1-08|178328",
-  "id": "SP1-08",
+  "jid": "SP1-07|178328",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2112,8 +1872,8 @@
   "p_3_tiros": 0.0821
  },
  {
-  "jid": "SP1-08|170154",
-  "id": "SP1-08",
+  "jid": "SP1-07|170154",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2136,8 +1896,8 @@
   "p_3_tiros": 0.0881
  },
  {
-  "jid": "SP1-08|191360",
-  "id": "SP1-08",
+  "jid": "SP1-07|191360",
+  "id": "SP1-07",
   "liga": "LaLiga",
   "fecha": "2026-12-13",
   "hora": "14:00",
@@ -2160,8 +1920,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-09|318773",
-  "id": "SP1-09",
+  "jid": "SP1-08|318773",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2184,8 +1944,8 @@
   "p_3_tiros": 0.4219
  },
  {
-  "jid": "SP1-09|3111255",
-  "id": "SP1-09",
+  "jid": "SP1-08|3111255",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2208,8 +1968,8 @@
   "p_3_tiros": 0.2254
  },
  {
-  "jid": "SP1-09|367946",
-  "id": "SP1-09",
+  "jid": "SP1-08|367946",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2232,8 +1992,8 @@
   "p_3_tiros": 0.2413
  },
  {
-  "jid": "SP1-09|255272",
-  "id": "SP1-09",
+  "jid": "SP1-08|255272",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2256,8 +2016,8 @@
   "p_3_tiros": 0.2267
  },
  {
-  "jid": "SP1-09|307419",
-  "id": "SP1-09",
+  "jid": "SP1-08|307419",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2280,8 +2040,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "SP1-09|138448",
-  "id": "SP1-09",
+  "jid": "SP1-08|138448",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2304,8 +2064,8 @@
   "p_3_tiros": 0.3339
  },
  {
-  "jid": "SP1-09|188391",
-  "id": "SP1-09",
+  "jid": "SP1-08|188391",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2328,8 +2088,8 @@
   "p_3_tiros": 0.0789
  },
  {
-  "jid": "SP1-09|331586",
-  "id": "SP1-09",
+  "jid": "SP1-08|331586",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2352,8 +2112,8 @@
   "p_3_tiros": 0.0838
  },
  {
-  "jid": "SP1-09|297829",
-  "id": "SP1-09",
+  "jid": "SP1-08|297829",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -2376,8 +2136,8 @@
   "p_3_tiros": 0.0568
  },
  {
-  "jid": "SP1-09|144720",
-  "id": "SP1-09",
+  "jid": "SP1-08|144720",
+  "id": "SP1-08",
   "liga": "LaLiga",
   "fecha": "2026-12-14",
   "hora": "14:00",
@@ -34896,488 +34656,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-01|281558",
+  "jid": "UCL-01|287279",
   "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Betis",
-  "lado": "Local",
-  "jugador": "Antony",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.6319,
-  "tiros": 2.7771,
-  "tiros_puerta": 0.9834,
-  "p_tiro_puerta": 0.626,
-  "p_2_tiros_puerta": 0.2581,
-  "p_anota": 0.2253,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.7346,
-  "p_3_tiros": 0.5071
- },
- {
-  "jid": "UCL-01|300912",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Betis",
-  "lado": "Local",
-  "jugador": "Abde Ezzalzouli",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 2.5409,
-  "tiros_puerta": 0.883,
-  "p_tiro_puerta": 0.5864,
-  "p_2_tiros_puerta": 0.2213,
-  "p_anota": 0.2579,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.6931,
-  "p_3_tiros": 0.4543
- },
- {
-  "jid": "UCL-01|143564",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Betis",
-  "lado": "Local",
-  "jugador": "Isco",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 1.7998,
-  "tiros_puerta": 0.7183,
-  "p_tiro_puerta": 0.5124,
-  "p_2_tiros_puerta": 0.1622,
-  "p_anota": 0.2108,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5217,
-  "p_3_tiros": 0.2723
- },
- {
-  "jid": "UCL-01|322908",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Betis",
-  "lado": "Local",
-  "jugador": "Nelson Deossa",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.494,
-  "tiros": 2.0192,
-  "tiros_puerta": 0.4436,
-  "p_tiro_puerta": 0.3583,
-  "p_2_tiros_puerta": 0.0736,
-  "p_anota": 0.1198,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5794,
-  "p_3_tiros": 0.3277
- },
- {
-  "jid": "UCL-01|283892",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Betis",
-  "lado": "Local",
-  "jugador": "Álvaro Valles",
-  "posicion": "Portero",
-  "duda": false,
-  "p_titular": 0.7565,
-  "tiros": null,
-  "tiros_puerta": null,
-  "p_tiro_puerta": null,
-  "p_2_tiros_puerta": null,
-  "p_anota": null,
-  "atajadas": 3.2483,
-  "p_atajadas_mas_2_5": 0.6301,
-  "p_atajadas_mas_3_5": 0.4082,
-  "p_2_tiros": null,
-  "p_3_tiros": null
- },
- {
-  "jid": "UCL-01|337970",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Como",
-  "lado": "Visitante",
-  "jugador": "Nico Paz",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 3.2491,
-  "tiros_puerta": 1.1375,
-  "p_tiro_puerta": 0.6794,
-  "p_2_tiros_puerta": 0.3147,
-  "p_anota": 0.2941,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.802,
-  "p_3_tiros": 0.6018
- },
- {
-  "jid": "UCL-01|262071",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Como",
-  "lado": "Visitante",
-  "jugador": "Tasos Douvikas",
-  "posicion": "Delantero",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 1.9925,
-  "tiros_puerta": 0.9242,
-  "p_tiro_puerta": 0.6031,
-  "p_2_tiros_puerta": 0.2364,
-  "p_anota": 0.3632,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5727,
-  "p_3_tiros": 0.321
- },
- {
-  "jid": "UCL-01|291285",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Como",
-  "lado": "Visitante",
-  "jugador": "Lucas Da Cunha",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 1.3041,
-  "tiros_puerta": 0.4194,
-  "p_tiro_puerta": 0.3426,
-  "p_2_tiros_puerta": 0.0668,
-  "p_anota": 0.1373,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.3694,
-  "p_3_tiros": 0.1511
- },
- {
-  "jid": "UCL-01|311475",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Como",
-  "lado": "Visitante",
-  "jugador": "Martin Baturina",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.6319,
-  "tiros": 1.3,
-  "tiros_puerta": 0.4136,
-  "p_tiro_puerta": 0.3388,
-  "p_2_tiros_puerta": 0.0652,
-  "p_anota": 0.1411,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.368,
-  "p_3_tiros": 0.1502
- },
- {
-  "jid": "UCL-01|214740",
-  "id": "UCL-01",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Betis – Como",
-  "equipo": "Como",
-  "lado": "Visitante",
-  "jugador": "Jean Butez",
-  "posicion": "Portero",
-  "duda": false,
-  "p_titular": 0.6764,
-  "tiros": null,
-  "tiros_puerta": null,
-  "p_tiro_puerta": null,
-  "p_2_tiros_puerta": null,
-  "p_anota": null,
-  "atajadas": 3.4663,
-  "p_atajadas_mas_2_5": 0.6729,
-  "p_atajadas_mas_3_5": 0.4561,
-  "p_2_tiros": null,
-  "p_3_tiros": null
- },
- {
-  "jid": "UCL-02|189717",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Slovan Bratislava",
-  "lado": "Local",
-  "jugador": "Andraz Sporar",
-  "posicion": "Delantero",
-  "duda": false,
-  "p_titular": 0.6319,
-  "tiros": 2.003,
-  "tiros_puerta": 0.9592,
-  "p_tiro_puerta": 0.6168,
-  "p_2_tiros_puerta": 0.2493,
-  "p_anota": 0.1954,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5754,
-  "p_3_tiros": 0.3236
- },
- {
-  "jid": "UCL-02|235045",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Slovan Bratislava",
-  "lado": "Local",
-  "jugador": "Tigran Barseghyan",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.6319,
-  "tiros": 1.7122,
-  "tiros_puerta": 0.6314,
-  "p_tiro_puerta": 0.4682,
-  "p_2_tiros_puerta": 0.1324,
-  "p_anota": 0.1081,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.4969,
-  "p_3_tiros": 0.2502
- },
- {
-  "jid": "UCL-02|360153",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Slovan Bratislava",
-  "lado": "Local",
-  "jugador": "Nino Marcelli",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.6319,
-  "tiros": 1.7716,
-  "tiros_puerta": 0.4864,
-  "p_tiro_puerta": 0.3852,
-  "p_2_tiros_puerta": 0.0861,
-  "p_anota": 0.0901,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.5138,
-  "p_3_tiros": 0.2651
- },
- {
-  "jid": "UCL-02|386509",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Slovan Bratislava",
-  "lado": "Local",
-  "jugador": "Rahim Ibrahim",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.494,
-  "tiros": 1.1759,
-  "tiros_puerta": 0.2795,
-  "p_tiro_puerta": 0.2439,
-  "p_2_tiros_puerta": 0.0325,
-  "p_anota": 0.0557,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.3257,
-  "p_3_tiros": 0.1226
- },
- {
-  "jid": "UCL-02|275486",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Slovan Bratislava",
-  "lado": "Local",
-  "jugador": "Dominik Takac",
-  "posicion": "Portero",
-  "duda": false,
-  "p_titular": 0.6764,
-  "tiros": null,
-  "tiros_puerta": null,
-  "p_tiro_puerta": null,
-  "p_2_tiros_puerta": null,
-  "p_anota": null,
-  "atajadas": 3.4606,
-  "p_atajadas_mas_2_5": 0.6718,
-  "p_atajadas_mas_3_5": 0.4548,
-  "p_2_tiros": null,
-  "p_3_tiros": null
- },
- {
-  "jid": "UCL-02|359420",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Shakhtar Donetsk",
-  "lado": "Visitante",
-  "jugador": "Alisson Santana",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 2.3234,
-  "tiros_puerta": 0.7252,
-  "p_tiro_puerta": 0.5158,
-  "p_2_tiros_puerta": 0.1646,
-  "p_anota": 0.2275,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.6496,
-  "p_3_tiros": 0.4029
- },
- {
-  "jid": "UCL-02|338311",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Shakhtar Donetsk",
-  "lado": "Visitante",
-  "jugador": "Oleh Ocheretko",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 0.9065,
-  "tiros_puerta": 0.2805,
-  "p_tiro_puerta": 0.2446,
-  "p_2_tiros_puerta": 0.0327,
-  "p_anota": 0.093,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.2309,
-  "p_3_tiros": 0.0699
- },
- {
-  "jid": "UCL-02|314851",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Shakhtar Donetsk",
-  "lado": "Visitante",
-  "jugador": "Marlon Gomes",
-  "posicion": "Medio",
-  "duda": false,
-  "p_titular": 0.761,
-  "tiros": 0.8321,
-  "tiros_puerta": 0.2094,
-  "p_tiro_puerta": 0.189,
-  "p_2_tiros_puerta": 0.0191,
-  "p_anota": 0.065,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.2045,
-  "p_3_tiros": 0.0575
- },
- {
-  "jid": "UCL-02|361432",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Shakhtar Donetsk",
-  "lado": "Visitante",
-  "jugador": "Kauã Elias",
-  "posicion": "Delantero",
-  "duda": true,
-  "p_titular": 0.2047,
-  "tiros": 2.3798,
-  "tiros_puerta": 0.7553,
-  "p_tiro_puerta": 0.5301,
-  "p_2_tiros_puerta": 0.1752,
-  "p_anota": 0.244,
-  "atajadas": null,
-  "p_atajadas_mas_2_5": null,
-  "p_atajadas_mas_3_5": null,
-  "p_2_tiros": 0.6614,
-  "p_3_tiros": 0.4164
- },
- {
-  "jid": "UCL-02|276081",
-  "id": "UCL-02",
-  "liga": "Champions League",
-  "fecha": "2026-12-09",
-  "hora": "11:45",
-  "partido": "Slovan Bratislava – Shakhtar Donetsk",
-  "equipo": "Shakhtar Donetsk",
-  "lado": "Visitante",
-  "jugador": "Dmytro Riznyk",
-  "posicion": "Portero",
-  "duda": false,
-  "p_titular": 0.7565,
-  "tiros": null,
-  "tiros_puerta": null,
-  "p_tiro_puerta": null,
-  "p_2_tiros_puerta": null,
-  "p_anota": null,
-  "atajadas": 2.9158,
-  "p_atajadas_mas_2_5": 0.5577,
-  "p_atajadas_mas_3_5": 0.3339,
-  "p_2_tiros": null,
-  "p_3_tiros": null
- },
- {
-  "jid": "UCL-03|287279",
-  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35400,8 +34680,8 @@
   "p_3_tiros": 0.4892
  },
  {
-  "jid": "UCL-03|340252",
-  "id": "UCL-03",
+  "jid": "UCL-01|340252",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35424,8 +34704,8 @@
   "p_3_tiros": 0.3274
  },
  {
-  "jid": "UCL-03|240965",
-  "id": "UCL-03",
+  "jid": "UCL-01|240965",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35448,8 +34728,8 @@
   "p_3_tiros": 0.2381
  },
  {
-  "jid": "UCL-03|103485",
-  "id": "UCL-03",
+  "jid": "UCL-01|103485",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35472,8 +34752,8 @@
   "p_3_tiros": 0.2332
  },
  {
-  "jid": "UCL-03|277313",
-  "id": "UCL-03",
+  "jid": "UCL-01|277313",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35496,8 +34776,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-03|277206",
-  "id": "UCL-03",
+  "jid": "UCL-01|277206",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35520,8 +34800,8 @@
   "p_3_tiros": 0.5106
  },
  {
-  "jid": "UCL-03|166396",
-  "id": "UCL-03",
+  "jid": "UCL-01|166396",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35544,8 +34824,8 @@
   "p_3_tiros": 0.2397
  },
  {
-  "jid": "UCL-03|297373",
-  "id": "UCL-03",
+  "jid": "UCL-01|297373",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35568,8 +34848,8 @@
   "p_3_tiros": 0.2933
  },
  {
-  "jid": "UCL-03|274197",
-  "id": "UCL-03",
+  "jid": "UCL-01|274197",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35592,8 +34872,8 @@
   "p_3_tiros": 0.2016
  },
  {
-  "jid": "UCL-03|149622",
-  "id": "UCL-03",
+  "jid": "UCL-01|149622",
+  "id": "UCL-01",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35616,8 +34896,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-04|231182",
-  "id": "UCL-04",
+  "jid": "UCL-02|231182",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35640,8 +34920,8 @@
   "p_3_tiros": 0.3764
  },
  {
-  "jid": "UCL-04|251400",
-  "id": "UCL-04",
+  "jid": "UCL-02|251400",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35664,8 +34944,8 @@
   "p_3_tiros": 0.4901
  },
  {
-  "jid": "UCL-04|293236",
-  "id": "UCL-04",
+  "jid": "UCL-02|293236",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35688,8 +34968,8 @@
   "p_3_tiros": 0.428
  },
  {
-  "jid": "UCL-04|218522",
-  "id": "UCL-04",
+  "jid": "UCL-02|218522",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35712,8 +34992,8 @@
   "p_3_tiros": 0.2279
  },
  {
-  "jid": "UCL-04|196176",
-  "id": "UCL-04",
+  "jid": "UCL-02|196176",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35736,8 +35016,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-04|231388",
-  "id": "UCL-04",
+  "jid": "UCL-02|231388",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35760,8 +35040,8 @@
   "p_3_tiros": 0.5804
  },
  {
-  "jid": "UCL-04|252107",
-  "id": "UCL-04",
+  "jid": "UCL-02|252107",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35784,8 +35064,8 @@
   "p_3_tiros": 0.3443
  },
  {
-  "jid": "UCL-04|291281",
-  "id": "UCL-04",
+  "jid": "UCL-02|291281",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35808,8 +35088,8 @@
   "p_3_tiros": 0.2008
  },
  {
-  "jid": "UCL-04|310452",
-  "id": "UCL-04",
+  "jid": "UCL-02|310452",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35832,8 +35112,8 @@
   "p_3_tiros": 0.1338
  },
  {
-  "jid": "UCL-04|134283",
-  "id": "UCL-04",
+  "jid": "UCL-02|134283",
+  "id": "UCL-02",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35856,8 +35136,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-05|186381",
-  "id": "UCL-05",
+  "jid": "UCL-03|186381",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35880,8 +35160,8 @@
   "p_3_tiros": 0.5627
  },
  {
-  "jid": "UCL-05|291629",
-  "id": "UCL-05",
+  "jid": "UCL-03|291629",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35904,8 +35184,8 @@
   "p_3_tiros": 0.3667
  },
  {
-  "jid": "UCL-05|290639",
-  "id": "UCL-05",
+  "jid": "UCL-03|290639",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35928,8 +35208,8 @@
   "p_3_tiros": 0.3159
  },
  {
-  "jid": "UCL-05|281122",
-  "id": "UCL-05",
+  "jid": "UCL-03|281122",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35952,8 +35232,8 @@
   "p_3_tiros": 0.2228
  },
  {
-  "jid": "UCL-05|238544",
-  "id": "UCL-05",
+  "jid": "UCL-03|238544",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -35976,8 +35256,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-05|217331",
-  "id": "UCL-05",
+  "jid": "UCL-03|217331",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36000,8 +35280,8 @@
   "p_3_tiros": 0.3676
  },
  {
-  "jid": "UCL-05|362674",
-  "id": "UCL-05",
+  "jid": "UCL-03|362674",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36024,8 +35304,8 @@
   "p_3_tiros": 0.2437
  },
  {
-  "jid": "UCL-05|194748",
-  "id": "UCL-05",
+  "jid": "UCL-03|194748",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36048,8 +35328,8 @@
   "p_3_tiros": 0.1917
  },
  {
-  "jid": "UCL-05|267711",
-  "id": "UCL-05",
+  "jid": "UCL-03|267711",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36072,8 +35352,8 @@
   "p_3_tiros": 0.0296
  },
  {
-  "jid": "UCL-05|181836",
-  "id": "UCL-05",
+  "jid": "UCL-03|181836",
+  "id": "UCL-03",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36096,8 +35376,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-06|318956",
-  "id": "UCL-06",
+  "jid": "UCL-04|318956",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36120,8 +35400,8 @@
   "p_3_tiros": 0.458
  },
  {
-  "jid": "UCL-06|259131",
-  "id": "UCL-06",
+  "jid": "UCL-04|259131",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36144,8 +35424,8 @@
   "p_3_tiros": 0.3812
  },
  {
-  "jid": "UCL-06|340760",
-  "id": "UCL-06",
+  "jid": "UCL-04|340760",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36168,8 +35448,8 @@
   "p_3_tiros": 0.3958
  },
  {
-  "jid": "UCL-06|286853",
-  "id": "UCL-06",
+  "jid": "UCL-04|286853",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36192,8 +35472,8 @@
   "p_3_tiros": 0.2865
  },
  {
-  "jid": "UCL-06|352661",
-  "id": "UCL-06",
+  "jid": "UCL-04|352661",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36216,8 +35496,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-06|276221",
-  "id": "UCL-06",
+  "jid": "UCL-04|276221",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36240,8 +35520,8 @@
   "p_3_tiros": 0.6407
  },
  {
-  "jid": "UCL-06|322813",
-  "id": "UCL-06",
+  "jid": "UCL-04|322813",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36264,8 +35544,8 @@
   "p_3_tiros": 0.2451
  },
  {
-  "jid": "UCL-06|139437",
-  "id": "UCL-06",
+  "jid": "UCL-04|139437",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36288,8 +35568,8 @@
   "p_3_tiros": 0.2136
  },
  {
-  "jid": "UCL-06|306789",
-  "id": "UCL-06",
+  "jid": "UCL-04|306789",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36312,8 +35592,8 @@
   "p_3_tiros": 0.2082
  },
  {
-  "jid": "UCL-06|176948",
-  "id": "UCL-06",
+  "jid": "UCL-04|176948",
+  "id": "UCL-04",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36336,8 +35616,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-07|156898",
-  "id": "UCL-07",
+  "jid": "UCL-05|156898",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36360,8 +35640,8 @@
   "p_3_tiros": 0.5308
  },
  {
-  "jid": "UCL-07|215687",
-  "id": "UCL-07",
+  "jid": "UCL-05|215687",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36384,8 +35664,8 @@
   "p_3_tiros": 0.2844
  },
  {
-  "jid": "UCL-07|233199",
-  "id": "UCL-07",
+  "jid": "UCL-05|233199",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36408,8 +35688,8 @@
   "p_3_tiros": 0.2586
  },
  {
-  "jid": "UCL-07|341720",
-  "id": "UCL-07",
+  "jid": "UCL-05|341720",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36432,8 +35712,8 @@
   "p_3_tiros": 0.2136
  },
  {
-  "jid": "UCL-07|344517",
-  "id": "UCL-07",
+  "jid": "UCL-05|344517",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36456,8 +35736,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-07|235789",
-  "id": "UCL-07",
+  "jid": "UCL-05|235789",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36480,8 +35760,8 @@
   "p_3_tiros": 0.3441
  },
  {
-  "jid": "UCL-07|208353",
-  "id": "UCL-07",
+  "jid": "UCL-05|208353",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36504,8 +35784,8 @@
   "p_3_tiros": 0.1843
  },
  {
-  "jid": "UCL-07|218561",
-  "id": "UCL-07",
+  "jid": "UCL-05|218561",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36528,8 +35808,8 @@
   "p_3_tiros": 0.2318
  },
  {
-  "jid": "UCL-07|205924",
-  "id": "UCL-07",
+  "jid": "UCL-05|205924",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36552,8 +35832,8 @@
   "p_3_tiros": 0.2094
  },
  {
-  "jid": "UCL-07|217655",
-  "id": "UCL-07",
+  "jid": "UCL-05|217655",
+  "id": "UCL-05",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36576,8 +35856,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-08|235662",
-  "id": "UCL-08",
+  "jid": "UCL-06|235662",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36600,8 +35880,8 @@
   "p_3_tiros": 0.4895
  },
  {
-  "jid": "UCL-08|397545",
-  "id": "UCL-08",
+  "jid": "UCL-06|397545",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36624,8 +35904,8 @@
   "p_3_tiros": 0.5125
  },
  {
-  "jid": "UCL-08|303748",
-  "id": "UCL-08",
+  "jid": "UCL-06|303748",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36648,8 +35928,8 @@
   "p_3_tiros": 0.3631
  },
  {
-  "jid": "UCL-08|257206",
-  "id": "UCL-08",
+  "jid": "UCL-06|257206",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36672,8 +35952,8 @@
   "p_3_tiros": 0.3812
  },
  {
-  "jid": "UCL-08|196876",
-  "id": "UCL-08",
+  "jid": "UCL-06|196876",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36696,8 +35976,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-08|364815",
-  "id": "UCL-08",
+  "jid": "UCL-06|364815",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36720,8 +36000,8 @@
   "p_3_tiros": 0.3369
  },
  {
-  "jid": "UCL-08|292268",
-  "id": "UCL-08",
+  "jid": "UCL-06|292268",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36744,8 +36024,8 @@
   "p_3_tiros": 0.2291
  },
  {
-  "jid": "UCL-08|307381",
-  "id": "UCL-08",
+  "jid": "UCL-06|307381",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36768,8 +36048,8 @@
   "p_3_tiros": 0.2125
  },
  {
-  "jid": "UCL-08|373520",
-  "id": "UCL-08",
+  "jid": "UCL-06|373520",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36792,8 +36072,8 @@
   "p_3_tiros": 0.0677
  },
  {
-  "jid": "UCL-08|238903",
-  "id": "UCL-08",
+  "jid": "UCL-06|238903",
+  "id": "UCL-06",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36816,8 +36096,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-09|269136",
-  "id": "UCL-09",
+  "jid": "UCL-07|269136",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36840,8 +36120,8 @@
   "p_3_tiros": 0.4772
  },
  {
-  "jid": "UCL-09|273300",
-  "id": "UCL-09",
+  "jid": "UCL-07|273300",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36864,8 +36144,8 @@
   "p_3_tiros": 0.5921
  },
  {
-  "jid": "UCL-09|336595",
-  "id": "UCL-09",
+  "jid": "UCL-07|336595",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36888,8 +36168,8 @@
   "p_3_tiros": 0.3584
  },
  {
-  "jid": "UCL-09|268951",
-  "id": "UCL-09",
+  "jid": "UCL-07|268951",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36912,8 +36192,8 @@
   "p_3_tiros": 0.2229
  },
  {
-  "jid": "UCL-09|362585",
-  "id": "UCL-09",
+  "jid": "UCL-07|362585",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36936,8 +36216,8 @@
   "p_3_tiros": null
  },
  {
-  "jid": "UCL-09|355971",
-  "id": "UCL-09",
+  "jid": "UCL-07|355971",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36960,8 +36240,8 @@
   "p_3_tiros": 0.1733
  },
  {
-  "jid": "UCL-09|400352",
-  "id": "UCL-09",
+  "jid": "UCL-07|400352",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -36984,8 +36264,8 @@
   "p_3_tiros": 0.2798
  },
  {
-  "jid": "UCL-09|318779",
-  "id": "UCL-09",
+  "jid": "UCL-07|318779",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -37008,8 +36288,8 @@
   "p_3_tiros": 0.1416
  },
  {
-  "jid": "UCL-09|123683",
-  "id": "UCL-09",
+  "jid": "UCL-07|123683",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
@@ -37032,8 +36312,8 @@
   "p_3_tiros": 0.0656
  },
  {
-  "jid": "UCL-09|257267",
-  "id": "UCL-09",
+  "jid": "UCL-07|257267",
+  "id": "UCL-07",
   "liga": "Champions League",
   "fecha": "2026-12-09",
   "hora": "14:00",
