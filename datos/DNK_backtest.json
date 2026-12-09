@@ -1,0 +1,11 @@
+{
+ "liga": "DNK",
+ "fecha": "2026-12-08",
+ "partidos": 292,
+ "rps_base": 0.231,
+ "rps_modelo": 0.2145,
+ "rps_mercado": 0.2083,
+ "sim_apuestas": 188,
+ "sim_rendimiento": -0.1803,
+ "sim_peor_racha": -38.6
+}

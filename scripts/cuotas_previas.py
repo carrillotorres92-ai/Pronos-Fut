@@ -46,7 +46,7 @@ from stat_models import W_TOTALS, calibrar, w_market
 import alineaciones as AL
 
 JUG_LIGAS = ("E0", "SP1", "I1", "D1", "F1", "N1", "P1", "MEX", "USA", "UCL", "UEL", "UECL", "SAU",
-             "T1", "B1", "AUT", "BRA", "ARG")
+             "T1", "B1", "AUT", "BRA", "ARG", "G1", "DNK")
 
 
 def _mk(lam, mu):

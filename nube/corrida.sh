@@ -18,7 +18,7 @@ HOY=$(TZ=America/Mexico_City date +%F)
 AYER=$(TZ=America/Mexico_City date -d "$HOY -1 day" +%F)
 HORA=$(TZ=America/Mexico_City date +%H)
 DOW=$(TZ=America/Mexico_City date +%u)   # 1 = lunes
-LIGAS="MEX SP1 E0 I1 D1 D2 F1 N1 P1 T1 AUT B1 NOR USA BRA ARG SAU UCL UEL UECL CDR CRB UNL CNL"
+LIGAS="MEX SP1 E0 I1 D1 D2 F1 N1 P1 T1 AUT B1 NOR G1 DNK USA BRA ARG SAU UCL UEL UECL CDR CRB UNL CNL"
 R="python3 $NUBE/https_run.py"
 
 fase="${1:-}"; shift || true
