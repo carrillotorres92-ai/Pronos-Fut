@@ -1,0 +1,11 @@
+{
+ "liga": "I2",
+ "fecha": "2026-12-08",
+ "partidos": 151,
+ "rps_base": 0.2216,
+ "rps_modelo": 0.2172,
+ "rps_mercado": 0.2096,
+ "sim_apuestas": 84,
+ "sim_rendimiento": -0.2882,
+ "sim_peor_racha": -31.4
+}

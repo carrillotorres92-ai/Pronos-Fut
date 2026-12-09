@@ -1,0 +1,11 @@
+{
+ "liga": "E1",
+ "fecha": "2026-12-08",
+ "partidos": 232,
+ "rps_base": 0.2278,
+ "rps_modelo": 0.2251,
+ "rps_mercado": 0.2148,
+ "sim_apuestas": 164,
+ "sim_rendimiento": -0.0109,
+ "sim_peor_racha": -24.1
+}

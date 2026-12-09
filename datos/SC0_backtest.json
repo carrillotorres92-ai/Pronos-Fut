@@ -1,0 +1,11 @@
+{
+ "liga": "SC0",
+ "fecha": "2026-12-08",
+ "partidos": 328,
+ "rps_base": 0.2325,
+ "rps_modelo": 0.2006,
+ "rps_mercado": 0.1969,
+ "sim_apuestas": 192,
+ "sim_rendimiento": -0.176,
+ "sim_peor_racha": -37.4
+}

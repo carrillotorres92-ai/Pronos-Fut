@@ -1,0 +1,11 @@
+{
+ "liga": "F2",
+ "fecha": "2026-12-08",
+ "partidos": 420,
+ "rps_base": 0.2298,
+ "rps_modelo": 0.2226,
+ "rps_mercado": 0.2122,
+ "sim_apuestas": 293,
+ "sim_rendimiento": -0.215,
+ "sim_peor_racha": -66.4
+}
