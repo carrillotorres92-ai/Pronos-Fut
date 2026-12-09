@@ -104,6 +104,38 @@
   "fecha": "2026-12-04"
  },
  {
+  "liga": "Superliga de Grecia",
+  "rps_base": 0.2288,
+  "rps_modelo": 0.1829,
+  "rps_mercado": 0.1745,
+  "partidos": 322,
+  "fecha": "2026-12-08"
+ },
+ {
+  "liga": "Championship",
+  "rps_base": 0.2278,
+  "rps_modelo": 0.2251,
+  "rps_mercado": 0.2148,
+  "partidos": 232,
+  "fecha": "2026-12-08"
+ },
+ {
+  "liga": "League One",
+  "rps_base": 0.2245,
+  "rps_modelo": 0.2161,
+  "rps_mercado": 0.2125,
+  "partidos": 199,
+  "fecha": "2026-12-08"
+ },
+ {
+  "liga": "League Two",
+  "rps_base": 0.2146,
+  "rps_modelo": 0.2156,
+  "rps_mercado": 0.2123,
+  "partidos": 208,
+  "fecha": "2026-12-08"
+ },
+ {
   "liga": "MLS",
   "rps_base": 0.2264,
   "rps_modelo": 0.2196,
@@ -166,5 +198,13 @@
   "rps_mercado": null,
   "partidos": 265,
   "fecha": "2026-12-06"
+ },
+ {
+  "liga": "Copa Italia",
+  "rps_base": 0.1918,
+  "rps_modelo": 0.1689,
+  "rps_mercado": null,
+  "partidos": 85,
+  "fecha": "2026-12-08"
  }
 ]
