@@ -547,8 +547,11 @@ asset y actualizar `datasets/analisis.source.url` con `if_version`.
 ## Archivos del dashboard en partes (19-nov-2026)
 
 claude.ai no podía revisar los archivos grandes del artefacto y no dejaba compartirlo públicamente. Por eso
-`mercados.json` se sube en 8 partes (`mercados_1..8.json`) y `logos.json` en 3 (`logos_1..3.json`), cada una de menos
-de 1 MB. Las escribe `scripts/partes.py`, que se llama desde `dashboard_export.py`, `cuotas_previas.py` y `logos.py`.
+`mercados.json` se sube en 12 partes (`mercados_1..12.json`, desde el 9-dic-2026; antes 8) y `logos.json` en 3
+(`logos_1..3.json`), cada una de menos de 1 MB. Desde el 9-dic-2026 también `jugadores.json` (`jugadores_1..2`, dashboard
+de fútbol) y `evaluados.json` (`evaluados_1..2`, dashboard de evaluación) van en 2 partes seguidas, unidas con
+`dash.calc('jugadores')` y `dash.calc('evaluados')`. Las escribe `scripts/partes.py`, que se llama desde
+`dashboard_export.py`, `cuotas_previas.py`, `logos.py` y al final de la fase `futbol_final` de `nube/corrida.sh`.
 La página las une con `dash.calc('mercados')` y `dash.calc('logos')`, así que ya no existen los datasets "mercados"
 ni "logos". Los archivos completos se siguen escribiendo para los scripts locales, pero nunca se suben. Las tareas
 programadas borran el archivo que reemplazan.

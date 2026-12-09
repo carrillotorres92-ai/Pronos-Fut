@@ -151,8 +151,8 @@ Para cada dashboard:
 
 | Dashboard | carpeta | registro | clave | datasets |
 |---|---|---|---|---|
-| Fútbol | `datos/dashboard` | `datos/ultimas_subidas.json` | `dashboard` | partidos marcadores fiabilidad rendimiento mercados_1 … mercados_8 jugadores posiciones calibracion metricas tarjetas recomendaciones analisis dia semana |
-| Evaluación | `datos/dashboard` | `datos/ultimas_subidas.json` | `evaluacion` | evaluados evaluacion_jugadores |
+| Fútbol | `datos/dashboard` | `datos/ultimas_subidas.json` | `dashboard` | partidos marcadores fiabilidad rendimiento mercados_1 … mercados_12 jugadores_1 jugadores_2 posiciones calibracion metricas tarjetas recomendaciones analisis dia semana |
+| Evaluación | `datos/dashboard` | `datos/ultimas_subidas.json` | `evaluacion` | evaluados_1 evaluados_2 evaluacion_jugadores |
 | Deportes | `../pronos-deportes/dashboard_datos` | `../pronos-deportes/ultimas_subidas.json` | `deportes` | juegos_1 juegos_2 analisis_1 analisis_2 mercados_1 … mercados_12 ligas margenes totales ranking victorias temporadas abridores posiciones calibracion fiabilidad dia semana |
 
 Nunca subas `mercados.json`, `juegos.json` ni `analisis.json` de deportes completos, ni `logos*.json`.

@@ -71,6 +71,8 @@ E
       a=""; [ "$s" = tarjetas ] && a="--dashboard"
       python3 scripts/$s.py $a > "$TMP/$s.log" 2>&1 && echo "ok $s" || { echo "FALLÓ $s"; tail -5 "$TMP/$s.log"; }
     done
+    # 9-dic-2026: partes < 1 MB de mercados (12), jugadores (2) y evaluados (2) para los dashboards
+    python3 scripts/partes.py mercados jugadores evaluados | grep -i aviso || true
     ;;
   resultados)        # Día anterior siempre; Semana anterior si es lunes. $1 = carpeta de picks del Cuaderno
     cd "$FUT"; picks="${1:-$TMP/picks_vacio}"; mkdir -p "$picks"

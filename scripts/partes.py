@@ -10,7 +10,8 @@ solo para subir. N es fijo porque la página declara las partes por nombre: si u
 import json
 from pathlib import Path
 
-PARTES = {"mercados": 8, "logos": 3}
+# 9-dic-2026: con las ligas nuevas mercados pasó de 8 MB y jugadores/evaluados de 1 MB; el usuario pidió partirlos más.
+PARTES = {"mercados": 12, "logos": 3, "jugadores": 2, "evaluados": 2}
 LIMITE = 1_000_000
 
 
@@ -19,7 +20,10 @@ def escribir_partes(nombre: str, filas: list, carpeta: Path, clave=None) -> list
     id del partido) van a la misma parte, repartidas por orden de aparición para que queden parejas."""
     n = PARTES[nombre]
     grupos: list[list] = [[] for _ in range(n)]
-    if clave is None:
+    if clave == "bloques":  # partes seguidas: al unirlas en la página queda el mismo orden del archivo
+        t = -(-len(filas) // n)
+        grupos = [filas[i * t:(i + 1) * t] for i in range(n)]
+    elif clave is None:
         for i, r in enumerate(filas):
             grupos[i % n].append(r)
     else:
@@ -47,9 +51,10 @@ def partir_archivo(nombre: str, carpeta: Path, clave=None) -> list[Path]:
 
 if __name__ == "__main__":
     import sys
-    from fd_common import DATA_DIR
-    d = DATA_DIR / "dashboard"
-    for nom, cl in (("mercados", "id"), ("logos", None)):
+    d = Path(__file__).resolve().parents[1] / "datos" / "dashboard"  # la tarea exporta con --out datos/dashboard
+    for nom, cl in (("mercados", "id"), ("jugadores", "bloques"), ("evaluados", "bloques"), ("logos", None)):
+        if not (d / f"{nom}.json").exists():
+            continue
         if len(sys.argv) > 1 and nom not in sys.argv[1:]:
             continue
         for p in partir_archivo(nom, d, cl):

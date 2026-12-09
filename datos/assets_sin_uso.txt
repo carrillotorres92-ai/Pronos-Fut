@@ -567,3 +567,13 @@
 2026-12-09T14:38:14Z	deportes	79249d45-e866-4a94-8f27-f5ee6f068b06	c3a61073dba61ad4626b1b40b447e5b5	temporadas.json
 2026-12-09T14:38:14Z	deportes	79249d45-e866-4a94-8f27-f5ee6f068b06	15247bf63833e807636f921c2e538b95	posiciones.json
 2026-12-09T14:38:14Z	deportes	79249d45-e866-4a94-8f27-f5ee6f068b06	cd761a3fbe4c2d55c190fc4b18f947a6	dia.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	b64e299d367817265848cc8475cd5ace	mercados_1.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	69f740b319f4eb168b2ab921c73026d7	mercados_2.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	2950c651e712892a2dfaf18d42ccd2ef	mercados_3.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	8d0284ecae86d2856da1153d55373c7d	mercados_4.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	fa7557fdef694d800a15e0c0d41f30e5	mercados_5.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	449f1ea7c95fd6c9b5ef6b67c5c48a74	mercados_6.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	afd1029317e27f176f010c4411475d7f	mercados_7.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	ffad40dbf10a36ae109d22a2b760bb0e	mercados_8.json
+2026-12-09T14:50:19Z	dashboard	4bc07ada-df69-40c1-98fa-4b5a4f7bc1c6	7f6364b77933cc536f17c5186208c710	jugadores_1.json
+2026-12-09T14:50:19Z	evaluacion	240ea61c-0998-4c8f-bffd-c9a1e7a66130	1db45ab45c49ebe91e447a7a4e28cfca	evaluados_1.json
