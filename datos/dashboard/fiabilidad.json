@@ -160,14 +160,6 @@
   "fecha": "2026-12-06"
  },
  {
-  "liga": "Champions League",
-  "rps_base": 0.2377,
-  "rps_modelo": 0.1961,
-  "rps_mercado": null,
-  "partidos": 466,
-  "fecha": "2026-12-08"
- },
- {
   "liga": "Europa League",
   "rps_base": 0.2337,
   "rps_modelo": 0.2112,

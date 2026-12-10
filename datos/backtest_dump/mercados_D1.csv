@@ -12175,715 +12175,1433 @@ D1,2026-11-22 00:00:00,Werder Bremen,Hamburg,htft:2/X,Descanso/final,0.06451,0.0
 D1,2026-11-22 00:00:00,Werder Bremen,Hamburg,htft:2/1,Descanso/final,0.05069,0.03206,0,0
 D1,2026-11-22 00:00:00,Werder Bremen,Hamburg,htft:1/X,Descanso/final,0.03666,0.0511,0,0
 D1,2026-11-22 00:00:00,Werder Bremen,Hamburg,htft:1/2,Descanso/final,0.01355,0.02705,0,0
-D1,2026-11-27,Werder Bremen,M'gladbach,goles_mas:1.5,Goles,0.83327,0.82837,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,goles_menos:1.5,Goles,0.16673,0.17163,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,goles_mas:2.5,Goles,0.62055,0.625,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,goles_menos:2.5,Goles,0.37945,0.375,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,goles_mas:3.5,Goles,0.39797,0.42956,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,goles_menos:3.5,Goles,0.60203,0.57044,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,btts_si,Ambos marcan,0.61533,0.59921,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,btts_no,Ambos marcan,0.38467,0.40079,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_mas:0.5,1er tiempo,0.74842,0.77458,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_menos:0.5,1er tiempo,0.25158,0.22542,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_mas:1.5,1er tiempo,0.40515,0.44191,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_menos:1.5,1er tiempo,0.59485,0.55809,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,tap_mas:8.5,Tiros a puerta,0.63509,0.60675,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,tap_menos:8.5,Tiros a puerta,0.36491,0.39325,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,tap_mas:9.5,Tiros a puerta,0.51831,0.49156,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,tap_menos:9.5,Tiros a puerta,0.48169,0.50844,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,tap_mas:10.5,Tiros a puerta,0.39455,0.36544,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,tap_menos:10.5,Tiros a puerta,0.60545,0.63456,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,cor_mas:9.5,Córners,0.50324,0.51936,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,cor_menos:9.5,Córners,0.49676,0.48064,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,cor_mas:10.5,Córners,0.38769,0.4002,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,cor_menos:10.5,Córners,0.61231,0.5998,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,cor_mas:11.5,Córners,0.28942,0.30089,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,cor_menos:11.5,Córners,0.71058,0.69911,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ama_mas:3.5,Amarillas,0.54493,0.54618,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ama_menos:3.5,Amarillas,0.45507,0.45382,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ama_mas:4.5,Amarillas,0.35014,0.35154,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ama_menos:4.5,Amarillas,0.64986,0.64846,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ama_mas:5.5,Amarillas,0.20259,0.20655,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ama_menos:5.5,Amarillas,0.79741,0.79345,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_l:-1.5,Hándicap,0.32066,0.25893,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_v:+1.5,Hándicap,0.67934,0.74107,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_l:+1.5,Hándicap,0.90781,0.84028,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_v:-1.5,Hándicap,0.09219,0.15972,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_l:-2.5,Hándicap,0.15373,0.12401,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_v:+2.5,Hándicap,0.84627,0.87599,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_l:+2.5,Hándicap,0.97027,0.92857,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,hc_v:-2.5,Hándicap,0.02973,0.07143,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gl_mas:0.5,Goles por equipo,0.86351,0.80159,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gl_menos:0.5,Goles por equipo,0.13649,0.19841,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gl_mas:1.5,Goles por equipo,0.58959,0.5119,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gl_menos:1.5,Goles por equipo,0.41041,0.4881,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gl_mas:2.5,Goles por equipo,0.31699,0.2748,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gl_menos:2.5,Goles por equipo,0.68301,0.7252,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gv_mas:0.5,Goles por equipo,0.70659,0.74405,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gv_menos:0.5,Goles por equipo,0.29341,0.25595,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gv_mas:1.5,Goles por equipo,0.3452,0.4127,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gv_menos:1.5,Goles por equipo,0.6548,0.5873,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gv_mas:2.5,Goles por equipo,0.1252,0.19742,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gv_menos:2.5,Goles por equipo,0.8748,0.80258,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gana_cero_1,Goles por equipo,0.24775,0.20238,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,gana_cero_2,Goles por equipo,0.09083,0.14484,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,par,Goles,0.51272,0.54663,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,impar,Goles,0.48728,0.45337,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:1-1,Marcador exacto,0.10507,0.10417,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:2-1,Marcador exacto,0.09863,0.07143,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:2-0,Marcador exacto,0.07937,0.06151,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:1-0,Marcador exacto,0.07675,0.05952,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:3-1,Marcador exacto,0.06442,0.06151,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:2-2,Marcador exacto,0.06137,0.06448,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:1-2,Marcador exacto,0.05819,0.06448,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,ms:3-0,Marcador exacto,0.05184,0.03175,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_1,1er tiempo,0.30012,0.35452,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_X,1er tiempo,0.41271,0.35948,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,1t_2,1er tiempo,0.28717,0.286,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,2t_mas:0.5,2º tiempo,0.84694,0.83813,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,2t_menos:0.5,2º tiempo,0.15306,0.16187,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,2t_mas:1.5,2º tiempo,0.55754,0.53923,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,2t_menos:1.5,2º tiempo,0.44246,0.46077,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:1/1,Descanso/final,0.25795,0.27706,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:X/1,Descanso/final,0.22136,0.11917,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:2/2,Descanso/final,0.15625,0.2006,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:X/X,Descanso/final,0.11793,0.14598,1,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:X/2,Descanso/final,0.07343,0.09434,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:2/X,Descanso/final,0.06959,0.05362,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:2/1,Descanso/final,0.06133,0.03178,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:1/X,Descanso/final,0.03154,0.05065,0,1
-D1,2026-11-27,Werder Bremen,M'gladbach,htft:1/2,Descanso/final,0.01062,0.02681,0,1
-D1,2026-11-28,Paderborn,Schalke 04,goles_mas:1.5,Goles,0.81577,0.82837,1,1
-D1,2026-11-28,Paderborn,Schalke 04,goles_menos:1.5,Goles,0.18423,0.17163,0,1
-D1,2026-11-28,Paderborn,Schalke 04,goles_mas:2.5,Goles,0.59247,0.625,1,1
-D1,2026-11-28,Paderborn,Schalke 04,goles_menos:2.5,Goles,0.40753,0.375,0,1
-D1,2026-11-28,Paderborn,Schalke 04,goles_mas:3.5,Goles,0.36862,0.42956,1,1
-D1,2026-11-28,Paderborn,Schalke 04,goles_menos:3.5,Goles,0.63138,0.57044,0,1
-D1,2026-11-28,Paderborn,Schalke 04,btts_si,Ambos marcan,0.6169,0.59921,1,1
-D1,2026-11-28,Paderborn,Schalke 04,btts_no,Ambos marcan,0.3831,0.40079,0,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_mas:0.5,1er tiempo,0.78001,0.77458,1,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_menos:0.5,1er tiempo,0.21999,0.22542,0,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_mas:1.5,1er tiempo,0.4489,0.44191,1,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_menos:1.5,1er tiempo,0.5511,0.55809,0,1
-D1,2026-11-28,Paderborn,Schalke 04,tap_mas:8.5,Tiros a puerta,0.58148,0.60675,1,1
-D1,2026-11-28,Paderborn,Schalke 04,tap_menos:8.5,Tiros a puerta,0.41852,0.39325,0,1
-D1,2026-11-28,Paderborn,Schalke 04,tap_mas:9.5,Tiros a puerta,0.46167,0.49156,1,1
-D1,2026-11-28,Paderborn,Schalke 04,tap_menos:9.5,Tiros a puerta,0.53833,0.50844,0,1
-D1,2026-11-28,Paderborn,Schalke 04,tap_mas:10.5,Tiros a puerta,0.34022,0.36544,1,1
-D1,2026-11-28,Paderborn,Schalke 04,tap_menos:10.5,Tiros a puerta,0.65978,0.63456,0,1
-D1,2026-11-28,Paderborn,Schalke 04,cor_mas:9.5,Córners,0.51281,0.51936,0,1
-D1,2026-11-28,Paderborn,Schalke 04,cor_menos:9.5,Córners,0.48719,0.48064,1,1
-D1,2026-11-28,Paderborn,Schalke 04,cor_mas:10.5,Córners,0.39691,0.4002,0,1
-D1,2026-11-28,Paderborn,Schalke 04,cor_menos:10.5,Córners,0.60309,0.5998,1,1
-D1,2026-11-28,Paderborn,Schalke 04,cor_mas:11.5,Córners,0.29768,0.30089,0,1
-D1,2026-11-28,Paderborn,Schalke 04,cor_menos:11.5,Córners,0.70232,0.69911,1,1
-D1,2026-11-28,Paderborn,Schalke 04,ama_mas:3.5,Amarillas,0.45418,0.54618,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ama_menos:3.5,Amarillas,0.54582,0.45382,1,1
-D1,2026-11-28,Paderborn,Schalke 04,ama_mas:4.5,Amarillas,0.27414,0.35154,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ama_menos:4.5,Amarillas,0.72586,0.64846,1,1
-D1,2026-11-28,Paderborn,Schalke 04,ama_mas:5.5,Amarillas,0.15127,0.20655,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ama_menos:5.5,Amarillas,0.84873,0.79345,1,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_l:-1.5,Hándicap,0.21452,0.25893,1,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_v:+1.5,Hándicap,0.78548,0.74107,0,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_l:+1.5,Hándicap,0.86267,0.84028,1,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_v:-1.5,Hándicap,0.13733,0.15972,0,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_l:-2.5,Hándicap,0.08974,0.12401,1,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_v:+2.5,Hándicap,0.91026,0.87599,0,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_l:+2.5,Hándicap,0.95015,0.92857,1,1
-D1,2026-11-28,Paderborn,Schalke 04,hc_v:-2.5,Hándicap,0.04985,0.07143,0,1
-D1,2026-11-28,Paderborn,Schalke 04,dnb_1,Empate no válido,0.57916,0.57011,1,1
-D1,2026-11-28,Paderborn,Schalke 04,dnb_2,Empate no válido,0.42084,0.42989,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gl_mas:0.5,Goles por equipo,0.81113,0.80159,1,1
-D1,2026-11-28,Paderborn,Schalke 04,gl_menos:0.5,Goles por equipo,0.18887,0.19841,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gl_mas:1.5,Goles por equipo,0.48831,0.5119,1,1
-D1,2026-11-28,Paderborn,Schalke 04,gl_menos:1.5,Goles por equipo,0.51169,0.4881,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gl_mas:2.5,Goles por equipo,0.22545,0.2748,1,1
-D1,2026-11-28,Paderborn,Schalke 04,gl_menos:2.5,Goles por equipo,0.77455,0.7252,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gv_mas:0.5,Goles por equipo,0.75595,0.74405,1,1
-D1,2026-11-28,Paderborn,Schalke 04,gv_menos:0.5,Goles por equipo,0.24405,0.25595,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gv_mas:1.5,Goles por equipo,0.404,0.4127,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gv_menos:1.5,Goles por equipo,0.596,0.5873,1,1
-D1,2026-11-28,Paderborn,Schalke 04,gv_mas:2.5,Goles por equipo,0.16166,0.19742,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gv_menos:2.5,Goles por equipo,0.83834,0.80258,1,1
-D1,2026-11-28,Paderborn,Schalke 04,gana_cero_1,Goles por equipo,0.18391,0.20238,0,1
-D1,2026-11-28,Paderborn,Schalke 04,gana_cero_2,Goles por equipo,0.12873,0.14484,0,1
-D1,2026-11-28,Paderborn,Schalke 04,par,Goles,0.53926,0.54663,0,1
-D1,2026-11-28,Paderborn,Schalke 04,impar,Goles,0.46074,0.45337,1,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:1-1,Marcador exacto,0.13355,0.10417,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:2-1,Marcador exacto,0.08595,0.07143,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:2-2,Marcador exacto,0.07502,0.06448,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:1-2,Marcador exacto,0.07087,0.06448,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:1-0,Marcador exacto,0.06902,0.05952,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:2-0,Marcador exacto,0.06091,0.06151,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:0-0,Marcador exacto,0.06013,0.05357,0,1
-D1,2026-11-28,Paderborn,Schalke 04,ms:0-1,Marcador exacto,0.05628,0.05853,0,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_1,1er tiempo,0.48276,0.35452,1,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_X,1er tiempo,0.33998,0.35948,0,1
-D1,2026-11-28,Paderborn,Schalke 04,1t_2,1er tiempo,0.17726,0.286,0,1
-D1,2026-11-28,Paderborn,Schalke 04,2t_mas:0.5,2º tiempo,0.81529,0.83813,1,1
-D1,2026-11-28,Paderborn,Schalke 04,2t_menos:0.5,2º tiempo,0.18471,0.16187,0,1
-D1,2026-11-28,Paderborn,Schalke 04,2t_mas:1.5,2º tiempo,0.50292,0.53923,1,1
-D1,2026-11-28,Paderborn,Schalke 04,2t_menos:1.5,2º tiempo,0.49708,0.46077,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:1/1,Descanso/final,0.34557,0.27706,1,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:2/2,Descanso/final,0.14231,0.2006,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:X/2,Descanso/final,0.13739,0.09434,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:X/X,Descanso/final,0.12196,0.14598,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:1/X,Descanso/final,0.08979,0.05065,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:X/1,Descanso/final,0.08062,0.11917,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:1/2,Descanso/final,0.0474,0.02681,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:2/X,Descanso/final,0.02609,0.05362,0,1
-D1,2026-11-28,Paderborn,Schalke 04,htft:2/1,Descanso/final,0.00887,0.03178,0,1
-D1,2026-11-28,FC Koln,Elversberg,goles_mas:1.5,Goles,0.81337,0.82837,1,1
-D1,2026-11-28,FC Koln,Elversberg,goles_menos:1.5,Goles,0.18663,0.17163,0,1
-D1,2026-11-28,FC Koln,Elversberg,goles_mas:2.5,Goles,0.58874,0.625,1,1
-D1,2026-11-28,FC Koln,Elversberg,goles_menos:2.5,Goles,0.41126,0.375,0,1
-D1,2026-11-28,FC Koln,Elversberg,goles_mas:3.5,Goles,0.3648,0.42956,1,1
-D1,2026-11-28,FC Koln,Elversberg,goles_menos:3.5,Goles,0.6352,0.57044,0,1
-D1,2026-11-28,FC Koln,Elversberg,btts_si,Ambos marcan,0.61554,0.59921,0,1
-D1,2026-11-28,FC Koln,Elversberg,btts_no,Ambos marcan,0.38446,0.40079,1,1
-D1,2026-11-28,FC Koln,Elversberg,1t_mas:0.5,1er tiempo,0.72461,0.77458,1,1
-D1,2026-11-28,FC Koln,Elversberg,1t_menos:0.5,1er tiempo,0.27539,0.22542,0,1
-D1,2026-11-28,FC Koln,Elversberg,1t_mas:1.5,1er tiempo,0.37802,0.44191,1,1
-D1,2026-11-28,FC Koln,Elversberg,1t_menos:1.5,1er tiempo,0.62198,0.55809,0,1
-D1,2026-11-28,FC Koln,Elversberg,tap_mas:8.5,Tiros a puerta,0.58851,0.60675,1,1
-D1,2026-11-28,FC Koln,Elversberg,tap_menos:8.5,Tiros a puerta,0.41149,0.39325,0,1
-D1,2026-11-28,FC Koln,Elversberg,tap_mas:9.5,Tiros a puerta,0.46875,0.49156,1,1
-D1,2026-11-28,FC Koln,Elversberg,tap_menos:9.5,Tiros a puerta,0.53125,0.50844,0,1
-D1,2026-11-28,FC Koln,Elversberg,tap_mas:10.5,Tiros a puerta,0.34668,0.36544,1,1
-D1,2026-11-28,FC Koln,Elversberg,tap_menos:10.5,Tiros a puerta,0.65332,0.63456,0,1
-D1,2026-11-28,FC Koln,Elversberg,cor_mas:9.5,Córners,0.5777,0.51936,1,1
-D1,2026-11-28,FC Koln,Elversberg,cor_menos:9.5,Córners,0.4223,0.48064,0,1
-D1,2026-11-28,FC Koln,Elversberg,cor_mas:10.5,Córners,0.46384,0.4002,1,1
-D1,2026-11-28,FC Koln,Elversberg,cor_menos:10.5,Córners,0.53616,0.5998,0,1
-D1,2026-11-28,FC Koln,Elversberg,cor_mas:11.5,Córners,0.36174,0.30089,1,1
-D1,2026-11-28,FC Koln,Elversberg,cor_menos:11.5,Córners,0.63826,0.69911,0,1
-D1,2026-11-28,FC Koln,Elversberg,ama_mas:3.5,Amarillas,0.55807,0.54618,0,1
-D1,2026-11-28,FC Koln,Elversberg,ama_menos:3.5,Amarillas,0.44193,0.45382,1,1
-D1,2026-11-28,FC Koln,Elversberg,ama_mas:4.5,Amarillas,0.36317,0.35154,0,1
-D1,2026-11-28,FC Koln,Elversberg,ama_menos:4.5,Amarillas,0.63683,0.64846,1,1
-D1,2026-11-28,FC Koln,Elversberg,ama_mas:5.5,Amarillas,0.21292,0.20655,0,1
-D1,2026-11-28,FC Koln,Elversberg,ama_menos:5.5,Amarillas,0.78708,0.79345,1,1
-D1,2026-11-28,FC Koln,Elversberg,hc_l:-1.5,Hándicap,0.20114,0.25893,1,1
-D1,2026-11-28,FC Koln,Elversberg,hc_v:+1.5,Hándicap,0.79886,0.74107,0,1
-D1,2026-11-28,FC Koln,Elversberg,hc_l:+1.5,Hándicap,0.84011,0.84028,1,1
-D1,2026-11-28,FC Koln,Elversberg,hc_v:-1.5,Hándicap,0.15989,0.15972,0,1
-D1,2026-11-28,FC Koln,Elversberg,hc_l:-2.5,Hándicap,0.08243,0.12401,1,1
-D1,2026-11-28,FC Koln,Elversberg,hc_v:+2.5,Hándicap,0.91757,0.87599,0,1
-D1,2026-11-28,FC Koln,Elversberg,hc_l:+2.5,Hándicap,0.94105,0.92857,1,1
-D1,2026-11-28,FC Koln,Elversberg,hc_v:-2.5,Hándicap,0.05895,0.07143,0,1
-D1,2026-11-28,FC Koln,Elversberg,dnb_1,Empate no válido,0.53373,0.57011,1,1
-D1,2026-11-28,FC Koln,Elversberg,dnb_2,Empate no válido,0.46627,0.42989,0,1
-D1,2026-11-28,FC Koln,Elversberg,gl_mas:0.5,Goles por equipo,0.79536,0.80159,1,1
-D1,2026-11-28,FC Koln,Elversberg,gl_menos:0.5,Goles por equipo,0.20464,0.19841,0,1
-D1,2026-11-28,FC Koln,Elversberg,gl_mas:1.5,Goles por equipo,0.46814,0.5119,1,1
-D1,2026-11-28,FC Koln,Elversberg,gl_menos:1.5,Goles por equipo,0.53186,0.4881,0,1
-D1,2026-11-28,FC Koln,Elversberg,gl_mas:2.5,Goles por equipo,0.21189,0.2748,1,1
-D1,2026-11-28,FC Koln,Elversberg,gl_menos:2.5,Goles por equipo,0.78811,0.7252,0,1
-D1,2026-11-28,FC Koln,Elversberg,gv_mas:0.5,Goles por equipo,0.76899,0.74405,0,1
-D1,2026-11-28,FC Koln,Elversberg,gv_menos:0.5,Goles por equipo,0.23101,0.25595,1,1
-D1,2026-11-28,FC Koln,Elversberg,gv_mas:1.5,Goles por equipo,0.42757,0.4127,0,1
-D1,2026-11-28,FC Koln,Elversberg,gv_menos:1.5,Goles por equipo,0.57243,0.5873,1,1
-D1,2026-11-28,FC Koln,Elversberg,gv_mas:2.5,Goles por equipo,0.17859,0.19742,0,1
-D1,2026-11-28,FC Koln,Elversberg,gv_menos:2.5,Goles por equipo,0.82141,0.80258,1,1
-D1,2026-11-28,FC Koln,Elversberg,gana_cero_1,Goles por equipo,0.17559,0.20238,1,1
-D1,2026-11-28,FC Koln,Elversberg,gana_cero_2,Goles por equipo,0.14923,0.14484,0,1
-D1,2026-11-28,FC Koln,Elversberg,par,Goles,0.52132,0.54663,0,1
-D1,2026-11-28,FC Koln,Elversberg,impar,Goles,0.47868,0.45337,1,1
-D1,2026-11-28,FC Koln,Elversberg,ms:1-1,Marcador exacto,0.12216,0.10417,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:2-1,Marcador exacto,0.08359,0.07143,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:1-2,Marcador exacto,0.08021,0.06448,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:2-2,Marcador exacto,0.06806,0.06448,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:1-0,Marcador exacto,0.06761,0.05952,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:0-1,Marcador exacto,0.06433,0.05853,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:2-0,Marcador exacto,0.05826,0.06151,0,1
-D1,2026-11-28,FC Koln,Elversberg,ms:0-0,Marcador exacto,0.05541,0.05357,0,1
-D1,2026-11-28,FC Koln,Elversberg,1t_1,1er tiempo,0.14893,0.35452,1,1
-D1,2026-11-28,FC Koln,Elversberg,1t_X,1er tiempo,0.43742,0.35948,0,1
-D1,2026-11-28,FC Koln,Elversberg,1t_2,1er tiempo,0.41365,0.286,0,1
-D1,2026-11-28,FC Koln,Elversberg,2t_mas:0.5,2º tiempo,0.84901,0.83813,1,1
-D1,2026-11-28,FC Koln,Elversberg,2t_menos:0.5,2º tiempo,0.15099,0.16187,0,1
-D1,2026-11-28,FC Koln,Elversberg,2t_mas:1.5,2º tiempo,0.56166,0.53923,1,1
-D1,2026-11-28,FC Koln,Elversberg,2t_menos:1.5,2º tiempo,0.43834,0.46077,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:2/2,Descanso/final,0.24335,0.2006,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:X/1,Descanso/final,0.22138,0.11917,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:X/X,Descanso/final,0.1268,0.14598,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:1/1,Descanso/final,0.12188,0.27706,1,1
-D1,2026-11-28,FC Koln,Elversberg,htft:2/X,Descanso/final,0.09315,0.05362,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:X/2,Descanso/final,0.08923,0.09434,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:2/1,Descanso/final,0.07715,0.03178,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:1/X,Descanso/final,0.01952,0.05065,0,1
-D1,2026-11-28,FC Koln,Elversberg,htft:1/2,Descanso/final,0.00753,0.02681,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,goles_mas:1.5,Goles,0.85275,0.82837,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,goles_menos:1.5,Goles,0.14725,0.17163,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,goles_mas:2.5,Goles,0.65403,0.625,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,goles_menos:2.5,Goles,0.34597,0.375,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,goles_mas:3.5,Goles,0.4346,0.42956,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,goles_menos:3.5,Goles,0.5654,0.57044,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,btts_si,Ambos marcan,0.55146,0.59921,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,btts_no,Ambos marcan,0.44854,0.40079,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_mas:0.5,1er tiempo,0.76074,0.77458,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_menos:0.5,1er tiempo,0.23926,0.22542,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_mas:1.5,1er tiempo,0.42103,0.44191,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_menos:1.5,1er tiempo,0.57897,0.55809,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,tap_mas:8.5,Tiros a puerta,0.64905,0.60675,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,tap_menos:8.5,Tiros a puerta,0.35095,0.39325,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,tap_mas:9.5,Tiros a puerta,0.53414,0.49156,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,tap_menos:9.5,Tiros a puerta,0.46586,0.50844,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,tap_mas:10.5,Tiros a puerta,0.41083,0.36544,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,tap_menos:10.5,Tiros a puerta,0.58917,0.63456,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,cor_mas:9.5,Córners,0.50999,0.51936,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,cor_menos:9.5,Córners,0.49001,0.48064,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,cor_mas:10.5,Córners,0.39418,0.4002,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,cor_menos:10.5,Córners,0.60582,0.5998,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,cor_mas:11.5,Córners,0.29521,0.30089,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,cor_menos:11.5,Córners,0.70479,0.69911,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,ama_mas:3.5,Amarillas,0.53338,0.54618,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ama_menos:3.5,Amarillas,0.46662,0.45382,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,ama_mas:4.5,Amarillas,0.33914,0.35154,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ama_menos:4.5,Amarillas,0.66086,0.64846,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,ama_mas:5.5,Amarillas,0.1942,0.20655,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ama_menos:5.5,Amarillas,0.8058,0.79345,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_l:-1.5,Hándicap,0.03364,0.25893,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_v:+1.5,Hándicap,0.96636,0.74107,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_l:+1.5,Hándicap,0.48791,0.84028,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_v:-1.5,Hándicap,0.51209,0.15972,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_l:-2.5,Hándicap,0.00827,0.12401,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_v:+2.5,Hándicap,0.99173,0.87599,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_l:+2.5,Hándicap,0.70438,0.92857,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,hc_v:-2.5,Hándicap,0.29562,0.07143,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gl_mas:0.5,Goles por equipo,0.58671,0.80159,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gl_menos:0.5,Goles por equipo,0.41329,0.19841,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,gl_mas:1.5,Goles por equipo,0.22043,0.5119,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gl_menos:1.5,Goles por equipo,0.77957,0.4881,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,gl_mas:2.5,Goles por equipo,0.05994,0.2748,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gl_menos:2.5,Goles por equipo,0.94006,0.7252,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,gv_mas:0.5,Goles por equipo,0.92399,0.74405,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gv_menos:0.5,Goles por equipo,0.07601,0.25595,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,gv_mas:1.5,Goles por equipo,0.72405,0.4127,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gv_menos:1.5,Goles por equipo,0.27595,0.5873,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,gv_mas:2.5,Goles por equipo,0.46259,0.19742,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gv_menos:2.5,Goles por equipo,0.53741,0.80258,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,gana_cero_1,Goles por equipo,0.0426,0.20238,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,gana_cero_2,Goles por equipo,0.37988,0.14484,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,par,Goles,0.49809,0.54663,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,impar,Goles,0.50191,0.45337,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:0-2,Marcador exacto,0.10859,0.0377,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:1-2,Marcador exacto,0.09946,0.06448,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:0-3,Marcador exacto,0.08876,0.02778,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:0-1,Marcador exacto,0.08514,0.05853,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:1-3,Marcador exacto,0.0813,0.04167,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:1-1,Marcador exacto,0.07142,0.10417,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:0-4,Marcador exacto,0.05441,0.0119,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,ms:1-4,Marcador exacto,0.04984,0.0129,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_1,1er tiempo,0.14478,0.35452,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_X,1er tiempo,0.3657,0.35948,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,1t_2,1er tiempo,0.48952,0.286,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,2t_mas:0.5,2º tiempo,0.84987,0.83813,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,2t_menos:0.5,2º tiempo,0.15013,0.16187,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,2t_mas:1.5,2º tiempo,0.5634,0.53923,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,2t_menos:1.5,2º tiempo,0.4366,0.46077,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:2/2,Descanso/final,0.44632,0.2006,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:X/2,Descanso/final,0.22286,0.09434,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:X/X,Descanso/final,0.09506,0.14598,1,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:1/1,Descanso/final,0.06426,0.27706,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:X/1,Descanso/final,0.04778,0.11917,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:1/2,Descanso/final,0.04174,0.02681,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:1/X,Descanso/final,0.03878,0.05065,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:2/X,Descanso/final,0.03398,0.05362,0,1
-D1,2026-11-28,Hamburg,Bayern Munich,htft:2/1,Descanso/final,0.00922,0.03178,0,1
-D1,2026-11-28,Mainz,Union Berlin,goles_mas:1.5,Goles,0.83208,0.82837,1,1
-D1,2026-11-28,Mainz,Union Berlin,goles_menos:1.5,Goles,0.16792,0.17163,0,1
-D1,2026-11-28,Mainz,Union Berlin,goles_mas:2.5,Goles,0.61857,0.625,1,1
-D1,2026-11-28,Mainz,Union Berlin,goles_menos:2.5,Goles,0.38143,0.375,0,1
-D1,2026-11-28,Mainz,Union Berlin,goles_mas:3.5,Goles,0.39586,0.42956,0,1
-D1,2026-11-28,Mainz,Union Berlin,goles_menos:3.5,Goles,0.60414,0.57044,1,1
-D1,2026-11-28,Mainz,Union Berlin,btts_si,Ambos marcan,0.617,0.59921,1,1
-D1,2026-11-28,Mainz,Union Berlin,btts_no,Ambos marcan,0.383,0.40079,0,1
-D1,2026-11-28,Mainz,Union Berlin,1t_mas:0.5,1er tiempo,0.77654,0.77458,1,1
-D1,2026-11-28,Mainz,Union Berlin,1t_menos:0.5,1er tiempo,0.22346,0.22542,0,1
-D1,2026-11-28,Mainz,Union Berlin,1t_mas:1.5,1er tiempo,0.44359,0.44191,0,1
-D1,2026-11-28,Mainz,Union Berlin,1t_menos:1.5,1er tiempo,0.55641,0.55809,1,1
-D1,2026-11-28,Mainz,Union Berlin,tap_mas:8.5,Tiros a puerta,0.58797,0.60675,1,1
-D1,2026-11-28,Mainz,Union Berlin,tap_menos:8.5,Tiros a puerta,0.41203,0.39325,0,1
-D1,2026-11-28,Mainz,Union Berlin,tap_mas:9.5,Tiros a puerta,0.4682,0.49156,1,1
-D1,2026-11-28,Mainz,Union Berlin,tap_menos:9.5,Tiros a puerta,0.5318,0.50844,0,1
-D1,2026-11-28,Mainz,Union Berlin,tap_mas:10.5,Tiros a puerta,0.34618,0.36544,0,1
-D1,2026-11-28,Mainz,Union Berlin,tap_menos:10.5,Tiros a puerta,0.65382,0.63456,1,1
-D1,2026-11-28,Mainz,Union Berlin,cor_mas:9.5,Córners,0.51123,0.51936,1,1
-D1,2026-11-28,Mainz,Union Berlin,cor_menos:9.5,Córners,0.48877,0.48064,0,1
-D1,2026-11-28,Mainz,Union Berlin,cor_mas:10.5,Córners,0.39538,0.4002,0,1
-D1,2026-11-28,Mainz,Union Berlin,cor_menos:10.5,Córners,0.60462,0.5998,1,1
-D1,2026-11-28,Mainz,Union Berlin,cor_mas:11.5,Córners,0.2963,0.30089,0,1
-D1,2026-11-28,Mainz,Union Berlin,cor_menos:11.5,Córners,0.7037,0.69911,1,1
-D1,2026-11-28,Mainz,Union Berlin,ama_mas:3.5,Amarillas,0.56914,0.54618,0,1
-D1,2026-11-28,Mainz,Union Berlin,ama_menos:3.5,Amarillas,0.43086,0.45382,1,1
-D1,2026-11-28,Mainz,Union Berlin,ama_mas:4.5,Amarillas,0.37457,0.35154,0,1
-D1,2026-11-28,Mainz,Union Berlin,ama_menos:4.5,Amarillas,0.62543,0.64846,1,1
-D1,2026-11-28,Mainz,Union Berlin,ama_mas:5.5,Amarillas,0.22232,0.20655,0,1
-D1,2026-11-28,Mainz,Union Berlin,ama_menos:5.5,Amarillas,0.77768,0.79345,1,1
-D1,2026-11-28,Mainz,Union Berlin,hc_l:-1.5,Hándicap,0.2932,0.25893,0,1
-D1,2026-11-28,Mainz,Union Berlin,hc_v:+1.5,Hándicap,0.7068,0.74107,1,1
-D1,2026-11-28,Mainz,Union Berlin,hc_l:+1.5,Hándicap,0.89942,0.84028,1,1
-D1,2026-11-28,Mainz,Union Berlin,hc_v:-1.5,Hándicap,0.10058,0.15972,0,1
-D1,2026-11-28,Mainz,Union Berlin,hc_l:-2.5,Hándicap,0.13892,0.12401,0,1
-D1,2026-11-28,Mainz,Union Berlin,hc_v:+2.5,Hándicap,0.86108,0.87599,1,1
-D1,2026-11-28,Mainz,Union Berlin,hc_l:+2.5,Hándicap,0.96713,0.92857,1,1
-D1,2026-11-28,Mainz,Union Berlin,hc_v:-2.5,Hándicap,0.03287,0.07143,0,1
-D1,2026-11-28,Mainz,Union Berlin,dnb_1,Empate no válido,0.67665,0.57011,1,1
-D1,2026-11-28,Mainz,Union Berlin,dnb_2,Empate no válido,0.32335,0.42989,0,1
-D1,2026-11-28,Mainz,Union Berlin,gl_mas:0.5,Goles por equipo,0.85139,0.80159,1,1
-D1,2026-11-28,Mainz,Union Berlin,gl_menos:0.5,Goles por equipo,0.14861,0.19841,0,1
-D1,2026-11-28,Mainz,Union Berlin,gl_mas:1.5,Goles por equipo,0.56435,0.5119,1,1
-D1,2026-11-28,Mainz,Union Berlin,gl_menos:1.5,Goles por equipo,0.43565,0.4881,0,1
-D1,2026-11-28,Mainz,Union Berlin,gl_mas:2.5,Goles por equipo,0.29505,0.2748,0,1
-D1,2026-11-28,Mainz,Union Berlin,gl_menos:2.5,Goles por equipo,0.70495,0.7252,1,1
-D1,2026-11-28,Mainz,Union Berlin,gv_mas:0.5,Goles por equipo,0.72168,0.74405,1,1
-D1,2026-11-28,Mainz,Union Berlin,gv_menos:0.5,Goles por equipo,0.27832,0.25595,0,1
-D1,2026-11-28,Mainz,Union Berlin,gv_mas:1.5,Goles por equipo,0.36205,0.4127,0,1
-D1,2026-11-28,Mainz,Union Berlin,gv_menos:1.5,Goles por equipo,0.63795,0.5873,1,1
-D1,2026-11-28,Mainz,Union Berlin,gv_mas:2.5,Goles por equipo,0.13416,0.19742,0,1
-D1,2026-11-28,Mainz,Union Berlin,gv_menos:2.5,Goles por equipo,0.86584,0.80258,1,1
-D1,2026-11-28,Mainz,Union Berlin,gana_cero_1,Goles por equipo,0.22793,0.20238,0,1
-D1,2026-11-28,Mainz,Union Berlin,gana_cero_2,Goles por equipo,0.09822,0.14484,0,1
-D1,2026-11-28,Mainz,Union Berlin,par,Goles,0.52542,0.54663,0,1
-D1,2026-11-28,Mainz,Union Berlin,impar,Goles,0.47458,0.45337,1,1
-D1,2026-11-28,Mainz,Union Berlin,ms:1-1,Marcador exacto,0.11599,0.10417,0,1
-D1,2026-11-28,Mainz,Union Berlin,ms:2-1,Marcador exacto,0.09247,0.07143,1,1
-D1,2026-11-28,Mainz,Union Berlin,ms:2-0,Marcador exacto,0.07334,0.06151,0,1
-D1,2026-11-28,Mainz,Union Berlin,ms:1-0,Marcador exacto,0.07188,0.05952,0,1
-D1,2026-11-28,Mainz,Union Berlin,ms:2-2,Marcador exacto,0.06777,0.06448,0,1
-D1,2026-11-28,Mainz,Union Berlin,ms:1-2,Marcador exacto,0.06219,0.06448,0,1
-D1,2026-11-28,Mainz,Union Berlin,ms:3-1,Marcador exacto,0.05955,0.06151,0,1
-D1,2026-11-28,Mainz,Union Berlin,ms:0-0,Marcador exacto,0.05039,0.05357,0,1
-D1,2026-11-28,Mainz,Union Berlin,1t_1,1er tiempo,0.43781,0.35452,0,1
-D1,2026-11-28,Mainz,Union Berlin,1t_X,1er tiempo,0.35439,0.35948,0,1
-D1,2026-11-28,Mainz,Union Berlin,1t_2,1er tiempo,0.2078,0.286,1,1
-D1,2026-11-28,Mainz,Union Berlin,2t_mas:0.5,2º tiempo,0.8284,0.83813,1,1
-D1,2026-11-28,Mainz,Union Berlin,2t_menos:0.5,2º tiempo,0.1716,0.16187,0,1
-D1,2026-11-28,Mainz,Union Berlin,2t_mas:1.5,2º tiempo,0.52386,0.53923,1,1
-D1,2026-11-28,Mainz,Union Berlin,2t_menos:1.5,2º tiempo,0.47614,0.46077,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:1/1,Descanso/final,0.35945,0.27706,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:X/1,Descanso/final,0.14448,0.11917,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:2/2,Descanso/final,0.13645,0.2006,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:X/X,Descanso/final,0.11978,0.14598,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:X/2,Descanso/final,0.09013,0.09434,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:1/X,Descanso/final,0.05664,0.05065,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:2/X,Descanso/final,0.04481,0.05362,0,1
-D1,2026-11-28,Mainz,Union Berlin,htft:2/1,Descanso/final,0.02655,0.03178,1,1
-D1,2026-11-28,Mainz,Union Berlin,htft:1/2,Descanso/final,0.02171,0.02681,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,goles_mas:1.5,Goles,0.87462,0.82837,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,goles_menos:1.5,Goles,0.12538,0.17163,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,goles_mas:2.5,Goles,0.69141,0.625,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,goles_menos:2.5,Goles,0.30859,0.375,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,goles_mas:3.5,Goles,0.4778,0.42956,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,goles_menos:3.5,Goles,0.5222,0.57044,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,btts_si,Ambos marcan,0.66371,0.59921,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,btts_no,Ambos marcan,0.33629,0.40079,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_mas:0.5,1er tiempo,0.78132,0.77458,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_menos:0.5,1er tiempo,0.21868,0.22542,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_mas:1.5,1er tiempo,0.45095,0.44191,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_menos:1.5,1er tiempo,0.54905,0.55809,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,tap_mas:8.5,Tiros a puerta,0.64756,0.60675,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,tap_menos:8.5,Tiros a puerta,0.35244,0.39325,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,tap_mas:9.5,Tiros a puerta,0.53242,0.49156,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,tap_menos:9.5,Tiros a puerta,0.46758,0.50844,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,tap_mas:10.5,Tiros a puerta,0.40904,0.36544,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,tap_menos:10.5,Tiros a puerta,0.59096,0.63456,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,cor_mas:9.5,Córners,0.52603,0.51936,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,cor_menos:9.5,Córners,0.47397,0.48064,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,cor_mas:10.5,Córners,0.40992,0.4002,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,cor_menos:10.5,Córners,0.59008,0.5998,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,cor_mas:11.5,Córners,0.30956,0.30089,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,cor_menos:11.5,Córners,0.69044,0.69911,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ama_mas:3.5,Amarillas,0.53672,0.54618,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ama_menos:3.5,Amarillas,0.46328,0.45382,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ama_mas:4.5,Amarillas,0.34228,0.35154,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ama_menos:4.5,Amarillas,0.65772,0.64846,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ama_mas:5.5,Amarillas,0.19657,0.20655,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ama_menos:5.5,Amarillas,0.80343,0.79345,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_l:-1.5,Hándicap,0.34595,0.25893,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_v:+1.5,Hándicap,0.65405,0.74107,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_l:+1.5,Hándicap,0.90514,0.84028,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_v:-1.5,Hándicap,0.09486,0.15972,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_l:-2.5,Hándicap,0.17957,0.12401,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_v:+2.5,Hándicap,0.82043,0.87599,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_l:+2.5,Hándicap,0.96785,0.92857,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,hc_v:-2.5,Hándicap,0.03215,0.07143,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gl_mas:0.5,Goles por equipo,0.88936,0.80159,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gl_menos:0.5,Goles por equipo,0.11064,0.19841,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gl_mas:1.5,Goles por equipo,0.64358,0.5119,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gl_menos:1.5,Goles por equipo,0.35642,0.4881,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gl_mas:2.5,Goles por equipo,0.37543,0.2748,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gl_menos:2.5,Goles por equipo,0.62457,0.7252,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gv_mas:0.5,Goles por equipo,0.74389,0.74405,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gv_menos:0.5,Goles por equipo,0.25611,0.25595,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gv_mas:1.5,Goles por equipo,0.39317,0.4127,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gv_menos:1.5,Goles por equipo,0.60683,0.5873,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gv_mas:2.5,Goles por equipo,0.15509,0.19742,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gv_menos:2.5,Goles por equipo,0.84491,0.80258,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gana_cero_1,Goles por equipo,0.22198,0.20238,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,gana_cero_2,Goles por equipo,0.07651,0.14484,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,par,Goles,0.51679,0.54663,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,impar,Goles,0.48321,0.45337,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:1-1,Marcador exacto,0.09451,0.10417,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:2-1,Marcador exacto,0.09148,0.07143,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:2-2,Marcador exacto,0.06786,0.06448,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:2-0,Marcador exacto,0.06774,0.06151,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:3-1,Marcador exacto,0.0676,0.06151,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:1-0,Marcador exacto,0.05763,0.05952,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:1-2,Marcador exacto,0.0566,0.06448,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,ms:3-0,Marcador exacto,0.05006,0.03175,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_1,1er tiempo,0.42941,0.35452,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_X,1er tiempo,0.34865,0.35948,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,1t_2,1er tiempo,0.22194,0.286,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,2t_mas:0.5,2º tiempo,0.84873,0.83813,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,2t_menos:0.5,2º tiempo,0.15127,0.16187,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,2t_mas:1.5,2º tiempo,0.56111,0.53923,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,2t_menos:1.5,2º tiempo,0.43889,0.46077,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:1/1,Descanso/final,0.36219,0.27706,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:X/1,Descanso/final,0.16836,0.11917,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:2/2,Descanso/final,0.131,0.2006,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:X/X,Descanso/final,0.10286,0.14598,1,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:X/2,Descanso/final,0.07742,0.09434,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:2/X,Descanso/final,0.05058,0.05362,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:1/X,Descanso/final,0.04805,0.05065,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:2/1,Descanso/final,0.04036,0.03178,0,1
-D1,2026-11-28,Stuttgart,Ein Frankfurt,htft:1/2,Descanso/final,0.01916,0.02681,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,goles_mas:1.5,Goles,0.90018,0.82837,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,goles_menos:1.5,Goles,0.09982,0.17163,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,goles_mas:2.5,Goles,0.73936,0.625,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,goles_menos:2.5,Goles,0.26064,0.375,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,goles_mas:3.5,Goles,0.53704,0.42956,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,goles_menos:3.5,Goles,0.46296,0.57044,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,btts_si,Ambos marcan,0.71766,0.59921,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,btts_no,Ambos marcan,0.28234,0.40079,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_mas:0.5,1er tiempo,0.80563,0.77458,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_menos:0.5,1er tiempo,0.19437,0.22542,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_mas:1.5,1er tiempo,0.49299,0.44191,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_menos:1.5,1er tiempo,0.50701,0.55809,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,tap_mas:8.5,Tiros a puerta,0.6287,0.60675,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,tap_menos:8.5,Tiros a puerta,0.3713,0.39325,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,tap_mas:9.5,Tiros a puerta,0.51122,0.49156,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,tap_menos:9.5,Tiros a puerta,0.48878,0.50844,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,tap_mas:10.5,Tiros a puerta,0.38742,0.36544,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,tap_menos:10.5,Tiros a puerta,0.61258,0.63456,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,cor_mas:9.5,Córners,0.53837,0.51936,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,cor_menos:9.5,Córners,0.46163,0.48064,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,cor_mas:10.5,Córners,0.42234,0.4002,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,cor_menos:10.5,Córners,0.57766,0.5998,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,cor_mas:11.5,Córners,0.32115,0.30089,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,cor_menos:11.5,Córners,0.67885,0.69911,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ama_mas:3.5,Amarillas,0.53338,0.54618,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ama_menos:3.5,Amarillas,0.46662,0.45382,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,ama_mas:4.5,Amarillas,0.33914,0.35154,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ama_menos:4.5,Amarillas,0.66086,0.64846,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,ama_mas:5.5,Amarillas,0.19421,0.20655,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ama_menos:5.5,Amarillas,0.80579,0.79345,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_l:-1.5,Hándicap,0.29763,0.25893,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_v:+1.5,Hándicap,0.70237,0.74107,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_l:+1.5,Hándicap,0.87122,0.84028,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_v:-1.5,Hándicap,0.12878,0.15972,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_l:-2.5,Hándicap,0.15296,0.12401,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_v:+2.5,Hándicap,0.84704,0.87599,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_l:+2.5,Hándicap,0.9504,0.92857,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,hc_v:-2.5,Hándicap,0.0496,0.07143,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,dnb_1,Empate no válido,0.64099,0.57011,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,dnb_2,Empate no válido,0.35901,0.42989,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gl_mas:0.5,Goles por equipo,0.8901,0.80159,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gl_menos:0.5,Goles por equipo,0.1099,0.19841,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gl_mas:1.5,Goles por equipo,0.64198,0.5119,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gl_menos:1.5,Goles por equipo,0.35802,0.4881,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gl_mas:2.5,Goles por equipo,0.37293,0.2748,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gl_menos:2.5,Goles por equipo,0.62707,0.7252,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gv_mas:0.5,Goles por equipo,0.80681,0.74405,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gv_menos:0.5,Goles por equipo,0.19319,0.25595,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gv_mas:1.5,Goles por equipo,0.48515,0.4127,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gv_menos:1.5,Goles por equipo,0.51485,0.5873,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gv_mas:2.5,Goles por equipo,0.22154,0.19742,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,gv_menos:2.5,Goles por equipo,0.77846,0.80258,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gana_cero_1,Goles por equipo,0.16452,0.20238,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,gana_cero_2,Goles por equipo,0.08122,0.14484,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,par,Goles,0.52814,0.54663,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,impar,Goles,0.47186,0.45337,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:1-1,Marcador exacto,0.09348,0.10417,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:2-2,Marcador exacto,0.08082,0.06448,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:2-1,Marcador exacto,0.08011,0.07143,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:1-2,Marcador exacto,0.06151,0.06448,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:3-1,Marcador exacto,0.06005,0.06151,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:2-0,Marcador exacto,0.04998,0.06151,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:3-2,Marcador exacto,0.04813,0.03075,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,ms:1-0,Marcador exacto,0.04143,0.05952,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_1,1er tiempo,0.48964,0.35452,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_X,1er tiempo,0.30119,0.35948,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,1t_2,1er tiempo,0.20917,0.286,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,2t_mas:0.5,2º tiempo,0.84539,0.83813,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,2t_menos:0.5,2º tiempo,0.15461,0.16187,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,2t_mas:1.5,2º tiempo,0.55453,0.53923,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,2t_menos:1.5,2º tiempo,0.44547,0.46077,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:1/1,Descanso/final,0.38788,0.27706,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:2/2,Descanso/final,0.14562,0.2006,1,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:X/1,Descanso/final,0.11237,0.11917,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:X/X,Descanso/final,0.09444,0.14598,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:X/2,Descanso/final,0.09439,0.09434,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:1/X,Descanso/final,0.06765,0.05065,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:2/X,Descanso/final,0.03959,0.05362,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:1/2,Descanso/final,0.0341,0.02681,0,1
-D1,2026-11-29,Hoffenheim,Augsburg,htft:2/1,Descanso/final,0.02395,0.03178,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,goles_mas:1.5,Goles,0.83882,0.82837,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,goles_menos:1.5,Goles,0.16118,0.17163,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,goles_mas:2.5,Goles,0.62925,0.625,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,goles_menos:2.5,Goles,0.37075,0.375,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,goles_mas:3.5,Goles,0.40731,0.42956,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,goles_menos:3.5,Goles,0.59269,0.57044,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,btts_si,Ambos marcan,0.6481,0.59921,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,btts_no,Ambos marcan,0.3519,0.40079,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_mas:0.5,1er tiempo,0.76278,0.77458,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_menos:0.5,1er tiempo,0.23722,0.22542,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_mas:1.5,1er tiempo,0.42381,0.44191,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_menos:1.5,1er tiempo,0.57619,0.55809,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,tap_mas:8.5,Tiros a puerta,0.60623,0.60675,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,tap_menos:8.5,Tiros a puerta,0.39377,0.39325,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,tap_mas:9.5,Tiros a puerta,0.48705,0.49156,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,tap_menos:9.5,Tiros a puerta,0.51295,0.50844,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,tap_mas:10.5,Tiros a puerta,0.36382,0.36544,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,tap_menos:10.5,Tiros a puerta,0.63618,0.63456,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,cor_mas:9.5,Córners,0.48152,0.51936,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,cor_menos:9.5,Córners,0.51848,0.48064,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,cor_mas:10.5,Córners,0.36733,0.4002,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,cor_menos:10.5,Córners,0.63267,0.5998,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,cor_mas:11.5,Córners,0.27169,0.30089,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,cor_menos:11.5,Córners,0.72831,0.69911,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,ama_mas:3.5,Amarillas,0.51152,0.54618,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ama_menos:3.5,Amarillas,0.48848,0.45382,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,ama_mas:4.5,Amarillas,0.31941,0.35154,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ama_menos:4.5,Amarillas,0.68059,0.64846,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,ama_mas:5.5,Amarillas,0.17995,0.20655,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ama_menos:5.5,Amarillas,0.82005,0.79345,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_l:-1.5,Hándicap,0.17501,0.25893,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_v:+1.5,Hándicap,0.82499,0.74107,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_l:+1.5,Hándicap,0.80143,0.84028,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_v:-1.5,Hándicap,0.19857,0.15972,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_l:-2.5,Hándicap,0.06948,0.12401,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_v:+2.5,Hándicap,0.93052,0.87599,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_l:+2.5,Hándicap,0.91798,0.92857,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,hc_v:-2.5,Hándicap,0.08202,0.07143,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gl_mas:0.5,Goles por equipo,0.79513,0.80159,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,gl_menos:0.5,Goles por equipo,0.20487,0.19841,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gl_mas:1.5,Goles por equipo,0.46682,0.5119,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,gl_menos:1.5,Goles por equipo,0.53318,0.4881,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gl_mas:2.5,Goles por equipo,0.20909,0.2748,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gl_menos:2.5,Goles por equipo,0.79091,0.7252,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,gv_mas:0.5,Goles por equipo,0.81057,0.74405,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,gv_menos:0.5,Goles por equipo,0.18943,0.25595,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gv_mas:1.5,Goles por equipo,0.49185,0.4127,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,gv_menos:1.5,Goles por equipo,0.50815,0.5873,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gv_mas:2.5,Goles por equipo,0.22916,0.19742,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gv_menos:2.5,Goles por equipo,0.77084,0.80258,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,gana_cero_1,Goles por equipo,0.14252,0.20238,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,gana_cero_2,Goles por equipo,0.15796,0.14484,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,par,Goles,0.52231,0.54663,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,impar,Goles,0.47769,0.45337,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:1-1,Marcador exacto,0.11572,0.10417,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:1-2,Marcador exacto,0.08317,0.06448,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:2-1,Marcador exacto,0.07883,0.07143,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:2-2,Marcador exacto,0.073,0.06448,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:0-1,Marcador exacto,0.05901,0.05853,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:1-0,Marcador exacto,0.05574,0.05952,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:0-2,Marcador exacto,0.05247,0.0377,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,ms:2-0,Marcador exacto,0.04751,0.06151,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_1,1er tiempo,0.26621,0.35452,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_X,1er tiempo,0.38721,0.35948,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,1t_2,1er tiempo,0.34658,0.286,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,2t_mas:0.5,2º tiempo,0.84168,0.83813,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,2t_menos:0.5,2º tiempo,0.15832,0.16187,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,2t_mas:1.5,2º tiempo,0.54745,0.53923,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,2t_menos:1.5,2º tiempo,0.45255,0.46077,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:2/2,Descanso/final,0.24988,0.2006,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:1/1,Descanso/final,0.1957,0.27706,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:X/1,Descanso/final,0.13767,0.11917,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:X/2,Descanso/final,0.12549,0.09434,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:X/X,Descanso/final,0.12405,0.14598,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:2/X,Descanso/final,0.06194,0.05362,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:1/X,Descanso/final,0.04632,0.05065,1,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:2/1,Descanso/final,0.03476,0.03178,0,1
-D1,2026-11-29,Freiburg,RB Leipzig,htft:1/2,Descanso/final,0.02419,0.02681,0,1
-D1,2026-11-29,Dortmund,Leverkusen,goles_mas:1.5,Goles,0.8624,0.82837,1,1
-D1,2026-11-29,Dortmund,Leverkusen,goles_menos:1.5,Goles,0.1376,0.17163,0,1
-D1,2026-11-29,Dortmund,Leverkusen,goles_mas:2.5,Goles,0.66937,0.625,1,1
-D1,2026-11-29,Dortmund,Leverkusen,goles_menos:2.5,Goles,0.33063,0.375,0,1
-D1,2026-11-29,Dortmund,Leverkusen,goles_mas:3.5,Goles,0.45204,0.42956,0,1
-D1,2026-11-29,Dortmund,Leverkusen,goles_menos:3.5,Goles,0.54796,0.57044,1,1
-D1,2026-11-29,Dortmund,Leverkusen,btts_si,Ambos marcan,0.66804,0.59921,1,1
-D1,2026-11-29,Dortmund,Leverkusen,btts_no,Ambos marcan,0.33196,0.40079,0,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_mas:0.5,1er tiempo,0.78388,0.77458,1,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_menos:0.5,1er tiempo,0.21612,0.22542,0,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_mas:1.5,1er tiempo,0.45499,0.44191,0,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_menos:1.5,1er tiempo,0.54501,0.55809,1,1
-D1,2026-11-29,Dortmund,Leverkusen,tap_mas:8.5,Tiros a puerta,0.60097,0.60675,1,1
-D1,2026-11-29,Dortmund,Leverkusen,tap_menos:8.5,Tiros a puerta,0.39903,0.39325,0,1
-D1,2026-11-29,Dortmund,Leverkusen,tap_mas:9.5,Tiros a puerta,0.48155,0.49156,1,1
-D1,2026-11-29,Dortmund,Leverkusen,tap_menos:9.5,Tiros a puerta,0.51845,0.50844,0,1
-D1,2026-11-29,Dortmund,Leverkusen,tap_mas:10.5,Tiros a puerta,0.35861,0.36544,1,1
-D1,2026-11-29,Dortmund,Leverkusen,tap_menos:10.5,Tiros a puerta,0.64139,0.63456,0,1
-D1,2026-11-29,Dortmund,Leverkusen,cor_mas:9.5,Córners,0.503,0.51936,0,1
-D1,2026-11-29,Dortmund,Leverkusen,cor_menos:9.5,Córners,0.497,0.48064,1,1
-D1,2026-11-29,Dortmund,Leverkusen,cor_mas:10.5,Córners,0.38746,0.4002,0,1
-D1,2026-11-29,Dortmund,Leverkusen,cor_menos:10.5,Córners,0.61254,0.5998,1,1
-D1,2026-11-29,Dortmund,Leverkusen,cor_mas:11.5,Córners,0.28922,0.30089,0,1
-D1,2026-11-29,Dortmund,Leverkusen,cor_menos:11.5,Córners,0.71078,0.69911,1,1
-D1,2026-11-29,Dortmund,Leverkusen,ama_mas:3.5,Amarillas,0.54889,0.54618,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ama_menos:3.5,Amarillas,0.45111,0.45382,1,1
-D1,2026-11-29,Dortmund,Leverkusen,ama_mas:4.5,Amarillas,0.35401,0.35154,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ama_menos:4.5,Amarillas,0.64599,0.64846,1,1
-D1,2026-11-29,Dortmund,Leverkusen,ama_mas:5.5,Amarillas,0.20561,0.20655,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ama_menos:5.5,Amarillas,0.79439,0.79345,1,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_l:-1.5,Hándicap,0.28444,0.25893,0,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_v:+1.5,Hándicap,0.71556,0.74107,1,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_l:+1.5,Hándicap,0.88124,0.84028,1,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_v:-1.5,Hándicap,0.11876,0.15972,0,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_l:-2.5,Hándicap,0.13447,0.12401,0,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_v:+2.5,Hándicap,0.86553,0.87599,1,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_l:+2.5,Hándicap,0.95623,0.92857,1,1
-D1,2026-11-29,Dortmund,Leverkusen,hc_v:-2.5,Hándicap,0.04377,0.07143,0,1
-D1,2026-11-29,Dortmund,Leverkusen,dnb_1,Empate no válido,0.65723,0.57011,0,1
-D1,2026-11-29,Dortmund,Leverkusen,dnb_2,Empate no válido,0.34277,0.42989,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gl_mas:0.5,Goles por equipo,0.86733,0.80159,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gl_menos:0.5,Goles por equipo,0.13267,0.19841,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gl_mas:1.5,Goles por equipo,0.59405,0.5119,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gl_menos:1.5,Goles por equipo,0.40595,0.4881,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gl_mas:2.5,Goles por equipo,0.31985,0.2748,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gl_menos:2.5,Goles por equipo,0.68015,0.7252,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gv_mas:0.5,Goles por equipo,0.76588,0.74405,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gv_menos:0.5,Goles por equipo,0.23412,0.25595,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gv_mas:1.5,Goles por equipo,0.42085,0.4127,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gv_menos:1.5,Goles por equipo,0.57915,0.5873,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gv_mas:2.5,Goles por equipo,0.17433,0.19742,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gv_menos:2.5,Goles por equipo,0.82567,0.80258,1,1
-D1,2026-11-29,Dortmund,Leverkusen,gana_cero_1,Goles por equipo,0.19471,0.20238,0,1
-D1,2026-11-29,Dortmund,Leverkusen,gana_cero_2,Goles por equipo,0.09326,0.14484,0,1
-D1,2026-11-29,Dortmund,Leverkusen,par,Goles,0.52412,0.54663,0,1
-D1,2026-11-29,Dortmund,Leverkusen,impar,Goles,0.47588,0.45337,1,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:1-1,Marcador exacto,0.10646,0.10417,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:2-1,Marcador exacto,0.09226,0.07143,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:2-2,Marcador exacto,0.07432,0.06448,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:2-0,Marcador exacto,0.06247,0.06151,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:1-2,Marcador exacto,0.06156,0.06448,1,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:3-1,Marcador exacto,0.06061,0.06151,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:1-0,Marcador exacto,0.05943,0.05952,0,1
-D1,2026-11-29,Dortmund,Leverkusen,ms:3-2,Marcador exacto,0.04475,0.03075,0,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_1,1er tiempo,0.38231,0.35452,1,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_X,1er tiempo,0.35072,0.35948,0,1
-D1,2026-11-29,Dortmund,Leverkusen,1t_2,1er tiempo,0.26697,0.286,0,1
-D1,2026-11-29,Dortmund,Leverkusen,2t_mas:0.5,2º tiempo,0.83993,0.83813,1,1
-D1,2026-11-29,Dortmund,Leverkusen,2t_menos:0.5,2º tiempo,0.16007,0.16187,0,1
-D1,2026-11-29,Dortmund,Leverkusen,2t_mas:1.5,2º tiempo,0.54418,0.53923,1,1
-D1,2026-11-29,Dortmund,Leverkusen,2t_menos:1.5,2º tiempo,0.45582,0.46077,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:1/1,Descanso/final,0.30927,0.27706,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:2/2,Descanso/final,0.17607,0.2006,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:X/1,Descanso/final,0.14707,0.11917,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:X/X,Descanso/final,0.11172,0.14598,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:X/2,Descanso/final,0.09192,0.09434,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:2/X,Descanso/final,0.05515,0.05362,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:1/X,Descanso/final,0.05122,0.05065,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:2/1,Descanso/final,0.03575,0.03178,0,1
-D1,2026-11-29,Dortmund,Leverkusen,htft:1/2,Descanso/final,0.02183,0.02681,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,goles_mas:1.5,Goles,0.83327,0.82837,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,goles_menos:1.5,Goles,0.16673,0.17163,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,goles_mas:2.5,Goles,0.62055,0.625,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,goles_menos:2.5,Goles,0.37945,0.375,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,goles_mas:3.5,Goles,0.39797,0.42956,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,goles_menos:3.5,Goles,0.60203,0.57044,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,btts_si,Ambos marcan,0.61533,0.59921,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,btts_no,Ambos marcan,0.38467,0.40079,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_mas:0.5,1er tiempo,0.74842,0.77458,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_menos:0.5,1er tiempo,0.25158,0.22542,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_mas:1.5,1er tiempo,0.40515,0.44191,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_menos:1.5,1er tiempo,0.59485,0.55809,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,tap_mas:8.5,Tiros a puerta,0.63509,0.60675,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,tap_menos:8.5,Tiros a puerta,0.36491,0.39325,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,tap_mas:9.5,Tiros a puerta,0.51831,0.49156,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,tap_menos:9.5,Tiros a puerta,0.48169,0.50844,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,tap_mas:10.5,Tiros a puerta,0.39455,0.36544,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,tap_menos:10.5,Tiros a puerta,0.60545,0.63456,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,cor_mas:9.5,Córners,0.50324,0.51936,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,cor_menos:9.5,Córners,0.49676,0.48064,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,cor_mas:10.5,Córners,0.38769,0.4002,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,cor_menos:10.5,Córners,0.61231,0.5998,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,cor_mas:11.5,Córners,0.28942,0.30089,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,cor_menos:11.5,Córners,0.71058,0.69911,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ama_mas:3.5,Amarillas,0.54493,0.54618,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ama_menos:3.5,Amarillas,0.45507,0.45382,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ama_mas:4.5,Amarillas,0.35014,0.35154,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ama_menos:4.5,Amarillas,0.64986,0.64846,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ama_mas:5.5,Amarillas,0.20259,0.20655,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ama_menos:5.5,Amarillas,0.79741,0.79345,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_l:-1.5,Hándicap,0.32066,0.25893,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_v:+1.5,Hándicap,0.67934,0.74107,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_l:+1.5,Hándicap,0.90781,0.84028,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_v:-1.5,Hándicap,0.09219,0.15972,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_l:-2.5,Hándicap,0.15373,0.12401,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_v:+2.5,Hándicap,0.84627,0.87599,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_l:+2.5,Hándicap,0.97027,0.92857,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,hc_v:-2.5,Hándicap,0.02973,0.07143,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gl_mas:0.5,Goles por equipo,0.86351,0.80159,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gl_menos:0.5,Goles por equipo,0.13649,0.19841,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gl_mas:1.5,Goles por equipo,0.58959,0.5119,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gl_menos:1.5,Goles por equipo,0.41041,0.4881,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gl_mas:2.5,Goles por equipo,0.31699,0.2748,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gl_menos:2.5,Goles por equipo,0.68301,0.7252,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gv_mas:0.5,Goles por equipo,0.70659,0.74405,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gv_menos:0.5,Goles por equipo,0.29341,0.25595,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gv_mas:1.5,Goles por equipo,0.3452,0.4127,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gv_menos:1.5,Goles por equipo,0.6548,0.5873,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gv_mas:2.5,Goles por equipo,0.1252,0.19742,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gv_menos:2.5,Goles por equipo,0.8748,0.80258,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gana_cero_1,Goles por equipo,0.24775,0.20238,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,gana_cero_2,Goles por equipo,0.09083,0.14484,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,par,Goles,0.51272,0.54663,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,impar,Goles,0.48728,0.45337,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:1-1,Marcador exacto,0.10507,0.10417,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:2-1,Marcador exacto,0.09863,0.07143,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:2-0,Marcador exacto,0.07937,0.06151,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:1-0,Marcador exacto,0.07675,0.05952,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:3-1,Marcador exacto,0.06442,0.06151,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:2-2,Marcador exacto,0.06137,0.06448,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:1-2,Marcador exacto,0.05819,0.06448,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,ms:3-0,Marcador exacto,0.05184,0.03175,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_1,1er tiempo,0.30012,0.35452,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_X,1er tiempo,0.41271,0.35948,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,1t_2,1er tiempo,0.28717,0.286,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,2t_mas:0.5,2º tiempo,0.84694,0.83813,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,2t_menos:0.5,2º tiempo,0.15306,0.16187,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,2t_mas:1.5,2º tiempo,0.55754,0.53923,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,2t_menos:1.5,2º tiempo,0.44246,0.46077,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:1/1,Descanso/final,0.25795,0.27706,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:X/1,Descanso/final,0.22136,0.11917,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:2/2,Descanso/final,0.15625,0.2006,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:X/X,Descanso/final,0.11793,0.14598,1,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:X/2,Descanso/final,0.07343,0.09434,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:2/X,Descanso/final,0.06959,0.05362,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:2/1,Descanso/final,0.06133,0.03178,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:1/X,Descanso/final,0.03154,0.05065,0,1
+D1,2026-11-27 00:00:00,Werder Bremen,M'gladbach,htft:1/2,Descanso/final,0.01062,0.02681,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,goles_mas:1.5,Goles,0.81577,0.82837,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,goles_menos:1.5,Goles,0.18423,0.17163,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,goles_mas:2.5,Goles,0.59247,0.625,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,goles_menos:2.5,Goles,0.40753,0.375,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,goles_mas:3.5,Goles,0.36862,0.42956,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,goles_menos:3.5,Goles,0.63138,0.57044,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,btts_si,Ambos marcan,0.6169,0.59921,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,btts_no,Ambos marcan,0.3831,0.40079,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_mas:0.5,1er tiempo,0.78001,0.77458,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_menos:0.5,1er tiempo,0.21999,0.22542,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_mas:1.5,1er tiempo,0.4489,0.44191,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_menos:1.5,1er tiempo,0.5511,0.55809,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,tap_mas:8.5,Tiros a puerta,0.58148,0.60675,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,tap_menos:8.5,Tiros a puerta,0.41852,0.39325,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,tap_mas:9.5,Tiros a puerta,0.46167,0.49156,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,tap_menos:9.5,Tiros a puerta,0.53833,0.50844,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,tap_mas:10.5,Tiros a puerta,0.34022,0.36544,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,tap_menos:10.5,Tiros a puerta,0.65978,0.63456,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,cor_mas:9.5,Córners,0.51281,0.51936,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,cor_menos:9.5,Córners,0.48719,0.48064,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,cor_mas:10.5,Córners,0.39691,0.4002,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,cor_menos:10.5,Córners,0.60309,0.5998,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,cor_mas:11.5,Córners,0.29768,0.30089,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,cor_menos:11.5,Córners,0.70232,0.69911,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ama_mas:3.5,Amarillas,0.45418,0.54618,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ama_menos:3.5,Amarillas,0.54582,0.45382,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ama_mas:4.5,Amarillas,0.27414,0.35154,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ama_menos:4.5,Amarillas,0.72586,0.64846,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ama_mas:5.5,Amarillas,0.15127,0.20655,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ama_menos:5.5,Amarillas,0.84873,0.79345,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_l:-1.5,Hándicap,0.21452,0.25893,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_v:+1.5,Hándicap,0.78548,0.74107,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_l:+1.5,Hándicap,0.86267,0.84028,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_v:-1.5,Hándicap,0.13733,0.15972,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_l:-2.5,Hándicap,0.08974,0.12401,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_v:+2.5,Hándicap,0.91026,0.87599,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_l:+2.5,Hándicap,0.95015,0.92857,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,hc_v:-2.5,Hándicap,0.04985,0.07143,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,dnb_1,Empate no válido,0.57916,0.57011,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,dnb_2,Empate no válido,0.42084,0.42989,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gl_mas:0.5,Goles por equipo,0.81113,0.80159,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gl_menos:0.5,Goles por equipo,0.18887,0.19841,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gl_mas:1.5,Goles por equipo,0.48831,0.5119,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gl_menos:1.5,Goles por equipo,0.51169,0.4881,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gl_mas:2.5,Goles por equipo,0.22545,0.2748,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gl_menos:2.5,Goles por equipo,0.77455,0.7252,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gv_mas:0.5,Goles por equipo,0.75595,0.74405,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gv_menos:0.5,Goles por equipo,0.24405,0.25595,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gv_mas:1.5,Goles por equipo,0.404,0.4127,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gv_menos:1.5,Goles por equipo,0.596,0.5873,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gv_mas:2.5,Goles por equipo,0.16166,0.19742,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gv_menos:2.5,Goles por equipo,0.83834,0.80258,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gana_cero_1,Goles por equipo,0.18391,0.20238,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,gana_cero_2,Goles por equipo,0.12873,0.14484,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,par,Goles,0.53926,0.54663,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,impar,Goles,0.46074,0.45337,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:1-1,Marcador exacto,0.13355,0.10417,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:2-1,Marcador exacto,0.08595,0.07143,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:2-2,Marcador exacto,0.07502,0.06448,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:1-2,Marcador exacto,0.07087,0.06448,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:1-0,Marcador exacto,0.06902,0.05952,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:2-0,Marcador exacto,0.06091,0.06151,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:0-0,Marcador exacto,0.06013,0.05357,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,ms:0-1,Marcador exacto,0.05628,0.05853,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_1,1er tiempo,0.48276,0.35452,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_X,1er tiempo,0.33998,0.35948,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,1t_2,1er tiempo,0.17726,0.286,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,2t_mas:0.5,2º tiempo,0.81529,0.83813,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,2t_menos:0.5,2º tiempo,0.18471,0.16187,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,2t_mas:1.5,2º tiempo,0.50292,0.53923,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,2t_menos:1.5,2º tiempo,0.49708,0.46077,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:1/1,Descanso/final,0.34557,0.27706,1,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:2/2,Descanso/final,0.14231,0.2006,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:X/2,Descanso/final,0.13739,0.09434,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:X/X,Descanso/final,0.12196,0.14598,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:1/X,Descanso/final,0.08979,0.05065,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:X/1,Descanso/final,0.08062,0.11917,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:1/2,Descanso/final,0.0474,0.02681,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:2/X,Descanso/final,0.02609,0.05362,0,1
+D1,2026-11-28 00:00:00,Paderborn,Schalke 04,htft:2/1,Descanso/final,0.00887,0.03178,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,goles_mas:1.5,Goles,0.81337,0.82837,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,goles_menos:1.5,Goles,0.18663,0.17163,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,goles_mas:2.5,Goles,0.58874,0.625,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,goles_menos:2.5,Goles,0.41126,0.375,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,goles_mas:3.5,Goles,0.3648,0.42956,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,goles_menos:3.5,Goles,0.6352,0.57044,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,btts_si,Ambos marcan,0.61554,0.59921,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,btts_no,Ambos marcan,0.38446,0.40079,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_mas:0.5,1er tiempo,0.72461,0.77458,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_menos:0.5,1er tiempo,0.27539,0.22542,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_mas:1.5,1er tiempo,0.37802,0.44191,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_menos:1.5,1er tiempo,0.62198,0.55809,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,tap_mas:8.5,Tiros a puerta,0.58851,0.60675,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,tap_menos:8.5,Tiros a puerta,0.41149,0.39325,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,tap_mas:9.5,Tiros a puerta,0.46875,0.49156,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,tap_menos:9.5,Tiros a puerta,0.53125,0.50844,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,tap_mas:10.5,Tiros a puerta,0.34668,0.36544,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,tap_menos:10.5,Tiros a puerta,0.65332,0.63456,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,cor_mas:9.5,Córners,0.5777,0.51936,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,cor_menos:9.5,Córners,0.4223,0.48064,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,cor_mas:10.5,Córners,0.46384,0.4002,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,cor_menos:10.5,Córners,0.53616,0.5998,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,cor_mas:11.5,Córners,0.36174,0.30089,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,cor_menos:11.5,Córners,0.63826,0.69911,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ama_mas:3.5,Amarillas,0.55807,0.54618,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ama_menos:3.5,Amarillas,0.44193,0.45382,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ama_mas:4.5,Amarillas,0.36317,0.35154,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ama_menos:4.5,Amarillas,0.63683,0.64846,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ama_mas:5.5,Amarillas,0.21292,0.20655,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ama_menos:5.5,Amarillas,0.78708,0.79345,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_l:-1.5,Hándicap,0.20114,0.25893,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_v:+1.5,Hándicap,0.79886,0.74107,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_l:+1.5,Hándicap,0.84011,0.84028,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_v:-1.5,Hándicap,0.15989,0.15972,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_l:-2.5,Hándicap,0.08243,0.12401,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_v:+2.5,Hándicap,0.91757,0.87599,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_l:+2.5,Hándicap,0.94105,0.92857,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,hc_v:-2.5,Hándicap,0.05895,0.07143,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,dnb_1,Empate no válido,0.53373,0.57011,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,dnb_2,Empate no válido,0.46627,0.42989,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gl_mas:0.5,Goles por equipo,0.79536,0.80159,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gl_menos:0.5,Goles por equipo,0.20464,0.19841,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gl_mas:1.5,Goles por equipo,0.46814,0.5119,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gl_menos:1.5,Goles por equipo,0.53186,0.4881,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gl_mas:2.5,Goles por equipo,0.21189,0.2748,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gl_menos:2.5,Goles por equipo,0.78811,0.7252,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gv_mas:0.5,Goles por equipo,0.76899,0.74405,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gv_menos:0.5,Goles por equipo,0.23101,0.25595,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gv_mas:1.5,Goles por equipo,0.42757,0.4127,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gv_menos:1.5,Goles por equipo,0.57243,0.5873,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gv_mas:2.5,Goles por equipo,0.17859,0.19742,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gv_menos:2.5,Goles por equipo,0.82141,0.80258,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gana_cero_1,Goles por equipo,0.17559,0.20238,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,gana_cero_2,Goles por equipo,0.14923,0.14484,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,par,Goles,0.52132,0.54663,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,impar,Goles,0.47868,0.45337,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:1-1,Marcador exacto,0.12216,0.10417,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:2-1,Marcador exacto,0.08359,0.07143,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:1-2,Marcador exacto,0.08021,0.06448,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:2-2,Marcador exacto,0.06806,0.06448,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:1-0,Marcador exacto,0.06761,0.05952,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:0-1,Marcador exacto,0.06433,0.05853,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:2-0,Marcador exacto,0.05826,0.06151,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,ms:0-0,Marcador exacto,0.05541,0.05357,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_1,1er tiempo,0.14893,0.35452,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_X,1er tiempo,0.43742,0.35948,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,1t_2,1er tiempo,0.41365,0.286,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,2t_mas:0.5,2º tiempo,0.84901,0.83813,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,2t_menos:0.5,2º tiempo,0.15099,0.16187,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,2t_mas:1.5,2º tiempo,0.56166,0.53923,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,2t_menos:1.5,2º tiempo,0.43834,0.46077,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:2/2,Descanso/final,0.24335,0.2006,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:X/1,Descanso/final,0.22138,0.11917,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:X/X,Descanso/final,0.1268,0.14598,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:1/1,Descanso/final,0.12188,0.27706,1,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:2/X,Descanso/final,0.09315,0.05362,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:X/2,Descanso/final,0.08923,0.09434,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:2/1,Descanso/final,0.07715,0.03178,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:1/X,Descanso/final,0.01952,0.05065,0,1
+D1,2026-11-28 00:00:00,FC Koln,Elversberg,htft:1/2,Descanso/final,0.00753,0.02681,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,goles_mas:1.5,Goles,0.85275,0.82837,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,goles_menos:1.5,Goles,0.14725,0.17163,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,goles_mas:2.5,Goles,0.65403,0.625,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,goles_menos:2.5,Goles,0.34597,0.375,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,goles_mas:3.5,Goles,0.4346,0.42956,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,goles_menos:3.5,Goles,0.5654,0.57044,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,btts_si,Ambos marcan,0.55146,0.59921,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,btts_no,Ambos marcan,0.44854,0.40079,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_mas:0.5,1er tiempo,0.76074,0.77458,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_menos:0.5,1er tiempo,0.23926,0.22542,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_mas:1.5,1er tiempo,0.42103,0.44191,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_menos:1.5,1er tiempo,0.57897,0.55809,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,tap_mas:8.5,Tiros a puerta,0.64905,0.60675,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,tap_menos:8.5,Tiros a puerta,0.35095,0.39325,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,tap_mas:9.5,Tiros a puerta,0.53414,0.49156,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,tap_menos:9.5,Tiros a puerta,0.46586,0.50844,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,tap_mas:10.5,Tiros a puerta,0.41083,0.36544,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,tap_menos:10.5,Tiros a puerta,0.58917,0.63456,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,cor_mas:9.5,Córners,0.50999,0.51936,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,cor_menos:9.5,Córners,0.49001,0.48064,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,cor_mas:10.5,Córners,0.39418,0.4002,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,cor_menos:10.5,Córners,0.60582,0.5998,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,cor_mas:11.5,Córners,0.29521,0.30089,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,cor_menos:11.5,Córners,0.70479,0.69911,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ama_mas:3.5,Amarillas,0.53338,0.54618,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ama_menos:3.5,Amarillas,0.46662,0.45382,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ama_mas:4.5,Amarillas,0.33914,0.35154,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ama_menos:4.5,Amarillas,0.66086,0.64846,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ama_mas:5.5,Amarillas,0.1942,0.20655,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ama_menos:5.5,Amarillas,0.8058,0.79345,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_l:-1.5,Hándicap,0.03364,0.25893,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_v:+1.5,Hándicap,0.96636,0.74107,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_l:+1.5,Hándicap,0.48791,0.84028,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_v:-1.5,Hándicap,0.51209,0.15972,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_l:-2.5,Hándicap,0.00827,0.12401,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_v:+2.5,Hándicap,0.99173,0.87599,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_l:+2.5,Hándicap,0.70438,0.92857,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,hc_v:-2.5,Hándicap,0.29562,0.07143,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gl_mas:0.5,Goles por equipo,0.58671,0.80159,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gl_menos:0.5,Goles por equipo,0.41329,0.19841,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gl_mas:1.5,Goles por equipo,0.22043,0.5119,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gl_menos:1.5,Goles por equipo,0.77957,0.4881,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gl_mas:2.5,Goles por equipo,0.05994,0.2748,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gl_menos:2.5,Goles por equipo,0.94006,0.7252,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gv_mas:0.5,Goles por equipo,0.92399,0.74405,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gv_menos:0.5,Goles por equipo,0.07601,0.25595,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gv_mas:1.5,Goles por equipo,0.72405,0.4127,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gv_menos:1.5,Goles por equipo,0.27595,0.5873,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gv_mas:2.5,Goles por equipo,0.46259,0.19742,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gv_menos:2.5,Goles por equipo,0.53741,0.80258,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gana_cero_1,Goles por equipo,0.0426,0.20238,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,gana_cero_2,Goles por equipo,0.37988,0.14484,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,par,Goles,0.49809,0.54663,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,impar,Goles,0.50191,0.45337,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:0-2,Marcador exacto,0.10859,0.0377,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:1-2,Marcador exacto,0.09946,0.06448,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:0-3,Marcador exacto,0.08876,0.02778,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:0-1,Marcador exacto,0.08514,0.05853,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:1-3,Marcador exacto,0.0813,0.04167,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:1-1,Marcador exacto,0.07142,0.10417,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:0-4,Marcador exacto,0.05441,0.0119,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,ms:1-4,Marcador exacto,0.04984,0.0129,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_1,1er tiempo,0.14478,0.35452,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_X,1er tiempo,0.3657,0.35948,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,1t_2,1er tiempo,0.48952,0.286,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,2t_mas:0.5,2º tiempo,0.84987,0.83813,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,2t_menos:0.5,2º tiempo,0.15013,0.16187,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,2t_mas:1.5,2º tiempo,0.5634,0.53923,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,2t_menos:1.5,2º tiempo,0.4366,0.46077,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:2/2,Descanso/final,0.44632,0.2006,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:X/2,Descanso/final,0.22286,0.09434,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:X/X,Descanso/final,0.09506,0.14598,1,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:1/1,Descanso/final,0.06426,0.27706,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:X/1,Descanso/final,0.04778,0.11917,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:1/2,Descanso/final,0.04174,0.02681,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:1/X,Descanso/final,0.03878,0.05065,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:2/X,Descanso/final,0.03398,0.05362,0,1
+D1,2026-11-28 00:00:00,Hamburg,Bayern Munich,htft:2/1,Descanso/final,0.00922,0.03178,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,goles_mas:1.5,Goles,0.83208,0.82837,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,goles_menos:1.5,Goles,0.16792,0.17163,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,goles_mas:2.5,Goles,0.61857,0.625,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,goles_menos:2.5,Goles,0.38143,0.375,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,goles_mas:3.5,Goles,0.39586,0.42956,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,goles_menos:3.5,Goles,0.60414,0.57044,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,btts_si,Ambos marcan,0.617,0.59921,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,btts_no,Ambos marcan,0.383,0.40079,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_mas:0.5,1er tiempo,0.77654,0.77458,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_menos:0.5,1er tiempo,0.22346,0.22542,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_mas:1.5,1er tiempo,0.44359,0.44191,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_menos:1.5,1er tiempo,0.55641,0.55809,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,tap_mas:8.5,Tiros a puerta,0.58797,0.60675,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,tap_menos:8.5,Tiros a puerta,0.41203,0.39325,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,tap_mas:9.5,Tiros a puerta,0.4682,0.49156,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,tap_menos:9.5,Tiros a puerta,0.5318,0.50844,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,tap_mas:10.5,Tiros a puerta,0.34618,0.36544,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,tap_menos:10.5,Tiros a puerta,0.65382,0.63456,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,cor_mas:9.5,Córners,0.51123,0.51936,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,cor_menos:9.5,Córners,0.48877,0.48064,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,cor_mas:10.5,Córners,0.39538,0.4002,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,cor_menos:10.5,Córners,0.60462,0.5998,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,cor_mas:11.5,Córners,0.2963,0.30089,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,cor_menos:11.5,Córners,0.7037,0.69911,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ama_mas:3.5,Amarillas,0.56914,0.54618,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ama_menos:3.5,Amarillas,0.43086,0.45382,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ama_mas:4.5,Amarillas,0.37457,0.35154,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ama_menos:4.5,Amarillas,0.62543,0.64846,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ama_mas:5.5,Amarillas,0.22232,0.20655,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ama_menos:5.5,Amarillas,0.77768,0.79345,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_l:-1.5,Hándicap,0.2932,0.25893,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_v:+1.5,Hándicap,0.7068,0.74107,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_l:+1.5,Hándicap,0.89942,0.84028,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_v:-1.5,Hándicap,0.10058,0.15972,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_l:-2.5,Hándicap,0.13892,0.12401,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_v:+2.5,Hándicap,0.86108,0.87599,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_l:+2.5,Hándicap,0.96713,0.92857,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,hc_v:-2.5,Hándicap,0.03287,0.07143,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,dnb_1,Empate no válido,0.67665,0.57011,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,dnb_2,Empate no válido,0.32335,0.42989,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gl_mas:0.5,Goles por equipo,0.85139,0.80159,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gl_menos:0.5,Goles por equipo,0.14861,0.19841,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gl_mas:1.5,Goles por equipo,0.56435,0.5119,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gl_menos:1.5,Goles por equipo,0.43565,0.4881,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gl_mas:2.5,Goles por equipo,0.29505,0.2748,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gl_menos:2.5,Goles por equipo,0.70495,0.7252,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gv_mas:0.5,Goles por equipo,0.72168,0.74405,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gv_menos:0.5,Goles por equipo,0.27832,0.25595,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gv_mas:1.5,Goles por equipo,0.36205,0.4127,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gv_menos:1.5,Goles por equipo,0.63795,0.5873,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gv_mas:2.5,Goles por equipo,0.13416,0.19742,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gv_menos:2.5,Goles por equipo,0.86584,0.80258,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gana_cero_1,Goles por equipo,0.22793,0.20238,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,gana_cero_2,Goles por equipo,0.09822,0.14484,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,par,Goles,0.52542,0.54663,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,impar,Goles,0.47458,0.45337,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:1-1,Marcador exacto,0.11599,0.10417,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:2-1,Marcador exacto,0.09247,0.07143,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:2-0,Marcador exacto,0.07334,0.06151,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:1-0,Marcador exacto,0.07188,0.05952,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:2-2,Marcador exacto,0.06777,0.06448,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:1-2,Marcador exacto,0.06219,0.06448,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:3-1,Marcador exacto,0.05955,0.06151,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,ms:0-0,Marcador exacto,0.05039,0.05357,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_1,1er tiempo,0.43781,0.35452,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_X,1er tiempo,0.35439,0.35948,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,1t_2,1er tiempo,0.2078,0.286,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,2t_mas:0.5,2º tiempo,0.8284,0.83813,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,2t_menos:0.5,2º tiempo,0.1716,0.16187,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,2t_mas:1.5,2º tiempo,0.52386,0.53923,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,2t_menos:1.5,2º tiempo,0.47614,0.46077,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:1/1,Descanso/final,0.35945,0.27706,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:X/1,Descanso/final,0.14448,0.11917,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:2/2,Descanso/final,0.13645,0.2006,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:X/X,Descanso/final,0.11978,0.14598,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:X/2,Descanso/final,0.09013,0.09434,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:1/X,Descanso/final,0.05664,0.05065,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:2/X,Descanso/final,0.04481,0.05362,0,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:2/1,Descanso/final,0.02655,0.03178,1,1
+D1,2026-11-28 00:00:00,Mainz,Union Berlin,htft:1/2,Descanso/final,0.02171,0.02681,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,goles_mas:1.5,Goles,0.87462,0.82837,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,goles_menos:1.5,Goles,0.12538,0.17163,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,goles_mas:2.5,Goles,0.69141,0.625,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,goles_menos:2.5,Goles,0.30859,0.375,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,goles_mas:3.5,Goles,0.4778,0.42956,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,goles_menos:3.5,Goles,0.5222,0.57044,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,btts_si,Ambos marcan,0.66371,0.59921,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,btts_no,Ambos marcan,0.33629,0.40079,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_mas:0.5,1er tiempo,0.78132,0.77458,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_menos:0.5,1er tiempo,0.21868,0.22542,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_mas:1.5,1er tiempo,0.45095,0.44191,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_menos:1.5,1er tiempo,0.54905,0.55809,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,tap_mas:8.5,Tiros a puerta,0.64756,0.60675,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,tap_menos:8.5,Tiros a puerta,0.35244,0.39325,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,tap_mas:9.5,Tiros a puerta,0.53242,0.49156,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,tap_menos:9.5,Tiros a puerta,0.46758,0.50844,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,tap_mas:10.5,Tiros a puerta,0.40904,0.36544,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,tap_menos:10.5,Tiros a puerta,0.59096,0.63456,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,cor_mas:9.5,Córners,0.52603,0.51936,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,cor_menos:9.5,Córners,0.47397,0.48064,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,cor_mas:10.5,Córners,0.40992,0.4002,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,cor_menos:10.5,Córners,0.59008,0.5998,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,cor_mas:11.5,Córners,0.30956,0.30089,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,cor_menos:11.5,Córners,0.69044,0.69911,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ama_mas:3.5,Amarillas,0.53672,0.54618,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ama_menos:3.5,Amarillas,0.46328,0.45382,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ama_mas:4.5,Amarillas,0.34228,0.35154,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ama_menos:4.5,Amarillas,0.65772,0.64846,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ama_mas:5.5,Amarillas,0.19657,0.20655,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ama_menos:5.5,Amarillas,0.80343,0.79345,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_l:-1.5,Hándicap,0.34595,0.25893,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_v:+1.5,Hándicap,0.65405,0.74107,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_l:+1.5,Hándicap,0.90514,0.84028,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_v:-1.5,Hándicap,0.09486,0.15972,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_l:-2.5,Hándicap,0.17957,0.12401,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_v:+2.5,Hándicap,0.82043,0.87599,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_l:+2.5,Hándicap,0.96785,0.92857,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,hc_v:-2.5,Hándicap,0.03215,0.07143,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gl_mas:0.5,Goles por equipo,0.88936,0.80159,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gl_menos:0.5,Goles por equipo,0.11064,0.19841,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gl_mas:1.5,Goles por equipo,0.64358,0.5119,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gl_menos:1.5,Goles por equipo,0.35642,0.4881,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gl_mas:2.5,Goles por equipo,0.37543,0.2748,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gl_menos:2.5,Goles por equipo,0.62457,0.7252,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gv_mas:0.5,Goles por equipo,0.74389,0.74405,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gv_menos:0.5,Goles por equipo,0.25611,0.25595,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gv_mas:1.5,Goles por equipo,0.39317,0.4127,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gv_menos:1.5,Goles por equipo,0.60683,0.5873,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gv_mas:2.5,Goles por equipo,0.15509,0.19742,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gv_menos:2.5,Goles por equipo,0.84491,0.80258,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gana_cero_1,Goles por equipo,0.22198,0.20238,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,gana_cero_2,Goles por equipo,0.07651,0.14484,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,par,Goles,0.51679,0.54663,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,impar,Goles,0.48321,0.45337,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:1-1,Marcador exacto,0.09451,0.10417,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:2-1,Marcador exacto,0.09148,0.07143,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:2-2,Marcador exacto,0.06786,0.06448,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:2-0,Marcador exacto,0.06774,0.06151,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:3-1,Marcador exacto,0.0676,0.06151,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:1-0,Marcador exacto,0.05763,0.05952,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:1-2,Marcador exacto,0.0566,0.06448,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,ms:3-0,Marcador exacto,0.05006,0.03175,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_1,1er tiempo,0.42941,0.35452,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_X,1er tiempo,0.34865,0.35948,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,1t_2,1er tiempo,0.22194,0.286,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,2t_mas:0.5,2º tiempo,0.84873,0.83813,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,2t_menos:0.5,2º tiempo,0.15127,0.16187,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,2t_mas:1.5,2º tiempo,0.56111,0.53923,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,2t_menos:1.5,2º tiempo,0.43889,0.46077,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:1/1,Descanso/final,0.36219,0.27706,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:X/1,Descanso/final,0.16836,0.11917,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:2/2,Descanso/final,0.131,0.2006,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:X/X,Descanso/final,0.10286,0.14598,1,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:X/2,Descanso/final,0.07742,0.09434,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:2/X,Descanso/final,0.05058,0.05362,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:1/X,Descanso/final,0.04805,0.05065,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:2/1,Descanso/final,0.04036,0.03178,0,1
+D1,2026-11-28 00:00:00,Stuttgart,Ein Frankfurt,htft:1/2,Descanso/final,0.01916,0.02681,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,goles_mas:1.5,Goles,0.90018,0.82837,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,goles_menos:1.5,Goles,0.09982,0.17163,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,goles_mas:2.5,Goles,0.73936,0.625,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,goles_menos:2.5,Goles,0.26064,0.375,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,goles_mas:3.5,Goles,0.53704,0.42956,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,goles_menos:3.5,Goles,0.46296,0.57044,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,btts_si,Ambos marcan,0.71766,0.59921,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,btts_no,Ambos marcan,0.28234,0.40079,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_mas:0.5,1er tiempo,0.80563,0.77458,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_menos:0.5,1er tiempo,0.19437,0.22542,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_mas:1.5,1er tiempo,0.49299,0.44191,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_menos:1.5,1er tiempo,0.50701,0.55809,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,tap_mas:8.5,Tiros a puerta,0.6287,0.60675,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,tap_menos:8.5,Tiros a puerta,0.3713,0.39325,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,tap_mas:9.5,Tiros a puerta,0.51122,0.49156,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,tap_menos:9.5,Tiros a puerta,0.48878,0.50844,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,tap_mas:10.5,Tiros a puerta,0.38742,0.36544,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,tap_menos:10.5,Tiros a puerta,0.61258,0.63456,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,cor_mas:9.5,Córners,0.53837,0.51936,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,cor_menos:9.5,Córners,0.46163,0.48064,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,cor_mas:10.5,Córners,0.42234,0.4002,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,cor_menos:10.5,Córners,0.57766,0.5998,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,cor_mas:11.5,Córners,0.32115,0.30089,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,cor_menos:11.5,Córners,0.67885,0.69911,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ama_mas:3.5,Amarillas,0.53338,0.54618,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ama_menos:3.5,Amarillas,0.46662,0.45382,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ama_mas:4.5,Amarillas,0.33914,0.35154,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ama_menos:4.5,Amarillas,0.66086,0.64846,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ama_mas:5.5,Amarillas,0.19421,0.20655,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ama_menos:5.5,Amarillas,0.80579,0.79345,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_l:-1.5,Hándicap,0.29763,0.25893,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_v:+1.5,Hándicap,0.70237,0.74107,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_l:+1.5,Hándicap,0.87122,0.84028,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_v:-1.5,Hándicap,0.12878,0.15972,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_l:-2.5,Hándicap,0.15296,0.12401,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_v:+2.5,Hándicap,0.84704,0.87599,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_l:+2.5,Hándicap,0.9504,0.92857,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,hc_v:-2.5,Hándicap,0.0496,0.07143,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,dnb_1,Empate no válido,0.64099,0.57011,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,dnb_2,Empate no válido,0.35901,0.42989,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gl_mas:0.5,Goles por equipo,0.8901,0.80159,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gl_menos:0.5,Goles por equipo,0.1099,0.19841,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gl_mas:1.5,Goles por equipo,0.64198,0.5119,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gl_menos:1.5,Goles por equipo,0.35802,0.4881,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gl_mas:2.5,Goles por equipo,0.37293,0.2748,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gl_menos:2.5,Goles por equipo,0.62707,0.7252,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gv_mas:0.5,Goles por equipo,0.80681,0.74405,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gv_menos:0.5,Goles por equipo,0.19319,0.25595,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gv_mas:1.5,Goles por equipo,0.48515,0.4127,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gv_menos:1.5,Goles por equipo,0.51485,0.5873,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gv_mas:2.5,Goles por equipo,0.22154,0.19742,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gv_menos:2.5,Goles por equipo,0.77846,0.80258,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gana_cero_1,Goles por equipo,0.16452,0.20238,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,gana_cero_2,Goles por equipo,0.08122,0.14484,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,par,Goles,0.52814,0.54663,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,impar,Goles,0.47186,0.45337,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:1-1,Marcador exacto,0.09348,0.10417,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:2-2,Marcador exacto,0.08082,0.06448,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:2-1,Marcador exacto,0.08011,0.07143,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:1-2,Marcador exacto,0.06151,0.06448,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:3-1,Marcador exacto,0.06005,0.06151,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:2-0,Marcador exacto,0.04998,0.06151,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:3-2,Marcador exacto,0.04813,0.03075,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,ms:1-0,Marcador exacto,0.04143,0.05952,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_1,1er tiempo,0.48964,0.35452,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_X,1er tiempo,0.30119,0.35948,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,1t_2,1er tiempo,0.20917,0.286,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,2t_mas:0.5,2º tiempo,0.84539,0.83813,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,2t_menos:0.5,2º tiempo,0.15461,0.16187,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,2t_mas:1.5,2º tiempo,0.55453,0.53923,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,2t_menos:1.5,2º tiempo,0.44547,0.46077,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:1/1,Descanso/final,0.38788,0.27706,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:2/2,Descanso/final,0.14562,0.2006,1,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:X/1,Descanso/final,0.11237,0.11917,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:X/X,Descanso/final,0.09444,0.14598,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:X/2,Descanso/final,0.09439,0.09434,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:1/X,Descanso/final,0.06765,0.05065,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:2/X,Descanso/final,0.03959,0.05362,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:1/2,Descanso/final,0.0341,0.02681,0,1
+D1,2026-11-29 00:00:00,Hoffenheim,Augsburg,htft:2/1,Descanso/final,0.02395,0.03178,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,goles_mas:1.5,Goles,0.83882,0.82837,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,goles_menos:1.5,Goles,0.16118,0.17163,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,goles_mas:2.5,Goles,0.62925,0.625,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,goles_menos:2.5,Goles,0.37075,0.375,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,goles_mas:3.5,Goles,0.40731,0.42956,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,goles_menos:3.5,Goles,0.59269,0.57044,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,btts_si,Ambos marcan,0.6481,0.59921,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,btts_no,Ambos marcan,0.3519,0.40079,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_mas:0.5,1er tiempo,0.76278,0.77458,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_menos:0.5,1er tiempo,0.23722,0.22542,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_mas:1.5,1er tiempo,0.42381,0.44191,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_menos:1.5,1er tiempo,0.57619,0.55809,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,tap_mas:8.5,Tiros a puerta,0.60623,0.60675,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,tap_menos:8.5,Tiros a puerta,0.39377,0.39325,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,tap_mas:9.5,Tiros a puerta,0.48705,0.49156,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,tap_menos:9.5,Tiros a puerta,0.51295,0.50844,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,tap_mas:10.5,Tiros a puerta,0.36382,0.36544,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,tap_menos:10.5,Tiros a puerta,0.63618,0.63456,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,cor_mas:9.5,Córners,0.48152,0.51936,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,cor_menos:9.5,Córners,0.51848,0.48064,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,cor_mas:10.5,Córners,0.36733,0.4002,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,cor_menos:10.5,Córners,0.63267,0.5998,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,cor_mas:11.5,Córners,0.27169,0.30089,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,cor_menos:11.5,Córners,0.72831,0.69911,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ama_mas:3.5,Amarillas,0.51152,0.54618,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ama_menos:3.5,Amarillas,0.48848,0.45382,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ama_mas:4.5,Amarillas,0.31941,0.35154,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ama_menos:4.5,Amarillas,0.68059,0.64846,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ama_mas:5.5,Amarillas,0.17995,0.20655,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ama_menos:5.5,Amarillas,0.82005,0.79345,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_l:-1.5,Hándicap,0.17501,0.25893,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_v:+1.5,Hándicap,0.82499,0.74107,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_l:+1.5,Hándicap,0.80143,0.84028,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_v:-1.5,Hándicap,0.19857,0.15972,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_l:-2.5,Hándicap,0.06948,0.12401,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_v:+2.5,Hándicap,0.93052,0.87599,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_l:+2.5,Hándicap,0.91798,0.92857,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,hc_v:-2.5,Hándicap,0.08202,0.07143,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gl_mas:0.5,Goles por equipo,0.79513,0.80159,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gl_menos:0.5,Goles por equipo,0.20487,0.19841,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gl_mas:1.5,Goles por equipo,0.46682,0.5119,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gl_menos:1.5,Goles por equipo,0.53318,0.4881,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gl_mas:2.5,Goles por equipo,0.20909,0.2748,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gl_menos:2.5,Goles por equipo,0.79091,0.7252,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gv_mas:0.5,Goles por equipo,0.81057,0.74405,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gv_menos:0.5,Goles por equipo,0.18943,0.25595,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gv_mas:1.5,Goles por equipo,0.49185,0.4127,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gv_menos:1.5,Goles por equipo,0.50815,0.5873,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gv_mas:2.5,Goles por equipo,0.22916,0.19742,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gv_menos:2.5,Goles por equipo,0.77084,0.80258,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gana_cero_1,Goles por equipo,0.14252,0.20238,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,gana_cero_2,Goles por equipo,0.15796,0.14484,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,par,Goles,0.52231,0.54663,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,impar,Goles,0.47769,0.45337,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:1-1,Marcador exacto,0.11572,0.10417,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:1-2,Marcador exacto,0.08317,0.06448,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:2-1,Marcador exacto,0.07883,0.07143,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:2-2,Marcador exacto,0.073,0.06448,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:0-1,Marcador exacto,0.05901,0.05853,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:1-0,Marcador exacto,0.05574,0.05952,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:0-2,Marcador exacto,0.05247,0.0377,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,ms:2-0,Marcador exacto,0.04751,0.06151,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_1,1er tiempo,0.26621,0.35452,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_X,1er tiempo,0.38721,0.35948,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,1t_2,1er tiempo,0.34658,0.286,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,2t_mas:0.5,2º tiempo,0.84168,0.83813,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,2t_menos:0.5,2º tiempo,0.15832,0.16187,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,2t_mas:1.5,2º tiempo,0.54745,0.53923,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,2t_menos:1.5,2º tiempo,0.45255,0.46077,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:2/2,Descanso/final,0.24988,0.2006,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:1/1,Descanso/final,0.1957,0.27706,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:X/1,Descanso/final,0.13767,0.11917,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:X/2,Descanso/final,0.12549,0.09434,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:X/X,Descanso/final,0.12405,0.14598,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:2/X,Descanso/final,0.06194,0.05362,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:1/X,Descanso/final,0.04632,0.05065,1,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:2/1,Descanso/final,0.03476,0.03178,0,1
+D1,2026-11-29 00:00:00,Freiburg,RB Leipzig,htft:1/2,Descanso/final,0.02419,0.02681,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,goles_mas:1.5,Goles,0.8624,0.82837,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,goles_menos:1.5,Goles,0.1376,0.17163,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,goles_mas:2.5,Goles,0.66937,0.625,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,goles_menos:2.5,Goles,0.33063,0.375,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,goles_mas:3.5,Goles,0.45204,0.42956,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,goles_menos:3.5,Goles,0.54796,0.57044,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,btts_si,Ambos marcan,0.66804,0.59921,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,btts_no,Ambos marcan,0.33196,0.40079,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_mas:0.5,1er tiempo,0.78388,0.77458,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_menos:0.5,1er tiempo,0.21612,0.22542,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_mas:1.5,1er tiempo,0.45499,0.44191,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_menos:1.5,1er tiempo,0.54501,0.55809,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,tap_mas:8.5,Tiros a puerta,0.60097,0.60675,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,tap_menos:8.5,Tiros a puerta,0.39903,0.39325,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,tap_mas:9.5,Tiros a puerta,0.48155,0.49156,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,tap_menos:9.5,Tiros a puerta,0.51845,0.50844,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,tap_mas:10.5,Tiros a puerta,0.35861,0.36544,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,tap_menos:10.5,Tiros a puerta,0.64139,0.63456,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,cor_mas:9.5,Córners,0.503,0.51936,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,cor_menos:9.5,Córners,0.497,0.48064,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,cor_mas:10.5,Córners,0.38746,0.4002,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,cor_menos:10.5,Córners,0.61254,0.5998,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,cor_mas:11.5,Córners,0.28922,0.30089,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,cor_menos:11.5,Córners,0.71078,0.69911,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ama_mas:3.5,Amarillas,0.54889,0.54618,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ama_menos:3.5,Amarillas,0.45111,0.45382,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ama_mas:4.5,Amarillas,0.35401,0.35154,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ama_menos:4.5,Amarillas,0.64599,0.64846,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ama_mas:5.5,Amarillas,0.20561,0.20655,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ama_menos:5.5,Amarillas,0.79439,0.79345,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_l:-1.5,Hándicap,0.28444,0.25893,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_v:+1.5,Hándicap,0.71556,0.74107,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_l:+1.5,Hándicap,0.88124,0.84028,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_v:-1.5,Hándicap,0.11876,0.15972,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_l:-2.5,Hándicap,0.13447,0.12401,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_v:+2.5,Hándicap,0.86553,0.87599,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_l:+2.5,Hándicap,0.95623,0.92857,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,hc_v:-2.5,Hándicap,0.04377,0.07143,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,dnb_1,Empate no válido,0.65723,0.57011,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,dnb_2,Empate no válido,0.34277,0.42989,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gl_mas:0.5,Goles por equipo,0.86733,0.80159,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gl_menos:0.5,Goles por equipo,0.13267,0.19841,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gl_mas:1.5,Goles por equipo,0.59405,0.5119,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gl_menos:1.5,Goles por equipo,0.40595,0.4881,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gl_mas:2.5,Goles por equipo,0.31985,0.2748,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gl_menos:2.5,Goles por equipo,0.68015,0.7252,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gv_mas:0.5,Goles por equipo,0.76588,0.74405,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gv_menos:0.5,Goles por equipo,0.23412,0.25595,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gv_mas:1.5,Goles por equipo,0.42085,0.4127,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gv_menos:1.5,Goles por equipo,0.57915,0.5873,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gv_mas:2.5,Goles por equipo,0.17433,0.19742,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gv_menos:2.5,Goles por equipo,0.82567,0.80258,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gana_cero_1,Goles por equipo,0.19471,0.20238,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,gana_cero_2,Goles por equipo,0.09326,0.14484,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,par,Goles,0.52412,0.54663,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,impar,Goles,0.47588,0.45337,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:1-1,Marcador exacto,0.10646,0.10417,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:2-1,Marcador exacto,0.09226,0.07143,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:2-2,Marcador exacto,0.07432,0.06448,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:2-0,Marcador exacto,0.06247,0.06151,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:1-2,Marcador exacto,0.06156,0.06448,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:3-1,Marcador exacto,0.06061,0.06151,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:1-0,Marcador exacto,0.05943,0.05952,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,ms:3-2,Marcador exacto,0.04475,0.03075,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_1,1er tiempo,0.38231,0.35452,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_X,1er tiempo,0.35072,0.35948,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,1t_2,1er tiempo,0.26697,0.286,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,2t_mas:0.5,2º tiempo,0.83993,0.83813,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,2t_menos:0.5,2º tiempo,0.16007,0.16187,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,2t_mas:1.5,2º tiempo,0.54418,0.53923,1,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,2t_menos:1.5,2º tiempo,0.45582,0.46077,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:1/1,Descanso/final,0.30927,0.27706,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:2/2,Descanso/final,0.17607,0.2006,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:X/1,Descanso/final,0.14707,0.11917,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:X/X,Descanso/final,0.11172,0.14598,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:X/2,Descanso/final,0.09192,0.09434,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:2/X,Descanso/final,0.05515,0.05362,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:1/X,Descanso/final,0.05122,0.05065,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:2/1,Descanso/final,0.03575,0.03178,0,1
+D1,2026-11-29 00:00:00,Dortmund,Leverkusen,htft:1/2,Descanso/final,0.02183,0.02681,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,goles_mas:1.5,Goles,0.92226,0.82891,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,goles_menos:1.5,Goles,0.07774,0.17109,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,goles_mas:2.5,Goles,0.78422,0.62734,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,goles_menos:2.5,Goles,0.21578,0.37266,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,goles_mas:3.5,Goles,0.5968,0.43166,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,goles_menos:3.5,Goles,0.4032,0.56834,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,btts_si,Ambos marcan,0.5428,0.5998,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,btts_no,Ambos marcan,0.4572,0.4002,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_mas:0.5,1er tiempo,0.77033,0.77559,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_menos:0.5,1er tiempo,0.22967,0.22441,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_mas:1.5,1er tiempo,0.43473,0.4439,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_menos:1.5,1er tiempo,0.56527,0.5561,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,tap_mas:8.5,Tiros a puerta,0.66969,0.60925,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,tap_menos:8.5,Tiros a puerta,0.33031,0.39075,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,tap_mas:9.5,Tiros a puerta,0.5583,0.49409,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,tap_menos:9.5,Tiros a puerta,0.4417,0.50591,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,tap_mas:10.5,Tiros a puerta,0.43671,0.36811,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,tap_menos:10.5,Tiros a puerta,0.56329,0.63189,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,cor_mas:9.5,Córners,0.54065,0.51969,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,cor_menos:9.5,Córners,0.45935,0.48031,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,cor_mas:10.5,Córners,0.42456,0.40059,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,cor_menos:10.5,Córners,0.57544,0.59941,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,cor_mas:11.5,Córners,0.32306,0.30118,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,cor_menos:11.5,Córners,0.67694,0.69882,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,ama_mas:3.5,Amarillas,0.46543,0.54331,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ama_menos:3.5,Amarillas,0.53457,0.45669,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,ama_mas:4.5,Amarillas,0.28289,0.35039,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ama_menos:4.5,Amarillas,0.71711,0.64961,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,ama_mas:5.5,Amarillas,0.15566,0.20472,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ama_menos:5.5,Amarillas,0.84434,0.79528,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_l:-1.5,Hándicap,0.66789,0.2586,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_v:+1.5,Hándicap,0.33211,0.7414,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_l:+1.5,Hándicap,0.98285,0.84071,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_v:-1.5,Hándicap,0.01715,0.15929,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_l:-2.5,Hándicap,0.47221,0.12488,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_v:+2.5,Hándicap,0.52779,0.87512,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_l:+2.5,Hándicap,0.99629,0.92822,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,hc_v:-2.5,Hándicap,0.00371,0.07178,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,dnb_1,Empate no válido,0.93323,0.5703,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,dnb_2,Empate no válido,0.06677,0.4297,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gl_mas:0.5,Goles por equipo,0.96077,0.80138,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gl_menos:0.5,Goles por equipo,0.03923,0.19862,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gl_mas:1.5,Goles por equipo,0.83611,0.51327,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gl_menos:1.5,Goles por equipo,0.16389,0.48673,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gl_mas:2.5,Goles por equipo,0.63731,0.27532,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gl_menos:2.5,Goles por equipo,0.36269,0.72468,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gv_mas:0.5,Goles por equipo,0.56609,0.74435,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gv_menos:0.5,Goles por equipo,0.43391,0.25565,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gv_mas:1.5,Goles por equipo,0.20521,0.41396,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gv_menos:1.5,Goles por equipo,0.79479,0.58604,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gv_mas:2.5,Goles por equipo,0.05341,0.19764,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,gv_menos:2.5,Goles por equipo,0.94659,0.80236,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gana_cero_1,Goles por equipo,0.41365,0.20157,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,gana_cero_2,Goles por equipo,0.01897,0.14454,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,par,Goles,0.50987,0.54671,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,impar,Goles,0.49013,0.45329,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:3-0,Marcador exacto,0.0951,0.03147,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:2-0,Marcador exacto,0.08544,0.06096,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:4-0,Marcador exacto,0.07938,0.03147,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:3-1,Marcador exacto,0.07803,0.06096,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:2-1,Marcador exacto,0.0701,0.07178,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:4-1,Marcador exacto,0.06514,0.01967,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:5-0,Marcador exacto,0.05302,0.00983,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,ms:1-1,Marcador exacto,0.05004,0.10324,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_1,1er tiempo,0.5243,0.35531,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_X,1er tiempo,0.34328,0.35925,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,1t_2,1er tiempo,0.13242,0.28543,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,2t_mas:0.5,2º tiempo,0.87627,0.8376,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,2t_menos:0.5,2º tiempo,0.12373,0.1624,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,2t_mas:1.5,2º tiempo,0.62695,0.54134,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,2t_menos:1.5,2º tiempo,0.37305,0.45866,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:1/1,Descanso/final,0.5056,0.27657,1,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:X/1,Descanso/final,0.27246,0.11811,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:2/1,Descanso/final,0.06768,0.03248,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:X/X,Descanso/final,0.05157,0.14764,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:2/2,Descanso/final,0.03334,0.1998,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:2/X,Descanso/final,0.0314,0.05315,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:X/2,Descanso/final,0.01925,0.0935,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:1/X,Descanso/final,0.01542,0.05118,0,1
+D1,2026-12-04,Bayern Munich,Paderborn,htft:1/2,Descanso/final,0.00328,0.02756,0,1
+D1,2026-12-05,Union Berlin,Hamburg,goles_mas:1.5,Goles,0.7769,0.82891,1,1
+D1,2026-12-05,Union Berlin,Hamburg,goles_menos:1.5,Goles,0.2231,0.17109,0,1
+D1,2026-12-05,Union Berlin,Hamburg,goles_mas:2.5,Goles,0.53063,0.62734,1,1
+D1,2026-12-05,Union Berlin,Hamburg,goles_menos:2.5,Goles,0.46937,0.37266,0,1
+D1,2026-12-05,Union Berlin,Hamburg,goles_mas:3.5,Goles,0.30814,0.43166,0,1
+D1,2026-12-05,Union Berlin,Hamburg,goles_menos:3.5,Goles,0.69186,0.56834,1,1
+D1,2026-12-05,Union Berlin,Hamburg,btts_si,Ambos marcan,0.57123,0.5998,1,1
+D1,2026-12-05,Union Berlin,Hamburg,btts_no,Ambos marcan,0.42877,0.4002,0,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_mas:0.5,1er tiempo,0.73526,0.77559,1,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_menos:0.5,1er tiempo,0.26474,0.22441,0,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_mas:1.5,1er tiempo,0.39012,0.4439,1,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_menos:1.5,1er tiempo,0.60988,0.5561,0,1
+D1,2026-12-05,Union Berlin,Hamburg,tap_mas:8.5,Tiros a puerta,0.58566,0.60925,1,1
+D1,2026-12-05,Union Berlin,Hamburg,tap_menos:8.5,Tiros a puerta,0.41434,0.39075,0,1
+D1,2026-12-05,Union Berlin,Hamburg,tap_mas:9.5,Tiros a puerta,0.466,0.49409,1,1
+D1,2026-12-05,Union Berlin,Hamburg,tap_menos:9.5,Tiros a puerta,0.534,0.50591,0,1
+D1,2026-12-05,Union Berlin,Hamburg,tap_mas:10.5,Tiros a puerta,0.34448,0.36811,0,1
+D1,2026-12-05,Union Berlin,Hamburg,tap_menos:10.5,Tiros a puerta,0.65552,0.63189,1,1
+D1,2026-12-05,Union Berlin,Hamburg,cor_mas:9.5,Córners,0.50187,0.51969,0,1
+D1,2026-12-05,Union Berlin,Hamburg,cor_menos:9.5,Córners,0.49813,0.48031,1,1
+D1,2026-12-05,Union Berlin,Hamburg,cor_mas:10.5,Córners,0.38628,0.40059,0,1
+D1,2026-12-05,Union Berlin,Hamburg,cor_menos:10.5,Córners,0.61372,0.59941,1,1
+D1,2026-12-05,Union Berlin,Hamburg,cor_mas:11.5,Córners,0.288,0.30118,0,1
+D1,2026-12-05,Union Berlin,Hamburg,cor_menos:11.5,Córners,0.712,0.69882,1,1
+D1,2026-12-05,Union Berlin,Hamburg,ama_mas:3.5,Amarillas,0.56691,0.54331,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ama_menos:3.5,Amarillas,0.43309,0.45669,1,1
+D1,2026-12-05,Union Berlin,Hamburg,ama_mas:4.5,Amarillas,0.37335,0.35039,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ama_menos:4.5,Amarillas,0.62665,0.64961,1,1
+D1,2026-12-05,Union Berlin,Hamburg,ama_mas:5.5,Amarillas,0.22077,0.20472,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ama_menos:5.5,Amarillas,0.77923,0.79528,1,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_l:-1.5,Hándicap,0.20298,0.2586,0,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_v:+1.5,Hándicap,0.79702,0.7414,1,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_l:+1.5,Hándicap,0.85975,0.84071,1,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_v:-1.5,Hándicap,0.14025,0.15929,0,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_l:-2.5,Hándicap,0.08073,0.12488,0,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_v:+2.5,Hándicap,0.91927,0.87512,1,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_l:+2.5,Hándicap,0.95286,0.92822,1,1
+D1,2026-12-05,Union Berlin,Hamburg,hc_v:-2.5,Hándicap,0.04714,0.07178,0,1
+D1,2026-12-05,Union Berlin,Hamburg,dnb_1,Empate no válido,0.55529,0.5703,0,1
+D1,2026-12-05,Union Berlin,Hamburg,dnb_2,Empate no válido,0.44471,0.4297,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gl_mas:0.5,Goles por equipo,0.77416,0.80138,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gl_menos:0.5,Goles por equipo,0.22584,0.19862,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gl_mas:1.5,Goles por equipo,0.43694,0.51327,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gl_menos:1.5,Goles por equipo,0.56306,0.48673,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gl_mas:2.5,Goles por equipo,0.18908,0.27532,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gl_menos:2.5,Goles por equipo,0.81092,0.72468,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gv_mas:0.5,Goles por equipo,0.72838,0.74435,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gv_menos:0.5,Goles por equipo,0.27162,0.25565,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gv_mas:1.5,Goles por equipo,0.37231,0.41396,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gv_menos:1.5,Goles por equipo,0.62769,0.58604,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gv_mas:2.5,Goles por equipo,0.14069,0.19764,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gv_menos:2.5,Goles por equipo,0.85931,0.80236,1,1
+D1,2026-12-05,Union Berlin,Hamburg,gana_cero_1,Goles por equipo,0.19942,0.20157,0,1
+D1,2026-12-05,Union Berlin,Hamburg,gana_cero_2,Goles por equipo,0.15365,0.14454,0,1
+D1,2026-12-05,Union Berlin,Hamburg,par,Goles,0.52592,0.54671,0,1
+D1,2026-12-05,Union Berlin,Hamburg,impar,Goles,0.47408,0.45329,1,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:1-1,Marcador exacto,0.13242,0.10324,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:2-1,Marcador exacto,0.0848,0.07178,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:1-0,Marcador exacto,0.07988,0.059,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:1-2,Marcador exacto,0.07813,0.0649,1,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:0-0,Marcador exacto,0.0722,0.05408,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:0-1,Marcador exacto,0.07217,0.05801,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:2-0,Marcador exacto,0.06692,0.06096,0,1
+D1,2026-12-05,Union Berlin,Hamburg,ms:2-2,Marcador exacto,0.06028,0.06588,0,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_1,1er tiempo,0.30686,0.35531,0,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_X,1er tiempo,0.43565,0.35925,1,1
+D1,2026-12-05,Union Berlin,Hamburg,1t_2,1er tiempo,0.25749,0.28543,0,1
+D1,2026-12-05,Union Berlin,Hamburg,2t_mas:0.5,2º tiempo,0.8278,0.8376,1,1
+D1,2026-12-05,Union Berlin,Hamburg,2t_menos:0.5,2º tiempo,0.1722,0.1624,0,1
+D1,2026-12-05,Union Berlin,Hamburg,2t_mas:1.5,2º tiempo,0.52465,0.54134,0,1
+D1,2026-12-05,Union Berlin,Hamburg,2t_menos:1.5,2º tiempo,0.47535,0.45866,1,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:1/1,Descanso/final,0.23844,0.27657,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:2/2,Descanso/final,0.17427,0.1998,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:X/1,Descanso/final,0.16674,0.11811,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:X/X,Descanso/final,0.14855,0.14764,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:X/2,Descanso/final,0.12035,0.0935,1,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:2/X,Descanso/final,0.05342,0.05315,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:1/X,Descanso/final,0.04829,0.05118,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:2/1,Descanso/final,0.0298,0.03248,0,1
+D1,2026-12-05,Union Berlin,Hamburg,htft:1/2,Descanso/final,0.02012,0.02756,0,1
+D1,2026-12-05,RB Leipzig,Mainz,goles_mas:1.5,Goles,0.8469,0.82891,1,1
+D1,2026-12-05,RB Leipzig,Mainz,goles_menos:1.5,Goles,0.1531,0.17109,0,1
+D1,2026-12-05,RB Leipzig,Mainz,goles_mas:2.5,Goles,0.63954,0.62734,1,1
+D1,2026-12-05,RB Leipzig,Mainz,goles_menos:2.5,Goles,0.36046,0.37266,0,1
+D1,2026-12-05,RB Leipzig,Mainz,goles_mas:3.5,Goles,0.41852,0.43166,1,1
+D1,2026-12-05,RB Leipzig,Mainz,goles_menos:3.5,Goles,0.58148,0.56834,0,1
+D1,2026-12-05,RB Leipzig,Mainz,btts_si,Ambos marcan,0.60884,0.5998,1,1
+D1,2026-12-05,RB Leipzig,Mainz,btts_no,Ambos marcan,0.39116,0.4002,0,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_mas:0.5,1er tiempo,0.7864,0.77559,1,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_menos:0.5,1er tiempo,0.2136,0.22441,0,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_mas:1.5,1er tiempo,0.45927,0.4439,1,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_menos:1.5,1er tiempo,0.54073,0.5561,0,1
+D1,2026-12-05,RB Leipzig,Mainz,tap_mas:8.5,Tiros a puerta,0.64053,0.60925,1,1
+D1,2026-12-05,RB Leipzig,Mainz,tap_menos:8.5,Tiros a puerta,0.35947,0.39075,0,1
+D1,2026-12-05,RB Leipzig,Mainz,tap_mas:9.5,Tiros a puerta,0.52436,0.49409,1,1
+D1,2026-12-05,RB Leipzig,Mainz,tap_menos:9.5,Tiros a puerta,0.47564,0.50591,0,1
+D1,2026-12-05,RB Leipzig,Mainz,tap_mas:10.5,Tiros a puerta,0.40087,0.36811,1,1
+D1,2026-12-05,RB Leipzig,Mainz,tap_menos:10.5,Tiros a puerta,0.59913,0.63189,0,1
+D1,2026-12-05,RB Leipzig,Mainz,cor_mas:9.5,Córners,0.52109,0.51969,1,1
+D1,2026-12-05,RB Leipzig,Mainz,cor_menos:9.5,Córners,0.47891,0.48031,0,1
+D1,2026-12-05,RB Leipzig,Mainz,cor_mas:10.5,Córners,0.40492,0.40059,1,1
+D1,2026-12-05,RB Leipzig,Mainz,cor_menos:10.5,Córners,0.59508,0.59941,0,1
+D1,2026-12-05,RB Leipzig,Mainz,cor_mas:11.5,Córners,0.30478,0.30118,1,1
+D1,2026-12-05,RB Leipzig,Mainz,cor_menos:11.5,Córners,0.69522,0.69882,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ama_mas:3.5,Amarillas,0.54082,0.54331,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ama_menos:3.5,Amarillas,0.45918,0.45669,1,1
+D1,2026-12-05,RB Leipzig,Mainz,ama_mas:4.5,Amarillas,0.34714,0.35039,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ama_menos:4.5,Amarillas,0.65286,0.64961,1,1
+D1,2026-12-05,RB Leipzig,Mainz,ama_mas:5.5,Amarillas,0.19971,0.20472,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ama_menos:5.5,Amarillas,0.80029,0.79528,1,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_l:-1.5,Hándicap,0.38633,0.2586,0,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_v:+1.5,Hándicap,0.61367,0.7414,1,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_l:+1.5,Hándicap,0.9314,0.84071,0,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_v:-1.5,Hándicap,0.0686,0.15929,1,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_l:-2.5,Hándicap,0.19942,0.12488,0,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_v:+2.5,Hándicap,0.80058,0.87512,1,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_l:+2.5,Hándicap,0.97946,0.92822,1,1
+D1,2026-12-05,RB Leipzig,Mainz,hc_v:-2.5,Hándicap,0.02054,0.07178,0,1
+D1,2026-12-05,RB Leipzig,Mainz,dnb_1,Empate no válido,0.77753,0.5703,0,1
+D1,2026-12-05,RB Leipzig,Mainz,dnb_2,Empate no válido,0.22247,0.4297,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gl_mas:0.5,Goles por equipo,0.88946,0.80138,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gl_menos:0.5,Goles por equipo,0.11054,0.19862,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gl_mas:1.5,Goles por equipo,0.64439,0.51327,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gl_menos:1.5,Goles por equipo,0.35561,0.48673,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gl_mas:2.5,Goles por equipo,0.37287,0.27532,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gl_menos:2.5,Goles por equipo,0.62713,0.72468,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gv_mas:0.5,Goles por equipo,0.67493,0.74435,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gv_menos:0.5,Goles por equipo,0.32507,0.25565,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gv_mas:1.5,Goles por equipo,0.30842,0.41396,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gv_menos:1.5,Goles por equipo,0.69158,0.58604,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gv_mas:2.5,Goles por equipo,0.10391,0.19764,1,1
+D1,2026-12-05,RB Leipzig,Mainz,gv_menos:2.5,Goles por equipo,0.89609,0.80236,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gana_cero_1,Goles por equipo,0.28289,0.20157,0,1
+D1,2026-12-05,RB Leipzig,Mainz,gana_cero_2,Goles por equipo,0.06836,0.14454,0,1
+D1,2026-12-05,RB Leipzig,Mainz,par,Goles,0.51136,0.54671,1,1
+D1,2026-12-05,RB Leipzig,Mainz,impar,Goles,0.48864,0.45329,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:2-1,Marcador exacto,0.1011,0.07178,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:1-1,Marcador exacto,0.09515,0.10324,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:2-0,Marcador exacto,0.08816,0.06096,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:1-0,Marcador exacto,0.07577,0.059,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:3-1,Marcador exacto,0.07239,0.06096,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:3-0,Marcador exacto,0.06312,0.03147,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:2-2,Marcador exacto,0.05492,0.06588,0,1
+D1,2026-12-05,RB Leipzig,Mainz,ms:1-2,Marcador exacto,0.0487,0.0649,0,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_1,1er tiempo,0.49322,0.35531,0,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_X,1er tiempo,0.32923,0.35925,1,1
+D1,2026-12-05,RB Leipzig,Mainz,1t_2,1er tiempo,0.17755,0.28543,0,1
+D1,2026-12-05,RB Leipzig,Mainz,2t_mas:0.5,2º tiempo,0.82743,0.8376,1,1
+D1,2026-12-05,RB Leipzig,Mainz,2t_menos:0.5,2º tiempo,0.17257,0.1624,0,1
+D1,2026-12-05,RB Leipzig,Mainz,2t_mas:1.5,2º tiempo,0.52404,0.54134,1,1
+D1,2026-12-05,RB Leipzig,Mainz,2t_menos:1.5,2º tiempo,0.47596,0.45866,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:1/1,Descanso/final,0.42448,0.27657,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:X/1,Descanso/final,0.15011,0.11811,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:X/X,Descanso/final,0.10917,0.14764,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:2/2,Descanso/final,0.10821,0.1998,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:X/2,Descanso/final,0.06995,0.0935,1,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:1/X,Descanso/final,0.05174,0.05118,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:2/X,Descanso/final,0.04175,0.05315,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:2/1,Descanso/final,0.02759,0.03248,0,1
+D1,2026-12-05,RB Leipzig,Mainz,htft:1/2,Descanso/final,0.01699,0.02756,0,1
+D1,2026-12-05,Augsburg,FC Koln,goles_mas:1.5,Goles,0.85018,0.82891,1,1
+D1,2026-12-05,Augsburg,FC Koln,goles_menos:1.5,Goles,0.14982,0.17109,0,1
+D1,2026-12-05,Augsburg,FC Koln,goles_mas:2.5,Goles,0.64422,0.62734,0,1
+D1,2026-12-05,Augsburg,FC Koln,goles_menos:2.5,Goles,0.35578,0.37266,1,1
+D1,2026-12-05,Augsburg,FC Koln,goles_mas:3.5,Goles,0.42369,0.43166,0,1
+D1,2026-12-05,Augsburg,FC Koln,goles_menos:3.5,Goles,0.57631,0.56834,1,1
+D1,2026-12-05,Augsburg,FC Koln,btts_si,Ambos marcan,0.65364,0.5998,0,1
+D1,2026-12-05,Augsburg,FC Koln,btts_no,Ambos marcan,0.34636,0.4002,1,1
+D1,2026-12-05,Augsburg,FC Koln,1t_mas:0.5,1er tiempo,0.77646,0.77559,0,1
+D1,2026-12-05,Augsburg,FC Koln,1t_menos:0.5,1er tiempo,0.22354,0.22441,1,1
+D1,2026-12-05,Augsburg,FC Koln,1t_mas:1.5,1er tiempo,0.44374,0.4439,0,1
+D1,2026-12-05,Augsburg,FC Koln,1t_menos:1.5,1er tiempo,0.55626,0.5561,1,1
+D1,2026-12-05,Augsburg,FC Koln,tap_mas:8.5,Tiros a puerta,0.62012,0.60925,1,1
+D1,2026-12-05,Augsburg,FC Koln,tap_menos:8.5,Tiros a puerta,0.37988,0.39075,0,1
+D1,2026-12-05,Augsburg,FC Koln,tap_mas:9.5,Tiros a puerta,0.50187,0.49409,1,1
+D1,2026-12-05,Augsburg,FC Koln,tap_menos:9.5,Tiros a puerta,0.49813,0.50591,0,1
+D1,2026-12-05,Augsburg,FC Koln,tap_mas:10.5,Tiros a puerta,0.37839,0.36811,0,1
+D1,2026-12-05,Augsburg,FC Koln,tap_menos:10.5,Tiros a puerta,0.62161,0.63189,1,1
+D1,2026-12-05,Augsburg,FC Koln,cor_mas:9.5,Córners,0.53651,0.51969,0,1
+D1,2026-12-05,Augsburg,FC Koln,cor_menos:9.5,Córners,0.46349,0.48031,1,1
+D1,2026-12-05,Augsburg,FC Koln,cor_mas:10.5,Córners,0.42034,0.40059,0,1
+D1,2026-12-05,Augsburg,FC Koln,cor_menos:10.5,Córners,0.57966,0.59941,1,1
+D1,2026-12-05,Augsburg,FC Koln,cor_mas:11.5,Córners,0.31908,0.30118,0,1
+D1,2026-12-05,Augsburg,FC Koln,cor_menos:11.5,Córners,0.68092,0.69882,1,1
+D1,2026-12-05,Augsburg,FC Koln,ama_mas:3.5,Amarillas,0.55384,0.54331,1,1
+D1,2026-12-05,Augsburg,FC Koln,ama_menos:3.5,Amarillas,0.44616,0.45669,0,1
+D1,2026-12-05,Augsburg,FC Koln,ama_mas:4.5,Amarillas,0.35995,0.35039,0,1
+D1,2026-12-05,Augsburg,FC Koln,ama_menos:4.5,Amarillas,0.64005,0.64961,1,1
+D1,2026-12-05,Augsburg,FC Koln,ama_mas:5.5,Amarillas,0.20978,0.20472,0,1
+D1,2026-12-05,Augsburg,FC Koln,ama_menos:5.5,Amarillas,0.79022,0.79528,1,1
+D1,2026-12-05,Augsburg,FC Koln,hc_l:-1.5,Hándicap,0.27195,0.2586,1,1
+D1,2026-12-05,Augsburg,FC Koln,hc_v:+1.5,Hándicap,0.72805,0.7414,0,1
+D1,2026-12-05,Augsburg,FC Koln,hc_l:+1.5,Hándicap,0.87644,0.84071,1,1
+D1,2026-12-05,Augsburg,FC Koln,hc_v:-1.5,Hándicap,0.12356,0.15929,0,1
+D1,2026-12-05,Augsburg,FC Koln,hc_l:-2.5,Hándicap,0.12405,0.12488,0,1
+D1,2026-12-05,Augsburg,FC Koln,hc_v:+2.5,Hándicap,0.87595,0.87512,1,1
+D1,2026-12-05,Augsburg,FC Koln,hc_l:+2.5,Hándicap,0.95487,0.92822,1,1
+D1,2026-12-05,Augsburg,FC Koln,hc_v:-2.5,Hándicap,0.04513,0.07178,0,1
+D1,2026-12-05,Augsburg,FC Koln,dnb_1,Empate no válido,0.64419,0.5703,1,1
+D1,2026-12-05,Augsburg,FC Koln,dnb_2,Empate no válido,0.35581,0.4297,0,1
+D1,2026-12-05,Augsburg,FC Koln,gl_mas:0.5,Goles por equipo,0.8536,0.80138,1,1
+D1,2026-12-05,Augsburg,FC Koln,gl_menos:0.5,Goles por equipo,0.1464,0.19862,0,1
+D1,2026-12-05,Augsburg,FC Koln,gl_mas:1.5,Goles por equipo,0.56898,0.51327,1,1
+D1,2026-12-05,Augsburg,FC Koln,gl_menos:1.5,Goles por equipo,0.43102,0.48673,0,1
+D1,2026-12-05,Augsburg,FC Koln,gl_mas:2.5,Goles por equipo,0.29578,0.27532,0,1
+D1,2026-12-05,Augsburg,FC Koln,gl_menos:2.5,Goles por equipo,0.70422,0.72468,1,1
+D1,2026-12-05,Augsburg,FC Koln,gv_mas:0.5,Goles por equipo,0.75711,0.74435,0,1
+D1,2026-12-05,Augsburg,FC Koln,gv_menos:0.5,Goles por equipo,0.24289,0.25565,1,1
+D1,2026-12-05,Augsburg,FC Koln,gv_mas:1.5,Goles por equipo,0.40976,0.41396,0,1
+D1,2026-12-05,Augsburg,FC Koln,gv_menos:1.5,Goles por equipo,0.59024,0.58604,1,1
+D1,2026-12-05,Augsburg,FC Koln,gv_mas:2.5,Goles por equipo,0.16751,0.19764,0,1
+D1,2026-12-05,Augsburg,FC Koln,gv_menos:2.5,Goles por equipo,0.83249,0.80236,1,1
+D1,2026-12-05,Augsburg,FC Koln,gana_cero_1,Goles por equipo,0.19777,0.20157,1,1
+D1,2026-12-05,Augsburg,FC Koln,gana_cero_2,Goles por equipo,0.10127,0.14454,0,1
+D1,2026-12-05,Augsburg,FC Koln,par,Goles,0.52304,0.54671,1,1
+D1,2026-12-05,Augsburg,FC Koln,impar,Goles,0.47696,0.45329,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:1-1,Marcador exacto,0.11036,0.10324,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:2-1,Marcador exacto,0.09432,0.07178,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:2-2,Marcador exacto,0.07002,0.06588,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:2-0,Marcador exacto,0.06515,0.06096,1,1
+D1,2026-12-05,Augsburg,FC Koln,ms:1-2,Marcador exacto,0.06463,0.0649,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:1-0,Marcador exacto,0.0629,0.059,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:3-1,Marcador exacto,0.05881,0.06096,0,1
+D1,2026-12-05,Augsburg,FC Koln,ms:0-0,Marcador exacto,0.04513,0.05408,0,1
+D1,2026-12-05,Augsburg,FC Koln,1t_1,1er tiempo,0.40036,0.35531,0,1
+D1,2026-12-05,Augsburg,FC Koln,1t_X,1er tiempo,0.36125,0.35925,1,1
+D1,2026-12-05,Augsburg,FC Koln,1t_2,1er tiempo,0.23838,0.28543,0,1
+D1,2026-12-05,Augsburg,FC Koln,2t_mas:0.5,2º tiempo,0.83738,0.8376,1,1
+D1,2026-12-05,Augsburg,FC Koln,2t_menos:0.5,2º tiempo,0.16262,0.1624,0,1
+D1,2026-12-05,Augsburg,FC Koln,2t_mas:1.5,2º tiempo,0.54136,0.54134,1,1
+D1,2026-12-05,Augsburg,FC Koln,2t_menos:1.5,2º tiempo,0.45864,0.45866,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:1/1,Descanso/final,0.31281,0.27657,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:2/2,Descanso/final,0.16423,0.1998,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:X/1,Descanso/final,0.13602,0.11811,1,1
+D1,2026-12-05,Augsburg,FC Koln,htft:X/X,Descanso/final,0.11778,0.14764,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:X/2,Descanso/final,0.10746,0.0935,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:1/X,Descanso/final,0.05975,0.05118,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:2/X,Descanso/final,0.04691,0.05315,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:1/2,Descanso/final,0.0278,0.02756,0,1
+D1,2026-12-05,Augsburg,FC Koln,htft:2/1,Descanso/final,0.02725,0.03248,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,goles_mas:1.5,Goles,0.90368,0.82891,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,goles_menos:1.5,Goles,0.09632,0.17109,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,goles_mas:2.5,Goles,0.74396,0.62734,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,goles_menos:2.5,Goles,0.25604,0.37266,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,goles_mas:3.5,Goles,0.54296,0.43166,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,goles_menos:3.5,Goles,0.45704,0.56834,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,btts_si,Ambos marcan,0.6449,0.5998,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,btts_no,Ambos marcan,0.3551,0.4002,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_mas:0.5,1er tiempo,0.81027,0.77559,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_menos:0.5,1er tiempo,0.18973,0.22441,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_mas:1.5,1er tiempo,0.50204,0.4439,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_menos:1.5,1er tiempo,0.49796,0.5561,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,tap_mas:8.5,Tiros a puerta,0.66249,0.60925,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,tap_menos:8.5,Tiros a puerta,0.33751,0.39075,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,tap_mas:9.5,Tiros a puerta,0.5497,0.49409,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,tap_menos:9.5,Tiros a puerta,0.4503,0.50591,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,tap_mas:10.5,Tiros a puerta,0.4274,0.36811,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,tap_menos:10.5,Tiros a puerta,0.5726,0.63189,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,cor_mas:9.5,Córners,0.52696,0.51969,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,cor_menos:9.5,Córners,0.47304,0.48031,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,cor_mas:10.5,Córners,0.41074,0.40059,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,cor_menos:10.5,Córners,0.58926,0.59941,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,cor_mas:11.5,Córners,0.31013,0.30118,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,cor_menos:11.5,Córners,0.68987,0.69882,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ama_mas:3.5,Amarillas,0.56821,0.54331,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ama_menos:3.5,Amarillas,0.43179,0.45669,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,ama_mas:4.5,Amarillas,0.37471,0.35039,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ama_menos:4.5,Amarillas,0.62529,0.64961,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,ama_mas:5.5,Amarillas,0.22192,0.20472,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ama_menos:5.5,Amarillas,0.77808,0.79528,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_l:-1.5,Hándicap,0.4984,0.2586,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_v:+1.5,Hándicap,0.5016,0.7414,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_l:+1.5,Hándicap,0.95244,0.84071,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_v:-1.5,Hándicap,0.04756,0.15929,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_l:-2.5,Hándicap,0.30206,0.12488,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_v:+2.5,Hándicap,0.69794,0.87512,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_l:+2.5,Hándicap,0.9861,0.92822,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,hc_v:-2.5,Hándicap,0.0139,0.07178,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,dnb_1,Empate no válido,0.84694,0.5703,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,dnb_2,Empate no válido,0.15306,0.4297,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gl_mas:0.5,Goles por equipo,0.93546,0.80138,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,gl_menos:0.5,Goles por equipo,0.06454,0.19862,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gl_mas:1.5,Goles por equipo,0.75697,0.51327,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,gl_menos:1.5,Goles por equipo,0.24303,0.48673,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gl_mas:2.5,Goles por equipo,0.5129,0.27532,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,gl_menos:2.5,Goles por equipo,0.4871,0.72468,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gv_mas:0.5,Goles por equipo,0.68448,0.74435,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,gv_menos:0.5,Goles por equipo,0.31552,0.25565,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gv_mas:1.5,Goles por equipo,0.31895,0.41396,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gv_menos:1.5,Goles por equipo,0.68105,0.58604,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,gv_mas:2.5,Goles por equipo,0.10908,0.19764,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gv_menos:2.5,Goles por equipo,0.89092,0.80236,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,gana_cero_1,Goles por equipo,0.2896,0.20157,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,gana_cero_2,Goles por equipo,0.03862,0.14454,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,par,Goles,0.51344,0.54671,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,impar,Goles,0.48656,0.45329,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:2-1,Marcador exacto,0.08858,0.07178,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:3-1,Marcador exacto,0.08045,0.06096,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:2-0,Marcador exacto,0.07658,0.06096,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:1-1,Marcador exacto,0.07197,0.10324,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:3-0,Marcador exacto,0.06955,0.03147,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:4-1,Marcador exacto,0.0548,0.01967,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:2-2,Marcador exacto,0.05314,0.06588,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,ms:1-0,Marcador exacto,0.05185,0.059,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_1,1er tiempo,0.56844,0.35531,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_X,1er tiempo,0.27569,0.35925,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,1t_2,1er tiempo,0.15588,0.28543,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,2t_mas:0.5,2º tiempo,0.84266,0.8376,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,2t_menos:0.5,2º tiempo,0.15734,0.1624,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,2t_mas:1.5,2º tiempo,0.55117,0.54134,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,2t_menos:1.5,2º tiempo,0.44883,0.45866,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:1/1,Descanso/final,0.51618,0.27657,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:X/1,Descanso/final,0.15259,0.11811,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:2/2,Descanso/final,0.08139,0.1998,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:X/X,Descanso/final,0.07903,0.14764,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:X/2,Descanso/final,0.04407,0.0935,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:1/X,Descanso/final,0.04043,0.05118,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:2/X,Descanso/final,0.03932,0.05315,0,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:2/1,Descanso/final,0.03516,0.03248,1,1
+D1,2026-12-05,Leverkusen,M'gladbach,htft:1/2,Descanso/final,0.01183,0.02756,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,goles_mas:1.5,Goles,0.83964,0.82891,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,goles_menos:1.5,Goles,0.16036,0.17109,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,goles_mas:2.5,Goles,0.62661,0.62734,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,goles_menos:2.5,Goles,0.37339,0.37266,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,goles_mas:3.5,Goles,0.40447,0.43166,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,goles_menos:3.5,Goles,0.59553,0.56834,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,btts_si,Ambos marcan,0.63914,0.5998,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,btts_no,Ambos marcan,0.36086,0.4002,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_mas:0.5,1er tiempo,0.77756,0.77559,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_menos:0.5,1er tiempo,0.22244,0.22441,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_mas:1.5,1er tiempo,0.44541,0.4439,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_menos:1.5,1er tiempo,0.55459,0.5561,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,tap_mas:8.5,Tiros a puerta,0.59216,0.60925,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,tap_menos:8.5,Tiros a puerta,0.40784,0.39075,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,tap_mas:9.5,Tiros a puerta,0.47258,0.49409,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,tap_menos:9.5,Tiros a puerta,0.52742,0.50591,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,tap_mas:10.5,Tiros a puerta,0.35052,0.36811,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,tap_menos:10.5,Tiros a puerta,0.64948,0.63189,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,cor_mas:9.5,Córners,0.49424,0.51969,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,cor_menos:9.5,Córners,0.50576,0.48031,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,cor_mas:10.5,Córners,0.37907,0.40059,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,cor_menos:10.5,Córners,0.62093,0.59941,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,cor_mas:11.5,Córners,0.28166,0.30118,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,cor_menos:11.5,Córners,0.71834,0.69882,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,ama_mas:3.5,Amarillas,0.52224,0.54331,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,ama_menos:3.5,Amarillas,0.47776,0.45669,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ama_mas:4.5,Amarillas,0.32978,0.35039,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ama_menos:4.5,Amarillas,0.67022,0.64961,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,ama_mas:5.5,Amarillas,0.18672,0.20472,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ama_menos:5.5,Amarillas,0.81328,0.79528,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_l:-1.5,Hándicap,0.27183,0.2586,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_v:+1.5,Hándicap,0.72817,0.7414,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_l:+1.5,Hándicap,0.88197,0.84071,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_v:-1.5,Hándicap,0.11803,0.15929,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_l:-2.5,Hándicap,0.12276,0.12488,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_v:+2.5,Hándicap,0.87724,0.87512,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_l:+2.5,Hándicap,0.95799,0.92822,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,hc_v:-2.5,Hándicap,0.04201,0.07178,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gl_mas:0.5,Goles por equipo,0.84844,0.80138,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,gl_menos:0.5,Goles por equipo,0.15156,0.19862,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gl_mas:1.5,Goles por equipo,0.55879,0.51327,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gl_menos:1.5,Goles por equipo,0.44121,0.48673,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,gl_mas:2.5,Goles por equipo,0.28609,0.27532,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gl_menos:2.5,Goles por equipo,0.71391,0.72468,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,gv_mas:0.5,Goles por equipo,0.74415,0.74435,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,gv_menos:0.5,Goles por equipo,0.25585,0.25565,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gv_mas:1.5,Goles por equipo,0.39162,0.41396,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gv_menos:1.5,Goles por equipo,0.60838,0.58604,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,gv_mas:2.5,Goles por equipo,0.15504,0.19764,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gv_menos:2.5,Goles por equipo,0.84496,0.80236,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,gana_cero_1,Goles por equipo,0.20692,0.20157,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,gana_cero_2,Goles por equipo,0.10263,0.14454,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,par,Goles,0.52418,0.54671,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,impar,Goles,0.47582,0.45329,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:1-1,Marcador exacto,0.11416,0.10324,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:2-1,Marcador exacto,0.09547,0.07178,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:2-2,Marcador exacto,0.06853,0.06588,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:2-0,Marcador exacto,0.06839,0.06096,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:1-0,Marcador exacto,0.06755,0.059,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:1-2,Marcador exacto,0.06402,0.0649,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:3-1,Marcador exacto,0.05841,0.06096,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,ms:0-0,Marcador exacto,0.04893,0.05408,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_1,1er tiempo,0.36258,0.35531,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_X,1er tiempo,0.36335,0.35925,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,1t_2,1er tiempo,0.27407,0.28543,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,2t_mas:0.5,2º tiempo,0.83057,0.8376,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,2t_menos:0.5,2º tiempo,0.16943,0.1624,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,2t_mas:1.5,2º tiempo,0.52936,0.54134,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,2t_menos:1.5,2º tiempo,0.47064,0.45866,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:1/1,Descanso/final,0.29454,0.27657,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:2/2,Descanso/final,0.18232,0.1998,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:X/1,Descanso/final,0.15011,0.11811,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:X/X,Descanso/final,0.12116,0.14764,1,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:X/2,Descanso/final,0.09208,0.0935,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:2/X,Descanso/final,0.0572,0.05315,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:1/X,Descanso/final,0.04892,0.05118,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:2/1,Descanso/final,0.03455,0.03248,0,1
+D1,2026-12-05,Freiburg,Hoffenheim,htft:1/2,Descanso/final,0.01912,0.02756,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,goles_mas:1.5,Goles,0.86238,0.82891,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,goles_menos:1.5,Goles,0.13762,0.17109,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,goles_mas:2.5,Goles,0.66538,0.62734,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,goles_menos:2.5,Goles,0.33462,0.37266,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,goles_mas:3.5,Goles,0.44747,0.43166,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,goles_menos:3.5,Goles,0.55253,0.56834,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,btts_si,Ambos marcan,0.66401,0.5998,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,btts_no,Ambos marcan,0.33599,0.4002,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_mas:0.5,1er tiempo,0.77109,0.77559,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_menos:0.5,1er tiempo,0.22891,0.22441,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_mas:1.5,1er tiempo,0.43583,0.4439,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_menos:1.5,1er tiempo,0.56417,0.5561,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,tap_mas:8.5,Tiros a puerta,0.62667,0.60925,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,tap_menos:8.5,Tiros a puerta,0.37333,0.39075,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,tap_mas:9.5,Tiros a puerta,0.50898,0.49409,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,tap_menos:9.5,Tiros a puerta,0.49102,0.50591,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,tap_mas:10.5,Tiros a puerta,0.38539,0.36811,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,tap_menos:10.5,Tiros a puerta,0.61461,0.63189,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,cor_mas:9.5,Córners,0.51274,0.51969,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,cor_menos:9.5,Córners,0.48726,0.48031,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,cor_mas:10.5,Córners,0.39675,0.40059,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,cor_menos:10.5,Córners,0.60325,0.59941,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,cor_mas:11.5,Córners,0.29735,0.30118,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,cor_menos:11.5,Córners,0.70265,0.69882,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ama_mas:3.5,Amarillas,0.53177,0.54331,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ama_menos:3.5,Amarillas,0.46823,0.45669,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ama_mas:4.5,Amarillas,0.33856,0.35039,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ama_menos:4.5,Amarillas,0.66144,0.64961,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ama_mas:5.5,Amarillas,0.19319,0.20472,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ama_menos:5.5,Amarillas,0.80681,0.79528,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_l:-1.5,Hándicap,0.27979,0.2586,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_v:+1.5,Hándicap,0.72021,0.7414,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_l:+1.5,Hándicap,0.8759,0.84071,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_v:-1.5,Hándicap,0.1241,0.15929,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_l:-2.5,Hándicap,0.13379,0.12488,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_v:+2.5,Hándicap,0.86621,0.87512,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_l:+2.5,Hándicap,0.95535,0.92822,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,hc_v:-2.5,Hándicap,0.04465,0.07178,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,dnb_1,Empate no válido,0.63708,0.5703,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,dnb_2,Empate no válido,0.36292,0.4297,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gl_mas:0.5,Goles por equipo,0.85973,0.80138,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gl_menos:0.5,Goles por equipo,0.14027,0.19862,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gl_mas:1.5,Goles por equipo,0.58126,0.51327,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gl_menos:1.5,Goles por equipo,0.41874,0.48673,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gl_mas:2.5,Goles por equipo,0.31131,0.27532,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gl_menos:2.5,Goles por equipo,0.68869,0.72468,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gv_mas:0.5,Goles por equipo,0.76687,0.74435,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gv_menos:0.5,Goles por equipo,0.23313,0.25565,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gv_mas:1.5,Goles por equipo,0.42489,0.41396,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gv_menos:1.5,Goles por equipo,0.57511,0.58604,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gv_mas:2.5,Goles por equipo,0.17685,0.19764,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gv_menos:2.5,Goles por equipo,0.82315,0.80236,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gana_cero_1,Goles por equipo,0.19098,0.20157,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,gana_cero_2,Goles por equipo,0.09812,0.14454,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,par,Goles,0.52531,0.54671,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,impar,Goles,0.47469,0.45329,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:1-1,Marcador exacto,0.10784,0.10324,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:2-1,Marcador exacto,0.08848,0.07178,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:2-2,Marcador exacto,0.0722,0.06588,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:1-2,Marcador exacto,0.06694,0.0649,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:2-0,Marcador exacto,0.06171,0.06096,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:3-1,Marcador exacto,0.05878,0.06096,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:1-0,Marcador exacto,0.05598,0.059,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,ms:0-0,Marcador exacto,0.04215,0.05408,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_1,1er tiempo,0.49773,0.35531,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_X,1er tiempo,0.34976,0.35925,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,1t_2,1er tiempo,0.15251,0.28543,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,2t_mas:0.5,2º tiempo,0.84741,0.8376,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,2t_menos:0.5,2º tiempo,0.15259,0.1624,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,2t_mas:1.5,2º tiempo,0.56038,0.54134,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,2t_menos:1.5,2º tiempo,0.43962,0.45866,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:1/1,Descanso/final,0.37217,0.27657,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:X/2,Descanso/final,0.12365,0.0935,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:X/1,Descanso/final,0.11761,0.11811,1,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:X/X,Descanso/final,0.1085,0.14764,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:2/2,Descanso/final,0.10762,0.1998,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:1/X,Descanso/final,0.07986,0.05118,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:1/2,Descanso/final,0.0457,0.02756,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:2/X,Descanso/final,0.02859,0.05315,0,1
+D1,2026-12-05,Ein Frankfurt,Werder Bremen,htft:2/1,Descanso/final,0.0163,0.03248,0,1
+D1,2026-12-06,Schalke 04,Dortmund,goles_mas:1.5,Goles,0.80912,0.82891,0,1
+D1,2026-12-06,Schalke 04,Dortmund,goles_menos:1.5,Goles,0.19088,0.17109,1,1
+D1,2026-12-06,Schalke 04,Dortmund,goles_mas:2.5,Goles,0.57933,0.62734,0,1
+D1,2026-12-06,Schalke 04,Dortmund,goles_menos:2.5,Goles,0.42067,0.37266,1,1
+D1,2026-12-06,Schalke 04,Dortmund,goles_mas:3.5,Goles,0.35529,0.43166,0,1
+D1,2026-12-06,Schalke 04,Dortmund,goles_menos:3.5,Goles,0.64471,0.56834,1,1
+D1,2026-12-06,Schalke 04,Dortmund,btts_si,Ambos marcan,0.5507,0.5998,0,1
+D1,2026-12-06,Schalke 04,Dortmund,btts_no,Ambos marcan,0.4493,0.4002,1,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_mas:0.5,1er tiempo,0.74737,0.77559,1,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_menos:0.5,1er tiempo,0.25263,0.22441,0,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_mas:1.5,1er tiempo,0.4043,0.4439,0,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_menos:1.5,1er tiempo,0.5957,0.5561,1,1
+D1,2026-12-06,Schalke 04,Dortmund,tap_mas:8.5,Tiros a puerta,0.60398,0.60925,0,1
+D1,2026-12-06,Schalke 04,Dortmund,tap_menos:8.5,Tiros a puerta,0.39602,0.39075,1,1
+D1,2026-12-06,Schalke 04,Dortmund,tap_mas:9.5,Tiros a puerta,0.48476,0.49409,0,1
+D1,2026-12-06,Schalke 04,Dortmund,tap_menos:9.5,Tiros a puerta,0.51524,0.50591,1,1
+D1,2026-12-06,Schalke 04,Dortmund,tap_mas:10.5,Tiros a puerta,0.36191,0.36811,0,1
+D1,2026-12-06,Schalke 04,Dortmund,tap_menos:10.5,Tiros a puerta,0.63809,0.63189,1,1
+D1,2026-12-06,Schalke 04,Dortmund,cor_mas:9.5,Córners,0.48848,0.51969,0,1
+D1,2026-12-06,Schalke 04,Dortmund,cor_menos:9.5,Córners,0.51152,0.48031,1,1
+D1,2026-12-06,Schalke 04,Dortmund,cor_mas:10.5,Córners,0.37368,0.40059,0,1
+D1,2026-12-06,Schalke 04,Dortmund,cor_menos:10.5,Córners,0.62632,0.59941,1,1
+D1,2026-12-06,Schalke 04,Dortmund,cor_mas:11.5,Córners,0.27698,0.30118,0,1
+D1,2026-12-06,Schalke 04,Dortmund,cor_menos:11.5,Córners,0.72302,0.69882,1,1
+D1,2026-12-06,Schalke 04,Dortmund,ama_mas:3.5,Amarillas,0.48185,0.54331,1,1
+D1,2026-12-06,Schalke 04,Dortmund,ama_menos:3.5,Amarillas,0.51815,0.45669,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ama_mas:4.5,Amarillas,0.2955,0.35039,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ama_menos:4.5,Amarillas,0.7045,0.64961,1,1
+D1,2026-12-06,Schalke 04,Dortmund,ama_mas:5.5,Amarillas,0.16341,0.20472,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ama_menos:5.5,Amarillas,0.83659,0.79528,1,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_l:-1.5,Hándicap,0.05614,0.2586,0,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_v:+1.5,Hándicap,0.94386,0.7414,1,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_l:+1.5,Hándicap,0.61751,0.84071,1,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_v:-1.5,Hándicap,0.38249,0.15929,0,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_l:-2.5,Hándicap,0.01496,0.12488,0,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_v:+2.5,Hándicap,0.98504,0.87512,1,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_l:+2.5,Hándicap,0.80815,0.92822,1,1
+D1,2026-12-06,Schalke 04,Dortmund,hc_v:-2.5,Hándicap,0.19185,0.07178,0,1
+D1,2026-12-06,Schalke 04,Dortmund,dnb_1,Empate no válido,0.20321,0.5703,0,1
+D1,2026-12-06,Schalke 04,Dortmund,dnb_2,Empate no válido,0.79679,0.4297,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gl_mas:0.5,Goles por equipo,0.62089,0.80138,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gl_menos:0.5,Goles por equipo,0.37911,0.19862,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gl_mas:1.5,Goles por equipo,0.25142,0.51327,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gl_menos:1.5,Goles por equipo,0.74858,0.48673,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gl_mas:2.5,Goles por equipo,0.07393,0.27532,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gl_menos:2.5,Goles por equipo,0.92607,0.72468,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gv_mas:0.5,Goles por equipo,0.87312,0.74435,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gv_menos:0.5,Goles por equipo,0.12688,0.25565,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gv_mas:1.5,Goles por equipo,0.60845,0.41396,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gv_menos:1.5,Goles por equipo,0.39155,0.58604,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gv_mas:2.5,Goles por equipo,0.3355,0.19764,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gv_menos:2.5,Goles por equipo,0.6645,0.80236,1,1
+D1,2026-12-06,Schalke 04,Dortmund,gana_cero_1,Goles por equipo,0.07061,0.20157,0,1
+D1,2026-12-06,Schalke 04,Dortmund,gana_cero_2,Goles por equipo,0.32284,0.14454,1,1
+D1,2026-12-06,Schalke 04,Dortmund,par,Goles,0.517,0.54671,0,1
+D1,2026-12-06,Schalke 04,Dortmund,impar,Goles,0.483,0.45329,1,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:1-1,Marcador exacto,0.10574,0.10324,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:0-2,Marcador exacto,0.10273,0.03736,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:1-2,Marcador exacto,0.10125,0.0649,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:0-1,Marcador exacto,0.09473,0.05801,1,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:0-3,Marcador exacto,0.06937,0.02753,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:1-3,Marcador exacto,0.06837,0.0413,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:0-0,Marcador exacto,0.05628,0.05408,0,1
+D1,2026-12-06,Schalke 04,Dortmund,ms:2-2,Marcador exacto,0.04946,0.06588,0,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_1,1er tiempo,0.14797,0.35531,0,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_X,1er tiempo,0.39391,0.35925,0,1
+D1,2026-12-06,Schalke 04,Dortmund,1t_2,1er tiempo,0.45812,0.28543,1,1
+D1,2026-12-06,Schalke 04,Dortmund,2t_mas:0.5,2º tiempo,0.8358,0.8376,0,1
+D1,2026-12-06,Schalke 04,Dortmund,2t_menos:0.5,2º tiempo,0.1642,0.1624,1,1
+D1,2026-12-06,Schalke 04,Dortmund,2t_mas:1.5,2º tiempo,0.53852,0.54134,0,1
+D1,2026-12-06,Schalke 04,Dortmund,2t_menos:1.5,2º tiempo,0.46148,0.45866,1,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:2/2,Descanso/final,0.39333,0.1998,1,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:X/2,Descanso/final,0.19296,0.0935,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:X/X,Descanso/final,0.12306,0.14764,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:1/1,Descanso/final,0.08249,0.27657,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:X/1,Descanso/final,0.07789,0.11811,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:2/X,Descanso/final,0.04865,0.05315,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:1/X,Descanso/final,0.03722,0.05118,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:1/2,Descanso/final,0.02826,0.02756,0,1
+D1,2026-12-06,Schalke 04,Dortmund,htft:2/1,Descanso/final,0.01615,0.03248,0,1
+D1,2026-12-06,Elversberg,Stuttgart,goles_mas:1.5,Goles,0.86578,0.82891,1,1
+D1,2026-12-06,Elversberg,Stuttgart,goles_menos:1.5,Goles,0.13422,0.17109,0,1
+D1,2026-12-06,Elversberg,Stuttgart,goles_mas:2.5,Goles,0.6711,0.62734,1,1
+D1,2026-12-06,Elversberg,Stuttgart,goles_menos:2.5,Goles,0.3289,0.37266,0,1
+D1,2026-12-06,Elversberg,Stuttgart,goles_mas:3.5,Goles,0.45403,0.43166,1,1
+D1,2026-12-06,Elversberg,Stuttgart,goles_menos:3.5,Goles,0.54597,0.56834,0,1
+D1,2026-12-06,Elversberg,Stuttgart,btts_si,Ambos marcan,0.68192,0.5998,1,1
+D1,2026-12-06,Elversberg,Stuttgart,btts_no,Ambos marcan,0.31808,0.4002,0,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_mas:0.5,1er tiempo,0.76219,0.77559,1,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_menos:0.5,1er tiempo,0.23781,0.22441,0,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_mas:1.5,1er tiempo,0.42337,0.4439,1,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_menos:1.5,1er tiempo,0.57663,0.5561,0,1
+D1,2026-12-06,Elversberg,Stuttgart,tap_mas:8.5,Tiros a puerta,0.62386,0.60925,1,1
+D1,2026-12-06,Elversberg,Stuttgart,tap_menos:8.5,Tiros a puerta,0.37614,0.39075,0,1
+D1,2026-12-06,Elversberg,Stuttgart,tap_mas:9.5,Tiros a puerta,0.50592,0.49409,1,1
+D1,2026-12-06,Elversberg,Stuttgart,tap_menos:9.5,Tiros a puerta,0.49408,0.50591,0,1
+D1,2026-12-06,Elversberg,Stuttgart,tap_mas:10.5,Tiros a puerta,0.38236,0.36811,1,1
+D1,2026-12-06,Elversberg,Stuttgart,tap_menos:10.5,Tiros a puerta,0.61764,0.63189,0,1
+D1,2026-12-06,Elversberg,Stuttgart,cor_mas:9.5,Córners,0.57713,0.51969,1,1
+D1,2026-12-06,Elversberg,Stuttgart,cor_menos:9.5,Córners,0.42287,0.48031,0,1
+D1,2026-12-06,Elversberg,Stuttgart,cor_mas:10.5,Córners,0.46309,0.40059,1,1
+D1,2026-12-06,Elversberg,Stuttgart,cor_menos:10.5,Córners,0.53691,0.59941,0,1
+D1,2026-12-06,Elversberg,Stuttgart,cor_mas:11.5,Córners,0.36077,0.30118,1,1
+D1,2026-12-06,Elversberg,Stuttgart,cor_menos:11.5,Córners,0.63923,0.69882,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ama_mas:3.5,Amarillas,0.53283,0.54331,1,1
+D1,2026-12-06,Elversberg,Stuttgart,ama_menos:3.5,Amarillas,0.46717,0.45669,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ama_mas:4.5,Amarillas,0.33955,0.35039,1,1
+D1,2026-12-06,Elversberg,Stuttgart,ama_menos:4.5,Amarillas,0.66045,0.64961,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ama_mas:5.5,Amarillas,0.19393,0.20472,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ama_menos:5.5,Amarillas,0.80607,0.79528,1,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_l:-1.5,Hándicap,0.15992,0.2586,1,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_v:+1.5,Hándicap,0.84008,0.7414,0,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_l:+1.5,Hándicap,0.76486,0.84071,1,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_v:-1.5,Hándicap,0.23514,0.15929,0,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_l:-2.5,Hándicap,0.06518,0.12488,1,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_v:+2.5,Hándicap,0.93482,0.87512,0,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_l:+2.5,Hándicap,0.89758,0.92822,1,1
+D1,2026-12-06,Elversberg,Stuttgart,hc_v:-2.5,Hándicap,0.10242,0.07178,0,1
+D1,2026-12-06,Elversberg,Stuttgart,dnb_1,Empate no válido,0.41896,0.5703,1,1
+D1,2026-12-06,Elversberg,Stuttgart,dnb_2,Empate no válido,0.58104,0.4297,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gl_mas:0.5,Goles por equipo,0.7981,0.80138,1,1
+D1,2026-12-06,Elversberg,Stuttgart,gl_menos:0.5,Goles por equipo,0.2019,0.19862,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gl_mas:1.5,Goles por equipo,0.4714,0.51327,1,1
+D1,2026-12-06,Elversberg,Stuttgart,gl_menos:1.5,Goles por equipo,0.5286,0.48673,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gl_mas:2.5,Goles por equipo,0.2146,0.27532,1,1
+D1,2026-12-06,Elversberg,Stuttgart,gl_menos:2.5,Goles por equipo,0.7854,0.72468,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gv_mas:0.5,Goles por equipo,0.84624,0.74435,1,1
+D1,2026-12-06,Elversberg,Stuttgart,gv_menos:0.5,Goles por equipo,0.15376,0.25565,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gv_mas:1.5,Goles por equipo,0.55599,0.41396,1,1
+D1,2026-12-06,Elversberg,Stuttgart,gv_menos:1.5,Goles por equipo,0.44401,0.58604,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gv_mas:2.5,Goles por equipo,0.28266,0.19764,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gv_menos:2.5,Goles por equipo,0.71734,0.80236,1,1
+D1,2026-12-06,Elversberg,Stuttgart,gana_cero_1,Goles por equipo,0.114,0.20157,0,1
+D1,2026-12-06,Elversberg,Stuttgart,gana_cero_2,Goles por equipo,0.16213,0.14454,0,1
+D1,2026-12-06,Elversberg,Stuttgart,par,Goles,0.52126,0.54671,0,1
+D1,2026-12-06,Elversberg,Stuttgart,impar,Goles,0.47874,0.45329,1,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:1-1,Marcador exacto,0.10548,0.10324,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:1-2,Marcador exacto,0.09007,0.0649,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:2-2,Marcador exacto,0.07372,0.06588,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:2-1,Marcador exacto,0.06944,0.07178,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:0-2,Marcador exacto,0.0542,0.03736,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:1-3,Marcador exacto,0.05389,0.0413,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:0-1,Marcador exacto,0.05366,0.05801,0,1
+D1,2026-12-06,Elversberg,Stuttgart,ms:2-3,Marcador exacto,0.04478,0.02852,0,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_1,1er tiempo,0.37609,0.35531,1,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_X,1er tiempo,0.38644,0.35925,0,1
+D1,2026-12-06,Elversberg,Stuttgart,1t_2,1er tiempo,0.23747,0.28543,0,1
+D1,2026-12-06,Elversberg,Stuttgart,2t_mas:0.5,2º tiempo,0.85366,0.8376,1,1
+D1,2026-12-06,Elversberg,Stuttgart,2t_menos:0.5,2º tiempo,0.14634,0.1624,0,1
+D1,2026-12-06,Elversberg,Stuttgart,2t_mas:1.5,2º tiempo,0.57314,0.54134,1,1
+D1,2026-12-06,Elversberg,Stuttgart,2t_menos:1.5,2º tiempo,0.42686,0.45866,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:1/1,Descanso/final,0.24289,0.27657,1,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:2/2,Descanso/final,0.18605,0.1998,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:X/2,Descanso/final,0.17225,0.0935,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:X/X,Descanso/final,0.11316,0.14764,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:X/1,Descanso/final,0.10103,0.11811,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:1/X,Descanso/final,0.07602,0.05118,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:1/2,Descanso/final,0.05718,0.02756,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:2/X,Descanso/final,0.03469,0.05315,0,1
+D1,2026-12-06,Elversberg,Stuttgart,htft:2/1,Descanso/final,0.01673,0.03248,0,1

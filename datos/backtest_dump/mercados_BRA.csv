@@ -42977,799 +42977,1593 @@ BRA,2026-11-24 00:00:00,Santos,Gremio,htft:1/X,Descanso/final,0.04909,0.06087,0,
 BRA,2026-11-24 00:00:00,Santos,Gremio,htft:2/X,Descanso/final,0.04473,0.04816,0,0
 BRA,2026-11-24 00:00:00,Santos,Gremio,htft:2/1,Descanso/final,0.02506,0.02475,0,0
 BRA,2026-11-24 00:00:00,Santos,Gremio,htft:1/2,Descanso/final,0.01626,0.01538,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,goles_mas:1.5,Goles,0.70903,0.73333,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,goles_menos:1.5,Goles,0.29097,0.26667,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,goles_mas:2.5,Goles,0.44434,0.47267,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,goles_menos:2.5,Goles,0.55566,0.52733,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,goles_mas:3.5,Goles,0.21442,0.22467,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,goles_menos:3.5,Goles,0.78558,0.77533,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,btts_si,Ambos marcan,0.49128,0.51533,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,btts_no,Ambos marcan,0.50872,0.48467,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_mas:0.5,1er tiempo,0.67928,0.70314,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_menos:0.5,1er tiempo,0.32072,0.29686,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_mas:1.5,1er tiempo,0.29964,0.31554,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_menos:1.5,1er tiempo,0.70036,0.68446,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,tap_mas:8.5,Tiros a puerta,0.527,0.5485,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,tap_menos:8.5,Tiros a puerta,0.473,0.4515,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,tap_mas:9.5,Tiros a puerta,0.39485,0.41172,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,tap_menos:9.5,Tiros a puerta,0.60515,0.58828,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,tap_mas:10.5,Tiros a puerta,0.28938,0.30844,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,tap_menos:10.5,Tiros a puerta,0.71062,0.69156,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,cor_mas:9.5,Córners,0.5514,0.55897,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,cor_menos:9.5,Córners,0.4486,0.44103,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,cor_mas:10.5,Córners,0.43753,0.43824,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,cor_menos:10.5,Córners,0.56247,0.56176,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,cor_mas:11.5,Córners,0.32942,0.3217,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,cor_menos:11.5,Córners,0.67058,0.6783,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ama_mas:4.5,Amarillas,0.59223,0.58333,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ama_menos:4.5,Amarillas,0.40777,0.41667,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ama_mas:5.5,Amarillas,0.42534,0.42133,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ama_menos:5.5,Amarillas,0.57466,0.57867,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ama_mas:6.5,Amarillas,0.27732,0.27667,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ama_menos:6.5,Amarillas,0.72268,0.72333,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_l:-1.5,Hándicap,0.23823,0.218,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_v:+1.5,Hándicap,0.76177,0.782,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_l:+1.5,Hándicap,0.91844,0.90133,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_v:-1.5,Hándicap,0.08156,0.09867,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_l:-2.5,Hándicap,0.08854,0.08267,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_v:+2.5,Hándicap,0.91146,0.91733,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_l:+2.5,Hándicap,0.97862,0.96267,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,hc_v:-2.5,Hándicap,0.02138,0.03733,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gl_mas:0.5,Goles por equipo,0.75974,0.78933,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gl_menos:0.5,Goles por equipo,0.24026,0.21067,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gl_mas:1.5,Goles por equipo,0.41405,0.43933,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gl_menos:1.5,Goles por equipo,0.58595,0.56067,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gl_mas:2.5,Goles por equipo,0.16735,0.16867,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gl_menos:2.5,Goles por equipo,0.83265,0.83133,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gv_mas:0.5,Goles por equipo,0.59007,0.65667,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gv_menos:0.5,Goles por equipo,0.40993,0.34333,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gv_mas:1.5,Goles por equipo,0.22573,0.27933,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gv_menos:1.5,Goles por equipo,0.77427,0.72067,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gv_mas:2.5,Goles por equipo,0.06306,0.086,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gv_menos:2.5,Goles por equipo,0.93694,0.914,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gana_cero_1,Goles por equipo,0.3079,0.274,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,gana_cero_2,Goles por equipo,0.13823,0.14133,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,par,Goles,0.50934,0.48533,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,impar,Goles,0.49066,0.51467,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:1-0,Marcador exacto,0.14116,0.126,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:1-1,Marcador exacto,0.12777,0.132,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:0-0,Marcador exacto,0.10203,0.06933,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:2-0,Marcador exacto,0.10017,0.088,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:2-1,Marcador exacto,0.09285,0.114,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:0-1,Marcador exacto,0.08201,0.07133,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:1-2,Marcador exacto,0.05497,0.07,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,ms:3-0,Marcador exacto,0.04558,0.04333,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_1,1er tiempo,0.41636,0.36624,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_X,1er tiempo,0.44059,0.42362,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,1t_2,1er tiempo,0.14305,0.21014,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,2t_mas:0.5,2º tiempo,0.74572,0.76518,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,2t_menos:0.5,2º tiempo,0.25428,0.23482,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,2t_mas:1.5,2º tiempo,0.38624,0.40427,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,2t_menos:1.5,2º tiempo,0.61376,0.59573,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:1/1,Descanso/final,0.3254,0.29019,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:X/X,Descanso/final,0.17964,0.15277,1,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:X/1,Descanso/final,0.13379,0.16744,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:X/2,Descanso/final,0.12716,0.1034,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:2/2,Descanso/final,0.10422,0.13676,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:1/X,Descanso/final,0.06756,0.06071,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:2/X,Descanso/final,0.02834,0.0487,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:1/2,Descanso/final,0.0234,0.01534,0,0
-BRA,2026-11-25,Atletico-MG,Corinthians,htft:2/1,Descanso/final,0.01048,0.02468,0,0
-BRA,2026-11-26,Sao Paulo,Remo,goles_mas:1.5,Goles,0.72222,0.73333,1,0
-BRA,2026-11-26,Sao Paulo,Remo,goles_menos:1.5,Goles,0.27778,0.26667,0,0
-BRA,2026-11-26,Sao Paulo,Remo,goles_mas:2.5,Goles,0.46013,0.47267,1,0
-BRA,2026-11-26,Sao Paulo,Remo,goles_menos:2.5,Goles,0.53987,0.52733,0,0
-BRA,2026-11-26,Sao Paulo,Remo,goles_mas:3.5,Goles,0.22687,0.22467,1,0
-BRA,2026-11-26,Sao Paulo,Remo,goles_menos:3.5,Goles,0.77313,0.77533,0,0
-BRA,2026-11-26,Sao Paulo,Remo,btts_si,Ambos marcan,0.49537,0.51533,1,0
-BRA,2026-11-26,Sao Paulo,Remo,btts_no,Ambos marcan,0.50463,0.48467,0,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_mas:0.5,1er tiempo,0.7083,0.70314,1,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_menos:0.5,1er tiempo,0.2917,0.29686,0,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_mas:1.5,1er tiempo,0.33275,0.31554,0,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_menos:1.5,1er tiempo,0.66725,0.68446,1,0
-BRA,2026-11-26,Sao Paulo,Remo,tap_mas:8.5,Tiros a puerta,0.5343,0.5485,0,0
-BRA,2026-11-26,Sao Paulo,Remo,tap_menos:8.5,Tiros a puerta,0.4657,0.4515,1,0
-BRA,2026-11-26,Sao Paulo,Remo,tap_mas:9.5,Tiros a puerta,0.40192,0.41172,0,0
-BRA,2026-11-26,Sao Paulo,Remo,tap_menos:9.5,Tiros a puerta,0.59808,0.58828,1,0
-BRA,2026-11-26,Sao Paulo,Remo,tap_mas:10.5,Tiros a puerta,0.29559,0.30844,0,0
-BRA,2026-11-26,Sao Paulo,Remo,tap_menos:10.5,Tiros a puerta,0.70441,0.69156,1,0
-BRA,2026-11-26,Sao Paulo,Remo,cor_mas:9.5,Córners,0.59421,0.55897,0,0
-BRA,2026-11-26,Sao Paulo,Remo,cor_menos:9.5,Córners,0.40579,0.44103,1,0
-BRA,2026-11-26,Sao Paulo,Remo,cor_mas:10.5,Córners,0.48184,0.43824,0,0
-BRA,2026-11-26,Sao Paulo,Remo,cor_menos:10.5,Córners,0.51816,0.56176,1,0
-BRA,2026-11-26,Sao Paulo,Remo,cor_mas:11.5,Córners,0.37239,0.3217,0,0
-BRA,2026-11-26,Sao Paulo,Remo,cor_menos:11.5,Córners,0.62761,0.6783,1,0
-BRA,2026-11-26,Sao Paulo,Remo,ama_mas:4.5,Amarillas,0.54458,0.58333,1,0
-BRA,2026-11-26,Sao Paulo,Remo,ama_menos:4.5,Amarillas,0.45542,0.41667,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ama_mas:5.5,Amarillas,0.37838,0.42133,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ama_menos:5.5,Amarillas,0.62162,0.57867,1,0
-BRA,2026-11-26,Sao Paulo,Remo,ama_mas:6.5,Amarillas,0.2387,0.27667,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ama_menos:6.5,Amarillas,0.7613,0.72333,1,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_l:-1.5,Hándicap,0.29169,0.218,1,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_v:+1.5,Hándicap,0.70831,0.782,0,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_l:+1.5,Hándicap,0.935,0.90133,1,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_v:-1.5,Hándicap,0.065,0.09867,0,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_l:-2.5,Hándicap,0.12185,0.08267,0,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_v:+2.5,Hándicap,0.87815,0.91733,1,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_l:+2.5,Hándicap,0.98402,0.96267,1,0
-BRA,2026-11-26,Sao Paulo,Remo,hc_v:-2.5,Hándicap,0.01598,0.03733,0,0
-BRA,2026-11-26,Sao Paulo,Remo,dnb_1,Empate no válido,0.73618,0.65402,1,0
-BRA,2026-11-26,Sao Paulo,Remo,dnb_2,Empate no válido,0.26382,0.34598,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gl_mas:0.5,Goles por equipo,0.79866,0.78933,1,0
-BRA,2026-11-26,Sao Paulo,Remo,gl_menos:0.5,Goles por equipo,0.20134,0.21067,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gl_mas:1.5,Goles por equipo,0.47444,0.43933,1,0
-BRA,2026-11-26,Sao Paulo,Remo,gl_menos:1.5,Goles por equipo,0.52556,0.56067,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gl_mas:2.5,Goles por equipo,0.21431,0.16867,1,0
-BRA,2026-11-26,Sao Paulo,Remo,gl_menos:2.5,Goles por equipo,0.78569,0.83133,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gv_mas:0.5,Goles por equipo,0.57518,0.65667,1,0
-BRA,2026-11-26,Sao Paulo,Remo,gv_menos:0.5,Goles por equipo,0.42482,0.34333,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gv_mas:1.5,Goles por equipo,0.21189,0.27933,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gv_menos:1.5,Goles por equipo,0.78811,0.72067,1,0
-BRA,2026-11-26,Sao Paulo,Remo,gv_mas:2.5,Goles por equipo,0.05635,0.086,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gv_menos:2.5,Goles por equipo,0.94365,0.914,1,0
-BRA,2026-11-26,Sao Paulo,Remo,gana_cero_1,Goles por equipo,0.33527,0.274,0,0
-BRA,2026-11-26,Sao Paulo,Remo,gana_cero_2,Goles por equipo,0.11179,0.14133,0,0
-BRA,2026-11-26,Sao Paulo,Remo,par,Goles,0.51014,0.48533,1,0
-BRA,2026-11-26,Sao Paulo,Remo,impar,Goles,0.48986,0.51467,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:1-0,Marcador exacto,0.13516,0.126,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:1-1,Marcador exacto,0.12077,0.132,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:2-0,Marcador exacto,0.11017,0.088,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:2-1,Marcador exacto,0.0959,0.114,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:0-0,Marcador exacto,0.08955,0.06933,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:0-1,Marcador exacto,0.06835,0.07133,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:3-0,Marcador exacto,0.05773,0.04333,0,0
-BRA,2026-11-26,Sao Paulo,Remo,ms:3-1,Marcador exacto,0.05025,0.038,1,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_1,1er tiempo,0.48384,0.36624,1,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_X,1er tiempo,0.38082,0.42362,0,0
-BRA,2026-11-26,Sao Paulo,Remo,1t_2,1er tiempo,0.13534,0.21014,0,0
-BRA,2026-11-26,Sao Paulo,Remo,2t_mas:0.5,2º tiempo,0.73661,0.76518,1,0
-BRA,2026-11-26,Sao Paulo,Remo,2t_menos:0.5,2º tiempo,0.26339,0.23482,0,0
-BRA,2026-11-26,Sao Paulo,Remo,2t_mas:1.5,2º tiempo,0.37511,0.40427,1,0
-BRA,2026-11-26,Sao Paulo,Remo,2t_menos:1.5,2º tiempo,0.62489,0.59573,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:1/1,Descanso/final,0.40133,0.29019,1,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:X/X,Descanso/final,0.16056,0.15277,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:X/1,Descanso/final,0.12625,0.16744,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:2/2,Descanso/final,0.09566,0.13676,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:X/2,Descanso/final,0.09401,0.1034,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:1/X,Descanso/final,0.06414,0.06071,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:2/X,Descanso/final,0.02868,0.0487,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:1/2,Descanso/final,0.01837,0.01534,0,0
-BRA,2026-11-26,Sao Paulo,Remo,htft:2/1,Descanso/final,0.011,0.02468,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,goles_mas:1.5,Goles,0.73491,0.73333,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,goles_menos:1.5,Goles,0.26509,0.26667,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,goles_mas:2.5,Goles,0.47604,0.47267,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,goles_menos:2.5,Goles,0.52396,0.52733,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,goles_mas:3.5,Goles,0.24024,0.22467,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,goles_menos:3.5,Goles,0.75976,0.77533,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,btts_si,Ambos marcan,0.51756,0.51533,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,btts_no,Ambos marcan,0.48244,0.48467,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_mas:0.5,1er tiempo,0.68647,0.70314,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_menos:0.5,1er tiempo,0.31353,0.29686,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_mas:1.5,1er tiempo,0.30724,0.31554,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_menos:1.5,1er tiempo,0.69276,0.68446,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,tap_mas:8.5,Tiros a puerta,0.55861,0.5485,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,tap_menos:8.5,Tiros a puerta,0.44139,0.4515,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,tap_mas:9.5,Tiros a puerta,0.42621,0.41172,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,tap_menos:9.5,Tiros a puerta,0.57379,0.58828,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,tap_mas:10.5,Tiros a puerta,0.31764,0.30844,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,tap_menos:10.5,Tiros a puerta,0.68236,0.69156,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,cor_mas:9.5,Córners,0.5512,0.55897,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,cor_menos:9.5,Córners,0.4488,0.44103,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,cor_mas:10.5,Córners,0.43733,0.43824,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,cor_menos:10.5,Córners,0.56267,0.56176,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,cor_mas:11.5,Córners,0.32924,0.3217,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,cor_menos:11.5,Córners,0.67076,0.6783,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ama_mas:4.5,Amarillas,0.58871,0.58333,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ama_menos:4.5,Amarillas,0.41129,0.41667,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ama_mas:5.5,Amarillas,0.42165,0.42133,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ama_menos:5.5,Amarillas,0.57835,0.57867,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ama_mas:6.5,Amarillas,0.27409,0.27667,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ama_menos:6.5,Amarillas,0.72591,0.72333,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_l:-1.5,Hándicap,0.23498,0.218,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_v:+1.5,Hándicap,0.76502,0.782,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_l:+1.5,Hándicap,0.89615,0.90133,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_v:-1.5,Hándicap,0.10385,0.09867,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_l:-2.5,Hándicap,0.09392,0.08267,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_v:+2.5,Hándicap,0.90608,0.91733,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_l:+2.5,Hándicap,0.96928,0.96267,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,hc_v:-2.5,Hándicap,0.03072,0.03733,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,dnb_1,Empate no válido,0.63346,0.65402,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,dnb_2,Empate no válido,0.36654,0.34598,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gl_mas:0.5,Goles por equipo,0.77827,0.78933,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gl_menos:0.5,Goles por equipo,0.22173,0.21067,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gl_mas:1.5,Goles por equipo,0.44396,0.43933,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gl_menos:1.5,Goles por equipo,0.55604,0.56067,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gl_mas:2.5,Goles por equipo,0.19298,0.16867,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gl_menos:2.5,Goles por equipo,0.80702,0.83133,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gv_mas:0.5,Goles por equipo,0.66303,0.65667,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gv_menos:0.5,Goles por equipo,0.33697,0.34333,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gv_mas:1.5,Goles por equipo,0.29573,0.27933,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gv_menos:1.5,Goles por equipo,0.70427,0.72067,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gv_mas:2.5,Goles por equipo,0.09643,0.086,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gv_menos:2.5,Goles por equipo,0.90357,0.914,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gana_cero_1,Goles por equipo,0.25597,0.274,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,gana_cero_2,Goles por equipo,0.14073,0.14133,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,par,Goles,0.51612,0.48533,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,impar,Goles,0.48388,0.51467,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:1-1,Marcador exacto,0.12959,0.132,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:1-0,Marcador exacto,0.10631,0.126,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:2-1,Marcador exacto,0.09124,0.114,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:2-0,Marcador exacto,0.08437,0.088,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:0-0,Marcador exacto,0.081,0.06933,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:0-1,Marcador exacto,0.07584,0.07133,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:1-2,Marcador exacto,0.06633,0.07,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,ms:2-2,Marcador exacto,0.05104,0.05067,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_1,1er tiempo,0.40844,0.36624,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_X,1er tiempo,0.43128,0.42362,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,1t_2,1er tiempo,0.16028,0.21014,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,2t_mas:0.5,2º tiempo,0.77119,0.76518,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,2t_menos:0.5,2º tiempo,0.22881,0.23482,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,2t_mas:1.5,2º tiempo,0.42144,0.40427,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,2t_menos:1.5,2º tiempo,0.57856,0.59573,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:1/1,Descanso/final,0.31418,0.29019,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:X/X,Descanso/final,0.15742,0.15277,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:X/1,Descanso/final,0.14372,0.16744,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:X/2,Descanso/final,0.13014,0.1034,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:2/2,Descanso/final,0.1129,0.13676,1,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:1/X,Descanso/final,0.06675,0.06071,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:2/X,Descanso/final,0.03246,0.0487,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:1/2,Descanso/final,0.0275,0.01534,0,0
-BRA,2026-11-27,Fluminense,Cruzeiro,htft:2/1,Descanso/final,0.01492,0.02468,0,0
-BRA,2026-11-29,Internacional,Bragantino,goles_mas:1.5,Goles,0.7271,0.73333,0,0
-BRA,2026-11-29,Internacional,Bragantino,goles_menos:1.5,Goles,0.2729,0.26667,1,0
-BRA,2026-11-29,Internacional,Bragantino,goles_mas:2.5,Goles,0.46603,0.47267,0,0
-BRA,2026-11-29,Internacional,Bragantino,goles_menos:2.5,Goles,0.53397,0.52733,1,0
-BRA,2026-11-29,Internacional,Bragantino,goles_mas:3.5,Goles,0.23173,0.22467,0,0
-BRA,2026-11-29,Internacional,Bragantino,goles_menos:3.5,Goles,0.76827,0.77533,1,0
-BRA,2026-11-29,Internacional,Bragantino,btts_si,Ambos marcan,0.5105,0.51533,0,0
-BRA,2026-11-29,Internacional,Bragantino,btts_no,Ambos marcan,0.4895,0.48467,1,0
-BRA,2026-11-29,Internacional,Bragantino,1t_mas:0.5,1er tiempo,0.70414,0.70314,1,0
-BRA,2026-11-29,Internacional,Bragantino,1t_menos:0.5,1er tiempo,0.29586,0.29686,0,0
-BRA,2026-11-29,Internacional,Bragantino,1t_mas:1.5,1er tiempo,0.32758,0.31554,0,0
-BRA,2026-11-29,Internacional,Bragantino,1t_menos:1.5,1er tiempo,0.67242,0.68446,1,0
-BRA,2026-11-29,Internacional,Bragantino,tap_mas:8.5,Tiros a puerta,0.54681,0.5485,0,0
-BRA,2026-11-29,Internacional,Bragantino,tap_menos:8.5,Tiros a puerta,0.45319,0.4515,1,0
-BRA,2026-11-29,Internacional,Bragantino,tap_mas:9.5,Tiros a puerta,0.41427,0.41172,0,0
-BRA,2026-11-29,Internacional,Bragantino,tap_menos:9.5,Tiros a puerta,0.58573,0.58828,1,0
-BRA,2026-11-29,Internacional,Bragantino,tap_mas:10.5,Tiros a puerta,0.30667,0.30844,0,0
-BRA,2026-11-29,Internacional,Bragantino,tap_menos:10.5,Tiros a puerta,0.69333,0.69156,1,0
-BRA,2026-11-29,Internacional,Bragantino,cor_mas:9.5,Córners,0.57822,0.55897,1,0
-BRA,2026-11-29,Internacional,Bragantino,cor_menos:9.5,Córners,0.42178,0.44103,0,0
-BRA,2026-11-29,Internacional,Bragantino,cor_mas:10.5,Córners,0.46491,0.43824,1,0
-BRA,2026-11-29,Internacional,Bragantino,cor_menos:10.5,Córners,0.53509,0.56176,0,0
-BRA,2026-11-29,Internacional,Bragantino,cor_mas:11.5,Córners,0.35562,0.3217,1,0
-BRA,2026-11-29,Internacional,Bragantino,cor_menos:11.5,Córners,0.64438,0.6783,0,0
-BRA,2026-11-29,Internacional,Bragantino,ama_mas:4.5,Amarillas,0.58845,0.58333,1,0
-BRA,2026-11-29,Internacional,Bragantino,ama_menos:4.5,Amarillas,0.41155,0.41667,0,0
-BRA,2026-11-29,Internacional,Bragantino,ama_mas:5.5,Amarillas,0.42137,0.42133,0,0
-BRA,2026-11-29,Internacional,Bragantino,ama_menos:5.5,Amarillas,0.57863,0.57867,1,0
-BRA,2026-11-29,Internacional,Bragantino,ama_mas:6.5,Amarillas,0.27386,0.27667,0,0
-BRA,2026-11-29,Internacional,Bragantino,ama_menos:6.5,Amarillas,0.72614,0.72333,1,0
-BRA,2026-11-29,Internacional,Bragantino,hc_l:-1.5,Hándicap,0.21387,0.218,0,0
-BRA,2026-11-29,Internacional,Bragantino,hc_v:+1.5,Hándicap,0.78613,0.782,1,0
-BRA,2026-11-29,Internacional,Bragantino,hc_l:+1.5,Hándicap,0.8893,0.90133,1,0
-BRA,2026-11-29,Internacional,Bragantino,hc_v:-1.5,Hándicap,0.1107,0.09867,0,0
-BRA,2026-11-29,Internacional,Bragantino,hc_l:-2.5,Hándicap,0.0824,0.08267,0,0
-BRA,2026-11-29,Internacional,Bragantino,hc_v:+2.5,Hándicap,0.9176,0.91733,1,0
-BRA,2026-11-29,Internacional,Bragantino,hc_l:+2.5,Hándicap,0.96778,0.96267,1,0
-BRA,2026-11-29,Internacional,Bragantino,hc_v:-2.5,Hándicap,0.03222,0.03733,0,0
-BRA,2026-11-29,Internacional,Bragantino,dnb_1,Empate no válido,0.60041,0.65402,1,0
-BRA,2026-11-29,Internacional,Bragantino,dnb_2,Empate no válido,0.39959,0.34598,0,0
-BRA,2026-11-29,Internacional,Bragantino,gl_mas:0.5,Goles por equipo,0.75297,0.78933,1,0
-BRA,2026-11-29,Internacional,Bragantino,gl_menos:0.5,Goles por equipo,0.24703,0.21067,0,0
-BRA,2026-11-29,Internacional,Bragantino,gl_mas:1.5,Goles por equipo,0.40911,0.43933,0,0
-BRA,2026-11-29,Internacional,Bragantino,gl_menos:1.5,Goles por equipo,0.59089,0.56067,1,0
-BRA,2026-11-29,Internacional,Bragantino,gl_mas:2.5,Goles por equipo,0.16943,0.16867,0,0
-BRA,2026-11-29,Internacional,Bragantino,gl_menos:2.5,Goles por equipo,0.83057,0.83133,1,0
-BRA,2026-11-29,Internacional,Bragantino,gv_mas:0.5,Goles por equipo,0.66307,0.65667,0,0
-BRA,2026-11-29,Internacional,Bragantino,gv_menos:0.5,Goles por equipo,0.33693,0.34333,1,0
-BRA,2026-11-29,Internacional,Bragantino,gv_mas:1.5,Goles por equipo,0.29566,0.27933,0,0
-BRA,2026-11-29,Internacional,Bragantino,gv_menos:1.5,Goles por equipo,0.70434,0.72067,1,0
-BRA,2026-11-29,Internacional,Bragantino,gv_mas:2.5,Goles por equipo,0.09557,0.086,0,0
-BRA,2026-11-29,Internacional,Bragantino,gv_menos:2.5,Goles por equipo,0.90443,0.914,1,0
-BRA,2026-11-29,Internacional,Bragantino,gana_cero_1,Goles por equipo,0.24785,0.274,1,0
-BRA,2026-11-29,Internacional,Bragantino,gana_cero_2,Goles por equipo,0.15795,0.14133,0,0
-BRA,2026-11-29,Internacional,Bragantino,par,Goles,0.5164,0.48533,0,0
-BRA,2026-11-29,Internacional,Bragantino,impar,Goles,0.4836,0.51467,1,0
-BRA,2026-11-29,Internacional,Bragantino,ms:1-1,Marcador exacto,0.13302,0.132,0,0
-BRA,2026-11-29,Internacional,Bragantino,ms:1-0,Marcador exacto,0.10782,0.126,1,0
-BRA,2026-11-29,Internacional,Bragantino,ms:0-0,Marcador exacto,0.08908,0.06933,0,0
-BRA,2026-11-29,Internacional,Bragantino,ms:0-1,Marcador exacto,0.08662,0.07133,0,0
-BRA,2026-11-29,Internacional,Bragantino,ms:2-1,Marcador exacto,0.08589,0.114,0,0
-BRA,2026-11-29,Internacional,Bragantino,ms:2-0,Marcador exacto,0.08139,0.088,0,0
-BRA,2026-11-29,Internacional,Bragantino,ms:1-2,Marcador exacto,0.07017,0.07,0,0
-BRA,2026-11-29,Internacional,Bragantino,ms:2-2,Marcador exacto,0.04868,0.05067,0,0
-BRA,2026-11-29,Internacional,Bragantino,1t_1,1er tiempo,0.31968,0.36624,1,0
-BRA,2026-11-29,Internacional,Bragantino,1t_X,1er tiempo,0.41451,0.42362,0,0
-BRA,2026-11-29,Internacional,Bragantino,1t_2,1er tiempo,0.26581,0.21014,0,0
-BRA,2026-11-29,Internacional,Bragantino,2t_mas:0.5,2º tiempo,0.74751,0.76518,0,0
-BRA,2026-11-29,Internacional,Bragantino,2t_menos:0.5,2º tiempo,0.25249,0.23482,1,0
-BRA,2026-11-29,Internacional,Bragantino,2t_mas:1.5,2º tiempo,0.38851,0.40427,0,0
-BRA,2026-11-29,Internacional,Bragantino,2t_menos:1.5,2º tiempo,0.61149,0.59573,1,0
-BRA,2026-11-29,Internacional,Bragantino,htft:1/1,Descanso/final,0.26853,0.29019,1,0
-BRA,2026-11-29,Internacional,Bragantino,htft:2/2,Descanso/final,0.17922,0.13676,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:X/X,Descanso/final,0.16455,0.15277,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:X/1,Descanso/final,0.16387,0.16744,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:X/2,Descanso/final,0.08608,0.1034,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:2/X,Descanso/final,0.05884,0.0487,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:1/X,Descanso/final,0.04049,0.06071,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:2/1,Descanso/final,0.02775,0.02468,0,0
-BRA,2026-11-29,Internacional,Bragantino,htft:1/2,Descanso/final,0.01067,0.01534,0,0
-BRA,2026-11-29,Corinthians,Gremio,goles_mas:1.5,Goles,0.72019,0.73333,1,0
-BRA,2026-11-29,Corinthians,Gremio,goles_menos:1.5,Goles,0.27981,0.26667,0,0
-BRA,2026-11-29,Corinthians,Gremio,goles_mas:2.5,Goles,0.45757,0.47267,1,0
-BRA,2026-11-29,Corinthians,Gremio,goles_menos:2.5,Goles,0.54243,0.52733,0,0
-BRA,2026-11-29,Corinthians,Gremio,goles_mas:3.5,Goles,0.2248,0.22467,1,0
-BRA,2026-11-29,Corinthians,Gremio,goles_menos:3.5,Goles,0.7752,0.77533,0,0
-BRA,2026-11-29,Corinthians,Gremio,btts_si,Ambos marcan,0.49894,0.51533,1,0
-BRA,2026-11-29,Corinthians,Gremio,btts_no,Ambos marcan,0.50106,0.48467,0,0
-BRA,2026-11-29,Corinthians,Gremio,1t_mas:0.5,1er tiempo,0.68702,0.70314,1,0
-BRA,2026-11-29,Corinthians,Gremio,1t_menos:0.5,1er tiempo,0.31298,0.29686,0,0
-BRA,2026-11-29,Corinthians,Gremio,1t_mas:1.5,1er tiempo,0.30784,0.31554,1,0
-BRA,2026-11-29,Corinthians,Gremio,1t_menos:1.5,1er tiempo,0.69216,0.68446,0,0
-BRA,2026-11-29,Corinthians,Gremio,tap_mas:8.5,Tiros a puerta,0.53748,0.5485,0,0
-BRA,2026-11-29,Corinthians,Gremio,tap_menos:8.5,Tiros a puerta,0.46252,0.4515,1,0
-BRA,2026-11-29,Corinthians,Gremio,tap_mas:9.5,Tiros a puerta,0.40503,0.41172,0,0
-BRA,2026-11-29,Corinthians,Gremio,tap_menos:9.5,Tiros a puerta,0.59497,0.58828,1,0
-BRA,2026-11-29,Corinthians,Gremio,tap_mas:10.5,Tiros a puerta,0.29835,0.30844,0,0
-BRA,2026-11-29,Corinthians,Gremio,tap_menos:10.5,Tiros a puerta,0.70165,0.69156,1,0
-BRA,2026-11-29,Corinthians,Gremio,cor_mas:9.5,Córners,0.55099,0.55897,0,0
-BRA,2026-11-29,Corinthians,Gremio,cor_menos:9.5,Córners,0.44901,0.44103,1,0
-BRA,2026-11-29,Corinthians,Gremio,cor_mas:10.5,Córners,0.43713,0.43824,0,0
-BRA,2026-11-29,Corinthians,Gremio,cor_menos:10.5,Córners,0.56287,0.56176,1,0
-BRA,2026-11-29,Corinthians,Gremio,cor_mas:11.5,Córners,0.32904,0.3217,0,0
-BRA,2026-11-29,Corinthians,Gremio,cor_menos:11.5,Córners,0.67096,0.6783,1,0
-BRA,2026-11-29,Corinthians,Gremio,ama_mas:4.5,Amarillas,0.62472,0.58333,1,0
-BRA,2026-11-29,Corinthians,Gremio,ama_menos:4.5,Amarillas,0.37528,0.41667,0,0
-BRA,2026-11-29,Corinthians,Gremio,ama_mas:5.5,Amarillas,0.46125,0.42133,1,0
-BRA,2026-11-29,Corinthians,Gremio,ama_menos:5.5,Amarillas,0.53875,0.57867,0,0
-BRA,2026-11-29,Corinthians,Gremio,ama_mas:6.5,Amarillas,0.31042,0.27667,0,0
-BRA,2026-11-29,Corinthians,Gremio,ama_menos:6.5,Amarillas,0.68958,0.72333,1,0
-BRA,2026-11-29,Corinthians,Gremio,hc_l:-1.5,Hándicap,0.24989,0.218,1,0
-BRA,2026-11-29,Corinthians,Gremio,hc_v:+1.5,Hándicap,0.75011,0.782,0,0
-BRA,2026-11-29,Corinthians,Gremio,hc_l:+1.5,Hándicap,0.91693,0.90133,1,0
-BRA,2026-11-29,Corinthians,Gremio,hc_v:-1.5,Hándicap,0.08307,0.09867,0,0
-BRA,2026-11-29,Corinthians,Gremio,hc_l:-2.5,Hándicap,0.09927,0.08267,0,0
-BRA,2026-11-29,Corinthians,Gremio,hc_v:+2.5,Hándicap,0.90073,0.91733,1,0
-BRA,2026-11-29,Corinthians,Gremio,hc_l:+2.5,Hándicap,0.97823,0.96267,1,0
-BRA,2026-11-29,Corinthians,Gremio,hc_v:-2.5,Hándicap,0.02177,0.03733,0,0
-BRA,2026-11-29,Corinthians,Gremio,dnb_1,Empate no válido,0.67441,0.65402,1,0
-BRA,2026-11-29,Corinthians,Gremio,dnb_2,Empate no válido,0.32559,0.34598,0,0
-BRA,2026-11-29,Corinthians,Gremio,gl_mas:0.5,Goles por equipo,0.77065,0.78933,1,0
-BRA,2026-11-29,Corinthians,Gremio,gl_menos:0.5,Goles por equipo,0.22935,0.21067,0,0
-BRA,2026-11-29,Corinthians,Gremio,gl_mas:1.5,Goles por equipo,0.4337,0.43933,1,0
-BRA,2026-11-29,Corinthians,Gremio,gl_menos:1.5,Goles por equipo,0.5663,0.56067,0,0
-BRA,2026-11-29,Corinthians,Gremio,gl_mas:2.5,Goles por equipo,0.18549,0.16867,1,0
-BRA,2026-11-29,Corinthians,Gremio,gl_menos:2.5,Goles por equipo,0.81451,0.83133,0,0
-BRA,2026-11-29,Corinthians,Gremio,gv_mas:0.5,Goles por equipo,0.6096,0.65667,1,0
-BRA,2026-11-29,Corinthians,Gremio,gv_menos:0.5,Goles por equipo,0.3904,0.34333,0,0
-BRA,2026-11-29,Corinthians,Gremio,gv_mas:1.5,Goles por equipo,0.24244,0.27933,0,0
-BRA,2026-11-29,Corinthians,Gremio,gv_menos:1.5,Goles por equipo,0.75756,0.72067,1,0
-BRA,2026-11-29,Corinthians,Gremio,gv_mas:2.5,Goles por equipo,0.06955,0.086,0,0
-BRA,2026-11-29,Corinthians,Gremio,gv_menos:2.5,Goles por equipo,0.93045,0.914,1,0
-BRA,2026-11-29,Corinthians,Gremio,gana_cero_1,Goles por equipo,0.29601,0.274,0,0
-BRA,2026-11-29,Corinthians,Gremio,gana_cero_2,Goles por equipo,0.13496,0.14133,0,0
-BRA,2026-11-29,Corinthians,Gremio,par,Goles,0.51412,0.48533,1,0
-BRA,2026-11-29,Corinthians,Gremio,impar,Goles,0.48588,0.51467,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:1-1,Marcador exacto,0.12882,0.132,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:1-0,Marcador exacto,0.12594,0.126,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:2-0,Marcador exacto,0.09719,0.088,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:0-0,Marcador exacto,0.09439,0.06933,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:2-1,Marcador exacto,0.09073,0.114,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:0-1,Marcador exacto,0.07958,0.07133,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:1-2,Marcador exacto,0.05871,0.07,0,0
-BRA,2026-11-29,Corinthians,Gremio,ms:3-0,Marcador exacto,0.04808,0.04333,0,0
-BRA,2026-11-29,Corinthians,Gremio,1t_1,1er tiempo,0.31684,0.36624,1,0
-BRA,2026-11-29,Corinthians,Gremio,1t_X,1er tiempo,0.44306,0.42362,0,0
-BRA,2026-11-29,Corinthians,Gremio,1t_2,1er tiempo,0.2401,0.21014,0,0
-BRA,2026-11-29,Corinthians,Gremio,2t_mas:0.5,2º tiempo,0.75337,0.76518,0,0
-BRA,2026-11-29,Corinthians,Gremio,2t_menos:0.5,2º tiempo,0.24663,0.23482,1,0
-BRA,2026-11-29,Corinthians,Gremio,2t_mas:1.5,2º tiempo,0.39615,0.40427,0,0
-BRA,2026-11-29,Corinthians,Gremio,2t_menos:1.5,2º tiempo,0.60385,0.59573,1,0
-BRA,2026-11-29,Corinthians,Gremio,htft:1/1,Descanso/final,0.27255,0.29019,1,0
-BRA,2026-11-29,Corinthians,Gremio,htft:X/1,Descanso/final,0.19563,0.16744,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:X/X,Descanso/final,0.16823,0.15277,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:2/2,Descanso/final,0.14957,0.13676,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:X/2,Descanso/final,0.0792,0.1034,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:2/X,Descanso/final,0.05862,0.0487,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:1/X,Descanso/final,0.03571,0.06071,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:2/1,Descanso/final,0.03191,0.02468,0,0
-BRA,2026-11-29,Corinthians,Gremio,htft:1/2,Descanso/final,0.00857,0.01534,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,goles_mas:1.5,Goles,0.73137,0.73333,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,goles_menos:1.5,Goles,0.26863,0.26667,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,goles_mas:2.5,Goles,0.47141,0.47267,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,goles_menos:2.5,Goles,0.52859,0.52733,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,goles_mas:3.5,Goles,0.23626,0.22467,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,goles_menos:3.5,Goles,0.76374,0.77533,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,btts_si,Ambos marcan,0.51736,0.51533,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,btts_no,Ambos marcan,0.48264,0.48467,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_mas:0.5,1er tiempo,0.72275,0.70314,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_menos:0.5,1er tiempo,0.27725,0.29686,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_mas:1.5,1er tiempo,0.3519,0.31554,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_menos:1.5,1er tiempo,0.6481,0.68446,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,tap_mas:8.5,Tiros a puerta,0.54622,0.5485,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,tap_menos:8.5,Tiros a puerta,0.45378,0.4515,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,tap_mas:9.5,Tiros a puerta,0.41368,0.41172,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,tap_menos:9.5,Tiros a puerta,0.58632,0.58828,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,tap_mas:10.5,Tiros a puerta,0.30614,0.30844,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,tap_menos:10.5,Tiros a puerta,0.69386,0.69156,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,cor_mas:9.5,Córners,0.56276,0.55897,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,cor_menos:9.5,Córners,0.43724,0.44103,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,cor_mas:10.5,Córners,0.44898,0.43824,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,cor_menos:10.5,Córners,0.55102,0.56176,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,cor_mas:11.5,Córners,0.34024,0.3217,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,cor_menos:11.5,Córners,0.65976,0.6783,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ama_mas:4.5,Amarillas,0.55475,0.58333,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ama_menos:4.5,Amarillas,0.44525,0.41667,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ama_mas:5.5,Amarillas,0.38787,0.42133,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ama_menos:5.5,Amarillas,0.61213,0.57867,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ama_mas:6.5,Amarillas,0.24608,0.27667,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ama_menos:6.5,Amarillas,0.75392,0.72333,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_l:-1.5,Hándicap,0.20678,0.218,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_v:+1.5,Hándicap,0.79322,0.782,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_l:+1.5,Hándicap,0.8801,0.90133,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_v:-1.5,Hándicap,0.1199,0.09867,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_l:-2.5,Hándicap,0.07729,0.08267,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_v:+2.5,Hándicap,0.92271,0.91733,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_l:+2.5,Hándicap,0.96244,0.96267,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,hc_v:-2.5,Hándicap,0.03756,0.03733,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,dnb_1,Empate no válido,0.59552,0.65402,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,dnb_2,Empate no válido,0.40448,0.34598,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gl_mas:0.5,Goles por equipo,0.75903,0.78933,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gl_menos:0.5,Goles por equipo,0.24097,0.21067,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gl_mas:1.5,Goles por equipo,0.41466,0.43933,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gl_menos:1.5,Goles por equipo,0.58534,0.56067,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gl_mas:2.5,Goles por equipo,0.17,0.16867,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gl_menos:2.5,Goles por equipo,0.83,0.83133,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gv_mas:0.5,Goles por equipo,0.67798,0.65667,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gv_menos:0.5,Goles por equipo,0.32202,0.34333,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gv_mas:1.5,Goles por equipo,0.31269,0.27933,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gv_menos:1.5,Goles por equipo,0.68731,0.72067,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gv_mas:2.5,Goles por equipo,0.10661,0.086,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gv_menos:2.5,Goles por equipo,0.89339,0.914,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gana_cero_1,Goles por equipo,0.23812,0.274,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,gana_cero_2,Goles por equipo,0.15707,0.14133,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,par,Goles,0.51555,0.48533,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,impar,Goles,0.48445,0.51467,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:1-1,Marcador exacto,0.1321,0.132,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:1-0,Marcador exacto,0.10612,0.126,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:2-1,Marcador exacto,0.08981,0.114,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:0-0,Marcador exacto,0.0839,0.06933,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:0-1,Marcador exacto,0.08136,0.07133,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:2-0,Marcador exacto,0.07809,0.088,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:1-2,Marcador exacto,0.06961,0.07,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,ms:2-2,Marcador exacto,0.05116,0.05067,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_1,1er tiempo,0.36471,0.36624,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_X,1er tiempo,0.38124,0.42362,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,1t_2,1er tiempo,0.25405,0.21014,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,2t_mas:0.5,2º tiempo,0.73337,0.76518,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,2t_menos:0.5,2º tiempo,0.26663,0.23482,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,2t_mas:1.5,2º tiempo,0.37131,0.40427,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,2t_menos:1.5,2º tiempo,0.62869,0.59573,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:1/1,Descanso/final,0.29376,0.29019,1,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:2/2,Descanso/final,0.19147,0.13676,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:X/X,Descanso/final,0.16329,0.15277,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:X/1,Descanso/final,0.11728,0.16744,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:X/2,Descanso/final,0.10067,0.1034,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:1/X,Descanso/final,0.05454,0.06071,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:2/X,Descanso/final,0.04642,0.0487,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:1/2,Descanso/final,0.01641,0.01534,0,0
-BRA,2026-11-29,Mirassol,Athletico-PR,htft:2/1,Descanso/final,0.01616,0.02468,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,goles_mas:1.5,Goles,0.73529,0.73333,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,goles_menos:1.5,Goles,0.26471,0.26667,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,goles_mas:2.5,Goles,0.47671,0.47267,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,goles_menos:2.5,Goles,0.52329,0.52733,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,goles_mas:3.5,Goles,0.24082,0.22467,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,goles_menos:3.5,Goles,0.75918,0.77533,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,btts_si,Ambos marcan,0.50611,0.51533,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,btts_no,Ambos marcan,0.49389,0.48467,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_mas:0.5,1er tiempo,0.65315,0.70314,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_menos:0.5,1er tiempo,0.34685,0.29686,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_mas:1.5,1er tiempo,0.27495,0.31554,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_menos:1.5,1er tiempo,0.72505,0.68446,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,tap_mas:8.5,Tiros a puerta,0.54921,0.5485,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,tap_menos:8.5,Tiros a puerta,0.45079,0.4515,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,tap_mas:9.5,Tiros a puerta,0.41668,0.41172,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,tap_menos:9.5,Tiros a puerta,0.58332,0.58828,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,tap_mas:10.5,Tiros a puerta,0.30886,0.30844,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,tap_menos:10.5,Tiros a puerta,0.69114,0.69156,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,cor_mas:9.5,Córners,0.56787,0.55897,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,cor_menos:9.5,Córners,0.43213,0.44103,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,cor_mas:10.5,Córners,0.45421,0.43824,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,cor_menos:10.5,Córners,0.54579,0.56176,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,cor_mas:11.5,Córners,0.34524,0.3217,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,cor_menos:11.5,Córners,0.65476,0.6783,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ama_mas:4.5,Amarillas,0.53481,0.58333,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ama_menos:4.5,Amarillas,0.46519,0.41667,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ama_mas:5.5,Amarillas,0.36952,0.42133,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ama_menos:5.5,Amarillas,0.63048,0.57867,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ama_mas:6.5,Amarillas,0.23201,0.27667,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ama_menos:6.5,Amarillas,0.76799,0.72333,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_l:-1.5,Hándicap,0.06317,0.218,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_v:+1.5,Hándicap,0.93683,0.782,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_l:+1.5,Hándicap,0.68258,0.90133,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_v:-1.5,Hándicap,0.31742,0.09867,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_l:-2.5,Hándicap,0.01601,0.08267,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_v:+2.5,Hándicap,0.98399,0.91733,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_l:+2.5,Hándicap,0.85979,0.96267,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,hc_v:-2.5,Hándicap,0.14021,0.03733,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gl_mas:0.5,Goles por equipo,0.59007,0.78933,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gl_menos:0.5,Goles por equipo,0.40993,0.21067,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gl_mas:1.5,Goles por equipo,0.22441,0.43933,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gl_menos:1.5,Goles por equipo,0.77559,0.56067,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gl_mas:2.5,Goles por equipo,0.06182,0.16867,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gl_menos:2.5,Goles por equipo,0.93818,0.83133,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gv_mas:0.5,Goles por equipo,0.82337,0.65667,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gv_menos:0.5,Goles por equipo,0.17663,0.34333,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gv_mas:1.5,Goles por equipo,0.51506,0.27933,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gv_menos:1.5,Goles por equipo,0.48494,0.72067,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gv_mas:2.5,Goles por equipo,0.24757,0.086,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gv_menos:2.5,Goles por equipo,0.75243,0.914,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gana_cero_1,Goles por equipo,0.0997,0.274,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,gana_cero_2,Goles por equipo,0.33301,0.14133,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,par,Goles,0.50987,0.48533,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,impar,Goles,0.49013,0.51467,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:0-1,Marcador exacto,0.12392,0.07133,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:1-1,Marcador exacto,0.11611,0.132,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:0-2,Marcador exacto,0.10913,0.04067,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:1-2,Marcador exacto,0.09923,0.07,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:0-0,Marcador exacto,0.07693,0.06933,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:0-3,Marcador exacto,0.06168,0.02067,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:1-0,Marcador exacto,0.05943,0.126,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,ms:1-3,Marcador exacto,0.05608,0.01533,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_1,1er tiempo,0.16031,0.36624,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_X,1er tiempo,0.49627,0.42362,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,1t_2,1er tiempo,0.34342,0.21014,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,2t_mas:0.5,2º tiempo,0.78901,0.76518,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,2t_menos:0.5,2º tiempo,0.21099,0.23482,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,2t_mas:1.5,2º tiempo,0.45039,0.40427,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,2t_menos:1.5,2º tiempo,0.54961,0.59573,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:2/2,Descanso/final,0.28889,0.13676,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:X/2,Descanso/final,0.24019,0.1034,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:X/X,Descanso/final,0.15808,0.15277,1,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:X/1,Descanso/final,0.098,0.16744,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:1/1,Descanso/final,0.08919,0.29019,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:2/X,Descanso/final,0.04108,0.0487,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:1/X,Descanso/final,0.04094,0.06071,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:1/2,Descanso/final,0.03019,0.01534,0,0
-BRA,2026-11-29,Coritiba,Flamengo RJ,htft:2/1,Descanso/final,0.01346,0.02468,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,goles_mas:1.5,Goles,0.75263,0.73333,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,goles_menos:1.5,Goles,0.24737,0.26667,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,goles_mas:2.5,Goles,0.5004,0.47267,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,goles_menos:2.5,Goles,0.4996,0.52733,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,goles_mas:3.5,Goles,0.26233,0.22467,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,goles_menos:3.5,Goles,0.73767,0.77533,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,btts_si,Ambos marcan,0.53061,0.51533,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,btts_no,Ambos marcan,0.46939,0.48467,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_mas:0.5,1er tiempo,0.7231,0.70314,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_menos:0.5,1er tiempo,0.2769,0.29686,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_mas:1.5,1er tiempo,0.3524,0.31554,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_menos:1.5,1er tiempo,0.6476,0.68446,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,tap_mas:8.5,Tiros a puerta,0.57904,0.5485,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,tap_menos:8.5,Tiros a puerta,0.42096,0.4515,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,tap_mas:9.5,Tiros a puerta,0.44758,0.41172,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,tap_menos:9.5,Tiros a puerta,0.55242,0.58828,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,tap_mas:10.5,Tiros a puerta,0.33793,0.30844,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,tap_menos:10.5,Tiros a puerta,0.66207,0.69156,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,cor_mas:9.5,Córners,0.55659,0.55897,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,cor_menos:9.5,Córners,0.44341,0.44103,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,cor_mas:10.5,Córners,0.44273,0.43824,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,cor_menos:10.5,Córners,0.55727,0.56176,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,cor_mas:11.5,Córners,0.33431,0.3217,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,cor_menos:11.5,Córners,0.66569,0.6783,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ama_mas:4.5,Amarillas,0.57141,0.58333,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ama_menos:4.5,Amarillas,0.42859,0.41667,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ama_mas:5.5,Amarillas,0.40403,0.42133,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ama_menos:5.5,Amarillas,0.59597,0.57867,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ama_mas:6.5,Amarillas,0.25914,0.27667,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ama_menos:6.5,Amarillas,0.74086,0.72333,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_l:-1.5,Hándicap,0.27336,0.218,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_v:+1.5,Hándicap,0.72664,0.782,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_l:+1.5,Hándicap,0.90317,0.90133,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_v:-1.5,Hándicap,0.09683,0.09867,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_l:-2.5,Hándicap,0.12255,0.08267,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_v:+2.5,Hándicap,0.87745,0.91733,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_l:+2.5,Hándicap,0.97163,0.96267,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,hc_v:-2.5,Hándicap,0.02837,0.03733,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,dnb_1,Empate no válido,0.65882,0.65402,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,dnb_2,Empate no válido,0.34118,0.34598,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gl_mas:0.5,Goles por equipo,0.81297,0.78933,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gl_menos:0.5,Goles por equipo,0.18703,0.21067,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gl_mas:1.5,Goles por equipo,0.50102,0.43933,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gl_menos:1.5,Goles por equipo,0.49898,0.56067,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gl_mas:2.5,Goles por equipo,0.24236,0.16867,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gl_menos:2.5,Goles por equipo,0.75764,0.83133,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gv_mas:0.5,Goles por equipo,0.67922,0.65667,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gv_menos:0.5,Goles por equipo,0.32078,0.34333,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gv_mas:1.5,Goles por equipo,0.31362,0.27933,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gv_menos:1.5,Goles por equipo,0.68638,0.72067,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gv_mas:2.5,Goles por equipo,0.10509,0.086,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gv_menos:2.5,Goles por equipo,0.89491,0.914,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gana_cero_1,Goles por equipo,0.25436,0.274,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,gana_cero_2,Goles por equipo,0.12062,0.14133,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,par,Goles,0.51825,0.48533,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,impar,Goles,0.48175,0.51467,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:1-1,Marcador exacto,0.12274,0.132,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:2-1,Marcador exacto,0.09049,0.114,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:1-0,Marcador exacto,0.09029,0.126,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:2-0,Marcador exacto,0.08322,0.088,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:1-2,Marcador exacto,0.06652,0.07,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:0-0,Marcador exacto,0.06641,0.06933,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:0-1,Marcador exacto,0.06445,0.07133,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,ms:2-2,Marcador exacto,0.05644,0.05067,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_1,1er tiempo,0.37511,0.36624,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_X,1er tiempo,0.37965,0.42362,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,1t_2,1er tiempo,0.24525,0.21014,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,2t_mas:0.5,2º tiempo,0.76525,0.76518,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,2t_menos:0.5,2º tiempo,0.23475,0.23482,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,2t_mas:1.5,2º tiempo,0.41265,0.40427,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,2t_menos:1.5,2º tiempo,0.58735,0.59573,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:1/1,Descanso/final,0.32452,0.29019,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:X/1,Descanso/final,0.17253,0.16744,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:2/2,Descanso/final,0.15254,0.13676,1,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:X/X,Descanso/final,0.13648,0.15277,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:X/2,Descanso/final,0.07064,0.1034,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:2/X,Descanso/final,0.05827,0.0487,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:1/X,Descanso/final,0.04001,0.06071,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:2/1,Descanso/final,0.03444,0.02468,0,0
-BRA,2026-11-29,Botafogo RJ,Bahia,htft:1/2,Descanso/final,0.01058,0.01534,0,0
-BRA,2026-11-29,Vitoria,Santos,goles_mas:1.5,Goles,0.72884,0.73333,1,0
-BRA,2026-11-29,Vitoria,Santos,goles_menos:1.5,Goles,0.27116,0.26667,0,0
-BRA,2026-11-29,Vitoria,Santos,goles_mas:2.5,Goles,0.46817,0.47267,1,0
-BRA,2026-11-29,Vitoria,Santos,goles_menos:2.5,Goles,0.53183,0.52733,0,0
-BRA,2026-11-29,Vitoria,Santos,goles_mas:3.5,Goles,0.23352,0.22467,1,0
-BRA,2026-11-29,Vitoria,Santos,goles_menos:3.5,Goles,0.76648,0.77533,0,0
-BRA,2026-11-29,Vitoria,Santos,btts_si,Ambos marcan,0.51548,0.51533,1,0
-BRA,2026-11-29,Vitoria,Santos,btts_no,Ambos marcan,0.48452,0.48467,0,0
-BRA,2026-11-29,Vitoria,Santos,1t_mas:0.5,1er tiempo,0.68231,0.70314,1,0
-BRA,2026-11-29,Vitoria,Santos,1t_menos:0.5,1er tiempo,0.31769,0.29686,0,0
-BRA,2026-11-29,Vitoria,Santos,1t_mas:1.5,1er tiempo,0.3028,0.31554,1,0
-BRA,2026-11-29,Vitoria,Santos,1t_menos:1.5,1er tiempo,0.6972,0.68446,0,0
-BRA,2026-11-29,Vitoria,Santos,tap_mas:8.5,Tiros a puerta,0.54338,0.5485,1,0
-BRA,2026-11-29,Vitoria,Santos,tap_menos:8.5,Tiros a puerta,0.45662,0.4515,0,0
-BRA,2026-11-29,Vitoria,Santos,tap_mas:9.5,Tiros a puerta,0.41085,0.41172,1,0
-BRA,2026-11-29,Vitoria,Santos,tap_menos:9.5,Tiros a puerta,0.58915,0.58828,0,0
-BRA,2026-11-29,Vitoria,Santos,tap_mas:10.5,Tiros a puerta,0.30358,0.30844,1,0
-BRA,2026-11-29,Vitoria,Santos,tap_menos:10.5,Tiros a puerta,0.69642,0.69156,0,0
-BRA,2026-11-29,Vitoria,Santos,cor_mas:9.5,Córners,0.55147,0.55897,1,0
-BRA,2026-11-29,Vitoria,Santos,cor_menos:9.5,Córners,0.44853,0.44103,0,0
-BRA,2026-11-29,Vitoria,Santos,cor_mas:10.5,Córners,0.4376,0.43824,1,0
-BRA,2026-11-29,Vitoria,Santos,cor_menos:10.5,Córners,0.5624,0.56176,0,0
-BRA,2026-11-29,Vitoria,Santos,cor_mas:11.5,Córners,0.32949,0.3217,0,0
-BRA,2026-11-29,Vitoria,Santos,cor_menos:11.5,Córners,0.67051,0.6783,1,0
-BRA,2026-11-29,Vitoria,Santos,ama_mas:4.5,Amarillas,0.58888,0.58333,1,0
-BRA,2026-11-29,Vitoria,Santos,ama_menos:4.5,Amarillas,0.41112,0.41667,0,0
-BRA,2026-11-29,Vitoria,Santos,ama_mas:5.5,Amarillas,0.42182,0.42133,0,0
-BRA,2026-11-29,Vitoria,Santos,ama_menos:5.5,Amarillas,0.57818,0.57867,1,0
-BRA,2026-11-29,Vitoria,Santos,ama_mas:6.5,Amarillas,0.27425,0.27667,0,0
-BRA,2026-11-29,Vitoria,Santos,ama_menos:6.5,Amarillas,0.72575,0.72333,1,0
-BRA,2026-11-29,Vitoria,Santos,hc_l:-1.5,Hándicap,0.1907,0.218,0,0
-BRA,2026-11-29,Vitoria,Santos,hc_v:+1.5,Hándicap,0.8093,0.782,1,0
-BRA,2026-11-29,Vitoria,Santos,hc_l:+1.5,Hándicap,0.87045,0.90133,1,0
-BRA,2026-11-29,Vitoria,Santos,hc_v:-1.5,Hándicap,0.12955,0.09867,0,0
-BRA,2026-11-29,Vitoria,Santos,hc_l:-2.5,Hándicap,0.06945,0.08267,0,0
-BRA,2026-11-29,Vitoria,Santos,hc_v:+2.5,Hándicap,0.93055,0.91733,1,0
-BRA,2026-11-29,Vitoria,Santos,hc_l:+2.5,Hándicap,0.95898,0.96267,1,0
-BRA,2026-11-29,Vitoria,Santos,hc_v:-2.5,Hándicap,0.04102,0.03733,0,0
-BRA,2026-11-29,Vitoria,Santos,dnb_1,Empate no válido,0.56496,0.65402,0,0
-BRA,2026-11-29,Vitoria,Santos,dnb_2,Empate no válido,0.43504,0.34598,1,0
-BRA,2026-11-29,Vitoria,Santos,gl_mas:0.5,Goles por equipo,0.74284,0.78933,1,0
-BRA,2026-11-29,Vitoria,Santos,gl_menos:0.5,Goles por equipo,0.25716,0.21067,0,0
-BRA,2026-11-29,Vitoria,Santos,gl_mas:1.5,Goles por equipo,0.39297,0.43933,1,0
-BRA,2026-11-29,Vitoria,Santos,gl_menos:1.5,Goles por equipo,0.60703,0.56067,0,0
-BRA,2026-11-29,Vitoria,Santos,gl_mas:2.5,Goles por equipo,0.15601,0.16867,0,0
-BRA,2026-11-29,Vitoria,Santos,gl_menos:2.5,Goles por equipo,0.84399,0.83133,1,0
-BRA,2026-11-29,Vitoria,Santos,gv_mas:0.5,Goles por equipo,0.68696,0.65667,1,0
-BRA,2026-11-29,Vitoria,Santos,gv_menos:0.5,Goles por equipo,0.31304,0.34333,0,0
-BRA,2026-11-29,Vitoria,Santos,gv_mas:1.5,Goles por equipo,0.32275,0.27933,1,0
-BRA,2026-11-29,Vitoria,Santos,gv_menos:1.5,Goles por equipo,0.67725,0.72067,0,0
-BRA,2026-11-29,Vitoria,Santos,gv_mas:2.5,Goles por equipo,0.11182,0.086,1,0
-BRA,2026-11-29,Vitoria,Santos,gv_menos:2.5,Goles por equipo,0.88818,0.914,0,0
-BRA,2026-11-29,Vitoria,Santos,gana_cero_1,Goles por equipo,0.22614,0.274,0,0
-BRA,2026-11-29,Vitoria,Santos,gana_cero_2,Goles por equipo,0.17026,0.14133,0,0
-BRA,2026-11-29,Vitoria,Santos,par,Goles,0.51642,0.48533,0,0
-BRA,2026-11-29,Vitoria,Santos,impar,Goles,0.48358,0.51467,1,0
-BRA,2026-11-29,Vitoria,Santos,ms:1-1,Marcador exacto,0.13411,0.132,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:1-0,Marcador exacto,0.10353,0.126,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:0-1,Marcador exacto,0.08765,0.07133,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:0-0,Marcador exacto,0.0869,0.06933,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:2-1,Marcador exacto,0.0858,0.114,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:2-0,Marcador exacto,0.07386,0.088,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:1-2,Marcador exacto,0.07327,0.07,0,0
-BRA,2026-11-29,Vitoria,Santos,ms:0-2,Marcador exacto,0.05392,0.04067,0,0
-BRA,2026-11-29,Vitoria,Santos,1t_1,1er tiempo,0.3397,0.36624,0,0
-BRA,2026-11-29,Vitoria,Santos,1t_X,1er tiempo,0.44879,0.42362,1,0
-BRA,2026-11-29,Vitoria,Santos,1t_2,1er tiempo,0.2115,0.21014,0,0
-BRA,2026-11-29,Vitoria,Santos,2t_mas:0.5,2º tiempo,0.76691,0.76518,1,0
-BRA,2026-11-29,Vitoria,Santos,2t_menos:0.5,2º tiempo,0.23309,0.23482,0,0
-BRA,2026-11-29,Vitoria,Santos,2t_mas:1.5,2º tiempo,0.41506,0.40427,1,0
-BRA,2026-11-29,Vitoria,Santos,2t_menos:1.5,2º tiempo,0.58494,0.59573,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:1/1,Descanso/final,0.2548,0.29019,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:X/X,Descanso/final,0.1671,0.15277,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:2/2,Descanso/final,0.15427,0.13676,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:X/1,Descanso/final,0.14126,0.16744,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:X/2,Descanso/final,0.14043,0.1034,1,0
-BRA,2026-11-29,Vitoria,Santos,htft:1/X,Descanso/final,0.05989,0.06071,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:2/X,Descanso/final,0.04018,0.0487,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:1/2,Descanso/final,0.02501,0.01534,0,0
-BRA,2026-11-29,Vitoria,Santos,htft:2/1,Descanso/final,0.01705,0.02468,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,goles_mas:1.5,Goles,0.73013,0.73333,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,goles_menos:1.5,Goles,0.26987,0.26667,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,goles_mas:2.5,Goles,0.46988,0.47267,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,goles_menos:2.5,Goles,0.53012,0.52733,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,goles_mas:3.5,Goles,0.23496,0.22467,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,goles_menos:3.5,Goles,0.76504,0.77533,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,btts_si,Ambos marcan,0.51198,0.51533,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,btts_no,Ambos marcan,0.48802,0.48467,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_mas:0.5,1er tiempo,0.66143,0.70314,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_menos:0.5,1er tiempo,0.33857,0.29686,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_mas:1.5,1er tiempo,0.28231,0.31554,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_menos:1.5,1er tiempo,0.71769,0.68446,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,tap_mas:8.5,Tiros a puerta,0.5454,0.5485,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,tap_menos:8.5,Tiros a puerta,0.4546,0.4515,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,tap_mas:9.5,Tiros a puerta,0.41286,0.41172,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,tap_menos:9.5,Tiros a puerta,0.58714,0.58828,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,tap_mas:10.5,Tiros a puerta,0.3054,0.30844,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,tap_menos:10.5,Tiros a puerta,0.6946,0.69156,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,cor_mas:9.5,Córners,0.54519,0.55897,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,cor_menos:9.5,Córners,0.45481,0.44103,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,cor_mas:10.5,Córners,0.43137,0.43824,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,cor_menos:10.5,Córners,0.56863,0.56176,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,cor_mas:11.5,Córners,0.32368,0.3217,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,cor_menos:11.5,Córners,0.67632,0.6783,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ama_mas:4.5,Amarillas,0.5267,0.58333,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ama_menos:4.5,Amarillas,0.4733,0.41667,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,ama_mas:5.5,Amarillas,0.36236,0.42133,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ama_menos:5.5,Amarillas,0.63764,0.57867,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,ama_mas:6.5,Amarillas,0.22673,0.27667,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ama_menos:6.5,Amarillas,0.77327,0.72333,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_l:-1.5,Hándicap,0.24986,0.218,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_v:+1.5,Hándicap,0.75014,0.782,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_l:+1.5,Hándicap,0.90848,0.90133,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_v:-1.5,Hándicap,0.09152,0.09867,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_l:-2.5,Hándicap,0.09916,0.08267,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_v:+2.5,Hándicap,0.90084,0.91733,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_l:+2.5,Hándicap,0.97376,0.96267,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,hc_v:-2.5,Hándicap,0.02624,0.03733,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,dnb_1,Empate no válido,0.67108,0.65402,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,dnb_2,Empate no válido,0.32892,0.34598,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gl_mas:0.5,Goles por equipo,0.78627,0.78933,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gl_menos:0.5,Goles por equipo,0.21373,0.21067,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gl_mas:1.5,Goles por equipo,0.45408,0.43933,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gl_menos:1.5,Goles por equipo,0.54592,0.56067,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gl_mas:2.5,Goles por equipo,0.19768,0.16867,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gl_menos:2.5,Goles por equipo,0.80232,0.83133,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gv_mas:0.5,Goles por equipo,0.63623,0.65667,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gv_menos:0.5,Goles por equipo,0.36377,0.34333,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gv_mas:1.5,Goles por equipo,0.26835,0.27933,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gv_menos:1.5,Goles por equipo,0.73165,0.72067,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gv_mas:2.5,Goles por equipo,0.08313,0.086,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gv_menos:2.5,Goles por equipo,0.91687,0.914,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,gana_cero_1,Goles por equipo,0.28067,0.274,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,gana_cero_2,Goles por equipo,0.13063,0.14133,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,par,Goles,0.51218,0.48533,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,impar,Goles,0.48782,0.51467,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:1-1,Marcador exacto,0.12662,0.132,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:1-0,Marcador exacto,0.11813,0.126,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:2-1,Marcador exacto,0.09608,0.114,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:2-0,Marcador exacto,0.09238,0.088,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:0-0,Marcador exacto,0.0831,0.06933,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:0-1,Marcador exacto,0.07222,0.07133,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:1-2,Marcador exacto,0.05992,0.07,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,ms:3-1,Marcador exacto,0.04795,0.038,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_1,1er tiempo,0.35398,0.36624,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_X,1er tiempo,0.48095,0.42362,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,1t_2,1er tiempo,0.16507,0.21014,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,2t_mas:0.5,2º tiempo,0.78024,0.76518,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,2t_menos:0.5,2º tiempo,0.21976,0.23482,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,2t_mas:1.5,2º tiempo,0.43564,0.40427,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,2t_menos:1.5,2º tiempo,0.56436,0.59573,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:1/1,Descanso/final,0.27596,0.29019,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:X/1,Descanso/final,0.1818,0.16744,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:X/X,Descanso/final,0.16733,0.15277,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:X/2,Descanso/final,0.13182,0.1034,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:2/2,Descanso/final,0.10883,0.13676,1,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:1/X,Descanso/final,0.0556,0.06071,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:2/X,Descanso/final,0.0364,0.0487,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:1/2,Descanso/final,0.02241,0.01534,0,0
-BRA,2026-11-29,Atletico-MG,Vasco,htft:2/1,Descanso/final,0.01985,0.02468,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,goles_mas:1.5,Goles,0.70903,0.73333,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,goles_menos:1.5,Goles,0.29097,0.26667,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,goles_mas:2.5,Goles,0.44434,0.47267,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,goles_menos:2.5,Goles,0.55566,0.52733,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,goles_mas:3.5,Goles,0.21442,0.22467,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,goles_menos:3.5,Goles,0.78558,0.77533,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,btts_si,Ambos marcan,0.49128,0.51533,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,btts_no,Ambos marcan,0.50872,0.48467,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_mas:0.5,1er tiempo,0.67928,0.70314,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_menos:0.5,1er tiempo,0.32072,0.29686,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_mas:1.5,1er tiempo,0.29964,0.31554,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_menos:1.5,1er tiempo,0.70036,0.68446,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,tap_mas:8.5,Tiros a puerta,0.527,0.5485,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,tap_menos:8.5,Tiros a puerta,0.473,0.4515,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,tap_mas:9.5,Tiros a puerta,0.39485,0.41172,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,tap_menos:9.5,Tiros a puerta,0.60515,0.58828,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,tap_mas:10.5,Tiros a puerta,0.28938,0.30844,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,tap_menos:10.5,Tiros a puerta,0.71062,0.69156,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,cor_mas:9.5,Córners,0.5514,0.55897,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,cor_menos:9.5,Córners,0.4486,0.44103,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,cor_mas:10.5,Córners,0.43753,0.43824,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,cor_menos:10.5,Córners,0.56247,0.56176,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,cor_mas:11.5,Córners,0.32942,0.3217,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,cor_menos:11.5,Córners,0.67058,0.6783,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ama_mas:4.5,Amarillas,0.59223,0.58333,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ama_menos:4.5,Amarillas,0.40777,0.41667,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ama_mas:5.5,Amarillas,0.42534,0.42133,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ama_menos:5.5,Amarillas,0.57466,0.57867,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ama_mas:6.5,Amarillas,0.27732,0.27667,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ama_menos:6.5,Amarillas,0.72268,0.72333,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_l:-1.5,Hándicap,0.23823,0.218,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_v:+1.5,Hándicap,0.76177,0.782,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_l:+1.5,Hándicap,0.91844,0.90133,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_v:-1.5,Hándicap,0.08156,0.09867,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_l:-2.5,Hándicap,0.08854,0.08267,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_v:+2.5,Hándicap,0.91146,0.91733,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_l:+2.5,Hándicap,0.97862,0.96267,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,hc_v:-2.5,Hándicap,0.02138,0.03733,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gl_mas:0.5,Goles por equipo,0.75974,0.78933,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gl_menos:0.5,Goles por equipo,0.24026,0.21067,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gl_mas:1.5,Goles por equipo,0.41405,0.43933,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gl_menos:1.5,Goles por equipo,0.58595,0.56067,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gl_mas:2.5,Goles por equipo,0.16735,0.16867,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gl_menos:2.5,Goles por equipo,0.83265,0.83133,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gv_mas:0.5,Goles por equipo,0.59007,0.65667,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gv_menos:0.5,Goles por equipo,0.40993,0.34333,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gv_mas:1.5,Goles por equipo,0.22573,0.27933,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gv_menos:1.5,Goles por equipo,0.77427,0.72067,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gv_mas:2.5,Goles por equipo,0.06306,0.086,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gv_menos:2.5,Goles por equipo,0.93694,0.914,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gana_cero_1,Goles por equipo,0.3079,0.274,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,gana_cero_2,Goles por equipo,0.13823,0.14133,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,par,Goles,0.50934,0.48533,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,impar,Goles,0.49066,0.51467,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:1-0,Marcador exacto,0.14116,0.126,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:1-1,Marcador exacto,0.12777,0.132,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:0-0,Marcador exacto,0.10203,0.06933,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:2-0,Marcador exacto,0.10017,0.088,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:2-1,Marcador exacto,0.09285,0.114,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:0-1,Marcador exacto,0.08201,0.07133,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:1-2,Marcador exacto,0.05497,0.07,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,ms:3-0,Marcador exacto,0.04558,0.04333,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_1,1er tiempo,0.41636,0.36624,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_X,1er tiempo,0.44059,0.42362,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,1t_2,1er tiempo,0.14305,0.21014,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,2t_mas:0.5,2º tiempo,0.74572,0.76518,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,2t_menos:0.5,2º tiempo,0.25428,0.23482,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,2t_mas:1.5,2º tiempo,0.38624,0.40427,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,2t_menos:1.5,2º tiempo,0.61376,0.59573,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:1/1,Descanso/final,0.3254,0.29019,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:X/X,Descanso/final,0.17964,0.15277,1,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:X/1,Descanso/final,0.13379,0.16744,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:X/2,Descanso/final,0.12716,0.1034,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:2/2,Descanso/final,0.10422,0.13676,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:1/X,Descanso/final,0.06756,0.06071,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:2/X,Descanso/final,0.02834,0.0487,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:1/2,Descanso/final,0.0234,0.01534,0,0
+BRA,2026-11-25 00:00:00,Atletico-MG,Corinthians,htft:2/1,Descanso/final,0.01048,0.02468,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,goles_mas:1.5,Goles,0.72222,0.73333,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,goles_menos:1.5,Goles,0.27778,0.26667,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,goles_mas:2.5,Goles,0.46013,0.47267,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,goles_menos:2.5,Goles,0.53987,0.52733,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,goles_mas:3.5,Goles,0.22687,0.22467,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,goles_menos:3.5,Goles,0.77313,0.77533,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,btts_si,Ambos marcan,0.49537,0.51533,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,btts_no,Ambos marcan,0.50463,0.48467,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_mas:0.5,1er tiempo,0.7083,0.70314,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_menos:0.5,1er tiempo,0.2917,0.29686,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_mas:1.5,1er tiempo,0.33275,0.31554,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_menos:1.5,1er tiempo,0.66725,0.68446,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,tap_mas:8.5,Tiros a puerta,0.5343,0.5485,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,tap_menos:8.5,Tiros a puerta,0.4657,0.4515,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,tap_mas:9.5,Tiros a puerta,0.40192,0.41172,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,tap_menos:9.5,Tiros a puerta,0.59808,0.58828,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,tap_mas:10.5,Tiros a puerta,0.29559,0.30844,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,tap_menos:10.5,Tiros a puerta,0.70441,0.69156,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,cor_mas:9.5,Córners,0.59421,0.55897,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,cor_menos:9.5,Córners,0.40579,0.44103,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,cor_mas:10.5,Córners,0.48184,0.43824,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,cor_menos:10.5,Córners,0.51816,0.56176,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,cor_mas:11.5,Córners,0.37239,0.3217,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,cor_menos:11.5,Córners,0.62761,0.6783,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ama_mas:4.5,Amarillas,0.54458,0.58333,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ama_menos:4.5,Amarillas,0.45542,0.41667,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ama_mas:5.5,Amarillas,0.37838,0.42133,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ama_menos:5.5,Amarillas,0.62162,0.57867,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ama_mas:6.5,Amarillas,0.2387,0.27667,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ama_menos:6.5,Amarillas,0.7613,0.72333,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_l:-1.5,Hándicap,0.29169,0.218,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_v:+1.5,Hándicap,0.70831,0.782,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_l:+1.5,Hándicap,0.935,0.90133,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_v:-1.5,Hándicap,0.065,0.09867,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_l:-2.5,Hándicap,0.12185,0.08267,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_v:+2.5,Hándicap,0.87815,0.91733,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_l:+2.5,Hándicap,0.98402,0.96267,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,hc_v:-2.5,Hándicap,0.01598,0.03733,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,dnb_1,Empate no válido,0.73618,0.65402,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,dnb_2,Empate no válido,0.26382,0.34598,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gl_mas:0.5,Goles por equipo,0.79866,0.78933,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gl_menos:0.5,Goles por equipo,0.20134,0.21067,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gl_mas:1.5,Goles por equipo,0.47444,0.43933,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gl_menos:1.5,Goles por equipo,0.52556,0.56067,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gl_mas:2.5,Goles por equipo,0.21431,0.16867,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gl_menos:2.5,Goles por equipo,0.78569,0.83133,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gv_mas:0.5,Goles por equipo,0.57518,0.65667,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gv_menos:0.5,Goles por equipo,0.42482,0.34333,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gv_mas:1.5,Goles por equipo,0.21189,0.27933,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gv_menos:1.5,Goles por equipo,0.78811,0.72067,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gv_mas:2.5,Goles por equipo,0.05635,0.086,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gv_menos:2.5,Goles por equipo,0.94365,0.914,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gana_cero_1,Goles por equipo,0.33527,0.274,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,gana_cero_2,Goles por equipo,0.11179,0.14133,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,par,Goles,0.51014,0.48533,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,impar,Goles,0.48986,0.51467,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:1-0,Marcador exacto,0.13516,0.126,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:1-1,Marcador exacto,0.12077,0.132,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:2-0,Marcador exacto,0.11017,0.088,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:2-1,Marcador exacto,0.0959,0.114,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:0-0,Marcador exacto,0.08955,0.06933,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:0-1,Marcador exacto,0.06835,0.07133,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:3-0,Marcador exacto,0.05773,0.04333,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,ms:3-1,Marcador exacto,0.05025,0.038,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_1,1er tiempo,0.48384,0.36624,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_X,1er tiempo,0.38082,0.42362,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,1t_2,1er tiempo,0.13534,0.21014,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,2t_mas:0.5,2º tiempo,0.73661,0.76518,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,2t_menos:0.5,2º tiempo,0.26339,0.23482,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,2t_mas:1.5,2º tiempo,0.37511,0.40427,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,2t_menos:1.5,2º tiempo,0.62489,0.59573,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:1/1,Descanso/final,0.40133,0.29019,1,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:X/X,Descanso/final,0.16056,0.15277,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:X/1,Descanso/final,0.12625,0.16744,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:2/2,Descanso/final,0.09566,0.13676,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:X/2,Descanso/final,0.09401,0.1034,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:1/X,Descanso/final,0.06414,0.06071,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:2/X,Descanso/final,0.02868,0.0487,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:1/2,Descanso/final,0.01837,0.01534,0,0
+BRA,2026-11-26 00:00:00,Sao Paulo,Remo,htft:2/1,Descanso/final,0.011,0.02468,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,goles_mas:1.5,Goles,0.73491,0.73333,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,goles_menos:1.5,Goles,0.26509,0.26667,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,goles_mas:2.5,Goles,0.47604,0.47267,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,goles_menos:2.5,Goles,0.52396,0.52733,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,goles_mas:3.5,Goles,0.24024,0.22467,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,goles_menos:3.5,Goles,0.75976,0.77533,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,btts_si,Ambos marcan,0.51756,0.51533,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,btts_no,Ambos marcan,0.48244,0.48467,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_mas:0.5,1er tiempo,0.68647,0.70314,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_menos:0.5,1er tiempo,0.31353,0.29686,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_mas:1.5,1er tiempo,0.30724,0.31554,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_menos:1.5,1er tiempo,0.69276,0.68446,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,tap_mas:8.5,Tiros a puerta,0.55861,0.5485,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,tap_menos:8.5,Tiros a puerta,0.44139,0.4515,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,tap_mas:9.5,Tiros a puerta,0.42621,0.41172,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,tap_menos:9.5,Tiros a puerta,0.57379,0.58828,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,tap_mas:10.5,Tiros a puerta,0.31764,0.30844,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,tap_menos:10.5,Tiros a puerta,0.68236,0.69156,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,cor_mas:9.5,Córners,0.5512,0.55897,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,cor_menos:9.5,Córners,0.4488,0.44103,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,cor_mas:10.5,Córners,0.43733,0.43824,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,cor_menos:10.5,Córners,0.56267,0.56176,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,cor_mas:11.5,Córners,0.32924,0.3217,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,cor_menos:11.5,Córners,0.67076,0.6783,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ama_mas:4.5,Amarillas,0.58871,0.58333,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ama_menos:4.5,Amarillas,0.41129,0.41667,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ama_mas:5.5,Amarillas,0.42165,0.42133,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ama_menos:5.5,Amarillas,0.57835,0.57867,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ama_mas:6.5,Amarillas,0.27409,0.27667,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ama_menos:6.5,Amarillas,0.72591,0.72333,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_l:-1.5,Hándicap,0.23498,0.218,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_v:+1.5,Hándicap,0.76502,0.782,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_l:+1.5,Hándicap,0.89615,0.90133,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_v:-1.5,Hándicap,0.10385,0.09867,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_l:-2.5,Hándicap,0.09392,0.08267,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_v:+2.5,Hándicap,0.90608,0.91733,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_l:+2.5,Hándicap,0.96928,0.96267,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,hc_v:-2.5,Hándicap,0.03072,0.03733,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,dnb_1,Empate no válido,0.63346,0.65402,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,dnb_2,Empate no válido,0.36654,0.34598,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gl_mas:0.5,Goles por equipo,0.77827,0.78933,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gl_menos:0.5,Goles por equipo,0.22173,0.21067,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gl_mas:1.5,Goles por equipo,0.44396,0.43933,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gl_menos:1.5,Goles por equipo,0.55604,0.56067,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gl_mas:2.5,Goles por equipo,0.19298,0.16867,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gl_menos:2.5,Goles por equipo,0.80702,0.83133,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gv_mas:0.5,Goles por equipo,0.66303,0.65667,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gv_menos:0.5,Goles por equipo,0.33697,0.34333,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gv_mas:1.5,Goles por equipo,0.29573,0.27933,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gv_menos:1.5,Goles por equipo,0.70427,0.72067,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gv_mas:2.5,Goles por equipo,0.09643,0.086,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gv_menos:2.5,Goles por equipo,0.90357,0.914,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gana_cero_1,Goles por equipo,0.25597,0.274,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,gana_cero_2,Goles por equipo,0.14073,0.14133,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,par,Goles,0.51612,0.48533,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,impar,Goles,0.48388,0.51467,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:1-1,Marcador exacto,0.12959,0.132,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:1-0,Marcador exacto,0.10631,0.126,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:2-1,Marcador exacto,0.09124,0.114,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:2-0,Marcador exacto,0.08437,0.088,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:0-0,Marcador exacto,0.081,0.06933,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:0-1,Marcador exacto,0.07584,0.07133,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:1-2,Marcador exacto,0.06633,0.07,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,ms:2-2,Marcador exacto,0.05104,0.05067,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_1,1er tiempo,0.40844,0.36624,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_X,1er tiempo,0.43128,0.42362,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,1t_2,1er tiempo,0.16028,0.21014,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,2t_mas:0.5,2º tiempo,0.77119,0.76518,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,2t_menos:0.5,2º tiempo,0.22881,0.23482,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,2t_mas:1.5,2º tiempo,0.42144,0.40427,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,2t_menos:1.5,2º tiempo,0.57856,0.59573,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:1/1,Descanso/final,0.31418,0.29019,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:X/X,Descanso/final,0.15742,0.15277,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:X/1,Descanso/final,0.14372,0.16744,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:X/2,Descanso/final,0.13014,0.1034,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:2/2,Descanso/final,0.1129,0.13676,1,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:1/X,Descanso/final,0.06675,0.06071,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:2/X,Descanso/final,0.03246,0.0487,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:1/2,Descanso/final,0.0275,0.01534,0,0
+BRA,2026-11-27 00:00:00,Fluminense,Cruzeiro,htft:2/1,Descanso/final,0.01492,0.02468,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,goles_mas:1.5,Goles,0.7271,0.73333,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,goles_menos:1.5,Goles,0.2729,0.26667,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,goles_mas:2.5,Goles,0.46603,0.47267,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,goles_menos:2.5,Goles,0.53397,0.52733,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,goles_mas:3.5,Goles,0.23173,0.22467,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,goles_menos:3.5,Goles,0.76827,0.77533,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,btts_si,Ambos marcan,0.5105,0.51533,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,btts_no,Ambos marcan,0.4895,0.48467,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_mas:0.5,1er tiempo,0.70414,0.70314,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_menos:0.5,1er tiempo,0.29586,0.29686,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_mas:1.5,1er tiempo,0.32758,0.31554,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_menos:1.5,1er tiempo,0.67242,0.68446,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,tap_mas:8.5,Tiros a puerta,0.54681,0.5485,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,tap_menos:8.5,Tiros a puerta,0.45319,0.4515,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,tap_mas:9.5,Tiros a puerta,0.41427,0.41172,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,tap_menos:9.5,Tiros a puerta,0.58573,0.58828,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,tap_mas:10.5,Tiros a puerta,0.30667,0.30844,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,tap_menos:10.5,Tiros a puerta,0.69333,0.69156,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,cor_mas:9.5,Córners,0.57822,0.55897,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,cor_menos:9.5,Córners,0.42178,0.44103,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,cor_mas:10.5,Córners,0.46491,0.43824,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,cor_menos:10.5,Córners,0.53509,0.56176,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,cor_mas:11.5,Córners,0.35562,0.3217,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,cor_menos:11.5,Córners,0.64438,0.6783,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ama_mas:4.5,Amarillas,0.58845,0.58333,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ama_menos:4.5,Amarillas,0.41155,0.41667,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ama_mas:5.5,Amarillas,0.42137,0.42133,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ama_menos:5.5,Amarillas,0.57863,0.57867,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ama_mas:6.5,Amarillas,0.27386,0.27667,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ama_menos:6.5,Amarillas,0.72614,0.72333,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_l:-1.5,Hándicap,0.21387,0.218,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_v:+1.5,Hándicap,0.78613,0.782,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_l:+1.5,Hándicap,0.8893,0.90133,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_v:-1.5,Hándicap,0.1107,0.09867,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_l:-2.5,Hándicap,0.0824,0.08267,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_v:+2.5,Hándicap,0.9176,0.91733,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_l:+2.5,Hándicap,0.96778,0.96267,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,hc_v:-2.5,Hándicap,0.03222,0.03733,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,dnb_1,Empate no válido,0.60041,0.65402,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,dnb_2,Empate no válido,0.39959,0.34598,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gl_mas:0.5,Goles por equipo,0.75297,0.78933,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gl_menos:0.5,Goles por equipo,0.24703,0.21067,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gl_mas:1.5,Goles por equipo,0.40911,0.43933,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gl_menos:1.5,Goles por equipo,0.59089,0.56067,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gl_mas:2.5,Goles por equipo,0.16943,0.16867,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gl_menos:2.5,Goles por equipo,0.83057,0.83133,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gv_mas:0.5,Goles por equipo,0.66307,0.65667,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gv_menos:0.5,Goles por equipo,0.33693,0.34333,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gv_mas:1.5,Goles por equipo,0.29566,0.27933,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gv_menos:1.5,Goles por equipo,0.70434,0.72067,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gv_mas:2.5,Goles por equipo,0.09557,0.086,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gv_menos:2.5,Goles por equipo,0.90443,0.914,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gana_cero_1,Goles por equipo,0.24785,0.274,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,gana_cero_2,Goles por equipo,0.15795,0.14133,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,par,Goles,0.5164,0.48533,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,impar,Goles,0.4836,0.51467,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:1-1,Marcador exacto,0.13302,0.132,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:1-0,Marcador exacto,0.10782,0.126,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:0-0,Marcador exacto,0.08908,0.06933,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:0-1,Marcador exacto,0.08662,0.07133,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:2-1,Marcador exacto,0.08589,0.114,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:2-0,Marcador exacto,0.08139,0.088,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:1-2,Marcador exacto,0.07017,0.07,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,ms:2-2,Marcador exacto,0.04868,0.05067,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_1,1er tiempo,0.31968,0.36624,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_X,1er tiempo,0.41451,0.42362,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,1t_2,1er tiempo,0.26581,0.21014,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,2t_mas:0.5,2º tiempo,0.74751,0.76518,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,2t_menos:0.5,2º tiempo,0.25249,0.23482,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,2t_mas:1.5,2º tiempo,0.38851,0.40427,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,2t_menos:1.5,2º tiempo,0.61149,0.59573,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:1/1,Descanso/final,0.26853,0.29019,1,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:2/2,Descanso/final,0.17922,0.13676,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:X/X,Descanso/final,0.16455,0.15277,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:X/1,Descanso/final,0.16387,0.16744,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:X/2,Descanso/final,0.08608,0.1034,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:2/X,Descanso/final,0.05884,0.0487,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:1/X,Descanso/final,0.04049,0.06071,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:2/1,Descanso/final,0.02775,0.02468,0,0
+BRA,2026-11-29 00:00:00,Internacional,Bragantino,htft:1/2,Descanso/final,0.01067,0.01534,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,goles_mas:1.5,Goles,0.72019,0.73333,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,goles_menos:1.5,Goles,0.27981,0.26667,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,goles_mas:2.5,Goles,0.45757,0.47267,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,goles_menos:2.5,Goles,0.54243,0.52733,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,goles_mas:3.5,Goles,0.2248,0.22467,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,goles_menos:3.5,Goles,0.7752,0.77533,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,btts_si,Ambos marcan,0.49894,0.51533,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,btts_no,Ambos marcan,0.50106,0.48467,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_mas:0.5,1er tiempo,0.68702,0.70314,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_menos:0.5,1er tiempo,0.31298,0.29686,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_mas:1.5,1er tiempo,0.30784,0.31554,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_menos:1.5,1er tiempo,0.69216,0.68446,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,tap_mas:8.5,Tiros a puerta,0.53748,0.5485,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,tap_menos:8.5,Tiros a puerta,0.46252,0.4515,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,tap_mas:9.5,Tiros a puerta,0.40503,0.41172,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,tap_menos:9.5,Tiros a puerta,0.59497,0.58828,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,tap_mas:10.5,Tiros a puerta,0.29835,0.30844,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,tap_menos:10.5,Tiros a puerta,0.70165,0.69156,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,cor_mas:9.5,Córners,0.55099,0.55897,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,cor_menos:9.5,Córners,0.44901,0.44103,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,cor_mas:10.5,Córners,0.43713,0.43824,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,cor_menos:10.5,Córners,0.56287,0.56176,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,cor_mas:11.5,Córners,0.32904,0.3217,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,cor_menos:11.5,Córners,0.67096,0.6783,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ama_mas:4.5,Amarillas,0.62472,0.58333,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ama_menos:4.5,Amarillas,0.37528,0.41667,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ama_mas:5.5,Amarillas,0.46125,0.42133,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ama_menos:5.5,Amarillas,0.53875,0.57867,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ama_mas:6.5,Amarillas,0.31042,0.27667,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ama_menos:6.5,Amarillas,0.68958,0.72333,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_l:-1.5,Hándicap,0.24989,0.218,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_v:+1.5,Hándicap,0.75011,0.782,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_l:+1.5,Hándicap,0.91693,0.90133,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_v:-1.5,Hándicap,0.08307,0.09867,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_l:-2.5,Hándicap,0.09927,0.08267,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_v:+2.5,Hándicap,0.90073,0.91733,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_l:+2.5,Hándicap,0.97823,0.96267,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,hc_v:-2.5,Hándicap,0.02177,0.03733,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,dnb_1,Empate no válido,0.67441,0.65402,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,dnb_2,Empate no válido,0.32559,0.34598,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gl_mas:0.5,Goles por equipo,0.77065,0.78933,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gl_menos:0.5,Goles por equipo,0.22935,0.21067,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gl_mas:1.5,Goles por equipo,0.4337,0.43933,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gl_menos:1.5,Goles por equipo,0.5663,0.56067,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gl_mas:2.5,Goles por equipo,0.18549,0.16867,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gl_menos:2.5,Goles por equipo,0.81451,0.83133,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gv_mas:0.5,Goles por equipo,0.6096,0.65667,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gv_menos:0.5,Goles por equipo,0.3904,0.34333,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gv_mas:1.5,Goles por equipo,0.24244,0.27933,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gv_menos:1.5,Goles por equipo,0.75756,0.72067,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gv_mas:2.5,Goles por equipo,0.06955,0.086,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gv_menos:2.5,Goles por equipo,0.93045,0.914,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gana_cero_1,Goles por equipo,0.29601,0.274,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,gana_cero_2,Goles por equipo,0.13496,0.14133,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,par,Goles,0.51412,0.48533,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,impar,Goles,0.48588,0.51467,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:1-1,Marcador exacto,0.12882,0.132,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:1-0,Marcador exacto,0.12594,0.126,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:2-0,Marcador exacto,0.09719,0.088,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:0-0,Marcador exacto,0.09439,0.06933,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:2-1,Marcador exacto,0.09073,0.114,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:0-1,Marcador exacto,0.07958,0.07133,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:1-2,Marcador exacto,0.05871,0.07,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,ms:3-0,Marcador exacto,0.04808,0.04333,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_1,1er tiempo,0.31684,0.36624,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_X,1er tiempo,0.44306,0.42362,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,1t_2,1er tiempo,0.2401,0.21014,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,2t_mas:0.5,2º tiempo,0.75337,0.76518,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,2t_menos:0.5,2º tiempo,0.24663,0.23482,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,2t_mas:1.5,2º tiempo,0.39615,0.40427,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,2t_menos:1.5,2º tiempo,0.60385,0.59573,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:1/1,Descanso/final,0.27255,0.29019,1,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:X/1,Descanso/final,0.19563,0.16744,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:X/X,Descanso/final,0.16823,0.15277,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:2/2,Descanso/final,0.14957,0.13676,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:X/2,Descanso/final,0.0792,0.1034,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:2/X,Descanso/final,0.05862,0.0487,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:1/X,Descanso/final,0.03571,0.06071,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:2/1,Descanso/final,0.03191,0.02468,0,0
+BRA,2026-11-29 00:00:00,Corinthians,Gremio,htft:1/2,Descanso/final,0.00857,0.01534,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,goles_mas:1.5,Goles,0.73137,0.73333,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,goles_menos:1.5,Goles,0.26863,0.26667,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,goles_mas:2.5,Goles,0.47141,0.47267,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,goles_menos:2.5,Goles,0.52859,0.52733,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,goles_mas:3.5,Goles,0.23626,0.22467,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,goles_menos:3.5,Goles,0.76374,0.77533,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,btts_si,Ambos marcan,0.51736,0.51533,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,btts_no,Ambos marcan,0.48264,0.48467,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_mas:0.5,1er tiempo,0.72275,0.70314,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_menos:0.5,1er tiempo,0.27725,0.29686,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_mas:1.5,1er tiempo,0.3519,0.31554,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_menos:1.5,1er tiempo,0.6481,0.68446,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,tap_mas:8.5,Tiros a puerta,0.54622,0.5485,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,tap_menos:8.5,Tiros a puerta,0.45378,0.4515,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,tap_mas:9.5,Tiros a puerta,0.41368,0.41172,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,tap_menos:9.5,Tiros a puerta,0.58632,0.58828,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,tap_mas:10.5,Tiros a puerta,0.30614,0.30844,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,tap_menos:10.5,Tiros a puerta,0.69386,0.69156,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,cor_mas:9.5,Córners,0.56276,0.55897,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,cor_menos:9.5,Córners,0.43724,0.44103,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,cor_mas:10.5,Córners,0.44898,0.43824,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,cor_menos:10.5,Córners,0.55102,0.56176,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,cor_mas:11.5,Córners,0.34024,0.3217,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,cor_menos:11.5,Córners,0.65976,0.6783,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ama_mas:4.5,Amarillas,0.55475,0.58333,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ama_menos:4.5,Amarillas,0.44525,0.41667,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ama_mas:5.5,Amarillas,0.38787,0.42133,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ama_menos:5.5,Amarillas,0.61213,0.57867,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ama_mas:6.5,Amarillas,0.24608,0.27667,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ama_menos:6.5,Amarillas,0.75392,0.72333,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_l:-1.5,Hándicap,0.20678,0.218,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_v:+1.5,Hándicap,0.79322,0.782,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_l:+1.5,Hándicap,0.8801,0.90133,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_v:-1.5,Hándicap,0.1199,0.09867,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_l:-2.5,Hándicap,0.07729,0.08267,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_v:+2.5,Hándicap,0.92271,0.91733,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_l:+2.5,Hándicap,0.96244,0.96267,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,hc_v:-2.5,Hándicap,0.03756,0.03733,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,dnb_1,Empate no válido,0.59552,0.65402,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,dnb_2,Empate no válido,0.40448,0.34598,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gl_mas:0.5,Goles por equipo,0.75903,0.78933,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gl_menos:0.5,Goles por equipo,0.24097,0.21067,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gl_mas:1.5,Goles por equipo,0.41466,0.43933,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gl_menos:1.5,Goles por equipo,0.58534,0.56067,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gl_mas:2.5,Goles por equipo,0.17,0.16867,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gl_menos:2.5,Goles por equipo,0.83,0.83133,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gv_mas:0.5,Goles por equipo,0.67798,0.65667,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gv_menos:0.5,Goles por equipo,0.32202,0.34333,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gv_mas:1.5,Goles por equipo,0.31269,0.27933,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gv_menos:1.5,Goles por equipo,0.68731,0.72067,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gv_mas:2.5,Goles por equipo,0.10661,0.086,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gv_menos:2.5,Goles por equipo,0.89339,0.914,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gana_cero_1,Goles por equipo,0.23812,0.274,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,gana_cero_2,Goles por equipo,0.15707,0.14133,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,par,Goles,0.51555,0.48533,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,impar,Goles,0.48445,0.51467,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:1-1,Marcador exacto,0.1321,0.132,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:1-0,Marcador exacto,0.10612,0.126,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:2-1,Marcador exacto,0.08981,0.114,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:0-0,Marcador exacto,0.0839,0.06933,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:0-1,Marcador exacto,0.08136,0.07133,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:2-0,Marcador exacto,0.07809,0.088,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:1-2,Marcador exacto,0.06961,0.07,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,ms:2-2,Marcador exacto,0.05116,0.05067,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_1,1er tiempo,0.36471,0.36624,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_X,1er tiempo,0.38124,0.42362,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,1t_2,1er tiempo,0.25405,0.21014,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,2t_mas:0.5,2º tiempo,0.73337,0.76518,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,2t_menos:0.5,2º tiempo,0.26663,0.23482,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,2t_mas:1.5,2º tiempo,0.37131,0.40427,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,2t_menos:1.5,2º tiempo,0.62869,0.59573,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:1/1,Descanso/final,0.29376,0.29019,1,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:2/2,Descanso/final,0.19147,0.13676,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:X/X,Descanso/final,0.16329,0.15277,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:X/1,Descanso/final,0.11728,0.16744,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:X/2,Descanso/final,0.10067,0.1034,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:1/X,Descanso/final,0.05454,0.06071,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:2/X,Descanso/final,0.04642,0.0487,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:1/2,Descanso/final,0.01641,0.01534,0,0
+BRA,2026-11-29 00:00:00,Mirassol,Athletico-PR,htft:2/1,Descanso/final,0.01616,0.02468,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,goles_mas:1.5,Goles,0.73529,0.73333,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,goles_menos:1.5,Goles,0.26471,0.26667,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,goles_mas:2.5,Goles,0.47671,0.47267,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,goles_menos:2.5,Goles,0.52329,0.52733,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,goles_mas:3.5,Goles,0.24082,0.22467,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,goles_menos:3.5,Goles,0.75918,0.77533,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,btts_si,Ambos marcan,0.50611,0.51533,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,btts_no,Ambos marcan,0.49389,0.48467,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_mas:0.5,1er tiempo,0.65315,0.70314,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_menos:0.5,1er tiempo,0.34685,0.29686,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_mas:1.5,1er tiempo,0.27495,0.31554,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_menos:1.5,1er tiempo,0.72505,0.68446,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,tap_mas:8.5,Tiros a puerta,0.54921,0.5485,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,tap_menos:8.5,Tiros a puerta,0.45079,0.4515,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,tap_mas:9.5,Tiros a puerta,0.41668,0.41172,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,tap_menos:9.5,Tiros a puerta,0.58332,0.58828,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,tap_mas:10.5,Tiros a puerta,0.30886,0.30844,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,tap_menos:10.5,Tiros a puerta,0.69114,0.69156,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,cor_mas:9.5,Córners,0.56787,0.55897,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,cor_menos:9.5,Córners,0.43213,0.44103,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,cor_mas:10.5,Córners,0.45421,0.43824,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,cor_menos:10.5,Córners,0.54579,0.56176,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,cor_mas:11.5,Córners,0.34524,0.3217,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,cor_menos:11.5,Córners,0.65476,0.6783,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ama_mas:4.5,Amarillas,0.53481,0.58333,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ama_menos:4.5,Amarillas,0.46519,0.41667,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ama_mas:5.5,Amarillas,0.36952,0.42133,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ama_menos:5.5,Amarillas,0.63048,0.57867,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ama_mas:6.5,Amarillas,0.23201,0.27667,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ama_menos:6.5,Amarillas,0.76799,0.72333,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_l:-1.5,Hándicap,0.06317,0.218,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_v:+1.5,Hándicap,0.93683,0.782,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_l:+1.5,Hándicap,0.68258,0.90133,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_v:-1.5,Hándicap,0.31742,0.09867,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_l:-2.5,Hándicap,0.01601,0.08267,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_v:+2.5,Hándicap,0.98399,0.91733,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_l:+2.5,Hándicap,0.85979,0.96267,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,hc_v:-2.5,Hándicap,0.14021,0.03733,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gl_mas:0.5,Goles por equipo,0.59007,0.78933,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gl_menos:0.5,Goles por equipo,0.40993,0.21067,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gl_mas:1.5,Goles por equipo,0.22441,0.43933,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gl_menos:1.5,Goles por equipo,0.77559,0.56067,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gl_mas:2.5,Goles por equipo,0.06182,0.16867,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gl_menos:2.5,Goles por equipo,0.93818,0.83133,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gv_mas:0.5,Goles por equipo,0.82337,0.65667,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gv_menos:0.5,Goles por equipo,0.17663,0.34333,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gv_mas:1.5,Goles por equipo,0.51506,0.27933,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gv_menos:1.5,Goles por equipo,0.48494,0.72067,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gv_mas:2.5,Goles por equipo,0.24757,0.086,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gv_menos:2.5,Goles por equipo,0.75243,0.914,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gana_cero_1,Goles por equipo,0.0997,0.274,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,gana_cero_2,Goles por equipo,0.33301,0.14133,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,par,Goles,0.50987,0.48533,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,impar,Goles,0.49013,0.51467,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:0-1,Marcador exacto,0.12392,0.07133,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:1-1,Marcador exacto,0.11611,0.132,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:0-2,Marcador exacto,0.10913,0.04067,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:1-2,Marcador exacto,0.09923,0.07,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:0-0,Marcador exacto,0.07693,0.06933,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:0-3,Marcador exacto,0.06168,0.02067,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:1-0,Marcador exacto,0.05943,0.126,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,ms:1-3,Marcador exacto,0.05608,0.01533,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_1,1er tiempo,0.16031,0.36624,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_X,1er tiempo,0.49627,0.42362,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,1t_2,1er tiempo,0.34342,0.21014,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,2t_mas:0.5,2º tiempo,0.78901,0.76518,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,2t_menos:0.5,2º tiempo,0.21099,0.23482,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,2t_mas:1.5,2º tiempo,0.45039,0.40427,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,2t_menos:1.5,2º tiempo,0.54961,0.59573,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:2/2,Descanso/final,0.28889,0.13676,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:X/2,Descanso/final,0.24019,0.1034,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:X/X,Descanso/final,0.15808,0.15277,1,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:X/1,Descanso/final,0.098,0.16744,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:1/1,Descanso/final,0.08919,0.29019,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:2/X,Descanso/final,0.04108,0.0487,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:1/X,Descanso/final,0.04094,0.06071,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:1/2,Descanso/final,0.03019,0.01534,0,0
+BRA,2026-11-29 00:00:00,Coritiba,Flamengo RJ,htft:2/1,Descanso/final,0.01346,0.02468,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,goles_mas:1.5,Goles,0.75263,0.73333,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,goles_menos:1.5,Goles,0.24737,0.26667,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,goles_mas:2.5,Goles,0.5004,0.47267,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,goles_menos:2.5,Goles,0.4996,0.52733,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,goles_mas:3.5,Goles,0.26233,0.22467,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,goles_menos:3.5,Goles,0.73767,0.77533,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,btts_si,Ambos marcan,0.53061,0.51533,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,btts_no,Ambos marcan,0.46939,0.48467,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_mas:0.5,1er tiempo,0.7231,0.70314,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_menos:0.5,1er tiempo,0.2769,0.29686,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_mas:1.5,1er tiempo,0.3524,0.31554,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_menos:1.5,1er tiempo,0.6476,0.68446,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,tap_mas:8.5,Tiros a puerta,0.57904,0.5485,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,tap_menos:8.5,Tiros a puerta,0.42096,0.4515,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,tap_mas:9.5,Tiros a puerta,0.44758,0.41172,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,tap_menos:9.5,Tiros a puerta,0.55242,0.58828,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,tap_mas:10.5,Tiros a puerta,0.33793,0.30844,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,tap_menos:10.5,Tiros a puerta,0.66207,0.69156,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,cor_mas:9.5,Córners,0.55659,0.55897,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,cor_menos:9.5,Córners,0.44341,0.44103,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,cor_mas:10.5,Córners,0.44273,0.43824,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,cor_menos:10.5,Córners,0.55727,0.56176,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,cor_mas:11.5,Córners,0.33431,0.3217,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,cor_menos:11.5,Córners,0.66569,0.6783,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ama_mas:4.5,Amarillas,0.57141,0.58333,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ama_menos:4.5,Amarillas,0.42859,0.41667,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ama_mas:5.5,Amarillas,0.40403,0.42133,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ama_menos:5.5,Amarillas,0.59597,0.57867,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ama_mas:6.5,Amarillas,0.25914,0.27667,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ama_menos:6.5,Amarillas,0.74086,0.72333,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_l:-1.5,Hándicap,0.27336,0.218,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_v:+1.5,Hándicap,0.72664,0.782,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_l:+1.5,Hándicap,0.90317,0.90133,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_v:-1.5,Hándicap,0.09683,0.09867,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_l:-2.5,Hándicap,0.12255,0.08267,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_v:+2.5,Hándicap,0.87745,0.91733,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_l:+2.5,Hándicap,0.97163,0.96267,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,hc_v:-2.5,Hándicap,0.02837,0.03733,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,dnb_1,Empate no válido,0.65882,0.65402,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,dnb_2,Empate no válido,0.34118,0.34598,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gl_mas:0.5,Goles por equipo,0.81297,0.78933,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gl_menos:0.5,Goles por equipo,0.18703,0.21067,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gl_mas:1.5,Goles por equipo,0.50102,0.43933,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gl_menos:1.5,Goles por equipo,0.49898,0.56067,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gl_mas:2.5,Goles por equipo,0.24236,0.16867,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gl_menos:2.5,Goles por equipo,0.75764,0.83133,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gv_mas:0.5,Goles por equipo,0.67922,0.65667,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gv_menos:0.5,Goles por equipo,0.32078,0.34333,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gv_mas:1.5,Goles por equipo,0.31362,0.27933,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gv_menos:1.5,Goles por equipo,0.68638,0.72067,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gv_mas:2.5,Goles por equipo,0.10509,0.086,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gv_menos:2.5,Goles por equipo,0.89491,0.914,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gana_cero_1,Goles por equipo,0.25436,0.274,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,gana_cero_2,Goles por equipo,0.12062,0.14133,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,par,Goles,0.51825,0.48533,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,impar,Goles,0.48175,0.51467,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:1-1,Marcador exacto,0.12274,0.132,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:2-1,Marcador exacto,0.09049,0.114,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:1-0,Marcador exacto,0.09029,0.126,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:2-0,Marcador exacto,0.08322,0.088,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:1-2,Marcador exacto,0.06652,0.07,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:0-0,Marcador exacto,0.06641,0.06933,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:0-1,Marcador exacto,0.06445,0.07133,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,ms:2-2,Marcador exacto,0.05644,0.05067,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_1,1er tiempo,0.37511,0.36624,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_X,1er tiempo,0.37965,0.42362,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,1t_2,1er tiempo,0.24525,0.21014,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,2t_mas:0.5,2º tiempo,0.76525,0.76518,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,2t_menos:0.5,2º tiempo,0.23475,0.23482,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,2t_mas:1.5,2º tiempo,0.41265,0.40427,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,2t_menos:1.5,2º tiempo,0.58735,0.59573,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:1/1,Descanso/final,0.32452,0.29019,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:X/1,Descanso/final,0.17253,0.16744,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:2/2,Descanso/final,0.15254,0.13676,1,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:X/X,Descanso/final,0.13648,0.15277,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:X/2,Descanso/final,0.07064,0.1034,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:2/X,Descanso/final,0.05827,0.0487,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:1/X,Descanso/final,0.04001,0.06071,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:2/1,Descanso/final,0.03444,0.02468,0,0
+BRA,2026-11-29 00:00:00,Botafogo RJ,Bahia,htft:1/2,Descanso/final,0.01058,0.01534,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,goles_mas:1.5,Goles,0.72884,0.73333,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,goles_menos:1.5,Goles,0.27116,0.26667,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,goles_mas:2.5,Goles,0.46817,0.47267,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,goles_menos:2.5,Goles,0.53183,0.52733,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,goles_mas:3.5,Goles,0.23352,0.22467,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,goles_menos:3.5,Goles,0.76648,0.77533,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,btts_si,Ambos marcan,0.51548,0.51533,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,btts_no,Ambos marcan,0.48452,0.48467,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_mas:0.5,1er tiempo,0.68231,0.70314,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_menos:0.5,1er tiempo,0.31769,0.29686,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_mas:1.5,1er tiempo,0.3028,0.31554,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_menos:1.5,1er tiempo,0.6972,0.68446,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,tap_mas:8.5,Tiros a puerta,0.54338,0.5485,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,tap_menos:8.5,Tiros a puerta,0.45662,0.4515,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,tap_mas:9.5,Tiros a puerta,0.41085,0.41172,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,tap_menos:9.5,Tiros a puerta,0.58915,0.58828,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,tap_mas:10.5,Tiros a puerta,0.30358,0.30844,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,tap_menos:10.5,Tiros a puerta,0.69642,0.69156,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,cor_mas:9.5,Córners,0.55147,0.55897,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,cor_menos:9.5,Córners,0.44853,0.44103,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,cor_mas:10.5,Córners,0.4376,0.43824,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,cor_menos:10.5,Córners,0.5624,0.56176,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,cor_mas:11.5,Córners,0.32949,0.3217,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,cor_menos:11.5,Córners,0.67051,0.6783,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ama_mas:4.5,Amarillas,0.58888,0.58333,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ama_menos:4.5,Amarillas,0.41112,0.41667,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ama_mas:5.5,Amarillas,0.42182,0.42133,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ama_menos:5.5,Amarillas,0.57818,0.57867,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ama_mas:6.5,Amarillas,0.27425,0.27667,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ama_menos:6.5,Amarillas,0.72575,0.72333,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_l:-1.5,Hándicap,0.1907,0.218,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_v:+1.5,Hándicap,0.8093,0.782,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_l:+1.5,Hándicap,0.87045,0.90133,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_v:-1.5,Hándicap,0.12955,0.09867,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_l:-2.5,Hándicap,0.06945,0.08267,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_v:+2.5,Hándicap,0.93055,0.91733,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_l:+2.5,Hándicap,0.95898,0.96267,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,hc_v:-2.5,Hándicap,0.04102,0.03733,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,dnb_1,Empate no válido,0.56496,0.65402,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,dnb_2,Empate no válido,0.43504,0.34598,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gl_mas:0.5,Goles por equipo,0.74284,0.78933,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gl_menos:0.5,Goles por equipo,0.25716,0.21067,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gl_mas:1.5,Goles por equipo,0.39297,0.43933,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gl_menos:1.5,Goles por equipo,0.60703,0.56067,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gl_mas:2.5,Goles por equipo,0.15601,0.16867,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gl_menos:2.5,Goles por equipo,0.84399,0.83133,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gv_mas:0.5,Goles por equipo,0.68696,0.65667,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gv_menos:0.5,Goles por equipo,0.31304,0.34333,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gv_mas:1.5,Goles por equipo,0.32275,0.27933,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gv_menos:1.5,Goles por equipo,0.67725,0.72067,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gv_mas:2.5,Goles por equipo,0.11182,0.086,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gv_menos:2.5,Goles por equipo,0.88818,0.914,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gana_cero_1,Goles por equipo,0.22614,0.274,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,gana_cero_2,Goles por equipo,0.17026,0.14133,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,par,Goles,0.51642,0.48533,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,impar,Goles,0.48358,0.51467,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:1-1,Marcador exacto,0.13411,0.132,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:1-0,Marcador exacto,0.10353,0.126,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:0-1,Marcador exacto,0.08765,0.07133,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:0-0,Marcador exacto,0.0869,0.06933,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:2-1,Marcador exacto,0.0858,0.114,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:2-0,Marcador exacto,0.07386,0.088,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:1-2,Marcador exacto,0.07327,0.07,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,ms:0-2,Marcador exacto,0.05392,0.04067,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_1,1er tiempo,0.3397,0.36624,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_X,1er tiempo,0.44879,0.42362,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,1t_2,1er tiempo,0.2115,0.21014,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,2t_mas:0.5,2º tiempo,0.76691,0.76518,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,2t_menos:0.5,2º tiempo,0.23309,0.23482,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,2t_mas:1.5,2º tiempo,0.41506,0.40427,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,2t_menos:1.5,2º tiempo,0.58494,0.59573,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:1/1,Descanso/final,0.2548,0.29019,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:X/X,Descanso/final,0.1671,0.15277,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:2/2,Descanso/final,0.15427,0.13676,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:X/1,Descanso/final,0.14126,0.16744,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:X/2,Descanso/final,0.14043,0.1034,1,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:1/X,Descanso/final,0.05989,0.06071,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:2/X,Descanso/final,0.04018,0.0487,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:1/2,Descanso/final,0.02501,0.01534,0,0
+BRA,2026-11-29 00:00:00,Vitoria,Santos,htft:2/1,Descanso/final,0.01705,0.02468,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,goles_mas:1.5,Goles,0.73013,0.73333,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,goles_menos:1.5,Goles,0.26987,0.26667,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,goles_mas:2.5,Goles,0.46988,0.47267,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,goles_menos:2.5,Goles,0.53012,0.52733,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,goles_mas:3.5,Goles,0.23496,0.22467,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,goles_menos:3.5,Goles,0.76504,0.77533,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,btts_si,Ambos marcan,0.51198,0.51533,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,btts_no,Ambos marcan,0.48802,0.48467,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_mas:0.5,1er tiempo,0.66143,0.70314,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_menos:0.5,1er tiempo,0.33857,0.29686,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_mas:1.5,1er tiempo,0.28231,0.31554,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_menos:1.5,1er tiempo,0.71769,0.68446,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,tap_mas:8.5,Tiros a puerta,0.5454,0.5485,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,tap_menos:8.5,Tiros a puerta,0.4546,0.4515,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,tap_mas:9.5,Tiros a puerta,0.41286,0.41172,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,tap_menos:9.5,Tiros a puerta,0.58714,0.58828,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,tap_mas:10.5,Tiros a puerta,0.3054,0.30844,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,tap_menos:10.5,Tiros a puerta,0.6946,0.69156,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,cor_mas:9.5,Córners,0.54519,0.55897,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,cor_menos:9.5,Córners,0.45481,0.44103,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,cor_mas:10.5,Córners,0.43137,0.43824,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,cor_menos:10.5,Córners,0.56863,0.56176,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,cor_mas:11.5,Córners,0.32368,0.3217,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,cor_menos:11.5,Córners,0.67632,0.6783,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ama_mas:4.5,Amarillas,0.5267,0.58333,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ama_menos:4.5,Amarillas,0.4733,0.41667,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ama_mas:5.5,Amarillas,0.36236,0.42133,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ama_menos:5.5,Amarillas,0.63764,0.57867,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ama_mas:6.5,Amarillas,0.22673,0.27667,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ama_menos:6.5,Amarillas,0.77327,0.72333,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_l:-1.5,Hándicap,0.24986,0.218,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_v:+1.5,Hándicap,0.75014,0.782,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_l:+1.5,Hándicap,0.90848,0.90133,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_v:-1.5,Hándicap,0.09152,0.09867,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_l:-2.5,Hándicap,0.09916,0.08267,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_v:+2.5,Hándicap,0.90084,0.91733,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_l:+2.5,Hándicap,0.97376,0.96267,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,hc_v:-2.5,Hándicap,0.02624,0.03733,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,dnb_1,Empate no válido,0.67108,0.65402,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,dnb_2,Empate no válido,0.32892,0.34598,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gl_mas:0.5,Goles por equipo,0.78627,0.78933,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gl_menos:0.5,Goles por equipo,0.21373,0.21067,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gl_mas:1.5,Goles por equipo,0.45408,0.43933,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gl_menos:1.5,Goles por equipo,0.54592,0.56067,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gl_mas:2.5,Goles por equipo,0.19768,0.16867,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gl_menos:2.5,Goles por equipo,0.80232,0.83133,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gv_mas:0.5,Goles por equipo,0.63623,0.65667,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gv_menos:0.5,Goles por equipo,0.36377,0.34333,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gv_mas:1.5,Goles por equipo,0.26835,0.27933,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gv_menos:1.5,Goles por equipo,0.73165,0.72067,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gv_mas:2.5,Goles por equipo,0.08313,0.086,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gv_menos:2.5,Goles por equipo,0.91687,0.914,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gana_cero_1,Goles por equipo,0.28067,0.274,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,gana_cero_2,Goles por equipo,0.13063,0.14133,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,par,Goles,0.51218,0.48533,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,impar,Goles,0.48782,0.51467,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:1-1,Marcador exacto,0.12662,0.132,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:1-0,Marcador exacto,0.11813,0.126,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:2-1,Marcador exacto,0.09608,0.114,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:2-0,Marcador exacto,0.09238,0.088,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:0-0,Marcador exacto,0.0831,0.06933,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:0-1,Marcador exacto,0.07222,0.07133,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:1-2,Marcador exacto,0.05992,0.07,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,ms:3-1,Marcador exacto,0.04795,0.038,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_1,1er tiempo,0.35398,0.36624,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_X,1er tiempo,0.48095,0.42362,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,1t_2,1er tiempo,0.16507,0.21014,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,2t_mas:0.5,2º tiempo,0.78024,0.76518,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,2t_menos:0.5,2º tiempo,0.21976,0.23482,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,2t_mas:1.5,2º tiempo,0.43564,0.40427,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,2t_menos:1.5,2º tiempo,0.56436,0.59573,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:1/1,Descanso/final,0.27596,0.29019,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:X/1,Descanso/final,0.1818,0.16744,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:X/X,Descanso/final,0.16733,0.15277,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:X/2,Descanso/final,0.13182,0.1034,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:2/2,Descanso/final,0.10883,0.13676,1,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:1/X,Descanso/final,0.0556,0.06071,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:2/X,Descanso/final,0.0364,0.0487,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:1/2,Descanso/final,0.02241,0.01534,0,0
+BRA,2026-11-29 00:00:00,Atletico-MG,Vasco,htft:2/1,Descanso/final,0.01985,0.02468,0,0
+BRA,2026-12-03,Gremio,Mirassol,goles_mas:1.5,Goles,0.7246,0.73377,0,0
+BRA,2026-12-03,Gremio,Mirassol,goles_menos:1.5,Goles,0.2754,0.26623,1,0
+BRA,2026-12-03,Gremio,Mirassol,goles_mas:2.5,Goles,0.46346,0.47351,0,0
+BRA,2026-12-03,Gremio,Mirassol,goles_menos:2.5,Goles,0.53654,0.52649,1,0
+BRA,2026-12-03,Gremio,Mirassol,goles_mas:3.5,Goles,0.22988,0.22583,0,0
+BRA,2026-12-03,Gremio,Mirassol,goles_menos:3.5,Goles,0.77012,0.77417,1,0
+BRA,2026-12-03,Gremio,Mirassol,btts_si,Ambos marcan,0.51047,0.51589,0,0
+BRA,2026-12-03,Gremio,Mirassol,btts_no,Ambos marcan,0.48953,0.48411,1,0
+BRA,2026-12-03,Gremio,Mirassol,1t_mas:0.5,1er tiempo,0.70556,0.70444,0,0
+BRA,2026-12-03,Gremio,Mirassol,1t_menos:0.5,1er tiempo,0.29444,0.29556,1,0
+BRA,2026-12-03,Gremio,Mirassol,1t_mas:1.5,1er tiempo,0.3287,0.3161,0,0
+BRA,2026-12-03,Gremio,Mirassol,1t_menos:1.5,1er tiempo,0.6713,0.6839,1,0
+BRA,2026-12-03,Gremio,Mirassol,tap_mas:8.5,Tiros a puerta,0.54323,0.54886,0,0
+BRA,2026-12-03,Gremio,Mirassol,tap_menos:8.5,Tiros a puerta,0.45677,0.45114,1,0
+BRA,2026-12-03,Gremio,Mirassol,tap_mas:9.5,Tiros a puerta,0.41023,0.41164,0,0
+BRA,2026-12-03,Gremio,Mirassol,tap_menos:9.5,Tiros a puerta,0.58977,0.58836,1,0
+BRA,2026-12-03,Gremio,Mirassol,tap_mas:10.5,Tiros a puerta,0.30241,0.30769,0,0
+BRA,2026-12-03,Gremio,Mirassol,tap_menos:10.5,Tiros a puerta,0.69759,0.69231,1,0
+BRA,2026-12-03,Gremio,Mirassol,cor_mas:9.5,Córners,0.5515,0.55856,0,0
+BRA,2026-12-03,Gremio,Mirassol,cor_menos:9.5,Córners,0.4485,0.44144,1,0
+BRA,2026-12-03,Gremio,Mirassol,cor_mas:10.5,Córners,0.43779,0.43798,0,0
+BRA,2026-12-03,Gremio,Mirassol,cor_menos:10.5,Córners,0.56221,0.56202,1,0
+BRA,2026-12-03,Gremio,Mirassol,cor_mas:11.5,Córners,0.32979,0.32155,0,0
+BRA,2026-12-03,Gremio,Mirassol,cor_menos:11.5,Córners,0.67021,0.67845,1,0
+BRA,2026-12-03,Gremio,Mirassol,ama_mas:4.5,Amarillas,0.57301,0.58278,0,0
+BRA,2026-12-03,Gremio,Mirassol,ama_menos:4.5,Amarillas,0.42699,0.41722,1,0
+BRA,2026-12-03,Gremio,Mirassol,ama_mas:5.5,Amarillas,0.40507,0.41987,0,0
+BRA,2026-12-03,Gremio,Mirassol,ama_menos:5.5,Amarillas,0.59493,0.58013,1,0
+BRA,2026-12-03,Gremio,Mirassol,ama_mas:6.5,Amarillas,0.26004,0.2755,0,0
+BRA,2026-12-03,Gremio,Mirassol,ama_menos:6.5,Amarillas,0.73996,0.7245,1,0
+BRA,2026-12-03,Gremio,Mirassol,hc_l:-1.5,Hándicap,0.20096,0.21854,0,0
+BRA,2026-12-03,Gremio,Mirassol,hc_v:+1.5,Hándicap,0.79904,0.78146,1,0
+BRA,2026-12-03,Gremio,Mirassol,hc_l:+1.5,Hándicap,0.88243,0.90132,1,0
+BRA,2026-12-03,Gremio,Mirassol,hc_v:-1.5,Hándicap,0.11757,0.09868,0,0
+BRA,2026-12-03,Gremio,Mirassol,hc_l:-2.5,Hándicap,0.07376,0.08278,0,0
+BRA,2026-12-03,Gremio,Mirassol,hc_v:+2.5,Hándicap,0.92624,0.91722,1,0
+BRA,2026-12-03,Gremio,Mirassol,hc_l:+2.5,Hándicap,0.9643,0.96291,1,0
+BRA,2026-12-03,Gremio,Mirassol,hc_v:-2.5,Hándicap,0.0357,0.03709,0,0
+BRA,2026-12-03,Gremio,Mirassol,dnb_1,Empate no válido,0.59032,0.65291,1,0
+BRA,2026-12-03,Gremio,Mirassol,dnb_2,Empate no válido,0.40968,0.34709,0,0
+BRA,2026-12-03,Gremio,Mirassol,gl_mas:0.5,Goles por equipo,0.74608,0.7894,1,0
+BRA,2026-12-03,Gremio,Mirassol,gl_menos:0.5,Goles por equipo,0.25392,0.2106,0,0
+BRA,2026-12-03,Gremio,Mirassol,gl_mas:1.5,Goles por equipo,0.39735,0.43974,0,0
+BRA,2026-12-03,Gremio,Mirassol,gl_menos:1.5,Goles por equipo,0.60265,0.56026,1,0
+BRA,2026-12-03,Gremio,Mirassol,gl_mas:2.5,Goles por equipo,0.15871,0.16954,0,0
+BRA,2026-12-03,Gremio,Mirassol,gl_menos:2.5,Goles por equipo,0.84129,0.83046,1,0
+BRA,2026-12-03,Gremio,Mirassol,gv_mas:0.5,Goles por equipo,0.66699,0.65762,0,0
+BRA,2026-12-03,Gremio,Mirassol,gv_menos:0.5,Goles por equipo,0.33301,0.34238,1,0
+BRA,2026-12-03,Gremio,Mirassol,gv_mas:1.5,Goles por equipo,0.30049,0.28013,0,0
+BRA,2026-12-03,Gremio,Mirassol,gv_menos:1.5,Goles por equipo,0.69951,0.71987,1,0
+BRA,2026-12-03,Gremio,Mirassol,gv_mas:2.5,Goles por equipo,0.09943,0.08609,0,0
+BRA,2026-12-03,Gremio,Mirassol,gv_menos:2.5,Goles por equipo,0.90057,0.91391,1,0
+BRA,2026-12-03,Gremio,Mirassol,gana_cero_1,Goles por equipo,0.24321,0.27351,1,0
+BRA,2026-12-03,Gremio,Mirassol,gana_cero_2,Goles por equipo,0.16411,0.14172,0,0
+BRA,2026-12-03,Gremio,Mirassol,par,Goles,0.51417,0.48543,0,0
+BRA,2026-12-03,Gremio,Mirassol,impar,Goles,0.48583,0.51457,1,0
+BRA,2026-12-03,Gremio,Mirassol,ms:1-1,Marcador exacto,0.13315,0.13179,0,0
+BRA,2026-12-03,Gremio,Mirassol,ms:1-0,Marcador exacto,0.11149,0.12583,1,0
+BRA,2026-12-03,Gremio,Mirassol,ms:0-0,Marcador exacto,0.08981,0.06887,0,0
+BRA,2026-12-03,Gremio,Mirassol,ms:0-1,Marcador exacto,0.08786,0.07152,0,0
+BRA,2026-12-03,Gremio,Mirassol,ms:2-1,Marcador exacto,0.0874,0.11325,0,0
+BRA,2026-12-03,Gremio,Mirassol,ms:2-0,Marcador exacto,0.07913,0.08742,0,0
+BRA,2026-12-03,Gremio,Mirassol,ms:1-2,Marcador exacto,0.06953,0.0702,0,0
+BRA,2026-12-03,Gremio,Mirassol,ms:0-2,Marcador exacto,0.05093,0.04106,0,0
+BRA,2026-12-03,Gremio,Mirassol,1t_1,1er tiempo,0.31964,0.36647,0,0
+BRA,2026-12-03,Gremio,Mirassol,1t_X,1er tiempo,0.41346,0.4228,1,0
+BRA,2026-12-03,Gremio,Mirassol,1t_2,1er tiempo,0.2669,0.21074,0,0
+BRA,2026-12-03,Gremio,Mirassol,2t_mas:0.5,2º tiempo,0.74325,0.76474,1,0
+BRA,2026-12-03,Gremio,Mirassol,2t_menos:0.5,2º tiempo,0.25675,0.23526,0,0
+BRA,2026-12-03,Gremio,Mirassol,2t_mas:1.5,2º tiempo,0.38385,0.4049,0,0
+BRA,2026-12-03,Gremio,Mirassol,2t_menos:1.5,2º tiempo,0.61615,0.5951,1,0
+BRA,2026-12-03,Gremio,Mirassol,htft:1/1,Descanso/final,0.26019,0.29092,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:2/2,Descanso/final,0.19041,0.13784,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:X/X,Descanso/final,0.16902,0.15308,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:X/1,Descanso/final,0.14513,0.16634,1,0
+BRA,2026-12-03,Gremio,Mirassol,htft:X/2,Descanso/final,0.09931,0.10338,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:2/X,Descanso/final,0.05413,0.04838,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:1/X,Descanso/final,0.046,0.0603,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:2/1,Descanso/final,0.02236,0.02452,0,0
+BRA,2026-12-03,Gremio,Mirassol,htft:1/2,Descanso/final,0.01345,0.01524,0,0
+BRA,2026-12-03,Remo,Corinthians,goles_mas:1.5,Goles,0.7209,0.73377,1,0
+BRA,2026-12-03,Remo,Corinthians,goles_menos:1.5,Goles,0.2791,0.26623,0,0
+BRA,2026-12-03,Remo,Corinthians,goles_mas:2.5,Goles,0.45889,0.47351,1,0
+BRA,2026-12-03,Remo,Corinthians,goles_menos:2.5,Goles,0.54111,0.52649,0,0
+BRA,2026-12-03,Remo,Corinthians,goles_mas:3.5,Goles,0.22615,0.22583,0,0
+BRA,2026-12-03,Remo,Corinthians,goles_menos:3.5,Goles,0.77385,0.77417,1,0
+BRA,2026-12-03,Remo,Corinthians,btts_si,Ambos marcan,0.50879,0.51589,0,0
+BRA,2026-12-03,Remo,Corinthians,btts_no,Ambos marcan,0.49121,0.48411,1,0
+BRA,2026-12-03,Remo,Corinthians,1t_mas:0.5,1er tiempo,0.69795,0.70444,0,0
+BRA,2026-12-03,Remo,Corinthians,1t_menos:0.5,1er tiempo,0.30205,0.29556,1,0
+BRA,2026-12-03,Remo,Corinthians,1t_mas:1.5,1er tiempo,0.3196,0.3161,0,0
+BRA,2026-12-03,Remo,Corinthians,1t_menos:1.5,1er tiempo,0.6804,0.6839,1,0
+BRA,2026-12-03,Remo,Corinthians,tap_mas:8.5,Tiros a puerta,0.52991,0.54886,0,0
+BRA,2026-12-03,Remo,Corinthians,tap_menos:8.5,Tiros a puerta,0.47009,0.45114,1,0
+BRA,2026-12-03,Remo,Corinthians,tap_mas:9.5,Tiros a puerta,0.39718,0.41164,0,0
+BRA,2026-12-03,Remo,Corinthians,tap_menos:9.5,Tiros a puerta,0.60282,0.58836,1,0
+BRA,2026-12-03,Remo,Corinthians,tap_mas:10.5,Tiros a puerta,0.29082,0.30769,0,0
+BRA,2026-12-03,Remo,Corinthians,tap_menos:10.5,Tiros a puerta,0.70918,0.69231,1,0
+BRA,2026-12-03,Remo,Corinthians,cor_mas:9.5,Córners,0.56007,0.55856,0,0
+BRA,2026-12-03,Remo,Corinthians,cor_menos:9.5,Córners,0.43993,0.44144,1,0
+BRA,2026-12-03,Remo,Corinthians,cor_mas:10.5,Córners,0.44641,0.43798,0,0
+BRA,2026-12-03,Remo,Corinthians,cor_menos:10.5,Córners,0.55359,0.56202,1,0
+BRA,2026-12-03,Remo,Corinthians,cor_mas:11.5,Córners,0.33792,0.32155,0,0
+BRA,2026-12-03,Remo,Corinthians,cor_menos:11.5,Córners,0.66208,0.67845,1,0
+BRA,2026-12-03,Remo,Corinthians,ama_mas:4.5,Amarillas,0.57427,0.58278,0,0
+BRA,2026-12-03,Remo,Corinthians,ama_menos:4.5,Amarillas,0.42573,0.41722,1,0
+BRA,2026-12-03,Remo,Corinthians,ama_mas:5.5,Amarillas,0.40634,0.41987,0,0
+BRA,2026-12-03,Remo,Corinthians,ama_menos:5.5,Amarillas,0.59366,0.58013,1,0
+BRA,2026-12-03,Remo,Corinthians,ama_mas:6.5,Amarillas,0.2611,0.2755,0,0
+BRA,2026-12-03,Remo,Corinthians,ama_menos:6.5,Amarillas,0.7389,0.7245,1,0
+BRA,2026-12-03,Remo,Corinthians,hc_l:-1.5,Hándicap,0.1584,0.21854,0,0
+BRA,2026-12-03,Remo,Corinthians,hc_v:+1.5,Hándicap,0.8416,0.78146,1,0
+BRA,2026-12-03,Remo,Corinthians,hc_l:+1.5,Hándicap,0.85032,0.90132,0,0
+BRA,2026-12-03,Remo,Corinthians,hc_v:-1.5,Hándicap,0.14968,0.09868,1,0
+BRA,2026-12-03,Remo,Corinthians,hc_l:-2.5,Hándicap,0.05302,0.08278,0,0
+BRA,2026-12-03,Remo,Corinthians,hc_v:+2.5,Hándicap,0.94698,0.91722,1,0
+BRA,2026-12-03,Remo,Corinthians,hc_l:+2.5,Hándicap,0.95101,0.96291,0,0
+BRA,2026-12-03,Remo,Corinthians,hc_v:-2.5,Hándicap,0.04899,0.03709,1,0
+BRA,2026-12-03,Remo,Corinthians,dnb_1,Empate no válido,0.5091,0.65291,0,0
+BRA,2026-12-03,Remo,Corinthians,dnb_2,Empate no válido,0.4909,0.34709,1,0
+BRA,2026-12-03,Remo,Corinthians,gl_mas:0.5,Goles por equipo,0.70653,0.7894,0,0
+BRA,2026-12-03,Remo,Corinthians,gl_menos:0.5,Goles por equipo,0.29347,0.2106,1,0
+BRA,2026-12-03,Remo,Corinthians,gl_mas:1.5,Goles por equipo,0.34642,0.43974,0,0
+BRA,2026-12-03,Remo,Corinthians,gl_menos:1.5,Goles por equipo,0.65358,0.56026,1,0
+BRA,2026-12-03,Remo,Corinthians,gl_mas:2.5,Goles por equipo,0.12604,0.16954,0,0
+BRA,2026-12-03,Remo,Corinthians,gl_menos:2.5,Goles por equipo,0.87396,0.83046,1,0
+BRA,2026-12-03,Remo,Corinthians,gv_mas:0.5,Goles por equipo,0.69846,0.65762,1,0
+BRA,2026-12-03,Remo,Corinthians,gv_menos:0.5,Goles por equipo,0.30154,0.34238,0,0
+BRA,2026-12-03,Remo,Corinthians,gv_mas:1.5,Goles por equipo,0.33653,0.28013,1,0
+BRA,2026-12-03,Remo,Corinthians,gv_menos:1.5,Goles por equipo,0.66347,0.71987,0,0
+BRA,2026-12-03,Remo,Corinthians,gv_mas:2.5,Goles por equipo,0.11992,0.08609,1,0
+BRA,2026-12-03,Remo,Corinthians,gv_menos:2.5,Goles por equipo,0.88008,0.91391,0,0
+BRA,2026-12-03,Remo,Corinthians,gana_cero_1,Goles por equipo,0.20778,0.27351,0,0
+BRA,2026-12-03,Remo,Corinthians,gana_cero_2,Goles por equipo,0.19971,0.14172,1,0
+BRA,2026-12-03,Remo,Corinthians,par,Goles,0.51464,0.48543,0,0
+BRA,2026-12-03,Remo,Corinthians,impar,Goles,0.48536,0.51457,1,0
+BRA,2026-12-03,Remo,Corinthians,ms:1-1,Marcador exacto,0.13575,0.13179,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:1-0,Marcador exacto,0.10348,0.12583,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:0-1,Marcador exacto,0.10127,0.07152,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:0-0,Marcador exacto,0.09376,0.06887,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:2-1,Marcador exacto,0.07938,0.11325,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:1-2,Marcador exacto,0.07777,0.0702,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:2-0,Marcador exacto,0.06629,0.08742,0,0
+BRA,2026-12-03,Remo,Corinthians,ms:0-2,Marcador exacto,0.06334,0.04106,0,0
+BRA,2026-12-03,Remo,Corinthians,1t_1,1er tiempo,0.3249,0.36647,0,0
+BRA,2026-12-03,Remo,Corinthians,1t_X,1er tiempo,0.42571,0.4228,1,0
+BRA,2026-12-03,Remo,Corinthians,1t_2,1er tiempo,0.24939,0.21074,0,0
+BRA,2026-12-03,Remo,Corinthians,2t_mas:0.5,2º tiempo,0.7454,0.76474,1,0
+BRA,2026-12-03,Remo,Corinthians,2t_menos:0.5,2º tiempo,0.2546,0.23526,0,0
+BRA,2026-12-03,Remo,Corinthians,2t_mas:1.5,2º tiempo,0.38654,0.4049,1,0
+BRA,2026-12-03,Remo,Corinthians,2t_menos:1.5,2º tiempo,0.61346,0.5951,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:1/1,Descanso/final,0.24173,0.29092,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:2/2,Descanso/final,0.1943,0.13784,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:X/X,Descanso/final,0.17336,0.15308,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:X/2,Descanso/final,0.1378,0.10338,1,0
+BRA,2026-12-03,Remo,Corinthians,htft:X/1,Descanso/final,0.11455,0.16634,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:1/X,Descanso/final,0.06002,0.0603,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:2/X,Descanso/final,0.04147,0.04838,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:1/2,Descanso/final,0.02314,0.01524,0,0
+BRA,2026-12-03,Remo,Corinthians,htft:2/1,Descanso/final,0.01362,0.02452,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,goles_mas:1.5,Goles,0.76054,0.73377,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,goles_menos:1.5,Goles,0.23946,0.26623,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,goles_mas:2.5,Goles,0.51301,0.47351,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,goles_menos:2.5,Goles,0.48699,0.52649,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,goles_mas:3.5,Goles,0.27479,0.22583,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,goles_menos:3.5,Goles,0.72521,0.77417,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,btts_si,Ambos marcan,0.49536,0.51589,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,btts_no,Ambos marcan,0.50464,0.48411,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_mas:0.5,1er tiempo,0.69918,0.70444,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_menos:0.5,1er tiempo,0.30082,0.29556,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_mas:1.5,1er tiempo,0.32104,0.3161,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_menos:1.5,1er tiempo,0.67896,0.6839,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,tap_mas:8.5,Tiros a puerta,0.58553,0.54886,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,tap_menos:8.5,Tiros a puerta,0.41447,0.45114,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,tap_mas:9.5,Tiros a puerta,0.45405,0.41164,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,tap_menos:9.5,Tiros a puerta,0.54595,0.58836,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,tap_mas:10.5,Tiros a puerta,0.34364,0.30769,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,tap_menos:10.5,Tiros a puerta,0.65636,0.69231,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,cor_mas:9.5,Córners,0.59763,0.55856,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,cor_menos:9.5,Córners,0.40237,0.44144,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,cor_mas:10.5,Córners,0.48568,0.43798,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,cor_menos:10.5,Córners,0.51432,0.56202,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,cor_mas:11.5,Córners,0.3764,0.32155,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,cor_menos:11.5,Córners,0.6236,0.67845,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,ama_mas:4.5,Amarillas,0.55924,0.58278,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ama_menos:4.5,Amarillas,0.44076,0.41722,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,ama_mas:5.5,Amarillas,0.39159,0.41987,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ama_menos:5.5,Amarillas,0.60841,0.58013,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,ama_mas:6.5,Amarillas,0.24903,0.2755,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ama_menos:6.5,Amarillas,0.75097,0.7245,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_l:-1.5,Hándicap,0.48767,0.21854,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_v:+1.5,Hándicap,0.51233,0.78146,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_l:+1.5,Hándicap,0.97236,0.90132,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_v:-1.5,Hándicap,0.02764,0.09868,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_l:-2.5,Hándicap,0.27022,0.08278,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_v:+2.5,Hándicap,0.72978,0.91722,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_l:+2.5,Hándicap,0.99436,0.96291,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,hc_v:-2.5,Hándicap,0.00564,0.03709,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gl_mas:0.5,Goles por equipo,0.89725,0.7894,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,gl_menos:0.5,Goles por equipo,0.10275,0.2106,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gl_mas:1.5,Goles por equipo,0.66259,0.43974,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gl_menos:1.5,Goles por equipo,0.33741,0.56026,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,gl_mas:2.5,Goles por equipo,0.39503,0.16954,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gl_menos:2.5,Goles por equipo,0.60497,0.83046,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,gv_mas:0.5,Goles por equipo,0.51349,0.65762,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,gv_menos:0.5,Goles por equipo,0.48651,0.34238,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gv_mas:1.5,Goles por equipo,0.16309,0.28013,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gv_menos:1.5,Goles por equipo,0.83691,0.71987,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,gv_mas:2.5,Goles por equipo,0.03683,0.08609,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gv_menos:2.5,Goles por equipo,0.96317,0.91391,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,gana_cero_1,Goles por equipo,0.43429,0.27351,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,gana_cero_2,Goles por equipo,0.05053,0.14172,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,par,Goles,0.50449,0.48543,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,impar,Goles,0.49551,0.51457,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:2-0,Marcador exacto,0.13025,0.08742,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:1-0,Marcador exacto,0.11264,0.12583,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:3-0,Marcador exacto,0.09789,0.04371,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:2-1,Marcador exacto,0.09447,0.11325,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:1-1,Marcador exacto,0.08361,0.13179,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:3-1,Marcador exacto,0.07099,0.03907,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:4-0,Marcador exacto,0.05517,0.00927,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,ms:0-0,Marcador exacto,0.05222,0.06887,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_1,1er tiempo,0.51507,0.36647,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_X,1er tiempo,0.38529,0.4228,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,1t_2,1er tiempo,0.09964,0.21074,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,2t_mas:0.5,2º tiempo,0.79303,0.76474,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,2t_menos:0.5,2º tiempo,0.20697,0.23526,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,2t_mas:1.5,2º tiempo,0.45835,0.4049,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,2t_menos:1.5,2º tiempo,0.54165,0.5951,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:1/1,Descanso/final,0.46946,0.29092,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:X/1,Descanso/final,0.22494,0.16634,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:X/X,Descanso/final,0.10995,0.15308,1,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:X/2,Descanso/final,0.0504,0.10338,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:2/2,Descanso/final,0.04511,0.13784,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:1/X,Descanso/final,0.0367,0.0603,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:2/X,Descanso/final,0.02802,0.04838,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:2/1,Descanso/final,0.02651,0.02452,0,0
+BRA,2026-12-03,Palmeiras,Coritiba,htft:1/2,Descanso/final,0.00891,0.01524,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,goles_mas:1.5,Goles,0.73136,0.73377,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,goles_menos:1.5,Goles,0.26864,0.26623,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,goles_mas:2.5,Goles,0.47208,0.47351,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,goles_menos:2.5,Goles,0.52792,0.52649,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,goles_mas:3.5,Goles,0.2371,0.22583,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,goles_menos:3.5,Goles,0.7629,0.77417,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,btts_si,Ambos marcan,0.50836,0.51589,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,btts_no,Ambos marcan,0.49164,0.48411,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_mas:0.5,1er tiempo,0.70813,0.70444,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_menos:0.5,1er tiempo,0.29187,0.29556,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_mas:1.5,1er tiempo,0.33189,0.3161,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_menos:1.5,1er tiempo,0.66811,0.6839,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,tap_mas:8.5,Tiros a puerta,0.54583,0.54886,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,tap_menos:8.5,Tiros a puerta,0.45417,0.45114,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,tap_mas:9.5,Tiros a puerta,0.41281,0.41164,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,tap_menos:9.5,Tiros a puerta,0.58719,0.58836,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,tap_mas:10.5,Tiros a puerta,0.30474,0.30769,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,tap_menos:10.5,Tiros a puerta,0.69526,0.69231,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,cor_mas:9.5,Córners,0.55859,0.55856,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,cor_menos:9.5,Córners,0.44141,0.44144,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,cor_mas:10.5,Córners,0.44491,0.43798,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,cor_menos:10.5,Córners,0.55509,0.56202,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,cor_mas:11.5,Córners,0.33649,0.32155,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,cor_menos:11.5,Córners,0.66351,0.67845,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ama_mas:4.5,Amarillas,0.59411,0.58278,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ama_menos:4.5,Amarillas,0.40589,0.41722,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,ama_mas:5.5,Amarillas,0.4268,0.41987,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ama_menos:5.5,Amarillas,0.5732,0.58013,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,ama_mas:6.5,Amarillas,0.27868,0.2755,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ama_menos:6.5,Amarillas,0.72132,0.7245,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_l:-1.5,Hándicap,0.30935,0.21854,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_v:+1.5,Hándicap,0.69065,0.78146,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_l:+1.5,Hándicap,0.93415,0.90132,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_v:-1.5,Hándicap,0.06585,0.09868,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_l:-2.5,Hándicap,0.12926,0.08278,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_v:+2.5,Hándicap,0.87074,0.91722,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_l:+2.5,Hándicap,0.98233,0.96291,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,hc_v:-2.5,Hándicap,0.01767,0.03709,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,dnb_1,Empate no válido,0.75931,0.65291,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,dnb_2,Empate no válido,0.24069,0.34709,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gl_mas:0.5,Goles por equipo,0.82664,0.7894,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,gl_menos:0.5,Goles por equipo,0.17336,0.2106,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gl_mas:1.5,Goles por equipo,0.51425,0.43974,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,gl_menos:1.5,Goles por equipo,0.48575,0.56026,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gl_mas:2.5,Goles por equipo,0.23918,0.16954,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,gl_menos:2.5,Goles por equipo,0.76082,0.83046,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gv_mas:0.5,Goles por equipo,0.58836,0.65762,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,gv_menos:0.5,Goles por equipo,0.41164,0.34238,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gv_mas:1.5,Goles por equipo,0.22367,0.28013,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,gv_menos:1.5,Goles por equipo,0.77633,0.71987,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gv_mas:2.5,Goles por equipo,0.06291,0.08609,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gv_menos:2.5,Goles por equipo,0.93709,0.91391,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,gana_cero_1,Goles por equipo,0.33859,0.27351,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,gana_cero_2,Goles por equipo,0.10031,0.14172,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,par,Goles,0.49716,0.48543,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,impar,Goles,0.50284,0.51457,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:1-0,Marcador exacto,0.13536,0.12583,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:2-0,Marcador exacto,0.11115,0.08742,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:1-1,Marcador exacto,0.11011,0.13179,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:2-1,Marcador exacto,0.10744,0.11325,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:0-0,Marcador exacto,0.07305,0.06887,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:3-0,Marcador exacto,0.05881,0.04371,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:0-1,Marcador exacto,0.05815,0.07152,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,ms:3-1,Marcador exacto,0.05685,0.03907,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_1,1er tiempo,0.39351,0.36647,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_X,1er tiempo,0.40181,0.4228,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,1t_2,1er tiempo,0.20468,0.21074,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,2t_mas:0.5,2º tiempo,0.7502,0.76474,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,2t_menos:0.5,2º tiempo,0.2498,0.23526,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,2t_mas:1.5,2º tiempo,0.39269,0.4049,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,2t_menos:1.5,2º tiempo,0.60731,0.5951,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:1/1,Descanso/final,0.33399,0.29092,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:X/1,Descanso/final,0.16141,0.16634,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:X/X,Descanso/final,0.15729,0.15308,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:2/2,Descanso/final,0.13448,0.13784,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:X/2,Descanso/final,0.08311,0.10338,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:2/X,Descanso/final,0.04716,0.04838,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:1/X,Descanso/final,0.04703,0.0603,0,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:2/1,Descanso/final,0.02305,0.02452,1,0
+BRA,2026-12-03,Cruzeiro,Internacional,htft:1/2,Descanso/final,0.01249,0.01524,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,goles_mas:1.5,Goles,0.78958,0.73377,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,goles_menos:1.5,Goles,0.21042,0.26623,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,goles_mas:2.5,Goles,0.56091,0.47351,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,goles_menos:2.5,Goles,0.43909,0.52649,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,goles_mas:3.5,Goles,0.32689,0.22583,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,goles_menos:3.5,Goles,0.67311,0.77417,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,btts_si,Ambos marcan,0.49409,0.51589,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,btts_no,Ambos marcan,0.50591,0.48411,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_mas:0.5,1er tiempo,0.7484,0.70444,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_menos:0.5,1er tiempo,0.2516,0.29556,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_mas:1.5,1er tiempo,0.39035,0.3161,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_menos:1.5,1er tiempo,0.60965,0.6839,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,tap_mas:8.5,Tiros a puerta,0.61139,0.54886,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,tap_menos:8.5,Tiros a puerta,0.38861,0.45114,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,tap_mas:9.5,Tiros a puerta,0.48283,0.41164,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,tap_menos:9.5,Tiros a puerta,0.51717,0.58836,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,tap_mas:10.5,Tiros a puerta,0.37268,0.30769,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,tap_menos:10.5,Tiros a puerta,0.62732,0.69231,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,cor_mas:9.5,Córners,0.56577,0.55856,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,cor_menos:9.5,Córners,0.43423,0.44144,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,cor_mas:10.5,Córners,0.45221,0.43798,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,cor_menos:10.5,Córners,0.54779,0.56202,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,cor_mas:11.5,Córners,0.34346,0.32155,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,cor_menos:11.5,Córners,0.65654,0.67845,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ama_mas:4.5,Amarillas,0.51937,0.58278,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ama_menos:4.5,Amarillas,0.48063,0.41722,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ama_mas:5.5,Amarillas,0.35544,0.41987,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ama_menos:5.5,Amarillas,0.64456,0.58013,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ama_mas:6.5,Amarillas,0.22168,0.2755,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ama_menos:6.5,Amarillas,0.77832,0.7245,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_l:-1.5,Hándicap,0.65046,0.21854,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_v:+1.5,Hándicap,0.34954,0.78146,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_l:+1.5,Hándicap,0.98741,0.90132,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_v:-1.5,Hándicap,0.01259,0.09868,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_l:-2.5,Hándicap,0.42926,0.08278,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_v:+2.5,Hándicap,0.57074,0.91722,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_l:+2.5,Hándicap,0.99767,0.96291,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,hc_v:-2.5,Hándicap,0.00233,0.03709,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gl_mas:0.5,Goles por equipo,0.95093,0.7894,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gl_menos:0.5,Goles por equipo,0.04907,0.2106,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gl_mas:1.5,Goles por equipo,0.79845,0.43974,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gl_menos:1.5,Goles por equipo,0.20155,0.56026,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gl_mas:2.5,Goles por equipo,0.56654,0.16954,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gl_menos:2.5,Goles por equipo,0.43346,0.83046,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gv_mas:0.5,Goles por equipo,0.47861,0.65762,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gv_menos:0.5,Goles por equipo,0.52139,0.34238,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gv_mas:1.5,Goles por equipo,0.13826,0.28013,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gv_menos:1.5,Goles por equipo,0.86174,0.71987,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gv_mas:2.5,Goles por equipo,0.0282,0.08609,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gv_menos:2.5,Goles por equipo,0.9718,0.91391,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gana_cero_1,Goles por equipo,0.49464,0.27351,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,gana_cero_2,Goles por equipo,0.02233,0.14172,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,par,Goles,0.4984,0.48543,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,impar,Goles,0.5016,0.51457,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:2-0,Marcador exacto,0.12138,0.08742,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:3-0,Marcador exacto,0.11754,0.04371,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:4-0,Marcador exacto,0.08537,0.00927,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:1-0,Marcador exacto,0.08163,0.12583,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:2-1,Marcador exacto,0.08081,0.11325,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:3-1,Marcador exacto,0.07826,0.03907,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:4-1,Marcador exacto,0.05684,0.01523,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,ms:1-1,Marcador exacto,0.05017,0.13179,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_1,1er tiempo,0.67884,0.36647,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_X,1er tiempo,0.25861,0.4228,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,1t_2,1er tiempo,0.06255,0.21074,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,2t_mas:0.5,2º tiempo,0.79825,0.76474,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,2t_menos:0.5,2º tiempo,0.20175,0.23526,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,2t_mas:1.5,2º tiempo,0.46798,0.4049,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,2t_menos:1.5,2º tiempo,0.53202,0.5951,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:1/1,Descanso/final,0.64224,0.29092,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:X/1,Descanso/final,0.16509,0.16634,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:X/X,Descanso/final,0.06704,0.15308,1,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:1/X,Descanso/final,0.0303,0.0603,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:X/2,Descanso/final,0.02648,0.10338,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:2/2,Descanso/final,0.02487,0.13784,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:2/1,Descanso/final,0.01978,0.02452,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:2/X,Descanso/final,0.01791,0.04838,0,0
+BRA,2026-12-03,Flamengo RJ,Chapecoense-SC,htft:1/2,Descanso/final,0.00631,0.01524,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,goles_mas:1.5,Goles,0.71948,0.73377,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,goles_menos:1.5,Goles,0.28052,0.26623,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,goles_mas:2.5,Goles,0.45727,0.47351,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,goles_menos:2.5,Goles,0.54273,0.52649,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,goles_mas:3.5,Goles,0.22485,0.22583,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,goles_menos:3.5,Goles,0.77515,0.77417,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,btts_si,Ambos marcan,0.4992,0.51589,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,btts_no,Ambos marcan,0.5008,0.48411,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_mas:0.5,1er tiempo,0.70902,0.70444,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_menos:0.5,1er tiempo,0.29098,0.29556,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_mas:1.5,1er tiempo,0.33301,0.3161,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_menos:1.5,1er tiempo,0.66699,0.6839,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,tap_mas:8.5,Tiros a puerta,0.53227,0.54886,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,tap_menos:8.5,Tiros a puerta,0.46773,0.45114,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,tap_mas:9.5,Tiros a puerta,0.39947,0.41164,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,tap_menos:9.5,Tiros a puerta,0.60053,0.58836,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,tap_mas:10.5,Tiros a puerta,0.29283,0.30769,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,tap_menos:10.5,Tiros a puerta,0.70717,0.69231,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,cor_mas:9.5,Córners,0.56913,0.55856,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,cor_menos:9.5,Córners,0.43087,0.44144,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,cor_mas:10.5,Córners,0.45566,0.43798,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,cor_menos:10.5,Córners,0.54434,0.56202,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,cor_mas:11.5,Córners,0.34677,0.32155,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,cor_menos:11.5,Córners,0.65323,0.67845,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ama_mas:4.5,Amarillas,0.56938,0.58278,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ama_menos:4.5,Amarillas,0.43062,0.41722,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ama_mas:5.5,Amarillas,0.40147,0.41987,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ama_menos:5.5,Amarillas,0.59853,0.58013,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ama_mas:6.5,Amarillas,0.25706,0.2755,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ama_menos:6.5,Amarillas,0.74294,0.7245,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_l:-1.5,Hándicap,0.24909,0.21854,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_v:+1.5,Hándicap,0.75091,0.78146,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_l:+1.5,Hándicap,0.91693,0.90132,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_v:-1.5,Hándicap,0.08307,0.09868,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_l:-2.5,Hándicap,0.09793,0.08278,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_v:+2.5,Hándicap,0.90207,0.91722,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_l:+2.5,Hándicap,0.97801,0.96291,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,hc_v:-2.5,Hándicap,0.02199,0.03709,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gl_mas:0.5,Goles por equipo,0.77181,0.7894,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gl_menos:0.5,Goles por equipo,0.22819,0.2106,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gl_mas:1.5,Goles por equipo,0.43411,0.43974,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gl_menos:1.5,Goles por equipo,0.56589,0.56026,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gl_mas:2.5,Goles por equipo,0.18454,0.16954,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gl_menos:2.5,Goles por equipo,0.81546,0.83046,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gv_mas:0.5,Goles por equipo,0.6083,0.65762,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gv_menos:0.5,Goles por equipo,0.3917,0.34238,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gv_mas:1.5,Goles por equipo,0.24136,0.28013,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gv_menos:1.5,Goles por equipo,0.75864,0.71987,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gv_mas:2.5,Goles por equipo,0.0694,0.08609,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gv_menos:2.5,Goles por equipo,0.9306,0.91391,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gana_cero_1,Goles por equipo,0.29825,0.27351,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,gana_cero_2,Goles por equipo,0.13475,0.14172,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,par,Goles,0.51165,0.48543,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,impar,Goles,0.48835,0.51457,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:1-0,Marcador exacto,0.12877,0.12583,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:1-1,Marcador exacto,0.12767,0.13179,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:2-0,Marcador exacto,0.0976,0.08742,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:0-0,Marcador exacto,0.09344,0.06887,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:2-1,Marcador exacto,0.0921,0.11325,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:0-1,Marcador exacto,0.07933,0.07152,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:1-2,Marcador exacto,0.05782,0.0702,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,ms:3-0,Marcador exacto,0.0477,0.04371,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_1,1er tiempo,0.37838,0.36647,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_X,1er tiempo,0.4026,0.4228,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,1t_2,1er tiempo,0.21902,0.21074,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,2t_mas:0.5,2º tiempo,0.7324,0.76474,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,2t_menos:0.5,2º tiempo,0.2676,0.23526,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,2t_mas:1.5,2º tiempo,0.37088,0.4049,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,2t_menos:1.5,2º tiempo,0.62912,0.5951,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:1/1,Descanso/final,0.3221,0.29092,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:X/X,Descanso/final,0.17045,0.15308,1,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:X/1,Descanso/final,0.15047,0.16634,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:2/2,Descanso/final,0.15034,0.13784,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:X/2,Descanso/final,0.08168,0.10338,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:2/X,Descanso/final,0.04841,0.04838,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:1/X,Descanso/final,0.04545,0.0603,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:2/1,Descanso/final,0.02027,0.02452,0,0
+BRA,2026-12-03,Athletico-PR,Sao Paulo,htft:1/2,Descanso/final,0.01083,0.01524,0,0
+BRA,2026-12-03,Bragantino,Fluminense,goles_mas:1.5,Goles,0.72921,0.73377,1,0
+BRA,2026-12-03,Bragantino,Fluminense,goles_menos:1.5,Goles,0.27079,0.26623,0,0
+BRA,2026-12-03,Bragantino,Fluminense,goles_mas:2.5,Goles,0.46924,0.47351,1,0
+BRA,2026-12-03,Bragantino,Fluminense,goles_menos:2.5,Goles,0.53076,0.52649,0,0
+BRA,2026-12-03,Bragantino,Fluminense,goles_mas:3.5,Goles,0.23469,0.22583,0,0
+BRA,2026-12-03,Bragantino,Fluminense,goles_menos:3.5,Goles,0.76531,0.77417,1,0
+BRA,2026-12-03,Bragantino,Fluminense,btts_si,Ambos marcan,0.51542,0.51589,1,0
+BRA,2026-12-03,Bragantino,Fluminense,btts_no,Ambos marcan,0.48458,0.48411,0,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_mas:0.5,1er tiempo,0.68543,0.70444,0,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_menos:0.5,1er tiempo,0.31457,0.29556,1,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_mas:1.5,1er tiempo,0.30561,0.3161,0,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_menos:1.5,1er tiempo,0.69439,0.6839,1,0
+BRA,2026-12-03,Bragantino,Fluminense,tap_mas:8.5,Tiros a puerta,0.55643,0.54886,1,0
+BRA,2026-12-03,Bragantino,Fluminense,tap_menos:8.5,Tiros a puerta,0.44357,0.45114,0,0
+BRA,2026-12-03,Bragantino,Fluminense,tap_mas:9.5,Tiros a puerta,0.4235,0.41164,1,0
+BRA,2026-12-03,Bragantino,Fluminense,tap_menos:9.5,Tiros a puerta,0.5765,0.58836,0,0
+BRA,2026-12-03,Bragantino,Fluminense,tap_mas:10.5,Tiros a puerta,0.31453,0.30769,1,0
+BRA,2026-12-03,Bragantino,Fluminense,tap_menos:10.5,Tiros a puerta,0.68547,0.69231,0,0
+BRA,2026-12-03,Bragantino,Fluminense,cor_mas:9.5,Córners,0.57116,0.55856,1,0
+BRA,2026-12-03,Bragantino,Fluminense,cor_menos:9.5,Córners,0.42884,0.44144,0,0
+BRA,2026-12-03,Bragantino,Fluminense,cor_mas:10.5,Córners,0.45775,0.43798,0,0
+BRA,2026-12-03,Bragantino,Fluminense,cor_menos:10.5,Córners,0.54225,0.56202,1,0
+BRA,2026-12-03,Bragantino,Fluminense,cor_mas:11.5,Córners,0.34878,0.32155,0,0
+BRA,2026-12-03,Bragantino,Fluminense,cor_menos:11.5,Córners,0.65122,0.67845,1,0
+BRA,2026-12-03,Bragantino,Fluminense,ama_mas:4.5,Amarillas,0.58117,0.58278,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ama_menos:4.5,Amarillas,0.41883,0.41722,1,0
+BRA,2026-12-03,Bragantino,Fluminense,ama_mas:5.5,Amarillas,0.41332,0.41987,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ama_menos:5.5,Amarillas,0.58668,0.58013,1,0
+BRA,2026-12-03,Bragantino,Fluminense,ama_mas:6.5,Amarillas,0.26699,0.2755,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ama_menos:6.5,Amarillas,0.73301,0.7245,1,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_l:-1.5,Hándicap,0.19112,0.21854,0,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_v:+1.5,Hándicap,0.80888,0.78146,1,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_l:+1.5,Hándicap,0.87044,0.90132,1,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_v:-1.5,Hándicap,0.12956,0.09868,0,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_l:-2.5,Hándicap,0.07066,0.08278,0,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_v:+2.5,Hándicap,0.92934,0.91722,1,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_l:+2.5,Hándicap,0.95956,0.96291,1,0
+BRA,2026-12-03,Bragantino,Fluminense,hc_v:-2.5,Hándicap,0.04044,0.03709,0,0
+BRA,2026-12-03,Bragantino,Fluminense,dnb_1,Empate no válido,0.55884,0.65291,1,0
+BRA,2026-12-03,Bragantino,Fluminense,dnb_2,Empate no válido,0.44116,0.34709,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gl_mas:0.5,Goles por equipo,0.74111,0.7894,1,0
+BRA,2026-12-03,Bragantino,Fluminense,gl_menos:0.5,Goles por equipo,0.25889,0.2106,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gl_mas:1.5,Goles por equipo,0.39171,0.43974,1,0
+BRA,2026-12-03,Bragantino,Fluminense,gl_menos:1.5,Goles por equipo,0.60829,0.56026,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gl_mas:2.5,Goles por equipo,0.15654,0.16954,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gl_menos:2.5,Goles por equipo,0.84346,0.83046,1,0
+BRA,2026-12-03,Bragantino,Fluminense,gv_mas:0.5,Goles por equipo,0.6891,0.65762,1,0
+BRA,2026-12-03,Bragantino,Fluminense,gv_menos:0.5,Goles por equipo,0.3109,0.34238,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gv_mas:1.5,Goles por equipo,0.32471,0.28013,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gv_menos:1.5,Goles por equipo,0.67529,0.71987,1,0
+BRA,2026-12-03,Bragantino,Fluminense,gv_mas:2.5,Goles por equipo,0.11205,0.08609,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gv_menos:2.5,Goles por equipo,0.88795,0.91391,1,0
+BRA,2026-12-03,Bragantino,Fluminense,gana_cero_1,Goles por equipo,0.22482,0.27351,0,0
+BRA,2026-12-03,Bragantino,Fluminense,gana_cero_2,Goles por equipo,0.17281,0.14172,0,0
+BRA,2026-12-03,Bragantino,Fluminense,par,Goles,0.51525,0.48543,0,0
+BRA,2026-12-03,Bragantino,Fluminense,impar,Goles,0.48475,0.51457,1,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:1-1,Marcador exacto,0.13348,0.13179,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:1-0,Marcador exacto,0.10189,0.12583,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:0-1,Marcador exacto,0.09032,0.07152,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:0-0,Marcador exacto,0.08608,0.06887,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:2-1,Marcador exacto,0.08386,0.11325,1,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:1-2,Marcador exacto,0.07498,0.0702,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:2-0,Marcador exacto,0.07332,0.08742,0,0
+BRA,2026-12-03,Bragantino,Fluminense,ms:0-2,Marcador exacto,0.05424,0.04106,0,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_1,1er tiempo,0.33004,0.36647,0,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_X,1er tiempo,0.44594,0.4228,1,0
+BRA,2026-12-03,Bragantino,Fluminense,1t_2,1er tiempo,0.22401,0.21074,0,0
+BRA,2026-12-03,Bragantino,Fluminense,2t_mas:0.5,2º tiempo,0.7656,0.76474,1,0
+BRA,2026-12-03,Bragantino,Fluminense,2t_menos:0.5,2º tiempo,0.2344,0.23526,0,0
+BRA,2026-12-03,Bragantino,Fluminense,2t_mas:1.5,2º tiempo,0.41391,0.4049,1,0
+BRA,2026-12-03,Bragantino,Fluminense,2t_menos:1.5,2º tiempo,0.58609,0.5951,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:1/1,Descanso/final,0.25363,0.29092,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:X/X,Descanso/final,0.16662,0.15308,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:2/2,Descanso/final,0.15967,0.13784,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:X/1,Descanso/final,0.14993,0.16634,1,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:X/2,Descanso/final,0.1294,0.10338,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:1/X,Descanso/final,0.05502,0.0603,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:2/X,Descanso/final,0.04446,0.04838,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:1/2,Descanso/final,0.02139,0.01524,0,0
+BRA,2026-12-03,Bragantino,Fluminense,htft:2/1,Descanso/final,0.01988,0.02452,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,goles_mas:1.5,Goles,0.73049,0.73377,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,goles_menos:1.5,Goles,0.26951,0.26623,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,goles_mas:2.5,Goles,0.47087,0.47351,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,goles_menos:2.5,Goles,0.52913,0.52649,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,goles_mas:3.5,Goles,0.23607,0.22583,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,goles_menos:3.5,Goles,0.76393,0.77417,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,btts_si,Ambos marcan,0.51625,0.51589,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,btts_no,Ambos marcan,0.48375,0.48411,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_mas:0.5,1er tiempo,0.69502,0.70444,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_menos:0.5,1er tiempo,0.30498,0.29556,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_mas:1.5,1er tiempo,0.31622,0.3161,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_menos:1.5,1er tiempo,0.68378,0.6839,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,tap_mas:8.5,Tiros a puerta,0.5538,0.54886,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,tap_menos:8.5,Tiros a puerta,0.4462,0.45114,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,tap_mas:9.5,Tiros a puerta,0.42082,0.41164,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,tap_menos:9.5,Tiros a puerta,0.57918,0.58836,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,tap_mas:10.5,Tiros a puerta,0.31206,0.30769,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,tap_menos:10.5,Tiros a puerta,0.68794,0.69231,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,cor_mas:9.5,Córners,0.57422,0.55856,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,cor_menos:9.5,Córners,0.42578,0.44144,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,cor_mas:10.5,Córners,0.46092,0.43798,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,cor_menos:10.5,Córners,0.53908,0.56202,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,cor_mas:11.5,Córners,0.35185,0.32155,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,cor_menos:11.5,Córners,0.64815,0.67845,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,ama_mas:4.5,Amarillas,0.55747,0.58278,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ama_menos:4.5,Amarillas,0.44253,0.41722,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,ama_mas:5.5,Amarillas,0.38989,0.41987,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ama_menos:5.5,Amarillas,0.61011,0.58013,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,ama_mas:6.5,Amarillas,0.24768,0.2755,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ama_menos:6.5,Amarillas,0.75232,0.7245,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_l:-1.5,Hándicap,0.22115,0.21854,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_v:+1.5,Hándicap,0.77885,0.78146,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_l:+1.5,Hándicap,0.89018,0.90132,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_v:-1.5,Hándicap,0.10982,0.09868,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_l:-2.5,Hándicap,0.08297,0.08278,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_v:+2.5,Hándicap,0.91703,0.91722,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_l:+2.5,Hándicap,0.96598,0.96291,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,hc_v:-2.5,Hándicap,0.03402,0.03709,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,dnb_1,Empate no válido,0.62894,0.65291,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,dnb_2,Empate no válido,0.37106,0.34709,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gl_mas:0.5,Goles por equipo,0.77149,0.7894,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,gl_menos:0.5,Goles por equipo,0.22851,0.2106,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gl_mas:1.5,Goles por equipo,0.43094,0.43974,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,gl_menos:1.5,Goles por equipo,0.56906,0.56026,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gl_mas:2.5,Goles por equipo,0.17926,0.16954,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gl_menos:2.5,Goles por equipo,0.82074,0.83046,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,gv_mas:0.5,Goles por equipo,0.66193,0.65762,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,gv_menos:0.5,Goles por equipo,0.33807,0.34238,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gv_mas:1.5,Goles por equipo,0.2957,0.28013,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gv_menos:1.5,Goles por equipo,0.7043,0.71987,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,gv_mas:2.5,Goles por equipo,0.09825,0.08609,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gv_menos:2.5,Goles por equipo,0.90175,0.91391,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,gana_cero_1,Goles por equipo,0.25611,0.27351,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,gana_cero_2,Goles por equipo,0.14655,0.14172,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,par,Goles,0.51052,0.48543,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,impar,Goles,0.48948,0.51457,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:1-1,Marcador exacto,0.12832,0.13179,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:1-0,Marcador exacto,0.11432,0.12583,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:2-1,Marcador exacto,0.09502,0.11325,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:2-0,Marcador exacto,0.08371,0.08742,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:0-0,Marcador exacto,0.08196,0.06887,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:0-1,Marcador exacto,0.07696,0.07152,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:1-2,Marcador exacto,0.0646,0.0702,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,ms:2-2,Marcador exacto,0.04951,0.05099,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_1,1er tiempo,0.34952,0.36647,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_X,1er tiempo,0.42835,0.4228,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,1t_2,1er tiempo,0.22214,0.21074,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,2t_mas:0.5,2º tiempo,0.76019,0.76474,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,2t_menos:0.5,2º tiempo,0.23981,0.23526,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,2t_mas:1.5,2º tiempo,0.40618,0.4049,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,2t_menos:1.5,2º tiempo,0.59382,0.5951,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:1/1,Descanso/final,0.27146,0.29092,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:X/X,Descanso/final,0.16392,0.15308,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:2/2,Descanso/final,0.15983,0.13784,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:X/1,Descanso/final,0.14175,0.16634,1,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:X/2,Descanso/final,0.12268,0.10338,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:1/X,Descanso/final,0.05689,0.0603,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:2/X,Descanso/final,0.04364,0.04838,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:1/2,Descanso/final,0.02117,0.01524,0,0
+BRA,2026-12-03,Bahia,Atletico-MG,htft:2/1,Descanso/final,0.01867,0.02452,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,goles_mas:1.5,Goles,0.74243,0.73377,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,goles_menos:1.5,Goles,0.25757,0.26623,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,goles_mas:2.5,Goles,0.48659,0.47351,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,goles_menos:2.5,Goles,0.51341,0.52649,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,goles_mas:3.5,Goles,0.2498,0.22583,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,goles_menos:3.5,Goles,0.7502,0.77417,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,btts_si,Ambos marcan,0.52844,0.51589,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,btts_no,Ambos marcan,0.47156,0.48411,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_mas:0.5,1er tiempo,0.69523,0.70444,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_menos:0.5,1er tiempo,0.30477,0.29556,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_mas:1.5,1er tiempo,0.31646,0.3161,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_menos:1.5,1er tiempo,0.68354,0.6839,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,tap_mas:8.5,Tiros a puerta,0.55762,0.54886,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,tap_menos:8.5,Tiros a puerta,0.44238,0.45114,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,tap_mas:9.5,Tiros a puerta,0.42472,0.41164,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,tap_menos:9.5,Tiros a puerta,0.57528,0.58836,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,tap_mas:10.5,Tiros a puerta,0.31565,0.30769,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,tap_menos:10.5,Tiros a puerta,0.68435,0.69231,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,cor_mas:9.5,Córners,0.55045,0.55856,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,cor_menos:9.5,Córners,0.44955,0.44144,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,cor_mas:10.5,Córners,0.43674,0.43798,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,cor_menos:10.5,Córners,0.56326,0.56202,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,cor_mas:11.5,Córners,0.32881,0.32155,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,cor_menos:11.5,Córners,0.67119,0.67845,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ama_mas:4.5,Amarillas,0.57965,0.58278,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ama_menos:4.5,Amarillas,0.42035,0.41722,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,ama_mas:5.5,Amarillas,0.41177,0.41987,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ama_menos:5.5,Amarillas,0.58823,0.58013,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,ama_mas:6.5,Amarillas,0.26567,0.2755,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ama_menos:6.5,Amarillas,0.73433,0.7245,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_l:-1.5,Hándicap,0.24033,0.21854,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_v:+1.5,Hándicap,0.75967,0.78146,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_l:+1.5,Hándicap,0.89087,0.90132,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_v:-1.5,Hándicap,0.10913,0.09868,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_l:-2.5,Hándicap,0.09417,0.08278,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_v:+2.5,Hándicap,0.90583,0.91722,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_l:+2.5,Hándicap,0.96472,0.96291,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,hc_v:-2.5,Hándicap,0.03528,0.03709,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,dnb_1,Empate no válido,0.64945,0.65291,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,dnb_2,Empate no válido,0.35055,0.34709,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gl_mas:0.5,Goles por equipo,0.79832,0.7894,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gl_menos:0.5,Goles por equipo,0.20168,0.2106,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gl_mas:1.5,Goles por equipo,0.47114,0.43974,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gl_menos:1.5,Goles por equipo,0.52886,0.56026,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gl_mas:2.5,Goles por equipo,0.20794,0.16954,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gl_menos:2.5,Goles por equipo,0.79206,0.83046,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gv_mas:0.5,Goles por equipo,0.67685,0.65762,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gv_menos:0.5,Goles por equipo,0.32315,0.34238,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gv_mas:1.5,Goles por equipo,0.31186,0.28013,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gv_menos:1.5,Goles por equipo,0.68814,0.71987,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gv_mas:2.5,Goles por equipo,0.10778,0.08609,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,gv_menos:2.5,Goles por equipo,0.89222,0.91391,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gana_cero_1,Goles por equipo,0.2535,0.27351,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,gana_cero_2,Goles por equipo,0.13203,0.14172,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,par,Goles,0.50795,0.48543,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,impar,Goles,0.49205,0.51457,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:1-1,Marcador exacto,0.12211,0.13179,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:1-0,Marcador exacto,0.10688,0.12583,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:2-1,Marcador exacto,0.10039,0.11325,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:2-0,Marcador exacto,0.0834,0.08742,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:0-0,Marcador exacto,0.06965,0.06887,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:0-1,Marcador exacto,0.06638,0.07152,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:1-2,Marcador exacto,0.06301,0.0702,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,ms:2-2,Marcador exacto,0.05312,0.05099,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_1,1er tiempo,0.3644,0.36647,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_X,1er tiempo,0.42622,0.4228,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,1t_2,1er tiempo,0.20938,0.21074,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,2t_mas:0.5,2º tiempo,0.7744,0.76474,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,2t_menos:0.5,2º tiempo,0.2256,0.23526,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,2t_mas:1.5,2º tiempo,0.42716,0.4049,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,2t_menos:1.5,2º tiempo,0.57284,0.5951,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:1/1,Descanso/final,0.27748,0.29092,1,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:X/X,Descanso/final,0.15312,0.15308,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:2/2,Descanso/final,0.14922,0.13784,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:X/1,Descanso/final,0.14278,0.16634,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:X/2,Descanso/final,0.13032,0.10338,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:1/X,Descanso/final,0.06095,0.0603,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:2/X,Descanso/final,0.04097,0.04838,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:1/2,Descanso/final,0.02597,0.01524,0,0
+BRA,2026-12-03,Santos,Botafogo RJ,htft:2/1,Descanso/final,0.01919,0.02452,0,0
+BRA,2026-12-03,Vasco,Vitoria,goles_mas:1.5,Goles,0.74394,0.73377,1,0
+BRA,2026-12-03,Vasco,Vitoria,goles_menos:1.5,Goles,0.25606,0.26623,0,0
+BRA,2026-12-03,Vasco,Vitoria,goles_mas:2.5,Goles,0.4888,0.47351,1,0
+BRA,2026-12-03,Vasco,Vitoria,goles_menos:2.5,Goles,0.5112,0.52649,0,0
+BRA,2026-12-03,Vasco,Vitoria,goles_mas:3.5,Goles,0.25179,0.22583,0,0
+BRA,2026-12-03,Vasco,Vitoria,goles_menos:3.5,Goles,0.74821,0.77417,1,0
+BRA,2026-12-03,Vasco,Vitoria,btts_si,Ambos marcan,0.51731,0.51589,0,0
+BRA,2026-12-03,Vasco,Vitoria,btts_no,Ambos marcan,0.48269,0.48411,1,0
+BRA,2026-12-03,Vasco,Vitoria,1t_mas:0.5,1er tiempo,0.67908,0.70444,1,0
+BRA,2026-12-03,Vasco,Vitoria,1t_menos:0.5,1er tiempo,0.32092,0.29556,0,0
+BRA,2026-12-03,Vasco,Vitoria,1t_mas:1.5,1er tiempo,0.29897,0.3161,1,0
+BRA,2026-12-03,Vasco,Vitoria,1t_menos:1.5,1er tiempo,0.70103,0.6839,0,0
+BRA,2026-12-03,Vasco,Vitoria,tap_mas:8.5,Tiros a puerta,0.55905,0.54886,1,0
+BRA,2026-12-03,Vasco,Vitoria,tap_menos:8.5,Tiros a puerta,0.44095,0.45114,0,0
+BRA,2026-12-03,Vasco,Vitoria,tap_mas:9.5,Tiros a puerta,0.42618,0.41164,1,0
+BRA,2026-12-03,Vasco,Vitoria,tap_menos:9.5,Tiros a puerta,0.57382,0.58836,0,0
+BRA,2026-12-03,Vasco,Vitoria,tap_mas:10.5,Tiros a puerta,0.31701,0.30769,1,0
+BRA,2026-12-03,Vasco,Vitoria,tap_menos:10.5,Tiros a puerta,0.68299,0.69231,0,0
+BRA,2026-12-03,Vasco,Vitoria,cor_mas:9.5,Córners,0.54272,0.55856,1,0
+BRA,2026-12-03,Vasco,Vitoria,cor_menos:9.5,Córners,0.45728,0.44144,0,0
+BRA,2026-12-03,Vasco,Vitoria,cor_mas:10.5,Córners,0.42908,0.43798,0,0
+BRA,2026-12-03,Vasco,Vitoria,cor_menos:10.5,Córners,0.57092,0.56202,1,0
+BRA,2026-12-03,Vasco,Vitoria,cor_mas:11.5,Córners,0.32168,0.32155,0,0
+BRA,2026-12-03,Vasco,Vitoria,cor_menos:11.5,Córners,0.67832,0.67845,1,0
+BRA,2026-12-03,Vasco,Vitoria,ama_mas:4.5,Amarillas,0.54161,0.58278,0,0
+BRA,2026-12-03,Vasco,Vitoria,ama_menos:4.5,Amarillas,0.45839,0.41722,1,0
+BRA,2026-12-03,Vasco,Vitoria,ama_mas:5.5,Amarillas,0.37508,0.41987,0,0
+BRA,2026-12-03,Vasco,Vitoria,ama_menos:5.5,Amarillas,0.62492,0.58013,1,0
+BRA,2026-12-03,Vasco,Vitoria,ama_mas:6.5,Amarillas,0.23615,0.2755,0,0
+BRA,2026-12-03,Vasco,Vitoria,ama_menos:6.5,Amarillas,0.76385,0.7245,1,0
+BRA,2026-12-03,Vasco,Vitoria,hc_l:-1.5,Hándicap,0.31221,0.21854,1,0
+BRA,2026-12-03,Vasco,Vitoria,hc_v:+1.5,Hándicap,0.68779,0.78146,0,0
+BRA,2026-12-03,Vasco,Vitoria,hc_l:+1.5,Hándicap,0.92891,0.90132,1,0
+BRA,2026-12-03,Vasco,Vitoria,hc_v:-1.5,Hándicap,0.07109,0.09868,0,0
+BRA,2026-12-03,Vasco,Vitoria,hc_l:-2.5,Hándicap,0.1399,0.08278,1,0
+BRA,2026-12-03,Vasco,Vitoria,hc_v:+2.5,Hándicap,0.8601,0.91722,0,0
+BRA,2026-12-03,Vasco,Vitoria,hc_l:+2.5,Hándicap,0.98083,0.96291,1,0
+BRA,2026-12-03,Vasco,Vitoria,hc_v:-2.5,Hándicap,0.01917,0.03709,0,0
+BRA,2026-12-03,Vasco,Vitoria,dnb_1,Empate no válido,0.73569,0.65291,1,0
+BRA,2026-12-03,Vasco,Vitoria,dnb_2,Empate no válido,0.26431,0.34709,0,0
+BRA,2026-12-03,Vasco,Vitoria,gl_mas:0.5,Goles por equipo,0.82861,0.7894,1,0
+BRA,2026-12-03,Vasco,Vitoria,gl_menos:0.5,Goles por equipo,0.17139,0.2106,0,0
+BRA,2026-12-03,Vasco,Vitoria,gl_mas:1.5,Goles por equipo,0.52463,0.43974,1,0
+BRA,2026-12-03,Vasco,Vitoria,gl_menos:1.5,Goles por equipo,0.47537,0.56026,0,0
+BRA,2026-12-03,Vasco,Vitoria,gl_mas:2.5,Goles por equipo,0.25683,0.16954,1,0
+BRA,2026-12-03,Vasco,Vitoria,gl_menos:2.5,Goles por equipo,0.74317,0.83046,0,0
+BRA,2026-12-03,Vasco,Vitoria,gv_mas:0.5,Goles por equipo,0.6208,0.65762,0,0
+BRA,2026-12-03,Vasco,Vitoria,gv_menos:0.5,Goles por equipo,0.3792,0.34238,1,0
+BRA,2026-12-03,Vasco,Vitoria,gv_mas:1.5,Goles por equipo,0.2525,0.28013,0,0
+BRA,2026-12-03,Vasco,Vitoria,gv_menos:1.5,Goles por equipo,0.7475,0.71987,1,0
+BRA,2026-12-03,Vasco,Vitoria,gv_mas:2.5,Goles por equipo,0.07468,0.08609,0,0
+BRA,2026-12-03,Vasco,Vitoria,gv_menos:2.5,Goles por equipo,0.92532,0.91391,1,0
+BRA,2026-12-03,Vasco,Vitoria,gana_cero_1,Goles por equipo,0.30951,0.27351,1,0
+BRA,2026-12-03,Vasco,Vitoria,gana_cero_2,Goles por equipo,0.1017,0.14172,0,0
+BRA,2026-12-03,Vasco,Vitoria,par,Goles,0.51089,0.48543,0,0
+BRA,2026-12-03,Vasco,Vitoria,impar,Goles,0.48911,0.51457,1,0
+BRA,2026-12-03,Vasco,Vitoria,ms:1-1,Marcador exacto,0.11629,0.13179,0,0
+BRA,2026-12-03,Vasco,Vitoria,ms:1-0,Marcador exacto,0.11213,0.12583,0,0
+BRA,2026-12-03,Vasco,Vitoria,ms:2-0,Marcador exacto,0.10101,0.08742,0,0
+BRA,2026-12-03,Vasco,Vitoria,ms:2-1,Marcador exacto,0.09914,0.11325,0,0
+BRA,2026-12-03,Vasco,Vitoria,ms:0-0,Marcador exacto,0.06969,0.06887,0,0
+BRA,2026-12-03,Vasco,Vitoria,ms:3-0,Marcador exacto,0.0586,0.04371,1,0
+BRA,2026-12-03,Vasco,Vitoria,ms:0-1,Marcador exacto,0.05829,0.07152,0,0
+BRA,2026-12-03,Vasco,Vitoria,ms:3-1,Marcador exacto,0.05752,0.03907,0,0
+BRA,2026-12-03,Vasco,Vitoria,1t_1,1er tiempo,0.34521,0.36647,1,0
+BRA,2026-12-03,Vasco,Vitoria,1t_X,1er tiempo,0.45471,0.4228,0,0
+BRA,2026-12-03,Vasco,Vitoria,1t_2,1er tiempo,0.20008,0.21074,0,0
+BRA,2026-12-03,Vasco,Vitoria,2t_mas:0.5,2º tiempo,0.78558,0.76474,1,0
+BRA,2026-12-03,Vasco,Vitoria,2t_menos:0.5,2º tiempo,0.21442,0.23526,0,0
+BRA,2026-12-03,Vasco,Vitoria,2t_mas:1.5,2º tiempo,0.44532,0.4049,0,0
+BRA,2026-12-03,Vasco,Vitoria,2t_menos:1.5,2º tiempo,0.55468,0.5951,1,0
+BRA,2026-12-03,Vasco,Vitoria,htft:1/1,Descanso/final,0.2938,0.29092,1,0
+BRA,2026-12-03,Vasco,Vitoria,htft:X/1,Descanso/final,0.22187,0.16634,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:X/X,Descanso/final,0.14654,0.15308,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:2/2,Descanso/final,0.11327,0.13784,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:X/2,Descanso/final,0.0863,0.10338,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:2/X,Descanso/final,0.05037,0.04838,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:1/X,Descanso/final,0.03925,0.0603,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:2/1,Descanso/final,0.03644,0.02452,0,0
+BRA,2026-12-03,Vasco,Vitoria,htft:1/2,Descanso/final,0.01215,0.01524,0,0

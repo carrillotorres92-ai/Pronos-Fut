@@ -12839,715 +12839,1351 @@ N1,2026-11-22 00:00:00,Go Ahead Eagles,For Sittard,htft:2/X,Descanso/final,0.069
 N1,2026-11-22 00:00:00,Go Ahead Eagles,For Sittard,htft:2/1,Descanso/final,0.05233,0.03021,0,0
 N1,2026-11-22 00:00:00,Go Ahead Eagles,For Sittard,htft:1/X,Descanso/final,0.03639,0.0575,0,0
 N1,2026-11-22 00:00:00,Go Ahead Eagles,For Sittard,htft:1/2,Descanso/final,0.013,0.02339,0,0
-N1,2026-11-27,Groningen,Willem II,goles_mas:1.5,Goles,0.84545,0.84831,1,1
-N1,2026-11-27,Groningen,Willem II,goles_menos:1.5,Goles,0.15455,0.15169,0,1
-N1,2026-11-27,Groningen,Willem II,goles_mas:2.5,Goles,0.63855,0.61739,0,1
-N1,2026-11-27,Groningen,Willem II,goles_menos:2.5,Goles,0.36145,0.38261,1,1
-N1,2026-11-27,Groningen,Willem II,goles_mas:3.5,Goles,0.41743,0.41256,0,1
-N1,2026-11-27,Groningen,Willem II,goles_menos:3.5,Goles,0.58257,0.58744,1,1
-N1,2026-11-27,Groningen,Willem II,btts_si,Ambos marcan,0.53201,0.5971,1,1
-N1,2026-11-27,Groningen,Willem II,btts_no,Ambos marcan,0.46799,0.4029,0,1
-N1,2026-11-27,Groningen,Willem II,1t_mas:0.5,1er tiempo,0.76088,0.77005,1,1
-N1,2026-11-27,Groningen,Willem II,1t_menos:0.5,1er tiempo,0.23912,0.22995,0,1
-N1,2026-11-27,Groningen,Willem II,1t_mas:1.5,1er tiempo,0.41022,0.41739,0,1
-N1,2026-11-27,Groningen,Willem II,1t_menos:1.5,1er tiempo,0.58978,0.58261,1,1
-N1,2026-11-27,Groningen,Willem II,tap_mas:9.5,Tiros a puerta,0.53533,0.53237,1,1
-N1,2026-11-27,Groningen,Willem II,tap_menos:9.5,Tiros a puerta,0.46467,0.46763,0,1
-N1,2026-11-27,Groningen,Willem II,tap_mas:10.5,Tiros a puerta,0.41853,0.41449,1,1
-N1,2026-11-27,Groningen,Willem II,tap_menos:10.5,Tiros a puerta,0.58147,0.58551,0,1
-N1,2026-11-27,Groningen,Willem II,tap_mas:11.5,Tiros a puerta,0.32134,0.32271,1,1
-N1,2026-11-27,Groningen,Willem II,tap_menos:11.5,Tiros a puerta,0.67866,0.67729,0,1
-N1,2026-11-27,Groningen,Willem II,cor_mas:9.5,Córners,0.56607,0.56135,0,1
-N1,2026-11-27,Groningen,Willem II,cor_menos:9.5,Córners,0.43393,0.43865,1,1
-N1,2026-11-27,Groningen,Willem II,cor_mas:10.5,Córners,0.46107,0.457,0,1
-N1,2026-11-27,Groningen,Willem II,cor_menos:10.5,Córners,0.53893,0.543,1,1
-N1,2026-11-27,Groningen,Willem II,cor_mas:11.5,Córners,0.35279,0.343,0,1
-N1,2026-11-27,Groningen,Willem II,cor_menos:11.5,Córners,0.64721,0.657,1,1
-N1,2026-11-27,Groningen,Willem II,ama_mas:2.5,Amarillas,0.56413,0.59034,1,1
-N1,2026-11-27,Groningen,Willem II,ama_menos:2.5,Amarillas,0.43587,0.40966,0,1
-N1,2026-11-27,Groningen,Willem II,ama_mas:3.5,Amarillas,0.34022,0.36522,0,1
-N1,2026-11-27,Groningen,Willem II,ama_menos:3.5,Amarillas,0.65978,0.63478,1,1
-N1,2026-11-27,Groningen,Willem II,ama_mas:4.5,Amarillas,0.18698,0.21256,0,1
-N1,2026-11-27,Groningen,Willem II,ama_menos:4.5,Amarillas,0.81302,0.78744,1,1
-N1,2026-11-27,Groningen,Willem II,hc_l:-1.5,Hándicap,0.48735,0.26184,0,1
-N1,2026-11-27,Groningen,Willem II,hc_v:+1.5,Hándicap,0.51265,0.73816,1,1
-N1,2026-11-27,Groningen,Willem II,hc_l:+1.5,Hándicap,0.96495,0.82899,1,1
-N1,2026-11-27,Groningen,Willem II,hc_v:-1.5,Hándicap,0.03505,0.17101,0,1
-N1,2026-11-27,Groningen,Willem II,hc_l:-2.5,Hándicap,0.28081,0.13816,0,1
-N1,2026-11-27,Groningen,Willem II,hc_v:+2.5,Hándicap,0.71919,0.86184,1,1
-N1,2026-11-27,Groningen,Willem II,hc_l:+2.5,Hándicap,0.99179,0.91691,1,1
-N1,2026-11-27,Groningen,Willem II,hc_v:-2.5,Hándicap,0.00821,0.08309,0,1
-N1,2026-11-27,Groningen,Willem II,gl_mas:0.5,Goles por equipo,0.90903,0.82609,1,1
-N1,2026-11-27,Groningen,Willem II,gl_menos:0.5,Goles por equipo,0.09097,0.17391,0,1
-N1,2026-11-27,Groningen,Willem II,gl_mas:1.5,Goles por equipo,0.69138,0.50531,0,1
-N1,2026-11-27,Groningen,Willem II,gl_menos:1.5,Goles por equipo,0.30862,0.49469,1,1
-N1,2026-11-27,Groningen,Willem II,gl_mas:2.5,Goles por equipo,0.43209,0.24734,0,1
-N1,2026-11-27,Groningen,Willem II,gl_menos:2.5,Goles por equipo,0.56791,0.75266,1,1
-N1,2026-11-27,Groningen,Willem II,gv_mas:0.5,Goles por equipo,0.5811,0.7343,1,1
-N1,2026-11-27,Groningen,Willem II,gv_menos:0.5,Goles por equipo,0.4189,0.2657,0,1
-N1,2026-11-27,Groningen,Willem II,gv_mas:1.5,Goles por equipo,0.2163,0.43092,0,1
-N1,2026-11-27,Groningen,Willem II,gv_menos:1.5,Goles por equipo,0.7837,0.56908,1,1
-N1,2026-11-27,Groningen,Willem II,gv_mas:2.5,Goles por equipo,0.05767,0.17585,0,1
-N1,2026-11-27,Groningen,Willem II,gv_menos:2.5,Goles por equipo,0.94233,0.82415,1,1
-N1,2026-11-27,Groningen,Willem II,gana_cero_1,Goles por equipo,0.37438,0.22899,0,1
-N1,2026-11-27,Groningen,Willem II,gana_cero_2,Goles por equipo,0.04644,0.1372,0,1
-N1,2026-11-27,Groningen,Willem II,par,Goles,0.5157,0.53237,1,1
-N1,2026-11-27,Groningen,Willem II,impar,Goles,0.4843,0.46763,0,1
-N1,2026-11-27,Groningen,Willem II,ms:2-0,Marcador exacto,0.10825,0.06667,0,1
-N1,2026-11-27,Groningen,Willem II,ms:2-1,Marcador exacto,0.09332,0.0657,0,1
-N1,2026-11-27,Groningen,Willem II,ms:3-0,Marcador exacto,0.08761,0.04348,0,1
-N1,2026-11-27,Groningen,Willem II,ms:1-1,Marcador exacto,0.08717,0.11208,1,1
-N1,2026-11-27,Groningen,Willem II,ms:1-0,Marcador exacto,0.08397,0.07536,0,1
-N1,2026-11-27,Groningen,Willem II,ms:3-1,Marcador exacto,0.07552,0.04251,0,1
-N1,2026-11-27,Groningen,Willem II,ms:4-0,Marcador exacto,0.05318,0.02319,0,1
-N1,2026-11-27,Groningen,Willem II,ms:4-1,Marcador exacto,0.04584,0.02705,0,1
-N1,2026-11-27,Groningen,Willem II,1t_1,1er tiempo,0.53064,0.36329,0,1
-N1,2026-11-27,Groningen,Willem II,1t_X,1er tiempo,0.34966,0.36715,0,1
-N1,2026-11-27,Groningen,Willem II,1t_2,1er tiempo,0.11969,0.26957,1,1
-N1,2026-11-27,Groningen,Willem II,2t_mas:0.5,2º tiempo,0.85238,0.85217,1,1
-N1,2026-11-27,Groningen,Willem II,2t_menos:0.5,2º tiempo,0.14762,0.14783,0,1
-N1,2026-11-27,Groningen,Willem II,2t_mas:1.5,2º tiempo,0.56271,0.55749,0,1
-N1,2026-11-27,Groningen,Willem II,2t_menos:1.5,2º tiempo,0.43729,0.44251,1,1
-N1,2026-11-27,Groningen,Willem II,htft:1/1,Descanso/final,0.48248,0.28309,0,1
-N1,2026-11-27,Groningen,Willem II,htft:X/1,Descanso/final,0.20451,0.11787,0,1
-N1,2026-11-27,Groningen,Willem II,htft:X/X,Descanso/final,0.09646,0.14396,0,1
-N1,2026-11-27,Groningen,Willem II,htft:2/2,Descanso/final,0.05531,0.18647,0,1
-N1,2026-11-27,Groningen,Willem II,htft:X/2,Descanso/final,0.04869,0.10531,0,1
-N1,2026-11-27,Groningen,Willem II,htft:1/X,Descanso/final,0.03796,0.057,0,1
-N1,2026-11-27,Groningen,Willem II,htft:2/X,Descanso/final,0.03245,0.05314,1,1
-N1,2026-11-27,Groningen,Willem II,htft:2/1,Descanso/final,0.03193,0.02995,0,1
-N1,2026-11-27,Groningen,Willem II,htft:1/2,Descanso/final,0.01021,0.02319,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,goles_mas:1.5,Goles,0.8654,0.84831,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,goles_menos:1.5,Goles,0.1346,0.15169,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,goles_mas:2.5,Goles,0.67061,0.61739,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,goles_menos:2.5,Goles,0.32939,0.38261,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,goles_mas:3.5,Goles,0.45347,0.41256,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,goles_menos:3.5,Goles,0.54653,0.58744,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,btts_si,Ambos marcan,0.66793,0.5971,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,btts_no,Ambos marcan,0.33207,0.4029,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_mas:0.5,1er tiempo,0.76833,0.77005,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_menos:0.5,1er tiempo,0.23167,0.22995,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_mas:1.5,1er tiempo,0.42074,0.41739,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_menos:1.5,1er tiempo,0.57926,0.58261,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,tap_mas:9.5,Tiros a puerta,0.56005,0.53237,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,tap_menos:9.5,Tiros a puerta,0.43995,0.46763,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,tap_mas:10.5,Tiros a puerta,0.44378,0.41449,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,tap_menos:10.5,Tiros a puerta,0.55622,0.58551,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,tap_mas:11.5,Tiros a puerta,0.34513,0.32271,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,tap_menos:11.5,Tiros a puerta,0.65487,0.67729,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,cor_mas:9.5,Córners,0.54762,0.56135,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,cor_menos:9.5,Córners,0.45238,0.43865,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,cor_mas:10.5,Córners,0.44253,0.457,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,cor_menos:10.5,Córners,0.55747,0.543,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,cor_mas:11.5,Córners,0.33537,0.343,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,cor_menos:11.5,Córners,0.66463,0.657,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ama_mas:2.5,Amarillas,0.64167,0.59034,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ama_menos:2.5,Amarillas,0.35833,0.40966,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ama_mas:3.5,Amarillas,0.4235,0.36522,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ama_menos:3.5,Amarillas,0.5765,0.63478,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ama_mas:4.5,Amarillas,0.25453,0.21256,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ama_menos:4.5,Amarillas,0.74547,0.78744,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_l:-1.5,Hándicap,0.29955,0.26184,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_v:+1.5,Hándicap,0.70045,0.73816,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_l:+1.5,Hándicap,0.88488,0.82899,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_v:-1.5,Hándicap,0.11512,0.17101,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_l:-2.5,Hándicap,0.14398,0.13816,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_v:+2.5,Hándicap,0.85602,0.86184,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_l:+2.5,Hándicap,0.95839,0.91691,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,hc_v:-2.5,Hándicap,0.04161,0.08309,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gl_mas:0.5,Goles por equipo,0.87098,0.82609,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gl_menos:0.5,Goles por equipo,0.12902,0.17391,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gl_mas:1.5,Goles por equipo,0.60419,0.50531,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gl_menos:1.5,Goles por equipo,0.39581,0.49469,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gl_mas:2.5,Goles por equipo,0.3312,0.24734,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gl_menos:2.5,Goles por equipo,0.6688,0.75266,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gv_mas:0.5,Goles por equipo,0.75904,0.7343,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gv_menos:0.5,Goles por equipo,0.24096,0.2657,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gv_mas:1.5,Goles por equipo,0.4132,0.43092,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gv_menos:1.5,Goles por equipo,0.5868,0.56908,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gv_mas:2.5,Goles por equipo,0.16968,0.17585,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gv_menos:2.5,Goles por equipo,0.83032,0.82415,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gana_cero_1,Goles por equipo,0.20144,0.22899,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,gana_cero_2,Goles por equipo,0.08951,0.1372,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,par,Goles,0.52026,0.53237,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,impar,Goles,0.47974,0.46763,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:1-1,Marcador exacto,0.10237,0.11208,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:2-1,Marcador exacto,0.0938,0.0657,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:2-2,Marcador exacto,0.06959,0.08696,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:2-0,Marcador exacto,0.06493,0.06667,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:3-1,Marcador exacto,0.06284,0.04251,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:1-2,Marcador exacto,0.06167,0.07246,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:1-0,Marcador exacto,0.05831,0.07536,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,ms:3-2,Marcador exacto,0.04538,0.02319,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_1,1er tiempo,0.34698,0.36329,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_X,1er tiempo,0.37385,0.36715,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,1t_2,1er tiempo,0.27917,0.26957,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,2t_mas:0.5,2º tiempo,0.85733,0.85217,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,2t_menos:0.5,2º tiempo,0.14267,0.14783,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,2t_mas:1.5,2º tiempo,0.57241,0.55749,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,2t_menos:1.5,2º tiempo,0.42759,0.44251,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:1/1,Descanso/final,0.28529,0.28309,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:X/1,Descanso/final,0.17502,0.11787,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:2/2,Descanso/final,0.17087,0.18647,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:X/X,Descanso/final,0.11119,0.14396,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:X/2,Descanso/final,0.08764,0.10531,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:2/X,Descanso/final,0.06122,0.05314,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:2/1,Descanso/final,0.04709,0.02995,0,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:1/X,Descanso/final,0.04344,0.057,1,1
-N1,2026-11-28,Cambuur,Sparta Rotterdam,htft:1/2,Descanso/final,0.01824,0.02319,0,1
-N1,2026-11-28,Excelsior,Telstar,goles_mas:1.5,Goles,0.79556,0.84831,0,1
-N1,2026-11-28,Excelsior,Telstar,goles_menos:1.5,Goles,0.20444,0.15169,1,1
-N1,2026-11-28,Excelsior,Telstar,goles_mas:2.5,Goles,0.55751,0.61739,0,1
-N1,2026-11-28,Excelsior,Telstar,goles_menos:2.5,Goles,0.44249,0.38261,1,1
-N1,2026-11-28,Excelsior,Telstar,goles_mas:3.5,Goles,0.33374,0.41256,0,1
-N1,2026-11-28,Excelsior,Telstar,goles_menos:3.5,Goles,0.66626,0.58744,1,1
-N1,2026-11-28,Excelsior,Telstar,btts_si,Ambos marcan,0.59515,0.5971,0,1
-N1,2026-11-28,Excelsior,Telstar,btts_no,Ambos marcan,0.40485,0.4029,1,1
-N1,2026-11-28,Excelsior,Telstar,1t_mas:0.5,1er tiempo,0.7655,0.77005,0,1
-N1,2026-11-28,Excelsior,Telstar,1t_menos:0.5,1er tiempo,0.2345,0.22995,1,1
-N1,2026-11-28,Excelsior,Telstar,1t_mas:1.5,1er tiempo,0.41667,0.41739,0,1
-N1,2026-11-28,Excelsior,Telstar,1t_menos:1.5,1er tiempo,0.58333,0.58261,1,1
-N1,2026-11-28,Excelsior,Telstar,tap_mas:9.5,Tiros a puerta,0.53169,0.53237,0,1
-N1,2026-11-28,Excelsior,Telstar,tap_menos:9.5,Tiros a puerta,0.46831,0.46763,1,1
-N1,2026-11-28,Excelsior,Telstar,tap_mas:10.5,Tiros a puerta,0.41491,0.41449,0,1
-N1,2026-11-28,Excelsior,Telstar,tap_menos:10.5,Tiros a puerta,0.58509,0.58551,1,1
-N1,2026-11-28,Excelsior,Telstar,tap_mas:11.5,Tiros a puerta,0.31801,0.32271,0,1
-N1,2026-11-28,Excelsior,Telstar,tap_menos:11.5,Tiros a puerta,0.68199,0.67729,1,1
-N1,2026-11-28,Excelsior,Telstar,cor_mas:9.5,Córners,0.54681,0.56135,1,1
-N1,2026-11-28,Excelsior,Telstar,cor_menos:9.5,Córners,0.45319,0.43865,0,1
-N1,2026-11-28,Excelsior,Telstar,cor_mas:10.5,Córners,0.44172,0.457,1,1
-N1,2026-11-28,Excelsior,Telstar,cor_menos:10.5,Córners,0.55828,0.543,0,1
-N1,2026-11-28,Excelsior,Telstar,cor_mas:11.5,Córners,0.33462,0.343,1,1
-N1,2026-11-28,Excelsior,Telstar,cor_menos:11.5,Córners,0.66538,0.657,0,1
-N1,2026-11-28,Excelsior,Telstar,ama_mas:2.5,Amarillas,0.55902,0.59034,0,1
-N1,2026-11-28,Excelsior,Telstar,ama_menos:2.5,Amarillas,0.44098,0.40966,1,1
-N1,2026-11-28,Excelsior,Telstar,ama_mas:3.5,Amarillas,0.33554,0.36522,0,1
-N1,2026-11-28,Excelsior,Telstar,ama_menos:3.5,Amarillas,0.66446,0.63478,1,1
-N1,2026-11-28,Excelsior,Telstar,ama_mas:4.5,Amarillas,0.18376,0.21256,0,1
-N1,2026-11-28,Excelsior,Telstar,ama_menos:4.5,Amarillas,0.81624,0.78744,1,1
-N1,2026-11-28,Excelsior,Telstar,hc_l:-1.5,Hándicap,0.20844,0.26184,0,1
-N1,2026-11-28,Excelsior,Telstar,hc_v:+1.5,Hándicap,0.79156,0.73816,1,1
-N1,2026-11-28,Excelsior,Telstar,hc_l:+1.5,Hándicap,0.85258,0.82899,1,1
-N1,2026-11-28,Excelsior,Telstar,hc_v:-1.5,Hándicap,0.14742,0.17101,0,1
-N1,2026-11-28,Excelsior,Telstar,hc_l:-2.5,Hándicap,0.08203,0.13816,0,1
-N1,2026-11-28,Excelsior,Telstar,hc_v:+2.5,Hándicap,0.91797,0.86184,1,1
-N1,2026-11-28,Excelsior,Telstar,hc_l:+2.5,Hándicap,0.94678,0.91691,1,1
-N1,2026-11-28,Excelsior,Telstar,hc_v:-2.5,Hándicap,0.05322,0.08309,0,1
-N1,2026-11-28,Excelsior,Telstar,dnb_1,Empate no válido,0.56723,0.57772,1,1
-N1,2026-11-28,Excelsior,Telstar,dnb_2,Empate no válido,0.43277,0.42228,0,1
-N1,2026-11-28,Excelsior,Telstar,gl_mas:0.5,Goles por equipo,0.79124,0.82609,1,1
-N1,2026-11-28,Excelsior,Telstar,gl_menos:0.5,Goles por equipo,0.20876,0.17391,0,1
-N1,2026-11-28,Excelsior,Telstar,gl_mas:1.5,Goles por equipo,0.46266,0.50531,0,1
-N1,2026-11-28,Excelsior,Telstar,gl_menos:1.5,Goles por equipo,0.53734,0.49469,1,1
-N1,2026-11-28,Excelsior,Telstar,gl_mas:2.5,Goles por equipo,0.20492,0.24734,0,1
-N1,2026-11-28,Excelsior,Telstar,gl_menos:2.5,Goles por equipo,0.79508,0.75266,1,1
-N1,2026-11-28,Excelsior,Telstar,gv_mas:0.5,Goles por equipo,0.74172,0.7343,0,1
-N1,2026-11-28,Excelsior,Telstar,gv_menos:0.5,Goles por equipo,0.25828,0.2657,1,1
-N1,2026-11-28,Excelsior,Telstar,gv_mas:1.5,Goles por equipo,0.39097,0.43092,0,1
-N1,2026-11-28,Excelsior,Telstar,gv_menos:1.5,Goles por equipo,0.60903,0.56908,1,1
-N1,2026-11-28,Excelsior,Telstar,gv_mas:2.5,Goles por equipo,0.15562,0.17585,0,1
-N1,2026-11-28,Excelsior,Telstar,gv_menos:2.5,Goles por equipo,0.84438,0.82415,1,1
-N1,2026-11-28,Excelsior,Telstar,gana_cero_1,Goles por equipo,0.19521,0.22899,1,1
-N1,2026-11-28,Excelsior,Telstar,gana_cero_2,Goles por equipo,0.14568,0.1372,0,1
-N1,2026-11-28,Excelsior,Telstar,par,Goles,0.52037,0.53237,0,1
-N1,2026-11-28,Excelsior,Telstar,impar,Goles,0.47963,0.46763,1,1
-N1,2026-11-28,Excelsior,Telstar,ms:1-1,Marcador exacto,0.12482,0.11208,0,1
-N1,2026-11-28,Excelsior,Telstar,ms:2-1,Marcador exacto,0.09113,0.0657,0,1
-N1,2026-11-28,Excelsior,Telstar,ms:1-0,Marcador exacto,0.07795,0.07536,1,1
-N1,2026-11-28,Excelsior,Telstar,ms:1-2,Marcador exacto,0.07493,0.07246,0,1
-N1,2026-11-28,Excelsior,Telstar,ms:2-0,Marcador exacto,0.06575,0.06667,0,1
-N1,2026-11-28,Excelsior,Telstar,ms:0-1,Marcador exacto,0.0634,0.03961,0,1
-N1,2026-11-28,Excelsior,Telstar,ms:0-0,Marcador exacto,0.06307,0.03671,0,1
-N1,2026-11-28,Excelsior,Telstar,ms:2-2,Marcador exacto,0.06195,0.08696,0,1
-N1,2026-11-28,Excelsior,Telstar,1t_1,1er tiempo,0.38784,0.36329,0,1
-N1,2026-11-28,Excelsior,Telstar,1t_X,1er tiempo,0.37468,0.36715,1,1
-N1,2026-11-28,Excelsior,Telstar,1t_2,1er tiempo,0.23748,0.26957,0,1
-N1,2026-11-28,Excelsior,Telstar,2t_mas:0.5,2º tiempo,0.82147,0.85217,1,1
-N1,2026-11-28,Excelsior,Telstar,2t_menos:0.5,2º tiempo,0.17853,0.14783,0,1
-N1,2026-11-28,Excelsior,Telstar,2t_mas:1.5,2º tiempo,0.51049,0.55749,0,1
-N1,2026-11-28,Excelsior,Telstar,2t_menos:1.5,2º tiempo,0.48951,0.44251,1,1
-N1,2026-11-28,Excelsior,Telstar,htft:1/1,Descanso/final,0.28681,0.28309,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:2/2,Descanso/final,0.18264,0.18647,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:X/X,Descanso/final,0.13771,0.14396,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:X/2,Descanso/final,0.13049,0.10531,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:X/1,Descanso/final,0.10648,0.11787,1,1
-N1,2026-11-28,Excelsior,Telstar,htft:1/X,Descanso/final,0.06917,0.057,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:2/X,Descanso/final,0.03945,0.05314,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:1/2,Descanso/final,0.03186,0.02319,0,1
-N1,2026-11-28,Excelsior,Telstar,htft:2/1,Descanso/final,0.01539,0.02995,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,goles_mas:1.5,Goles,0.91127,0.84831,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,goles_menos:1.5,Goles,0.08873,0.15169,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,goles_mas:2.5,Goles,0.7594,0.61739,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,goles_menos:2.5,Goles,0.2406,0.38261,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,goles_mas:3.5,Goles,0.56318,0.41256,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,goles_menos:3.5,Goles,0.43682,0.58744,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,btts_si,Ambos marcan,0.64593,0.5971,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,btts_no,Ambos marcan,0.35407,0.4029,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_mas:0.5,1er tiempo,0.80409,0.77005,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_menos:0.5,1er tiempo,0.19591,0.22995,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_mas:1.5,1er tiempo,0.48055,0.41739,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_menos:1.5,1er tiempo,0.51945,0.58261,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,tap_mas:9.5,Tiros a puerta,0.58615,0.53237,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,tap_menos:9.5,Tiros a puerta,0.41385,0.46763,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,tap_mas:10.5,Tiros a puerta,0.47174,0.41449,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,tap_menos:10.5,Tiros a puerta,0.52826,0.58551,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,tap_mas:11.5,Tiros a puerta,0.37275,0.32271,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,tap_menos:11.5,Tiros a puerta,0.62725,0.67729,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,cor_mas:9.5,Córners,0.5884,0.56135,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,cor_menos:9.5,Córners,0.4116,0.43865,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,cor_mas:10.5,Córners,0.48431,0.457,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,cor_menos:10.5,Córners,0.51569,0.543,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,cor_mas:11.5,Córners,0.37537,0.343,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,cor_menos:11.5,Córners,0.62463,0.657,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ama_mas:2.5,Amarillas,0.56698,0.59034,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ama_menos:2.5,Amarillas,0.43302,0.40966,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ama_mas:3.5,Amarillas,0.34288,0.36522,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ama_menos:3.5,Amarillas,0.65712,0.63478,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ama_mas:4.5,Amarillas,0.18883,0.21256,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ama_menos:4.5,Amarillas,0.81117,0.78744,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_l:-1.5,Hándicap,0.55211,0.26184,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_v:+1.5,Hándicap,0.44789,0.73816,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_l:+1.5,Hándicap,0.96352,0.82899,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_v:-1.5,Hándicap,0.03648,0.17101,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_l:-2.5,Hándicap,0.34383,0.13816,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_v:+2.5,Hándicap,0.65617,0.86184,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_l:+2.5,Hándicap,0.98948,0.91691,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,hc_v:-2.5,Hándicap,0.01052,0.08309,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,dnb_1,Empate no válido,0.88521,0.57772,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,dnb_2,Empate no válido,0.11479,0.42228,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gl_mas:0.5,Goles por equipo,0.9506,0.82609,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gl_menos:0.5,Goles por equipo,0.0494,0.17391,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gl_mas:1.5,Goles por equipo,0.79835,0.50531,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gl_menos:1.5,Goles por equipo,0.20165,0.49469,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gl_mas:2.5,Goles por equipo,0.56364,0.24734,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gl_menos:2.5,Goles por equipo,0.43636,0.75266,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gv_mas:0.5,Goles por equipo,0.66794,0.7343,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gv_menos:0.5,Goles por equipo,0.33206,0.2657,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gv_mas:1.5,Goles por equipo,0.29793,0.43092,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gv_menos:1.5,Goles por equipo,0.70207,0.56908,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gv_mas:2.5,Goles por equipo,0.09711,0.17585,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gv_menos:2.5,Goles por equipo,0.90289,0.82415,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gana_cero_1,Goles por equipo,0.31159,0.22899,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,gana_cero_2,Goles por equipo,0.02893,0.1372,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,par,Goles,0.50313,0.53237,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,impar,Goles,0.49687,0.46763,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:2-1,Marcador exacto,0.09057,0.0657,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:3-1,Marcador exacto,0.0857,0.04251,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:2-0,Marcador exacto,0.07911,0.06667,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:3-0,Marcador exacto,0.07485,0.04348,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:4-1,Marcador exacto,0.06081,0.02705,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:1-1,Marcador exacto,0.05823,0.11208,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:4-0,Marcador exacto,0.05311,0.02319,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,ms:1-0,Marcador exacto,0.05143,0.07536,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_1,1er tiempo,0.60589,0.36329,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_X,1er tiempo,0.26762,0.36715,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,1t_2,1er tiempo,0.12649,0.26957,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,2t_mas:0.5,2º tiempo,0.85987,0.85217,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,2t_menos:0.5,2º tiempo,0.14013,0.14783,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,2t_mas:1.5,2º tiempo,0.57757,0.55749,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,2t_menos:1.5,2º tiempo,0.42243,0.44251,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:1/1,Descanso/final,0.54612,0.28309,1,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:X/1,Descanso/final,0.14762,0.11787,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:X/X,Descanso/final,0.07367,0.14396,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:2/2,Descanso/final,0.06465,0.18647,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:X/2,Descanso/final,0.04633,0.10531,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:1/X,Descanso/final,0.04485,0.057,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:2/X,Descanso/final,0.03167,0.05314,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:2/1,Descanso/final,0.03017,0.02995,0,1
-N1,2026-11-28,PSV Eindhoven,Go Ahead Eagles,htft:1/2,Descanso/final,0.01491,0.02319,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,goles_mas:1.5,Goles,0.85215,0.84831,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,goles_menos:1.5,Goles,0.14785,0.15169,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,goles_mas:2.5,Goles,0.64833,0.61739,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,goles_menos:2.5,Goles,0.35167,0.38261,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,goles_mas:3.5,Goles,0.42824,0.41256,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,goles_menos:3.5,Goles,0.57176,0.58744,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,btts_si,Ambos marcan,0.61607,0.5971,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,btts_no,Ambos marcan,0.38393,0.4029,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_mas:0.5,1er tiempo,0.76801,0.77005,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_menos:0.5,1er tiempo,0.23199,0.22995,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_mas:1.5,1er tiempo,0.42028,0.41739,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_menos:1.5,1er tiempo,0.57972,0.58261,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,tap_mas:9.5,Tiros a puerta,0.52032,0.53237,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,tap_menos:9.5,Tiros a puerta,0.47968,0.46763,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,tap_mas:10.5,Tiros a puerta,0.40375,0.41449,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,tap_menos:10.5,Tiros a puerta,0.59625,0.58551,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,tap_mas:11.5,Tiros a puerta,0.3079,0.32271,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,tap_menos:11.5,Tiros a puerta,0.6921,0.67729,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,cor_mas:9.5,Córners,0.55439,0.56135,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,cor_menos:9.5,Córners,0.44561,0.43865,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,cor_mas:10.5,Córners,0.44926,0.457,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,cor_menos:10.5,Córners,0.55074,0.543,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,cor_mas:11.5,Córners,0.34163,0.343,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,cor_menos:11.5,Córners,0.65837,0.657,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ama_mas:2.5,Amarillas,0.59319,0.59034,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ama_menos:2.5,Amarillas,0.40681,0.40966,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ama_mas:3.5,Amarillas,0.36863,0.36522,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ama_menos:3.5,Amarillas,0.63137,0.63478,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ama_mas:4.5,Amarillas,0.20782,0.21256,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ama_menos:4.5,Amarillas,0.79218,0.78744,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_l:-1.5,Hándicap,0.07916,0.26184,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_v:+1.5,Hándicap,0.92084,0.73816,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_l:+1.5,Hándicap,0.65176,0.82899,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_v:-1.5,Hándicap,0.34824,0.17101,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_l:-2.5,Hándicap,0.02398,0.13816,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_v:+2.5,Hándicap,0.97602,0.86184,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_l:+2.5,Hándicap,0.81905,0.91691,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,hc_v:-2.5,Hándicap,0.18095,0.08309,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gl_mas:0.5,Goles por equipo,0.70226,0.82609,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gl_menos:0.5,Goles por equipo,0.29774,0.17391,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gl_mas:1.5,Goles por equipo,0.33906,0.50531,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gl_menos:1.5,Goles por equipo,0.66094,0.49469,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gl_mas:2.5,Goles por equipo,0.11957,0.24734,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gl_menos:2.5,Goles por equipo,0.88043,0.75266,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gv_mas:0.5,Goles por equipo,0.87523,0.7343,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gv_menos:0.5,Goles por equipo,0.12477,0.2657,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gv_mas:1.5,Goles por equipo,0.61309,0.43092,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gv_menos:1.5,Goles por equipo,0.38691,0.56908,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gv_mas:2.5,Goles por equipo,0.3472,0.17585,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gv_menos:2.5,Goles por equipo,0.6528,0.82415,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gana_cero_1,Goles por equipo,0.0765,0.22899,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,gana_cero_2,Goles por equipo,0.24948,0.1372,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,par,Goles,0.53204,0.53237,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,impar,Goles,0.46796,0.46763,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:1-1,Marcador exacto,0.11146,0.11208,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:1-2,Marcador exacto,0.0902,0.07246,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:0-2,Marcador exacto,0.07737,0.05217,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:2-2,Marcador exacto,0.06613,0.08696,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:0-1,Marcador exacto,0.06559,0.03961,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:1-3,Marcador exacto,0.06534,0.02995,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:0-3,Marcador exacto,0.05604,0.02319,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,ms:2-1,Marcador exacto,0.05545,0.0657,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_1,1er tiempo,0.21417,0.36329,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_X,1er tiempo,0.36628,0.36715,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,1t_2,1er tiempo,0.41955,0.26957,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,2t_mas:0.5,2º tiempo,0.85093,0.85217,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,2t_menos:0.5,2º tiempo,0.14907,0.14783,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,2t_mas:1.5,2º tiempo,0.55997,0.55749,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,2t_menos:1.5,2º tiempo,0.44003,0.44251,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:2/2,Descanso/final,0.36612,0.18647,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:X/2,Descanso/final,0.19243,0.10531,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:1/1,Descanso/final,0.11706,0.28309,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:X/X,Descanso/final,0.108,0.14396,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:X/1,Descanso/final,0.06585,0.11787,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:1/X,Descanso/final,0.05276,0.057,1,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:1/2,Descanso/final,0.04436,0.02319,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:2/X,Descanso/final,0.04036,0.05314,0,1
-N1,2026-11-29,Zwolle,AZ Alkmaar,htft:2/1,Descanso/final,0.01307,0.02995,0,1
-N1,2026-11-29,Den Haag,Utrecht,goles_mas:1.5,Goles,0.83498,0.84831,1,1
-N1,2026-11-29,Den Haag,Utrecht,goles_menos:1.5,Goles,0.16502,0.15169,0,1
-N1,2026-11-29,Den Haag,Utrecht,goles_mas:2.5,Goles,0.61891,0.61739,1,1
-N1,2026-11-29,Den Haag,Utrecht,goles_menos:2.5,Goles,0.38109,0.38261,0,1
-N1,2026-11-29,Den Haag,Utrecht,goles_mas:3.5,Goles,0.39621,0.41256,1,1
-N1,2026-11-29,Den Haag,Utrecht,goles_menos:3.5,Goles,0.60379,0.58744,0,1
-N1,2026-11-29,Den Haag,Utrecht,btts_si,Ambos marcan,0.63209,0.5971,1,1
-N1,2026-11-29,Den Haag,Utrecht,btts_no,Ambos marcan,0.36791,0.4029,0,1
-N1,2026-11-29,Den Haag,Utrecht,1t_mas:0.5,1er tiempo,0.7369,0.77005,1,1
-N1,2026-11-29,Den Haag,Utrecht,1t_menos:0.5,1er tiempo,0.2631,0.22995,0,1
-N1,2026-11-29,Den Haag,Utrecht,1t_mas:1.5,1er tiempo,0.37989,0.41739,1,1
-N1,2026-11-29,Den Haag,Utrecht,1t_menos:1.5,1er tiempo,0.62011,0.58261,0,1
-N1,2026-11-29,Den Haag,Utrecht,tap_mas:9.5,Tiros a puerta,0.5442,0.53237,1,1
-N1,2026-11-29,Den Haag,Utrecht,tap_menos:9.5,Tiros a puerta,0.4558,0.46763,0,1
-N1,2026-11-29,Den Haag,Utrecht,tap_mas:10.5,Tiros a puerta,0.42747,0.41449,1,1
-N1,2026-11-29,Den Haag,Utrecht,tap_menos:10.5,Tiros a puerta,0.57253,0.58551,0,1
-N1,2026-11-29,Den Haag,Utrecht,tap_mas:11.5,Tiros a puerta,0.32963,0.32271,1,1
-N1,2026-11-29,Den Haag,Utrecht,tap_menos:11.5,Tiros a puerta,0.67037,0.67729,0,1
-N1,2026-11-29,Den Haag,Utrecht,cor_mas:9.5,Córners,0.53159,0.56135,0,1
-N1,2026-11-29,Den Haag,Utrecht,cor_menos:9.5,Córners,0.46841,0.43865,1,1
-N1,2026-11-29,Den Haag,Utrecht,cor_mas:10.5,Córners,0.42688,0.457,0,1
-N1,2026-11-29,Den Haag,Utrecht,cor_menos:10.5,Córners,0.57312,0.543,1,1
-N1,2026-11-29,Den Haag,Utrecht,cor_mas:11.5,Córners,0.32108,0.343,0,1
-N1,2026-11-29,Den Haag,Utrecht,cor_menos:11.5,Córners,0.67892,0.657,1,1
-N1,2026-11-29,Den Haag,Utrecht,ama_mas:2.5,Amarillas,0.60091,0.59034,1,1
-N1,2026-11-29,Den Haag,Utrecht,ama_menos:2.5,Amarillas,0.39909,0.40966,0,1
-N1,2026-11-29,Den Haag,Utrecht,ama_mas:3.5,Amarillas,0.37671,0.36522,1,1
-N1,2026-11-29,Den Haag,Utrecht,ama_menos:3.5,Amarillas,0.62329,0.63478,0,1
-N1,2026-11-29,Den Haag,Utrecht,ama_mas:4.5,Amarillas,0.21416,0.21256,1,1
-N1,2026-11-29,Den Haag,Utrecht,ama_menos:4.5,Amarillas,0.78584,0.78744,0,1
-N1,2026-11-29,Den Haag,Utrecht,hc_l:-1.5,Hándicap,0.12803,0.26184,0,1
-N1,2026-11-29,Den Haag,Utrecht,hc_v:+1.5,Hándicap,0.87197,0.73816,1,1
-N1,2026-11-29,Den Haag,Utrecht,hc_l:+1.5,Hándicap,0.74584,0.82899,1,1
-N1,2026-11-29,Den Haag,Utrecht,hc_v:-1.5,Hándicap,0.25416,0.17101,0,1
-N1,2026-11-29,Den Haag,Utrecht,hc_l:-2.5,Hándicap,0.04482,0.13816,0,1
-N1,2026-11-29,Den Haag,Utrecht,hc_v:+2.5,Hándicap,0.95518,0.86184,1,1
-N1,2026-11-29,Den Haag,Utrecht,hc_l:+2.5,Hándicap,0.88529,0.91691,1,1
-N1,2026-11-29,Den Haag,Utrecht,hc_v:-2.5,Hándicap,0.11471,0.08309,0,1
-N1,2026-11-29,Den Haag,Utrecht,dnb_1,Empate no válido,0.38632,0.57772,0,1
-N1,2026-11-29,Den Haag,Utrecht,dnb_2,Empate no válido,0.61368,0.42228,1,1
-N1,2026-11-29,Den Haag,Utrecht,gl_mas:0.5,Goles por equipo,0.75132,0.82609,1,1
-N1,2026-11-29,Den Haag,Utrecht,gl_menos:0.5,Goles por equipo,0.24868,0.17391,0,1
-N1,2026-11-29,Den Haag,Utrecht,gl_mas:1.5,Goles por equipo,0.40284,0.50531,1,1
-N1,2026-11-29,Den Haag,Utrecht,gl_menos:1.5,Goles por equipo,0.59716,0.49469,0,1
-N1,2026-11-29,Den Haag,Utrecht,gl_mas:2.5,Goles por equipo,0.1613,0.24734,1,1
-N1,2026-11-29,Den Haag,Utrecht,gl_menos:2.5,Goles por equipo,0.8387,0.75266,0,1
-N1,2026-11-29,Den Haag,Utrecht,gv_mas:0.5,Goles por equipo,0.83374,0.7343,1,1
-N1,2026-11-29,Den Haag,Utrecht,gv_menos:0.5,Goles por equipo,0.16626,0.2657,0,1
-N1,2026-11-29,Den Haag,Utrecht,gv_mas:1.5,Goles por equipo,0.53288,0.43092,1,1
-N1,2026-11-29,Den Haag,Utrecht,gv_menos:1.5,Goles por equipo,0.46712,0.56908,0,1
-N1,2026-11-29,Den Haag,Utrecht,gv_mas:2.5,Goles por equipo,0.26661,0.17585,1,1
-N1,2026-11-29,Den Haag,Utrecht,gv_menos:2.5,Goles por equipo,0.73339,0.82415,0,1
-N1,2026-11-29,Den Haag,Utrecht,gana_cero_1,Goles por equipo,0.11461,0.22899,0,1
-N1,2026-11-29,Den Haag,Utrecht,gana_cero_2,Goles por equipo,0.19703,0.1372,0,1
-N1,2026-11-29,Den Haag,Utrecht,par,Goles,0.52616,0.53237,0,1
-N1,2026-11-29,Den Haag,Utrecht,impar,Goles,0.47384,0.46763,1,1
-N1,2026-11-29,Den Haag,Utrecht,ms:1-1,Marcador exacto,0.11782,0.11208,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:1-2,Marcador exacto,0.08899,0.07246,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:2-1,Marcador exacto,0.07108,0.0657,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:2-2,Marcador exacto,0.06891,0.08696,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:0-2,Marcador exacto,0.06515,0.05217,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:0-1,Marcador exacto,0.06468,0.03961,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:1-3,Marcador exacto,0.05424,0.02995,0,1
-N1,2026-11-29,Den Haag,Utrecht,ms:0-0,Marcador exacto,0.05165,0.03671,0,1
-N1,2026-11-29,Den Haag,Utrecht,1t_1,1er tiempo,0.16862,0.36329,0,1
-N1,2026-11-29,Den Haag,Utrecht,1t_X,1er tiempo,0.41369,0.36715,0,1
-N1,2026-11-29,Den Haag,Utrecht,1t_2,1er tiempo,0.41768,0.26957,1,1
-N1,2026-11-29,Den Haag,Utrecht,2t_mas:0.5,2º tiempo,0.85889,0.85217,1,1
-N1,2026-11-29,Den Haag,Utrecht,2t_menos:0.5,2º tiempo,0.14111,0.14783,0,1
-N1,2026-11-29,Den Haag,Utrecht,2t_mas:1.5,2º tiempo,0.57555,0.55749,1,1
-N1,2026-11-29,Den Haag,Utrecht,2t_menos:1.5,2º tiempo,0.42445,0.44251,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:2/2,Descanso/final,0.31156,0.18647,1,1
-N1,2026-11-29,Den Haag,Utrecht,htft:X/2,Descanso/final,0.15134,0.10531,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:X/1,Descanso/final,0.13606,0.11787,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:X/X,Descanso/final,0.12629,0.14396,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:1/1,Descanso/final,0.11378,0.28309,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:2/X,Descanso/final,0.06813,0.05314,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:2/1,Descanso/final,0.03799,0.02995,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:1/X,Descanso/final,0.03368,0.057,0,1
-N1,2026-11-29,Den Haag,Utrecht,htft:1/2,Descanso/final,0.02116,0.02319,0,1
-N1,2026-11-29,Feyenoord,Ajax,goles_mas:1.5,Goles,0.88336,0.84831,1,1
-N1,2026-11-29,Feyenoord,Ajax,goles_menos:1.5,Goles,0.11664,0.15169,0,1
-N1,2026-11-29,Feyenoord,Ajax,goles_mas:2.5,Goles,0.70319,0.61739,0,1
-N1,2026-11-29,Feyenoord,Ajax,goles_menos:2.5,Goles,0.29681,0.38261,1,1
-N1,2026-11-29,Feyenoord,Ajax,goles_mas:3.5,Goles,0.49194,0.41256,0,1
-N1,2026-11-29,Feyenoord,Ajax,goles_menos:3.5,Goles,0.50806,0.58744,1,1
-N1,2026-11-29,Feyenoord,Ajax,btts_si,Ambos marcan,0.69538,0.5971,1,1
-N1,2026-11-29,Feyenoord,Ajax,btts_no,Ambos marcan,0.30462,0.4029,0,1
-N1,2026-11-29,Feyenoord,Ajax,1t_mas:0.5,1er tiempo,0.7859,0.77005,1,1
-N1,2026-11-29,Feyenoord,Ajax,1t_menos:0.5,1er tiempo,0.2141,0.22995,0,1
-N1,2026-11-29,Feyenoord,Ajax,1t_mas:1.5,1er tiempo,0.44801,0.41739,1,1
-N1,2026-11-29,Feyenoord,Ajax,1t_menos:1.5,1er tiempo,0.55199,0.58261,0,1
-N1,2026-11-29,Feyenoord,Ajax,tap_mas:9.5,Tiros a puerta,0.5389,0.53237,0,1
-N1,2026-11-29,Feyenoord,Ajax,tap_menos:9.5,Tiros a puerta,0.4611,0.46763,1,1
-N1,2026-11-29,Feyenoord,Ajax,tap_mas:10.5,Tiros a puerta,0.42211,0.41449,0,1
-N1,2026-11-29,Feyenoord,Ajax,tap_menos:10.5,Tiros a puerta,0.57789,0.58551,1,1
-N1,2026-11-29,Feyenoord,Ajax,tap_mas:11.5,Tiros a puerta,0.32464,0.32271,0,1
-N1,2026-11-29,Feyenoord,Ajax,tap_menos:11.5,Tiros a puerta,0.67536,0.67729,1,1
-N1,2026-11-29,Feyenoord,Ajax,cor_mas:9.5,Córners,0.54096,0.56135,1,1
-N1,2026-11-29,Feyenoord,Ajax,cor_menos:9.5,Córners,0.45904,0.43865,0,1
-N1,2026-11-29,Feyenoord,Ajax,cor_mas:10.5,Córners,0.43597,0.457,0,1
-N1,2026-11-29,Feyenoord,Ajax,cor_menos:10.5,Córners,0.56403,0.543,1,1
-N1,2026-11-29,Feyenoord,Ajax,cor_mas:11.5,Córners,0.32934,0.343,0,1
-N1,2026-11-29,Feyenoord,Ajax,cor_menos:11.5,Córners,0.67066,0.657,1,1
-N1,2026-11-29,Feyenoord,Ajax,ama_mas:2.5,Amarillas,0.58878,0.59034,0,1
-N1,2026-11-29,Feyenoord,Ajax,ama_menos:2.5,Amarillas,0.41122,0.40966,1,1
-N1,2026-11-29,Feyenoord,Ajax,ama_mas:3.5,Amarillas,0.36412,0.36522,0,1
-N1,2026-11-29,Feyenoord,Ajax,ama_menos:3.5,Amarillas,0.63588,0.63478,1,1
-N1,2026-11-29,Feyenoord,Ajax,ama_mas:4.5,Amarillas,0.20437,0.21256,0,1
-N1,2026-11-29,Feyenoord,Ajax,ama_menos:4.5,Amarillas,0.79563,0.78744,1,1
-N1,2026-11-29,Feyenoord,Ajax,hc_l:-1.5,Hándicap,0.26739,0.26184,0,1
-N1,2026-11-29,Feyenoord,Ajax,hc_v:+1.5,Hándicap,0.73261,0.73816,1,1
-N1,2026-11-29,Feyenoord,Ajax,hc_l:+1.5,Hándicap,0.8632,0.82899,1,1
-N1,2026-11-29,Feyenoord,Ajax,hc_v:-1.5,Hándicap,0.1368,0.17101,0,1
-N1,2026-11-29,Feyenoord,Ajax,hc_l:-2.5,Hándicap,0.13087,0.13816,0,1
-N1,2026-11-29,Feyenoord,Ajax,hc_v:+2.5,Hándicap,0.86913,0.86184,1,1
-N1,2026-11-29,Feyenoord,Ajax,hc_l:+2.5,Hándicap,0.94811,0.91691,1,1
-N1,2026-11-29,Feyenoord,Ajax,hc_v:-2.5,Hándicap,0.05189,0.08309,0,1
-N1,2026-11-29,Feyenoord,Ajax,gl_mas:0.5,Goles por equipo,0.86789,0.82609,1,1
-N1,2026-11-29,Feyenoord,Ajax,gl_menos:0.5,Goles por equipo,0.13211,0.17391,0,1
-N1,2026-11-29,Feyenoord,Ajax,gl_mas:1.5,Goles por equipo,0.59451,0.50531,0,1
-N1,2026-11-29,Feyenoord,Ajax,gl_menos:1.5,Goles por equipo,0.40549,0.49469,1,1
-N1,2026-11-29,Feyenoord,Ajax,gl_mas:2.5,Goles por equipo,0.32441,0.24734,0,1
-N1,2026-11-29,Feyenoord,Ajax,gl_menos:2.5,Goles por equipo,0.67559,0.75266,1,1
-N1,2026-11-29,Feyenoord,Ajax,gv_mas:0.5,Goles por equipo,0.79845,0.7343,1,1
-N1,2026-11-29,Feyenoord,Ajax,gv_menos:0.5,Goles por equipo,0.20155,0.2657,0,1
-N1,2026-11-29,Feyenoord,Ajax,gv_mas:1.5,Goles por equipo,0.47121,0.43092,0,1
-N1,2026-11-29,Feyenoord,Ajax,gv_menos:1.5,Goles por equipo,0.52879,0.56908,1,1
-N1,2026-11-29,Feyenoord,Ajax,gv_mas:2.5,Goles por equipo,0.21009,0.17585,0,1
-N1,2026-11-29,Feyenoord,Ajax,gv_menos:2.5,Goles por equipo,0.78991,0.82415,1,1
-N1,2026-11-29,Feyenoord,Ajax,gana_cero_1,Goles por equipo,0.16374,0.22899,0,1
-N1,2026-11-29,Feyenoord,Ajax,gana_cero_2,Goles por equipo,0.09429,0.1372,0,1
-N1,2026-11-29,Feyenoord,Ajax,par,Goles,0.53526,0.53237,1,1
-N1,2026-11-29,Feyenoord,Ajax,impar,Goles,0.46474,0.46763,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:1-1,Marcador exacto,0.10701,0.11208,1,1
-N1,2026-11-29,Feyenoord,Ajax,ms:2-2,Marcador exacto,0.08092,0.08696,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:2-1,Marcador exacto,0.08076,0.0657,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:1-2,Marcador exacto,0.06761,0.07246,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:3-1,Marcador exacto,0.05613,0.04251,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:2-0,Marcador exacto,0.05214,0.06667,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:1-0,Marcador exacto,0.04478,0.07536,0,1
-N1,2026-11-29,Feyenoord,Ajax,ms:3-2,Marcador exacto,0.04347,0.02319,0,1
-N1,2026-11-29,Feyenoord,Ajax,1t_1,1er tiempo,0.35293,0.36329,0,1
-N1,2026-11-29,Feyenoord,Ajax,1t_X,1er tiempo,0.34507,0.36715,1,1
-N1,2026-11-29,Feyenoord,Ajax,1t_2,1er tiempo,0.30199,0.26957,0,1
-N1,2026-11-29,Feyenoord,Ajax,2t_mas:0.5,2º tiempo,0.85579,0.85217,0,1
-N1,2026-11-29,Feyenoord,Ajax,2t_menos:0.5,2º tiempo,0.14421,0.14783,1,1
-N1,2026-11-29,Feyenoord,Ajax,2t_mas:1.5,2º tiempo,0.56934,0.55749,0,1
-N1,2026-11-29,Feyenoord,Ajax,2t_menos:1.5,2º tiempo,0.43066,0.44251,1,1
-N1,2026-11-29,Feyenoord,Ajax,htft:1/1,Descanso/final,0.29225,0.28309,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:2/2,Descanso/final,0.18914,0.18647,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:X/1,Descanso/final,0.16083,0.11787,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:X/X,Descanso/final,0.10358,0.14396,1,1
-N1,2026-11-29,Feyenoord,Ajax,htft:X/2,Descanso/final,0.08066,0.10531,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:2/X,Descanso/final,0.06445,0.05314,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:2/1,Descanso/final,0.04841,0.02995,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:1/X,Descanso/final,0.04297,0.057,0,1
-N1,2026-11-29,Feyenoord,Ajax,htft:1/2,Descanso/final,0.01772,0.02319,0,1
-N1,2026-11-29,For Sittard,Heerenveen,goles_mas:1.5,Goles,0.82664,0.84831,1,1
-N1,2026-11-29,For Sittard,Heerenveen,goles_menos:1.5,Goles,0.17336,0.15169,0,1
-N1,2026-11-29,For Sittard,Heerenveen,goles_mas:2.5,Goles,0.60532,0.61739,1,1
-N1,2026-11-29,For Sittard,Heerenveen,goles_menos:2.5,Goles,0.39468,0.38261,0,1
-N1,2026-11-29,For Sittard,Heerenveen,goles_mas:3.5,Goles,0.38189,0.41256,0,1
-N1,2026-11-29,For Sittard,Heerenveen,goles_menos:3.5,Goles,0.61811,0.58744,1,1
-N1,2026-11-29,For Sittard,Heerenveen,btts_si,Ambos marcan,0.62886,0.5971,1,1
-N1,2026-11-29,For Sittard,Heerenveen,btts_no,Ambos marcan,0.37114,0.4029,0,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_mas:0.5,1er tiempo,0.7573,0.77005,0,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_menos:0.5,1er tiempo,0.2427,0.22995,1,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_mas:1.5,1er tiempo,0.40536,0.41739,0,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_menos:1.5,1er tiempo,0.59464,0.58261,1,1
-N1,2026-11-29,For Sittard,Heerenveen,tap_mas:9.5,Tiros a puerta,0.525,0.53237,0,1
-N1,2026-11-29,For Sittard,Heerenveen,tap_menos:9.5,Tiros a puerta,0.475,0.46763,1,1
-N1,2026-11-29,For Sittard,Heerenveen,tap_mas:10.5,Tiros a puerta,0.40832,0.41449,0,1
-N1,2026-11-29,For Sittard,Heerenveen,tap_menos:10.5,Tiros a puerta,0.59168,0.58551,1,1
-N1,2026-11-29,For Sittard,Heerenveen,tap_mas:11.5,Tiros a puerta,0.31201,0.32271,0,1
-N1,2026-11-29,For Sittard,Heerenveen,tap_menos:11.5,Tiros a puerta,0.68799,0.67729,1,1
-N1,2026-11-29,For Sittard,Heerenveen,cor_mas:9.5,Córners,0.55134,0.56135,1,1
-N1,2026-11-29,For Sittard,Heerenveen,cor_menos:9.5,Córners,0.44866,0.43865,0,1
-N1,2026-11-29,For Sittard,Heerenveen,cor_mas:10.5,Córners,0.44622,0.457,1,1
-N1,2026-11-29,For Sittard,Heerenveen,cor_menos:10.5,Córners,0.55378,0.543,0,1
-N1,2026-11-29,For Sittard,Heerenveen,cor_mas:11.5,Córners,0.33879,0.343,1,1
-N1,2026-11-29,For Sittard,Heerenveen,cor_menos:11.5,Córners,0.66121,0.657,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ama_mas:2.5,Amarillas,0.57473,0.59034,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ama_menos:2.5,Amarillas,0.42527,0.40966,1,1
-N1,2026-11-29,For Sittard,Heerenveen,ama_mas:3.5,Amarillas,0.35023,0.36522,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ama_menos:3.5,Amarillas,0.64977,0.63478,1,1
-N1,2026-11-29,For Sittard,Heerenveen,ama_mas:4.5,Amarillas,0.19407,0.21256,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ama_menos:4.5,Amarillas,0.80593,0.78744,1,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_l:-1.5,Hándicap,0.14328,0.26184,0,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_v:+1.5,Hándicap,0.85672,0.73816,1,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_l:+1.5,Hándicap,0.77554,0.82899,1,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_v:-1.5,Hándicap,0.22446,0.17101,0,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_l:-2.5,Hándicap,0.05238,0.13816,0,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_v:+2.5,Hándicap,0.94762,0.86184,1,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_l:+2.5,Hándicap,0.90446,0.91691,1,1
-N1,2026-11-29,For Sittard,Heerenveen,hc_v:-2.5,Hándicap,0.09554,0.08309,0,1
-N1,2026-11-29,For Sittard,Heerenveen,dnb_1,Empate no válido,0.4218,0.57772,0,1
-N1,2026-11-29,For Sittard,Heerenveen,dnb_2,Empate no válido,0.5782,0.42228,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gl_mas:0.5,Goles por equipo,0.76144,0.82609,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gl_menos:0.5,Goles por equipo,0.23856,0.17391,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gl_mas:1.5,Goles por equipo,0.41571,0.50531,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gl_menos:1.5,Goles por equipo,0.58429,0.49469,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gl_mas:2.5,Goles por equipo,0.17073,0.24734,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gl_menos:2.5,Goles por equipo,0.82927,0.75266,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gv_mas:0.5,Goles por equipo,0.81693,0.7343,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gv_menos:0.5,Goles por equipo,0.18307,0.2657,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gv_mas:1.5,Goles por equipo,0.5022,0.43092,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gv_menos:1.5,Goles por equipo,0.4978,0.56908,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gv_mas:2.5,Goles por equipo,0.23829,0.17585,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gv_menos:2.5,Goles por equipo,0.76171,0.82415,1,1
-N1,2026-11-29,For Sittard,Heerenveen,gana_cero_1,Goles por equipo,0.12757,0.22899,0,1
-N1,2026-11-29,For Sittard,Heerenveen,gana_cero_2,Goles por equipo,0.18305,0.1372,0,1
-N1,2026-11-29,For Sittard,Heerenveen,par,Goles,0.52989,0.53237,0,1
-N1,2026-11-29,For Sittard,Heerenveen,impar,Goles,0.47011,0.46763,1,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:1-1,Marcador exacto,0.12371,0.11208,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:1-2,Marcador exacto,0.0877,0.07246,1,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:2-1,Marcador exacto,0.0736,0.0657,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:2-2,Marcador exacto,0.07042,0.08696,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:0-1,Marcador exacto,0.06518,0.03961,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:0-2,Marcador exacto,0.06137,0.05217,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:0-0,Marcador exacto,0.0555,0.03671,0,1
-N1,2026-11-29,For Sittard,Heerenveen,ms:1-0,Marcador exacto,0.05359,0.07536,0,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_1,1er tiempo,0.30633,0.36329,0,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_X,1er tiempo,0.39323,0.36715,1,1
-N1,2026-11-29,For Sittard,Heerenveen,1t_2,1er tiempo,0.30044,0.26957,0,1
-N1,2026-11-29,For Sittard,Heerenveen,2t_mas:0.5,2º tiempo,0.84452,0.85217,1,1
-N1,2026-11-29,For Sittard,Heerenveen,2t_menos:0.5,2º tiempo,0.15548,0.14783,0,1
-N1,2026-11-29,For Sittard,Heerenveen,2t_mas:1.5,2º tiempo,0.54817,0.55749,1,1
-N1,2026-11-29,For Sittard,Heerenveen,2t_menos:1.5,2º tiempo,0.45183,0.44251,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:2/2,Descanso/final,0.23854,0.18647,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:1/1,Descanso/final,0.20331,0.28309,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:X/2,Descanso/final,0.1629,0.10531,1,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:X/X,Descanso/final,0.12787,0.14396,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:X/1,Descanso/final,0.10246,0.11787,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:1/X,Descanso/final,0.06338,0.057,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:2/X,Descanso/final,0.04367,0.05314,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:1/2,Descanso/final,0.03964,0.02319,0,1
-N1,2026-11-29,For Sittard,Heerenveen,htft:2/1,Descanso/final,0.01823,0.02995,0,1
-N1,2026-11-29,Nijmegen,Twente,goles_mas:1.5,Goles,0.88116,0.84831,0,1
-N1,2026-11-29,Nijmegen,Twente,goles_menos:1.5,Goles,0.11884,0.15169,1,1
-N1,2026-11-29,Nijmegen,Twente,goles_mas:2.5,Goles,0.69897,0.61739,0,1
-N1,2026-11-29,Nijmegen,Twente,goles_menos:2.5,Goles,0.30103,0.38261,1,1
-N1,2026-11-29,Nijmegen,Twente,goles_mas:3.5,Goles,0.48685,0.41256,0,1
-N1,2026-11-29,Nijmegen,Twente,goles_menos:3.5,Goles,0.51315,0.58744,1,1
-N1,2026-11-29,Nijmegen,Twente,btts_si,Ambos marcan,0.6985,0.5971,0,1
-N1,2026-11-29,Nijmegen,Twente,btts_no,Ambos marcan,0.3015,0.4029,1,1
-N1,2026-11-29,Nijmegen,Twente,1t_mas:0.5,1er tiempo,0.7835,0.77005,1,1
-N1,2026-11-29,Nijmegen,Twente,1t_menos:0.5,1er tiempo,0.2165,0.22995,0,1
-N1,2026-11-29,Nijmegen,Twente,1t_mas:1.5,1er tiempo,0.44406,0.41739,0,1
-N1,2026-11-29,Nijmegen,Twente,1t_menos:1.5,1er tiempo,0.55594,0.58261,1,1
-N1,2026-11-29,Nijmegen,Twente,tap_mas:9.5,Tiros a puerta,0.53032,0.53237,0,1
-N1,2026-11-29,Nijmegen,Twente,tap_menos:9.5,Tiros a puerta,0.46968,0.46763,1,1
-N1,2026-11-29,Nijmegen,Twente,tap_mas:10.5,Tiros a puerta,0.41356,0.41449,0,1
-N1,2026-11-29,Nijmegen,Twente,tap_menos:10.5,Tiros a puerta,0.58644,0.58551,1,1
-N1,2026-11-29,Nijmegen,Twente,tap_mas:11.5,Tiros a puerta,0.31677,0.32271,0,1
-N1,2026-11-29,Nijmegen,Twente,tap_menos:11.5,Tiros a puerta,0.68323,0.67729,1,1
-N1,2026-11-29,Nijmegen,Twente,cor_mas:9.5,Córners,0.53776,0.56135,0,1
-N1,2026-11-29,Nijmegen,Twente,cor_menos:9.5,Córners,0.46224,0.43865,1,1
-N1,2026-11-29,Nijmegen,Twente,cor_mas:10.5,Córners,0.43285,0.457,0,1
-N1,2026-11-29,Nijmegen,Twente,cor_menos:10.5,Córners,0.56715,0.543,1,1
-N1,2026-11-29,Nijmegen,Twente,cor_mas:11.5,Córners,0.32649,0.343,0,1
-N1,2026-11-29,Nijmegen,Twente,cor_menos:11.5,Córners,0.67351,0.657,1,1
-N1,2026-11-29,Nijmegen,Twente,ama_mas:2.5,Amarillas,0.60732,0.59034,1,1
-N1,2026-11-29,Nijmegen,Twente,ama_menos:2.5,Amarillas,0.39268,0.40966,0,1
-N1,2026-11-29,Nijmegen,Twente,ama_mas:3.5,Amarillas,0.3836,0.36522,1,1
-N1,2026-11-29,Nijmegen,Twente,ama_menos:3.5,Amarillas,0.6164,0.63478,0,1
-N1,2026-11-29,Nijmegen,Twente,ama_mas:4.5,Amarillas,0.21971,0.21256,1,1
-N1,2026-11-29,Nijmegen,Twente,ama_menos:4.5,Amarillas,0.78029,0.78744,0,1
-N1,2026-11-29,Nijmegen,Twente,hc_l:-1.5,Hándicap,0.14179,0.26184,0,1
-N1,2026-11-29,Nijmegen,Twente,hc_v:+1.5,Hándicap,0.85821,0.73816,1,1
-N1,2026-11-29,Nijmegen,Twente,hc_l:+1.5,Hándicap,0.74283,0.82899,1,1
-N1,2026-11-29,Nijmegen,Twente,hc_v:-1.5,Hándicap,0.25717,0.17101,0,1
-N1,2026-11-29,Nijmegen,Twente,hc_l:-2.5,Hándicap,0.05605,0.13816,0,1
-N1,2026-11-29,Nijmegen,Twente,hc_v:+2.5,Hándicap,0.94395,0.86184,1,1
-N1,2026-11-29,Nijmegen,Twente,hc_l:+2.5,Hándicap,0.87905,0.91691,1,1
-N1,2026-11-29,Nijmegen,Twente,hc_v:-2.5,Hándicap,0.12095,0.08309,0,1
-N1,2026-11-29,Nijmegen,Twente,dnb_1,Empate no válido,0.39119,0.57772,0,1
-N1,2026-11-29,Nijmegen,Twente,dnb_2,Empate no válido,0.60881,0.42228,1,1
-N1,2026-11-29,Nijmegen,Twente,gl_mas:0.5,Goles por equipo,0.80146,0.82609,0,1
-N1,2026-11-29,Nijmegen,Twente,gl_menos:0.5,Goles por equipo,0.19854,0.17391,1,1
-N1,2026-11-29,Nijmegen,Twente,gl_mas:1.5,Goles por equipo,0.47403,0.50531,0,1
-N1,2026-11-29,Nijmegen,Twente,gl_menos:1.5,Goles por equipo,0.52597,0.49469,1,1
-N1,2026-11-29,Nijmegen,Twente,gl_mas:2.5,Goles por equipo,0.21349,0.24734,0,1
-N1,2026-11-29,Nijmegen,Twente,gl_menos:2.5,Goles por equipo,0.78651,0.75266,1,1
-N1,2026-11-29,Nijmegen,Twente,gv_mas:0.5,Goles por equipo,0.86593,0.7343,1,1
-N1,2026-11-29,Nijmegen,Twente,gv_menos:0.5,Goles por equipo,0.13407,0.2657,0,1
-N1,2026-11-29,Nijmegen,Twente,gv_mas:1.5,Goles por equipo,0.59029,0.43092,0,1
-N1,2026-11-29,Nijmegen,Twente,gv_menos:1.5,Goles por equipo,0.40971,0.56908,1,1
-N1,2026-11-29,Nijmegen,Twente,gv_mas:2.5,Goles por equipo,0.31666,0.17585,0,1
-N1,2026-11-29,Nijmegen,Twente,gv_menos:2.5,Goles por equipo,0.68334,0.82415,1,1
-N1,2026-11-29,Nijmegen,Twente,gana_cero_1,Goles por equipo,0.09585,0.22899,0,1
-N1,2026-11-29,Nijmegen,Twente,gana_cero_2,Goles por equipo,0.16033,0.1372,1,1
-N1,2026-11-29,Nijmegen,Twente,par,Goles,0.53545,0.53237,0,1
-N1,2026-11-29,Nijmegen,Twente,impar,Goles,0.46455,0.46763,1,1
-N1,2026-11-29,Nijmegen,Twente,ms:1-1,Marcador exacto,0.10802,0.11208,0,1
-N1,2026-11-29,Nijmegen,Twente,ms:1-2,Marcador exacto,0.08455,0.07246,0,1
-N1,2026-11-29,Nijmegen,Twente,ms:2-2,Marcador exacto,0.08156,0.08696,0,1
-N1,2026-11-29,Nijmegen,Twente,ms:2-1,Marcador exacto,0.06514,0.0657,0,1
-N1,2026-11-29,Nijmegen,Twente,ms:1-3,Marcador exacto,0.05599,0.02995,0,1
-N1,2026-11-29,Nijmegen,Twente,ms:0-2,Marcador exacto,0.05209,0.05217,0,1
-N1,2026-11-29,Nijmegen,Twente,ms:0-1,Marcador exacto,0.04669,0.03961,1,1
-N1,2026-11-29,Nijmegen,Twente,ms:2-3,Marcador exacto,0.04544,0.02705,0,1
-N1,2026-11-29,Nijmegen,Twente,1t_1,1er tiempo,0.23153,0.36329,0,1
-N1,2026-11-29,Nijmegen,Twente,1t_X,1er tiempo,0.34162,0.36715,0,1
-N1,2026-11-29,Nijmegen,Twente,1t_2,1er tiempo,0.42685,0.26957,1,1
-N1,2026-11-29,Nijmegen,Twente,2t_mas:0.5,2º tiempo,0.85617,0.85217,0,1
-N1,2026-11-29,Nijmegen,Twente,2t_menos:0.5,2º tiempo,0.14383,0.14783,1,1
-N1,2026-11-29,Nijmegen,Twente,2t_mas:1.5,2º tiempo,0.57011,0.55749,0,1
-N1,2026-11-29,Nijmegen,Twente,2t_menos:1.5,2º tiempo,0.42989,0.44251,1,1
-N1,2026-11-29,Nijmegen,Twente,htft:2/2,Descanso/final,0.32154,0.18647,1,1
-N1,2026-11-29,Nijmegen,Twente,htft:1/1,Descanso/final,0.1651,0.28309,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:X/2,Descanso/final,0.11946,0.10531,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:X/1,Descanso/final,0.11619,0.11787,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:X/X,Descanso/final,0.10597,0.14396,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:2/X,Descanso/final,0.06768,0.05314,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:1/X,Descanso/final,0.04198,0.057,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:2/1,Descanso/final,0.03763,0.02995,0,1
-N1,2026-11-29,Nijmegen,Twente,htft:1/2,Descanso/final,0.02444,0.02319,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,goles_mas:1.5,Goles,0.84545,0.84831,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,goles_menos:1.5,Goles,0.15455,0.15169,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,goles_mas:2.5,Goles,0.63855,0.61739,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,goles_menos:2.5,Goles,0.36145,0.38261,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,goles_mas:3.5,Goles,0.41743,0.41256,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,goles_menos:3.5,Goles,0.58257,0.58744,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,btts_si,Ambos marcan,0.53201,0.5971,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,btts_no,Ambos marcan,0.46799,0.4029,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_mas:0.5,1er tiempo,0.76088,0.77005,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_menos:0.5,1er tiempo,0.23912,0.22995,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_mas:1.5,1er tiempo,0.41022,0.41739,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_menos:1.5,1er tiempo,0.58978,0.58261,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,tap_mas:9.5,Tiros a puerta,0.53533,0.53237,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,tap_menos:9.5,Tiros a puerta,0.46467,0.46763,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,tap_mas:10.5,Tiros a puerta,0.41853,0.41449,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,tap_menos:10.5,Tiros a puerta,0.58147,0.58551,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,tap_mas:11.5,Tiros a puerta,0.32134,0.32271,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,tap_menos:11.5,Tiros a puerta,0.67866,0.67729,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,cor_mas:9.5,Córners,0.56607,0.56135,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,cor_menos:9.5,Córners,0.43393,0.43865,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,cor_mas:10.5,Córners,0.46107,0.457,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,cor_menos:10.5,Córners,0.53893,0.543,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,cor_mas:11.5,Córners,0.35279,0.343,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,cor_menos:11.5,Córners,0.64721,0.657,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ama_mas:2.5,Amarillas,0.56413,0.59034,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ama_menos:2.5,Amarillas,0.43587,0.40966,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ama_mas:3.5,Amarillas,0.34022,0.36522,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ama_menos:3.5,Amarillas,0.65978,0.63478,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ama_mas:4.5,Amarillas,0.18698,0.21256,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ama_menos:4.5,Amarillas,0.81302,0.78744,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_l:-1.5,Hándicap,0.48735,0.26184,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_v:+1.5,Hándicap,0.51265,0.73816,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_l:+1.5,Hándicap,0.96495,0.82899,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_v:-1.5,Hándicap,0.03505,0.17101,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_l:-2.5,Hándicap,0.28081,0.13816,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_v:+2.5,Hándicap,0.71919,0.86184,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_l:+2.5,Hándicap,0.99179,0.91691,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,hc_v:-2.5,Hándicap,0.00821,0.08309,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gl_mas:0.5,Goles por equipo,0.90903,0.82609,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gl_menos:0.5,Goles por equipo,0.09097,0.17391,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gl_mas:1.5,Goles por equipo,0.69138,0.50531,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gl_menos:1.5,Goles por equipo,0.30862,0.49469,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gl_mas:2.5,Goles por equipo,0.43209,0.24734,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gl_menos:2.5,Goles por equipo,0.56791,0.75266,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gv_mas:0.5,Goles por equipo,0.5811,0.7343,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gv_menos:0.5,Goles por equipo,0.4189,0.2657,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gv_mas:1.5,Goles por equipo,0.2163,0.43092,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gv_menos:1.5,Goles por equipo,0.7837,0.56908,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gv_mas:2.5,Goles por equipo,0.05767,0.17585,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gv_menos:2.5,Goles por equipo,0.94233,0.82415,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gana_cero_1,Goles por equipo,0.37438,0.22899,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,gana_cero_2,Goles por equipo,0.04644,0.1372,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,par,Goles,0.5157,0.53237,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,impar,Goles,0.4843,0.46763,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:2-0,Marcador exacto,0.10825,0.06667,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:2-1,Marcador exacto,0.09332,0.0657,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:3-0,Marcador exacto,0.08761,0.04348,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:1-1,Marcador exacto,0.08717,0.11208,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:1-0,Marcador exacto,0.08397,0.07536,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:3-1,Marcador exacto,0.07552,0.04251,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:4-0,Marcador exacto,0.05318,0.02319,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,ms:4-1,Marcador exacto,0.04584,0.02705,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_1,1er tiempo,0.53064,0.36329,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_X,1er tiempo,0.34966,0.36715,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,1t_2,1er tiempo,0.11969,0.26957,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,2t_mas:0.5,2º tiempo,0.85238,0.85217,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,2t_menos:0.5,2º tiempo,0.14762,0.14783,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,2t_mas:1.5,2º tiempo,0.56271,0.55749,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,2t_menos:1.5,2º tiempo,0.43729,0.44251,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:1/1,Descanso/final,0.48248,0.28309,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:X/1,Descanso/final,0.20451,0.11787,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:X/X,Descanso/final,0.09646,0.14396,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:2/2,Descanso/final,0.05531,0.18647,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:X/2,Descanso/final,0.04869,0.10531,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:1/X,Descanso/final,0.03796,0.057,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:2/X,Descanso/final,0.03245,0.05314,1,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:2/1,Descanso/final,0.03193,0.02995,0,1
+N1,2026-11-27 00:00:00,Groningen,Willem II,htft:1/2,Descanso/final,0.01021,0.02319,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,goles_mas:1.5,Goles,0.8654,0.84831,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,goles_menos:1.5,Goles,0.1346,0.15169,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,goles_mas:2.5,Goles,0.67061,0.61739,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,goles_menos:2.5,Goles,0.32939,0.38261,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,goles_mas:3.5,Goles,0.45347,0.41256,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,goles_menos:3.5,Goles,0.54653,0.58744,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,btts_si,Ambos marcan,0.66793,0.5971,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,btts_no,Ambos marcan,0.33207,0.4029,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_mas:0.5,1er tiempo,0.76833,0.77005,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_menos:0.5,1er tiempo,0.23167,0.22995,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_mas:1.5,1er tiempo,0.42074,0.41739,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_menos:1.5,1er tiempo,0.57926,0.58261,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,tap_mas:9.5,Tiros a puerta,0.56005,0.53237,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,tap_menos:9.5,Tiros a puerta,0.43995,0.46763,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,tap_mas:10.5,Tiros a puerta,0.44378,0.41449,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,tap_menos:10.5,Tiros a puerta,0.55622,0.58551,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,tap_mas:11.5,Tiros a puerta,0.34513,0.32271,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,tap_menos:11.5,Tiros a puerta,0.65487,0.67729,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,cor_mas:9.5,Córners,0.54762,0.56135,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,cor_menos:9.5,Córners,0.45238,0.43865,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,cor_mas:10.5,Córners,0.44253,0.457,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,cor_menos:10.5,Córners,0.55747,0.543,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,cor_mas:11.5,Córners,0.33537,0.343,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,cor_menos:11.5,Córners,0.66463,0.657,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ama_mas:2.5,Amarillas,0.64167,0.59034,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ama_menos:2.5,Amarillas,0.35833,0.40966,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ama_mas:3.5,Amarillas,0.4235,0.36522,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ama_menos:3.5,Amarillas,0.5765,0.63478,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ama_mas:4.5,Amarillas,0.25453,0.21256,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ama_menos:4.5,Amarillas,0.74547,0.78744,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_l:-1.5,Hándicap,0.29955,0.26184,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_v:+1.5,Hándicap,0.70045,0.73816,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_l:+1.5,Hándicap,0.88488,0.82899,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_v:-1.5,Hándicap,0.11512,0.17101,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_l:-2.5,Hándicap,0.14398,0.13816,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_v:+2.5,Hándicap,0.85602,0.86184,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_l:+2.5,Hándicap,0.95839,0.91691,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,hc_v:-2.5,Hándicap,0.04161,0.08309,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gl_mas:0.5,Goles por equipo,0.87098,0.82609,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gl_menos:0.5,Goles por equipo,0.12902,0.17391,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gl_mas:1.5,Goles por equipo,0.60419,0.50531,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gl_menos:1.5,Goles por equipo,0.39581,0.49469,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gl_mas:2.5,Goles por equipo,0.3312,0.24734,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gl_menos:2.5,Goles por equipo,0.6688,0.75266,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gv_mas:0.5,Goles por equipo,0.75904,0.7343,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gv_menos:0.5,Goles por equipo,0.24096,0.2657,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gv_mas:1.5,Goles por equipo,0.4132,0.43092,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gv_menos:1.5,Goles por equipo,0.5868,0.56908,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gv_mas:2.5,Goles por equipo,0.16968,0.17585,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gv_menos:2.5,Goles por equipo,0.83032,0.82415,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gana_cero_1,Goles por equipo,0.20144,0.22899,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,gana_cero_2,Goles por equipo,0.08951,0.1372,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,par,Goles,0.52026,0.53237,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,impar,Goles,0.47974,0.46763,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:1-1,Marcador exacto,0.10237,0.11208,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:2-1,Marcador exacto,0.0938,0.0657,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:2-2,Marcador exacto,0.06959,0.08696,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:2-0,Marcador exacto,0.06493,0.06667,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:3-1,Marcador exacto,0.06284,0.04251,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:1-2,Marcador exacto,0.06167,0.07246,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:1-0,Marcador exacto,0.05831,0.07536,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,ms:3-2,Marcador exacto,0.04538,0.02319,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_1,1er tiempo,0.34698,0.36329,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_X,1er tiempo,0.37385,0.36715,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,1t_2,1er tiempo,0.27917,0.26957,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,2t_mas:0.5,2º tiempo,0.85733,0.85217,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,2t_menos:0.5,2º tiempo,0.14267,0.14783,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,2t_mas:1.5,2º tiempo,0.57241,0.55749,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,2t_menos:1.5,2º tiempo,0.42759,0.44251,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:1/1,Descanso/final,0.28529,0.28309,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:X/1,Descanso/final,0.17502,0.11787,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:2/2,Descanso/final,0.17087,0.18647,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:X/X,Descanso/final,0.11119,0.14396,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:X/2,Descanso/final,0.08764,0.10531,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:2/X,Descanso/final,0.06122,0.05314,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:2/1,Descanso/final,0.04709,0.02995,0,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:1/X,Descanso/final,0.04344,0.057,1,1
+N1,2026-11-28 00:00:00,Cambuur,Sparta Rotterdam,htft:1/2,Descanso/final,0.01824,0.02319,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,goles_mas:1.5,Goles,0.79556,0.84831,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,goles_menos:1.5,Goles,0.20444,0.15169,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,goles_mas:2.5,Goles,0.55751,0.61739,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,goles_menos:2.5,Goles,0.44249,0.38261,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,goles_mas:3.5,Goles,0.33374,0.41256,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,goles_menos:3.5,Goles,0.66626,0.58744,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,btts_si,Ambos marcan,0.59515,0.5971,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,btts_no,Ambos marcan,0.40485,0.4029,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_mas:0.5,1er tiempo,0.7655,0.77005,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_menos:0.5,1er tiempo,0.2345,0.22995,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_mas:1.5,1er tiempo,0.41667,0.41739,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_menos:1.5,1er tiempo,0.58333,0.58261,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,tap_mas:9.5,Tiros a puerta,0.53169,0.53237,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,tap_menos:9.5,Tiros a puerta,0.46831,0.46763,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,tap_mas:10.5,Tiros a puerta,0.41491,0.41449,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,tap_menos:10.5,Tiros a puerta,0.58509,0.58551,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,tap_mas:11.5,Tiros a puerta,0.31801,0.32271,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,tap_menos:11.5,Tiros a puerta,0.68199,0.67729,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,cor_mas:9.5,Córners,0.54681,0.56135,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,cor_menos:9.5,Córners,0.45319,0.43865,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,cor_mas:10.5,Córners,0.44172,0.457,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,cor_menos:10.5,Córners,0.55828,0.543,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,cor_mas:11.5,Córners,0.33462,0.343,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,cor_menos:11.5,Córners,0.66538,0.657,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ama_mas:2.5,Amarillas,0.55902,0.59034,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ama_menos:2.5,Amarillas,0.44098,0.40966,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ama_mas:3.5,Amarillas,0.33554,0.36522,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ama_menos:3.5,Amarillas,0.66446,0.63478,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ama_mas:4.5,Amarillas,0.18376,0.21256,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ama_menos:4.5,Amarillas,0.81624,0.78744,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_l:-1.5,Hándicap,0.20844,0.26184,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_v:+1.5,Hándicap,0.79156,0.73816,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_l:+1.5,Hándicap,0.85258,0.82899,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_v:-1.5,Hándicap,0.14742,0.17101,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_l:-2.5,Hándicap,0.08203,0.13816,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_v:+2.5,Hándicap,0.91797,0.86184,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_l:+2.5,Hándicap,0.94678,0.91691,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,hc_v:-2.5,Hándicap,0.05322,0.08309,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,dnb_1,Empate no válido,0.56723,0.57772,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,dnb_2,Empate no válido,0.43277,0.42228,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gl_mas:0.5,Goles por equipo,0.79124,0.82609,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gl_menos:0.5,Goles por equipo,0.20876,0.17391,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gl_mas:1.5,Goles por equipo,0.46266,0.50531,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gl_menos:1.5,Goles por equipo,0.53734,0.49469,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gl_mas:2.5,Goles por equipo,0.20492,0.24734,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gl_menos:2.5,Goles por equipo,0.79508,0.75266,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gv_mas:0.5,Goles por equipo,0.74172,0.7343,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gv_menos:0.5,Goles por equipo,0.25828,0.2657,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gv_mas:1.5,Goles por equipo,0.39097,0.43092,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gv_menos:1.5,Goles por equipo,0.60903,0.56908,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gv_mas:2.5,Goles por equipo,0.15562,0.17585,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gv_menos:2.5,Goles por equipo,0.84438,0.82415,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gana_cero_1,Goles por equipo,0.19521,0.22899,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,gana_cero_2,Goles por equipo,0.14568,0.1372,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,par,Goles,0.52037,0.53237,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,impar,Goles,0.47963,0.46763,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:1-1,Marcador exacto,0.12482,0.11208,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:2-1,Marcador exacto,0.09113,0.0657,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:1-0,Marcador exacto,0.07795,0.07536,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:1-2,Marcador exacto,0.07493,0.07246,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:2-0,Marcador exacto,0.06575,0.06667,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:0-1,Marcador exacto,0.0634,0.03961,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:0-0,Marcador exacto,0.06307,0.03671,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,ms:2-2,Marcador exacto,0.06195,0.08696,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_1,1er tiempo,0.38784,0.36329,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_X,1er tiempo,0.37468,0.36715,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,1t_2,1er tiempo,0.23748,0.26957,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,2t_mas:0.5,2º tiempo,0.82147,0.85217,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,2t_menos:0.5,2º tiempo,0.17853,0.14783,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,2t_mas:1.5,2º tiempo,0.51049,0.55749,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,2t_menos:1.5,2º tiempo,0.48951,0.44251,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:1/1,Descanso/final,0.28681,0.28309,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:2/2,Descanso/final,0.18264,0.18647,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:X/X,Descanso/final,0.13771,0.14396,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:X/2,Descanso/final,0.13049,0.10531,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:X/1,Descanso/final,0.10648,0.11787,1,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:1/X,Descanso/final,0.06917,0.057,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:2/X,Descanso/final,0.03945,0.05314,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:1/2,Descanso/final,0.03186,0.02319,0,1
+N1,2026-11-28 00:00:00,Excelsior,Telstar,htft:2/1,Descanso/final,0.01539,0.02995,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,goles_mas:1.5,Goles,0.91127,0.84831,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,goles_menos:1.5,Goles,0.08873,0.15169,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,goles_mas:2.5,Goles,0.7594,0.61739,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,goles_menos:2.5,Goles,0.2406,0.38261,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,goles_mas:3.5,Goles,0.56318,0.41256,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,goles_menos:3.5,Goles,0.43682,0.58744,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,btts_si,Ambos marcan,0.64593,0.5971,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,btts_no,Ambos marcan,0.35407,0.4029,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_mas:0.5,1er tiempo,0.80409,0.77005,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_menos:0.5,1er tiempo,0.19591,0.22995,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_mas:1.5,1er tiempo,0.48055,0.41739,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_menos:1.5,1er tiempo,0.51945,0.58261,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,tap_mas:9.5,Tiros a puerta,0.58615,0.53237,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,tap_menos:9.5,Tiros a puerta,0.41385,0.46763,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,tap_mas:10.5,Tiros a puerta,0.47174,0.41449,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,tap_menos:10.5,Tiros a puerta,0.52826,0.58551,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,tap_mas:11.5,Tiros a puerta,0.37275,0.32271,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,tap_menos:11.5,Tiros a puerta,0.62725,0.67729,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,cor_mas:9.5,Córners,0.5884,0.56135,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,cor_menos:9.5,Córners,0.4116,0.43865,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,cor_mas:10.5,Córners,0.48431,0.457,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,cor_menos:10.5,Córners,0.51569,0.543,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,cor_mas:11.5,Córners,0.37537,0.343,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,cor_menos:11.5,Córners,0.62463,0.657,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ama_mas:2.5,Amarillas,0.56698,0.59034,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ama_menos:2.5,Amarillas,0.43302,0.40966,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ama_mas:3.5,Amarillas,0.34288,0.36522,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ama_menos:3.5,Amarillas,0.65712,0.63478,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ama_mas:4.5,Amarillas,0.18883,0.21256,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ama_menos:4.5,Amarillas,0.81117,0.78744,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_l:-1.5,Hándicap,0.55211,0.26184,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_v:+1.5,Hándicap,0.44789,0.73816,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_l:+1.5,Hándicap,0.96352,0.82899,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_v:-1.5,Hándicap,0.03648,0.17101,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_l:-2.5,Hándicap,0.34383,0.13816,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_v:+2.5,Hándicap,0.65617,0.86184,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_l:+2.5,Hándicap,0.98948,0.91691,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,hc_v:-2.5,Hándicap,0.01052,0.08309,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,dnb_1,Empate no válido,0.88521,0.57772,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,dnb_2,Empate no válido,0.11479,0.42228,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gl_mas:0.5,Goles por equipo,0.9506,0.82609,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gl_menos:0.5,Goles por equipo,0.0494,0.17391,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gl_mas:1.5,Goles por equipo,0.79835,0.50531,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gl_menos:1.5,Goles por equipo,0.20165,0.49469,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gl_mas:2.5,Goles por equipo,0.56364,0.24734,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gl_menos:2.5,Goles por equipo,0.43636,0.75266,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gv_mas:0.5,Goles por equipo,0.66794,0.7343,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gv_menos:0.5,Goles por equipo,0.33206,0.2657,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gv_mas:1.5,Goles por equipo,0.29793,0.43092,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gv_menos:1.5,Goles por equipo,0.70207,0.56908,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gv_mas:2.5,Goles por equipo,0.09711,0.17585,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gv_menos:2.5,Goles por equipo,0.90289,0.82415,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gana_cero_1,Goles por equipo,0.31159,0.22899,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,gana_cero_2,Goles por equipo,0.02893,0.1372,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,par,Goles,0.50313,0.53237,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,impar,Goles,0.49687,0.46763,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:2-1,Marcador exacto,0.09057,0.0657,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:3-1,Marcador exacto,0.0857,0.04251,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:2-0,Marcador exacto,0.07911,0.06667,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:3-0,Marcador exacto,0.07485,0.04348,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:4-1,Marcador exacto,0.06081,0.02705,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:1-1,Marcador exacto,0.05823,0.11208,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:4-0,Marcador exacto,0.05311,0.02319,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,ms:1-0,Marcador exacto,0.05143,0.07536,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_1,1er tiempo,0.60589,0.36329,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_X,1er tiempo,0.26762,0.36715,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,1t_2,1er tiempo,0.12649,0.26957,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,2t_mas:0.5,2º tiempo,0.85987,0.85217,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,2t_menos:0.5,2º tiempo,0.14013,0.14783,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,2t_mas:1.5,2º tiempo,0.57757,0.55749,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,2t_menos:1.5,2º tiempo,0.42243,0.44251,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:1/1,Descanso/final,0.54612,0.28309,1,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:X/1,Descanso/final,0.14762,0.11787,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:X/X,Descanso/final,0.07367,0.14396,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:2/2,Descanso/final,0.06465,0.18647,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:X/2,Descanso/final,0.04633,0.10531,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:1/X,Descanso/final,0.04485,0.057,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:2/X,Descanso/final,0.03167,0.05314,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:2/1,Descanso/final,0.03017,0.02995,0,1
+N1,2026-11-28 00:00:00,PSV Eindhoven,Go Ahead Eagles,htft:1/2,Descanso/final,0.01491,0.02319,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,goles_mas:1.5,Goles,0.85215,0.84831,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,goles_menos:1.5,Goles,0.14785,0.15169,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,goles_mas:2.5,Goles,0.64833,0.61739,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,goles_menos:2.5,Goles,0.35167,0.38261,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,goles_mas:3.5,Goles,0.42824,0.41256,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,goles_menos:3.5,Goles,0.57176,0.58744,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,btts_si,Ambos marcan,0.61607,0.5971,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,btts_no,Ambos marcan,0.38393,0.4029,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_mas:0.5,1er tiempo,0.76801,0.77005,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_menos:0.5,1er tiempo,0.23199,0.22995,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_mas:1.5,1er tiempo,0.42028,0.41739,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_menos:1.5,1er tiempo,0.57972,0.58261,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,tap_mas:9.5,Tiros a puerta,0.52032,0.53237,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,tap_menos:9.5,Tiros a puerta,0.47968,0.46763,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,tap_mas:10.5,Tiros a puerta,0.40375,0.41449,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,tap_menos:10.5,Tiros a puerta,0.59625,0.58551,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,tap_mas:11.5,Tiros a puerta,0.3079,0.32271,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,tap_menos:11.5,Tiros a puerta,0.6921,0.67729,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,cor_mas:9.5,Córners,0.55439,0.56135,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,cor_menos:9.5,Córners,0.44561,0.43865,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,cor_mas:10.5,Córners,0.44926,0.457,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,cor_menos:10.5,Córners,0.55074,0.543,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,cor_mas:11.5,Córners,0.34163,0.343,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,cor_menos:11.5,Córners,0.65837,0.657,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ama_mas:2.5,Amarillas,0.59319,0.59034,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ama_menos:2.5,Amarillas,0.40681,0.40966,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ama_mas:3.5,Amarillas,0.36863,0.36522,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ama_menos:3.5,Amarillas,0.63137,0.63478,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ama_mas:4.5,Amarillas,0.20782,0.21256,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ama_menos:4.5,Amarillas,0.79218,0.78744,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_l:-1.5,Hándicap,0.07916,0.26184,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_v:+1.5,Hándicap,0.92084,0.73816,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_l:+1.5,Hándicap,0.65176,0.82899,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_v:-1.5,Hándicap,0.34824,0.17101,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_l:-2.5,Hándicap,0.02398,0.13816,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_v:+2.5,Hándicap,0.97602,0.86184,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_l:+2.5,Hándicap,0.81905,0.91691,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,hc_v:-2.5,Hándicap,0.18095,0.08309,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gl_mas:0.5,Goles por equipo,0.70226,0.82609,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gl_menos:0.5,Goles por equipo,0.29774,0.17391,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gl_mas:1.5,Goles por equipo,0.33906,0.50531,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gl_menos:1.5,Goles por equipo,0.66094,0.49469,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gl_mas:2.5,Goles por equipo,0.11957,0.24734,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gl_menos:2.5,Goles por equipo,0.88043,0.75266,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gv_mas:0.5,Goles por equipo,0.87523,0.7343,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gv_menos:0.5,Goles por equipo,0.12477,0.2657,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gv_mas:1.5,Goles por equipo,0.61309,0.43092,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gv_menos:1.5,Goles por equipo,0.38691,0.56908,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gv_mas:2.5,Goles por equipo,0.3472,0.17585,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gv_menos:2.5,Goles por equipo,0.6528,0.82415,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gana_cero_1,Goles por equipo,0.0765,0.22899,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,gana_cero_2,Goles por equipo,0.24948,0.1372,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,par,Goles,0.53204,0.53237,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,impar,Goles,0.46796,0.46763,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:1-1,Marcador exacto,0.11146,0.11208,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:1-2,Marcador exacto,0.0902,0.07246,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:0-2,Marcador exacto,0.07737,0.05217,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:2-2,Marcador exacto,0.06613,0.08696,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:0-1,Marcador exacto,0.06559,0.03961,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:1-3,Marcador exacto,0.06534,0.02995,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:0-3,Marcador exacto,0.05604,0.02319,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,ms:2-1,Marcador exacto,0.05545,0.0657,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_1,1er tiempo,0.21417,0.36329,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_X,1er tiempo,0.36628,0.36715,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,1t_2,1er tiempo,0.41955,0.26957,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,2t_mas:0.5,2º tiempo,0.85093,0.85217,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,2t_menos:0.5,2º tiempo,0.14907,0.14783,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,2t_mas:1.5,2º tiempo,0.55997,0.55749,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,2t_menos:1.5,2º tiempo,0.44003,0.44251,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:2/2,Descanso/final,0.36612,0.18647,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:X/2,Descanso/final,0.19243,0.10531,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:1/1,Descanso/final,0.11706,0.28309,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:X/X,Descanso/final,0.108,0.14396,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:X/1,Descanso/final,0.06585,0.11787,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:1/X,Descanso/final,0.05276,0.057,1,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:1/2,Descanso/final,0.04436,0.02319,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:2/X,Descanso/final,0.04036,0.05314,0,1
+N1,2026-11-29 00:00:00,Zwolle,AZ Alkmaar,htft:2/1,Descanso/final,0.01307,0.02995,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,goles_mas:1.5,Goles,0.83498,0.84831,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,goles_menos:1.5,Goles,0.16502,0.15169,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,goles_mas:2.5,Goles,0.61891,0.61739,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,goles_menos:2.5,Goles,0.38109,0.38261,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,goles_mas:3.5,Goles,0.39621,0.41256,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,goles_menos:3.5,Goles,0.60379,0.58744,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,btts_si,Ambos marcan,0.63209,0.5971,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,btts_no,Ambos marcan,0.36791,0.4029,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_mas:0.5,1er tiempo,0.7369,0.77005,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_menos:0.5,1er tiempo,0.2631,0.22995,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_mas:1.5,1er tiempo,0.37989,0.41739,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_menos:1.5,1er tiempo,0.62011,0.58261,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,tap_mas:9.5,Tiros a puerta,0.5442,0.53237,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,tap_menos:9.5,Tiros a puerta,0.4558,0.46763,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,tap_mas:10.5,Tiros a puerta,0.42747,0.41449,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,tap_menos:10.5,Tiros a puerta,0.57253,0.58551,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,tap_mas:11.5,Tiros a puerta,0.32963,0.32271,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,tap_menos:11.5,Tiros a puerta,0.67037,0.67729,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,cor_mas:9.5,Córners,0.53159,0.56135,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,cor_menos:9.5,Córners,0.46841,0.43865,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,cor_mas:10.5,Córners,0.42688,0.457,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,cor_menos:10.5,Córners,0.57312,0.543,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,cor_mas:11.5,Córners,0.32108,0.343,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,cor_menos:11.5,Córners,0.67892,0.657,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ama_mas:2.5,Amarillas,0.60091,0.59034,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ama_menos:2.5,Amarillas,0.39909,0.40966,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ama_mas:3.5,Amarillas,0.37671,0.36522,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ama_menos:3.5,Amarillas,0.62329,0.63478,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ama_mas:4.5,Amarillas,0.21416,0.21256,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ama_menos:4.5,Amarillas,0.78584,0.78744,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_l:-1.5,Hándicap,0.12803,0.26184,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_v:+1.5,Hándicap,0.87197,0.73816,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_l:+1.5,Hándicap,0.74584,0.82899,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_v:-1.5,Hándicap,0.25416,0.17101,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_l:-2.5,Hándicap,0.04482,0.13816,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_v:+2.5,Hándicap,0.95518,0.86184,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_l:+2.5,Hándicap,0.88529,0.91691,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,hc_v:-2.5,Hándicap,0.11471,0.08309,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,dnb_1,Empate no válido,0.38632,0.57772,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,dnb_2,Empate no válido,0.61368,0.42228,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gl_mas:0.5,Goles por equipo,0.75132,0.82609,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gl_menos:0.5,Goles por equipo,0.24868,0.17391,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gl_mas:1.5,Goles por equipo,0.40284,0.50531,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gl_menos:1.5,Goles por equipo,0.59716,0.49469,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gl_mas:2.5,Goles por equipo,0.1613,0.24734,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gl_menos:2.5,Goles por equipo,0.8387,0.75266,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gv_mas:0.5,Goles por equipo,0.83374,0.7343,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gv_menos:0.5,Goles por equipo,0.16626,0.2657,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gv_mas:1.5,Goles por equipo,0.53288,0.43092,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gv_menos:1.5,Goles por equipo,0.46712,0.56908,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gv_mas:2.5,Goles por equipo,0.26661,0.17585,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gv_menos:2.5,Goles por equipo,0.73339,0.82415,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gana_cero_1,Goles por equipo,0.11461,0.22899,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,gana_cero_2,Goles por equipo,0.19703,0.1372,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,par,Goles,0.52616,0.53237,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,impar,Goles,0.47384,0.46763,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:1-1,Marcador exacto,0.11782,0.11208,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:1-2,Marcador exacto,0.08899,0.07246,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:2-1,Marcador exacto,0.07108,0.0657,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:2-2,Marcador exacto,0.06891,0.08696,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:0-2,Marcador exacto,0.06515,0.05217,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:0-1,Marcador exacto,0.06468,0.03961,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:1-3,Marcador exacto,0.05424,0.02995,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,ms:0-0,Marcador exacto,0.05165,0.03671,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_1,1er tiempo,0.16862,0.36329,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_X,1er tiempo,0.41369,0.36715,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,1t_2,1er tiempo,0.41768,0.26957,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,2t_mas:0.5,2º tiempo,0.85889,0.85217,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,2t_menos:0.5,2º tiempo,0.14111,0.14783,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,2t_mas:1.5,2º tiempo,0.57555,0.55749,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,2t_menos:1.5,2º tiempo,0.42445,0.44251,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:2/2,Descanso/final,0.31156,0.18647,1,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:X/2,Descanso/final,0.15134,0.10531,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:X/1,Descanso/final,0.13606,0.11787,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:X/X,Descanso/final,0.12629,0.14396,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:1/1,Descanso/final,0.11378,0.28309,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:2/X,Descanso/final,0.06813,0.05314,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:2/1,Descanso/final,0.03799,0.02995,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:1/X,Descanso/final,0.03368,0.057,0,1
+N1,2026-11-29 00:00:00,Den Haag,Utrecht,htft:1/2,Descanso/final,0.02116,0.02319,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,goles_mas:1.5,Goles,0.88336,0.84831,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,goles_menos:1.5,Goles,0.11664,0.15169,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,goles_mas:2.5,Goles,0.70319,0.61739,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,goles_menos:2.5,Goles,0.29681,0.38261,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,goles_mas:3.5,Goles,0.49194,0.41256,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,goles_menos:3.5,Goles,0.50806,0.58744,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,btts_si,Ambos marcan,0.69538,0.5971,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,btts_no,Ambos marcan,0.30462,0.4029,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_mas:0.5,1er tiempo,0.7859,0.77005,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_menos:0.5,1er tiempo,0.2141,0.22995,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_mas:1.5,1er tiempo,0.44801,0.41739,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_menos:1.5,1er tiempo,0.55199,0.58261,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,tap_mas:9.5,Tiros a puerta,0.5389,0.53237,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,tap_menos:9.5,Tiros a puerta,0.4611,0.46763,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,tap_mas:10.5,Tiros a puerta,0.42211,0.41449,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,tap_menos:10.5,Tiros a puerta,0.57789,0.58551,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,tap_mas:11.5,Tiros a puerta,0.32464,0.32271,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,tap_menos:11.5,Tiros a puerta,0.67536,0.67729,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,cor_mas:9.5,Córners,0.54096,0.56135,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,cor_menos:9.5,Córners,0.45904,0.43865,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,cor_mas:10.5,Córners,0.43597,0.457,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,cor_menos:10.5,Córners,0.56403,0.543,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,cor_mas:11.5,Córners,0.32934,0.343,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,cor_menos:11.5,Córners,0.67066,0.657,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ama_mas:2.5,Amarillas,0.58878,0.59034,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ama_menos:2.5,Amarillas,0.41122,0.40966,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ama_mas:3.5,Amarillas,0.36412,0.36522,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ama_menos:3.5,Amarillas,0.63588,0.63478,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ama_mas:4.5,Amarillas,0.20437,0.21256,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ama_menos:4.5,Amarillas,0.79563,0.78744,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_l:-1.5,Hándicap,0.26739,0.26184,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_v:+1.5,Hándicap,0.73261,0.73816,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_l:+1.5,Hándicap,0.8632,0.82899,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_v:-1.5,Hándicap,0.1368,0.17101,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_l:-2.5,Hándicap,0.13087,0.13816,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_v:+2.5,Hándicap,0.86913,0.86184,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_l:+2.5,Hándicap,0.94811,0.91691,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,hc_v:-2.5,Hándicap,0.05189,0.08309,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gl_mas:0.5,Goles por equipo,0.86789,0.82609,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gl_menos:0.5,Goles por equipo,0.13211,0.17391,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gl_mas:1.5,Goles por equipo,0.59451,0.50531,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gl_menos:1.5,Goles por equipo,0.40549,0.49469,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gl_mas:2.5,Goles por equipo,0.32441,0.24734,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gl_menos:2.5,Goles por equipo,0.67559,0.75266,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gv_mas:0.5,Goles por equipo,0.79845,0.7343,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gv_menos:0.5,Goles por equipo,0.20155,0.2657,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gv_mas:1.5,Goles por equipo,0.47121,0.43092,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gv_menos:1.5,Goles por equipo,0.52879,0.56908,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gv_mas:2.5,Goles por equipo,0.21009,0.17585,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gv_menos:2.5,Goles por equipo,0.78991,0.82415,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gana_cero_1,Goles por equipo,0.16374,0.22899,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,gana_cero_2,Goles por equipo,0.09429,0.1372,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,par,Goles,0.53526,0.53237,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,impar,Goles,0.46474,0.46763,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:1-1,Marcador exacto,0.10701,0.11208,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:2-2,Marcador exacto,0.08092,0.08696,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:2-1,Marcador exacto,0.08076,0.0657,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:1-2,Marcador exacto,0.06761,0.07246,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:3-1,Marcador exacto,0.05613,0.04251,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:2-0,Marcador exacto,0.05214,0.06667,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:1-0,Marcador exacto,0.04478,0.07536,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,ms:3-2,Marcador exacto,0.04347,0.02319,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_1,1er tiempo,0.35293,0.36329,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_X,1er tiempo,0.34507,0.36715,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,1t_2,1er tiempo,0.30199,0.26957,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,2t_mas:0.5,2º tiempo,0.85579,0.85217,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,2t_menos:0.5,2º tiempo,0.14421,0.14783,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,2t_mas:1.5,2º tiempo,0.56934,0.55749,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,2t_menos:1.5,2º tiempo,0.43066,0.44251,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:1/1,Descanso/final,0.29225,0.28309,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:2/2,Descanso/final,0.18914,0.18647,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:X/1,Descanso/final,0.16083,0.11787,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:X/X,Descanso/final,0.10358,0.14396,1,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:X/2,Descanso/final,0.08066,0.10531,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:2/X,Descanso/final,0.06445,0.05314,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:2/1,Descanso/final,0.04841,0.02995,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:1/X,Descanso/final,0.04297,0.057,0,1
+N1,2026-11-29 00:00:00,Feyenoord,Ajax,htft:1/2,Descanso/final,0.01772,0.02319,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,goles_mas:1.5,Goles,0.82664,0.84831,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,goles_menos:1.5,Goles,0.17336,0.15169,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,goles_mas:2.5,Goles,0.60532,0.61739,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,goles_menos:2.5,Goles,0.39468,0.38261,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,goles_mas:3.5,Goles,0.38189,0.41256,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,goles_menos:3.5,Goles,0.61811,0.58744,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,btts_si,Ambos marcan,0.62886,0.5971,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,btts_no,Ambos marcan,0.37114,0.4029,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_mas:0.5,1er tiempo,0.7573,0.77005,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_menos:0.5,1er tiempo,0.2427,0.22995,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_mas:1.5,1er tiempo,0.40536,0.41739,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_menos:1.5,1er tiempo,0.59464,0.58261,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,tap_mas:9.5,Tiros a puerta,0.525,0.53237,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,tap_menos:9.5,Tiros a puerta,0.475,0.46763,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,tap_mas:10.5,Tiros a puerta,0.40832,0.41449,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,tap_menos:10.5,Tiros a puerta,0.59168,0.58551,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,tap_mas:11.5,Tiros a puerta,0.31201,0.32271,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,tap_menos:11.5,Tiros a puerta,0.68799,0.67729,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,cor_mas:9.5,Córners,0.55134,0.56135,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,cor_menos:9.5,Córners,0.44866,0.43865,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,cor_mas:10.5,Córners,0.44622,0.457,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,cor_menos:10.5,Córners,0.55378,0.543,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,cor_mas:11.5,Córners,0.33879,0.343,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,cor_menos:11.5,Córners,0.66121,0.657,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ama_mas:2.5,Amarillas,0.57473,0.59034,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ama_menos:2.5,Amarillas,0.42527,0.40966,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ama_mas:3.5,Amarillas,0.35023,0.36522,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ama_menos:3.5,Amarillas,0.64977,0.63478,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ama_mas:4.5,Amarillas,0.19407,0.21256,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ama_menos:4.5,Amarillas,0.80593,0.78744,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_l:-1.5,Hándicap,0.14328,0.26184,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_v:+1.5,Hándicap,0.85672,0.73816,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_l:+1.5,Hándicap,0.77554,0.82899,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_v:-1.5,Hándicap,0.22446,0.17101,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_l:-2.5,Hándicap,0.05238,0.13816,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_v:+2.5,Hándicap,0.94762,0.86184,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_l:+2.5,Hándicap,0.90446,0.91691,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,hc_v:-2.5,Hándicap,0.09554,0.08309,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,dnb_1,Empate no válido,0.4218,0.57772,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,dnb_2,Empate no válido,0.5782,0.42228,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gl_mas:0.5,Goles por equipo,0.76144,0.82609,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gl_menos:0.5,Goles por equipo,0.23856,0.17391,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gl_mas:1.5,Goles por equipo,0.41571,0.50531,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gl_menos:1.5,Goles por equipo,0.58429,0.49469,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gl_mas:2.5,Goles por equipo,0.17073,0.24734,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gl_menos:2.5,Goles por equipo,0.82927,0.75266,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gv_mas:0.5,Goles por equipo,0.81693,0.7343,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gv_menos:0.5,Goles por equipo,0.18307,0.2657,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gv_mas:1.5,Goles por equipo,0.5022,0.43092,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gv_menos:1.5,Goles por equipo,0.4978,0.56908,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gv_mas:2.5,Goles por equipo,0.23829,0.17585,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gv_menos:2.5,Goles por equipo,0.76171,0.82415,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gana_cero_1,Goles por equipo,0.12757,0.22899,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,gana_cero_2,Goles por equipo,0.18305,0.1372,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,par,Goles,0.52989,0.53237,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,impar,Goles,0.47011,0.46763,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:1-1,Marcador exacto,0.12371,0.11208,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:1-2,Marcador exacto,0.0877,0.07246,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:2-1,Marcador exacto,0.0736,0.0657,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:2-2,Marcador exacto,0.07042,0.08696,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:0-1,Marcador exacto,0.06518,0.03961,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:0-2,Marcador exacto,0.06137,0.05217,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:0-0,Marcador exacto,0.0555,0.03671,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,ms:1-0,Marcador exacto,0.05359,0.07536,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_1,1er tiempo,0.30633,0.36329,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_X,1er tiempo,0.39323,0.36715,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,1t_2,1er tiempo,0.30044,0.26957,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,2t_mas:0.5,2º tiempo,0.84452,0.85217,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,2t_menos:0.5,2º tiempo,0.15548,0.14783,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,2t_mas:1.5,2º tiempo,0.54817,0.55749,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,2t_menos:1.5,2º tiempo,0.45183,0.44251,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:2/2,Descanso/final,0.23854,0.18647,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:1/1,Descanso/final,0.20331,0.28309,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:X/2,Descanso/final,0.1629,0.10531,1,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:X/X,Descanso/final,0.12787,0.14396,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:X/1,Descanso/final,0.10246,0.11787,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:1/X,Descanso/final,0.06338,0.057,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:2/X,Descanso/final,0.04367,0.05314,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:1/2,Descanso/final,0.03964,0.02319,0,1
+N1,2026-11-29 00:00:00,For Sittard,Heerenveen,htft:2/1,Descanso/final,0.01823,0.02995,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,goles_mas:1.5,Goles,0.88116,0.84831,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,goles_menos:1.5,Goles,0.11884,0.15169,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,goles_mas:2.5,Goles,0.69897,0.61739,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,goles_menos:2.5,Goles,0.30103,0.38261,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,goles_mas:3.5,Goles,0.48685,0.41256,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,goles_menos:3.5,Goles,0.51315,0.58744,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,btts_si,Ambos marcan,0.6985,0.5971,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,btts_no,Ambos marcan,0.3015,0.4029,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_mas:0.5,1er tiempo,0.7835,0.77005,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_menos:0.5,1er tiempo,0.2165,0.22995,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_mas:1.5,1er tiempo,0.44406,0.41739,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_menos:1.5,1er tiempo,0.55594,0.58261,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,tap_mas:9.5,Tiros a puerta,0.53032,0.53237,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,tap_menos:9.5,Tiros a puerta,0.46968,0.46763,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,tap_mas:10.5,Tiros a puerta,0.41356,0.41449,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,tap_menos:10.5,Tiros a puerta,0.58644,0.58551,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,tap_mas:11.5,Tiros a puerta,0.31677,0.32271,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,tap_menos:11.5,Tiros a puerta,0.68323,0.67729,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,cor_mas:9.5,Córners,0.53776,0.56135,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,cor_menos:9.5,Córners,0.46224,0.43865,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,cor_mas:10.5,Córners,0.43285,0.457,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,cor_menos:10.5,Córners,0.56715,0.543,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,cor_mas:11.5,Córners,0.32649,0.343,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,cor_menos:11.5,Córners,0.67351,0.657,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ama_mas:2.5,Amarillas,0.60732,0.59034,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ama_menos:2.5,Amarillas,0.39268,0.40966,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ama_mas:3.5,Amarillas,0.3836,0.36522,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ama_menos:3.5,Amarillas,0.6164,0.63478,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ama_mas:4.5,Amarillas,0.21971,0.21256,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ama_menos:4.5,Amarillas,0.78029,0.78744,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_l:-1.5,Hándicap,0.14179,0.26184,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_v:+1.5,Hándicap,0.85821,0.73816,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_l:+1.5,Hándicap,0.74283,0.82899,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_v:-1.5,Hándicap,0.25717,0.17101,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_l:-2.5,Hándicap,0.05605,0.13816,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_v:+2.5,Hándicap,0.94395,0.86184,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_l:+2.5,Hándicap,0.87905,0.91691,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,hc_v:-2.5,Hándicap,0.12095,0.08309,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,dnb_1,Empate no válido,0.39119,0.57772,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,dnb_2,Empate no válido,0.60881,0.42228,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gl_mas:0.5,Goles por equipo,0.80146,0.82609,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gl_menos:0.5,Goles por equipo,0.19854,0.17391,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gl_mas:1.5,Goles por equipo,0.47403,0.50531,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gl_menos:1.5,Goles por equipo,0.52597,0.49469,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gl_mas:2.5,Goles por equipo,0.21349,0.24734,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gl_menos:2.5,Goles por equipo,0.78651,0.75266,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gv_mas:0.5,Goles por equipo,0.86593,0.7343,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gv_menos:0.5,Goles por equipo,0.13407,0.2657,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gv_mas:1.5,Goles por equipo,0.59029,0.43092,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gv_menos:1.5,Goles por equipo,0.40971,0.56908,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gv_mas:2.5,Goles por equipo,0.31666,0.17585,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gv_menos:2.5,Goles por equipo,0.68334,0.82415,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gana_cero_1,Goles por equipo,0.09585,0.22899,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,gana_cero_2,Goles por equipo,0.16033,0.1372,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,par,Goles,0.53545,0.53237,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,impar,Goles,0.46455,0.46763,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:1-1,Marcador exacto,0.10802,0.11208,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:1-2,Marcador exacto,0.08455,0.07246,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:2-2,Marcador exacto,0.08156,0.08696,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:2-1,Marcador exacto,0.06514,0.0657,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:1-3,Marcador exacto,0.05599,0.02995,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:0-2,Marcador exacto,0.05209,0.05217,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:0-1,Marcador exacto,0.04669,0.03961,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,ms:2-3,Marcador exacto,0.04544,0.02705,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_1,1er tiempo,0.23153,0.36329,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_X,1er tiempo,0.34162,0.36715,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,1t_2,1er tiempo,0.42685,0.26957,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,2t_mas:0.5,2º tiempo,0.85617,0.85217,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,2t_menos:0.5,2º tiempo,0.14383,0.14783,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,2t_mas:1.5,2º tiempo,0.57011,0.55749,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,2t_menos:1.5,2º tiempo,0.42989,0.44251,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:2/2,Descanso/final,0.32154,0.18647,1,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:1/1,Descanso/final,0.1651,0.28309,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:X/2,Descanso/final,0.11946,0.10531,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:X/1,Descanso/final,0.11619,0.11787,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:X/X,Descanso/final,0.10597,0.14396,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:2/X,Descanso/final,0.06768,0.05314,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:1/X,Descanso/final,0.04198,0.057,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:2/1,Descanso/final,0.03763,0.02995,0,1
+N1,2026-11-29 00:00:00,Nijmegen,Twente,htft:1/2,Descanso/final,0.02444,0.02319,0,1
+N1,2026-12-04,Telstar,Groningen,goles_mas:1.5,Goles,0.83277,0.8477,1,1
+N1,2026-12-04,Telstar,Groningen,goles_menos:1.5,Goles,0.16723,0.1523,0,1
+N1,2026-12-04,Telstar,Groningen,goles_mas:2.5,Goles,0.61566,0.6159,0,1
+N1,2026-12-04,Telstar,Groningen,goles_menos:2.5,Goles,0.38434,0.3841,1,1
+N1,2026-12-04,Telstar,Groningen,goles_mas:3.5,Goles,0.39276,0.41188,0,1
+N1,2026-12-04,Telstar,Groningen,goles_menos:3.5,Goles,0.60724,0.58812,1,1
+N1,2026-12-04,Telstar,Groningen,btts_si,Ambos marcan,0.63367,0.5977,1,1
+N1,2026-12-04,Telstar,Groningen,btts_no,Ambos marcan,0.36633,0.4023,0,1
+N1,2026-12-04,Telstar,Groningen,1t_mas:0.5,1er tiempo,0.78422,0.77011,1,1
+N1,2026-12-04,Telstar,Groningen,1t_menos:0.5,1er tiempo,0.21578,0.22989,0,1
+N1,2026-12-04,Telstar,Groningen,1t_mas:1.5,1er tiempo,0.44474,0.41667,0,1
+N1,2026-12-04,Telstar,Groningen,1t_menos:1.5,1er tiempo,0.55526,0.58333,1,1
+N1,2026-12-04,Telstar,Groningen,tap_mas:9.5,Tiros a puerta,0.55364,0.53065,1,1
+N1,2026-12-04,Telstar,Groningen,tap_menos:9.5,Tiros a puerta,0.44636,0.46935,0,1
+N1,2026-12-04,Telstar,Groningen,tap_mas:10.5,Tiros a puerta,0.43779,0.41379,1,1
+N1,2026-12-04,Telstar,Groningen,tap_menos:10.5,Tiros a puerta,0.56221,0.58621,0,1
+N1,2026-12-04,Telstar,Groningen,tap_mas:11.5,Tiros a puerta,0.33986,0.3228,0,1
+N1,2026-12-04,Telstar,Groningen,tap_menos:11.5,Tiros a puerta,0.66014,0.6772,1,1
+N1,2026-12-04,Telstar,Groningen,cor_mas:9.5,Córners,0.56747,0.5613,0,1
+N1,2026-12-04,Telstar,Groningen,cor_menos:9.5,Córners,0.43253,0.4387,1,1
+N1,2026-12-04,Telstar,Groningen,cor_mas:10.5,Córners,0.46242,0.4569,0,1
+N1,2026-12-04,Telstar,Groningen,cor_menos:10.5,Córners,0.53758,0.5431,1,1
+N1,2026-12-04,Telstar,Groningen,cor_mas:11.5,Córners,0.35461,0.34387,0,1
+N1,2026-12-04,Telstar,Groningen,cor_menos:11.5,Córners,0.64539,0.65613,1,1
+N1,2026-12-04,Telstar,Groningen,ama_mas:2.5,Amarillas,0.58562,0.58908,1,1
+N1,2026-12-04,Telstar,Groningen,ama_menos:2.5,Amarillas,0.41438,0.41092,0,1
+N1,2026-12-04,Telstar,Groningen,ama_mas:3.5,Amarillas,0.36095,0.36398,1,1
+N1,2026-12-04,Telstar,Groningen,ama_menos:3.5,Amarillas,0.63905,0.63602,0,1
+N1,2026-12-04,Telstar,Groningen,ama_mas:4.5,Amarillas,0.20257,0.21264,0,1
+N1,2026-12-04,Telstar,Groningen,ama_menos:4.5,Amarillas,0.79743,0.78736,1,1
+N1,2026-12-04,Telstar,Groningen,hc_l:-1.5,Hándicap,0.14164,0.26054,0,1
+N1,2026-12-04,Telstar,Groningen,hc_v:+1.5,Hándicap,0.85836,0.73946,1,1
+N1,2026-12-04,Telstar,Groningen,hc_l:+1.5,Hándicap,0.76451,0.83046,1,1
+N1,2026-12-04,Telstar,Groningen,hc_v:-1.5,Hándicap,0.23549,0.16954,0,1
+N1,2026-12-04,Telstar,Groningen,hc_l:-2.5,Hándicap,0.05101,0.13793,0,1
+N1,2026-12-04,Telstar,Groningen,hc_v:+2.5,Hándicap,0.94899,0.86207,1,1
+N1,2026-12-04,Telstar,Groningen,hc_l:+2.5,Hándicap,0.89662,0.91762,1,1
+N1,2026-12-04,Telstar,Groningen,hc_v:-2.5,Hándicap,0.10338,0.08238,0,1
+N1,2026-12-04,Telstar,Groningen,gl_mas:0.5,Goles por equipo,0.76272,0.82663,1,1
+N1,2026-12-04,Telstar,Groningen,gl_menos:0.5,Goles por equipo,0.23728,0.17337,0,1
+N1,2026-12-04,Telstar,Groningen,gl_mas:1.5,Goles por equipo,0.4193,0.50383,0,1
+N1,2026-12-04,Telstar,Groningen,gl_menos:1.5,Goles por equipo,0.5807,0.49617,1,1
+N1,2026-12-04,Telstar,Groningen,gl_mas:2.5,Goles por equipo,0.17284,0.24713,0,1
+N1,2026-12-04,Telstar,Groningen,gl_menos:2.5,Goles por equipo,0.82716,0.75287,1,1
+N1,2026-12-04,Telstar,Groningen,gv_mas:0.5,Goles por equipo,0.82332,0.73467,1,1
+N1,2026-12-04,Telstar,Groningen,gv_menos:0.5,Goles por equipo,0.17668,0.26533,0,1
+N1,2026-12-04,Telstar,Groningen,gv_mas:1.5,Goles por equipo,0.51484,0.43008,0,1
+N1,2026-12-04,Telstar,Groningen,gv_menos:1.5,Goles por equipo,0.48516,0.56992,1,1
+N1,2026-12-04,Telstar,Groningen,gv_mas:2.5,Goles por equipo,0.25083,0.17529,0,1
+N1,2026-12-04,Telstar,Groningen,gv_menos:2.5,Goles por equipo,0.74917,0.82471,1,1
+N1,2026-12-04,Telstar,Groningen,gana_cero_1,Goles por equipo,0.1251,0.22893,0,1
+N1,2026-12-04,Telstar,Groningen,gana_cero_2,Goles por equipo,0.1857,0.13697,0,1
+N1,2026-12-04,Telstar,Groningen,par,Goles,0.52419,0.53257,1,1
+N1,2026-12-04,Telstar,Groningen,impar,Goles,0.47581,0.46743,0,1
+N1,2026-12-04,Telstar,Groningen,ms:1-1,Marcador exacto,0.11787,0.11398,1,1
+N1,2026-12-04,Telstar,Groningen,ms:1-2,Marcador exacto,0.08708,0.0728,0,1
+N1,2026-12-04,Telstar,Groningen,ms:2-1,Marcador exacto,0.075,0.06513,0,1
+N1,2026-12-04,Telstar,Groningen,ms:2-2,Marcador exacto,0.069,0.08716,0,1
+N1,2026-12-04,Telstar,Groningen,ms:0-1,Marcador exacto,0.06343,0.04023,0,1
+N1,2026-12-04,Telstar,Groningen,ms:0-2,Marcador exacto,0.06178,0.05172,0,1
+N1,2026-12-04,Telstar,Groningen,ms:1-0,Marcador exacto,0.05323,0.07567,0,1
+N1,2026-12-04,Telstar,Groningen,ms:0-0,Marcador exacto,0.05158,0.0364,0,1
+N1,2026-12-04,Telstar,Groningen,1t_1,1er tiempo,0.25249,0.36303,0,1
+N1,2026-12-04,Telstar,Groningen,1t_X,1er tiempo,0.34369,0.36686,0,1
+N1,2026-12-04,Telstar,Groningen,1t_2,1er tiempo,0.40381,0.27011,1,1
+N1,2026-12-04,Telstar,Groningen,2t_mas:0.5,2º tiempo,0.82534,0.85153,1,1
+N1,2026-12-04,Telstar,Groningen,2t_menos:0.5,2º tiempo,0.17466,0.14847,0,1
+N1,2026-12-04,Telstar,Groningen,2t_mas:1.5,2º tiempo,0.51637,0.55651,0,1
+N1,2026-12-04,Telstar,Groningen,2t_menos:1.5,2º tiempo,0.48363,0.44349,1,1
+N1,2026-12-04,Telstar,Groningen,htft:2/2,Descanso/final,0.31968,0.18678,0,1
+N1,2026-12-04,Telstar,Groningen,htft:1/1,Descanso/final,0.18278,0.28161,0,1
+N1,2026-12-04,Telstar,Groningen,htft:X/X,Descanso/final,0.12398,0.14368,0,1
+N1,2026-12-04,Telstar,Groningen,htft:X/2,Descanso/final,0.11906,0.10536,0,1
+N1,2026-12-04,Telstar,Groningen,htft:X/1,Descanso/final,0.10066,0.11782,0,1
+N1,2026-12-04,Telstar,Groningen,htft:2/X,Descanso/final,0.05996,0.05364,1,1
+N1,2026-12-04,Telstar,Groningen,htft:1/X,Descanso/final,0.04729,0.05843,0,1
+N1,2026-12-04,Telstar,Groningen,htft:2/1,Descanso/final,0.02418,0.02969,0,1
+N1,2026-12-04,Telstar,Groningen,htft:1/2,Descanso/final,0.02241,0.02299,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,goles_mas:1.5,Goles,0.86764,0.8477,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,goles_menos:1.5,Goles,0.13236,0.1523,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,goles_mas:2.5,Goles,0.67485,0.6159,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,goles_menos:2.5,Goles,0.32515,0.3841,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,goles_mas:3.5,Goles,0.45837,0.41188,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,goles_menos:3.5,Goles,0.54163,0.58812,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,btts_si,Ambos marcan,0.6779,0.5977,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,btts_no,Ambos marcan,0.3221,0.4023,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_mas:0.5,1er tiempo,0.75641,0.77011,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_menos:0.5,1er tiempo,0.24359,0.22989,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_mas:1.5,1er tiempo,0.40369,0.41667,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_menos:1.5,1er tiempo,0.59631,0.58333,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,tap_mas:9.5,Tiros a puerta,0.54167,0.53065,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,tap_menos:9.5,Tiros a puerta,0.45833,0.46935,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,tap_mas:10.5,Tiros a puerta,0.42554,0.41379,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,tap_menos:10.5,Tiros a puerta,0.57446,0.58621,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,tap_mas:11.5,Tiros a puerta,0.3283,0.3228,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,tap_menos:11.5,Tiros a puerta,0.6717,0.6772,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,cor_mas:9.5,Córners,0.56611,0.5613,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,cor_menos:9.5,Córners,0.43389,0.4387,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,cor_mas:10.5,Córners,0.46103,0.4569,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,cor_menos:10.5,Córners,0.53897,0.5431,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,cor_mas:11.5,Córners,0.35328,0.34387,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,cor_menos:11.5,Córners,0.64672,0.65613,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ama_mas:2.5,Amarillas,0.62761,0.58908,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ama_menos:2.5,Amarillas,0.37239,0.41092,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ama_mas:3.5,Amarillas,0.40667,0.36398,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ama_menos:3.5,Amarillas,0.59333,0.63602,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ama_mas:4.5,Amarillas,0.23999,0.21264,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ama_menos:4.5,Amarillas,0.76001,0.78736,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_l:-1.5,Hándicap,0.13808,0.26054,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_v:+1.5,Hándicap,0.86192,0.73946,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_l:+1.5,Hándicap,0.74337,0.83046,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_v:-1.5,Hándicap,0.25663,0.16954,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_l:-2.5,Hándicap,0.05246,0.13793,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_v:+2.5,Hándicap,0.94754,0.86207,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_l:+2.5,Hándicap,0.88042,0.91762,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,hc_v:-2.5,Hándicap,0.11958,0.08238,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,dnb_1,Empate no válido,0.39179,0.57658,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,dnb_2,Empate no válido,0.60821,0.42342,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gl_mas:0.5,Goles por equipo,0.78664,0.82663,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gl_menos:0.5,Goles por equipo,0.21336,0.17337,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gl_mas:1.5,Goles por equipo,0.45226,0.50383,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gl_menos:1.5,Goles por equipo,0.54774,0.49617,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gl_mas:2.5,Goles por equipo,0.19675,0.24713,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gl_menos:2.5,Goles por equipo,0.80325,0.75287,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gv_mas:0.5,Goles por equipo,0.85593,0.73467,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gv_menos:0.5,Goles por equipo,0.14407,0.26533,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gv_mas:1.5,Goles por equipo,0.57172,0.43008,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gv_menos:1.5,Goles por equipo,0.42828,0.56992,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gv_mas:2.5,Goles por equipo,0.30032,0.17529,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gv_menos:2.5,Goles por equipo,0.69968,0.82471,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gana_cero_1,Goles por equipo,0.10239,0.22893,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,gana_cero_2,Goles por equipo,0.17168,0.13697,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,par,Goles,0.53144,0.53257,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,impar,Goles,0.46856,0.46743,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:1-1,Marcador exacto,0.11081,0.11398,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:1-2,Marcador exacto,0.08589,0.0728,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:2-2,Marcador exacto,0.07752,0.08716,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:2-1,Marcador exacto,0.068,0.06513,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:0-2,Marcador exacto,0.05601,0.05172,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:1-3,Marcador exacto,0.05564,0.02969,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:0-1,Marcador exacto,0.05189,0.04023,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,ms:2-3,Marcador exacto,0.04266,0.02682,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_1,1er tiempo,0.3302,0.36303,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_X,1er tiempo,0.39414,0.36686,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,1t_2,1er tiempo,0.27565,0.27011,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,2t_mas:0.5,2º tiempo,0.86412,0.85153,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,2t_menos:0.5,2º tiempo,0.13588,0.14847,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,2t_mas:1.5,2º tiempo,0.5867,0.55651,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,2t_menos:1.5,2º tiempo,0.4133,0.44349,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:2/2,Descanso/final,0.22384,0.18678,1,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:1/1,Descanso/final,0.19886,0.28161,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:X/2,Descanso/final,0.19062,0.10536,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:X/X,Descanso/final,0.11175,0.14368,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:X/1,Descanso/final,0.09177,0.11782,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:1/X,Descanso/final,0.07158,0.05843,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:1/2,Descanso/final,0.05976,0.02299,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:2/X,Descanso/final,0.0358,0.05364,0,1
+N1,2026-12-05,Sparta Rotterdam,Nijmegen,htft:2/1,Descanso/final,0.01602,0.02969,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,goles_mas:1.5,Goles,0.87692,0.8477,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,goles_menos:1.5,Goles,0.12308,0.1523,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,goles_mas:2.5,Goles,0.69155,0.6159,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,goles_menos:2.5,Goles,0.30845,0.3841,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,goles_mas:3.5,Goles,0.47797,0.41188,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,goles_menos:3.5,Goles,0.52203,0.58812,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,btts_si,Ambos marcan,0.69387,0.5977,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,btts_no,Ambos marcan,0.30613,0.4023,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_mas:0.5,1er tiempo,0.79493,0.77011,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_menos:0.5,1er tiempo,0.20507,0.22989,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_mas:1.5,1er tiempo,0.46303,0.41667,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_menos:1.5,1er tiempo,0.53697,0.58333,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,tap_mas:9.5,Tiros a puerta,0.5385,0.53065,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,tap_menos:9.5,Tiros a puerta,0.4615,0.46935,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,tap_mas:10.5,Tiros a puerta,0.42235,0.41379,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,tap_menos:10.5,Tiros a puerta,0.57765,0.58621,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,tap_mas:11.5,Tiros a puerta,0.32532,0.3228,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,tap_menos:11.5,Tiros a puerta,0.67468,0.6772,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,cor_mas:9.5,Córners,0.55011,0.5613,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,cor_menos:9.5,Córners,0.44989,0.4387,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,cor_mas:10.5,Córners,0.44491,0.4569,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,cor_menos:10.5,Córners,0.55509,0.5431,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,cor_mas:11.5,Córners,0.33811,0.34387,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,cor_menos:11.5,Córners,0.66189,0.65613,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ama_mas:2.5,Amarillas,0.59688,0.58908,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ama_menos:2.5,Amarillas,0.40312,0.41092,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ama_mas:3.5,Amarillas,0.37251,0.36398,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ama_menos:3.5,Amarillas,0.62749,0.63602,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ama_mas:4.5,Amarillas,0.21147,0.21264,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ama_menos:4.5,Amarillas,0.78853,0.78736,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_l:-1.5,Hándicap,0.13619,0.26054,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_v:+1.5,Hándicap,0.86381,0.73946,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_l:+1.5,Hándicap,0.73051,0.83046,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_v:-1.5,Hándicap,0.26949,0.16954,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_l:-2.5,Hándicap,0.05407,0.13793,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_v:+2.5,Hándicap,0.94593,0.86207,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_l:+2.5,Hándicap,0.87534,0.91762,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,hc_v:-2.5,Hándicap,0.12466,0.08238,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,dnb_1,Empate no válido,0.36642,0.57658,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,dnb_2,Empate no válido,0.63358,0.42342,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gl_mas:0.5,Goles por equipo,0.79071,0.82663,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gl_menos:0.5,Goles por equipo,0.20929,0.17337,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gl_mas:1.5,Goles por equipo,0.45768,0.50383,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gl_menos:1.5,Goles por equipo,0.54232,0.49617,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gl_mas:2.5,Goles por equipo,0.20271,0.24713,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gl_menos:2.5,Goles por equipo,0.79729,0.75287,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gv_mas:0.5,Goles por equipo,0.8694,0.73467,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gv_menos:0.5,Goles por equipo,0.1306,0.26533,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gv_mas:1.5,Goles por equipo,0.59936,0.43008,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gv_menos:1.5,Goles por equipo,0.40064,0.56992,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gv_mas:2.5,Goles por equipo,0.32338,0.17529,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gv_menos:2.5,Goles por equipo,0.67662,0.82471,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gana_cero_1,Goles por equipo,0.09381,0.22893,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,gana_cero_2,Goles por equipo,0.17249,0.13697,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,par,Goles,0.52508,0.53257,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,impar,Goles,0.47492,0.46743,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:1-1,Marcador exacto,0.10265,0.11398,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:1-2,Marcador exacto,0.09169,0.0728,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:2-2,Marcador exacto,0.07609,0.08716,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:2-1,Marcador exacto,0.06211,0.06513,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:1-3,Marcador exacto,0.05936,0.02969,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:0-2,Marcador exacto,0.0564,0.05172,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:0-1,Marcador exacto,0.05193,0.04023,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,ms:2-3,Marcador exacto,0.04826,0.02682,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_1,1er tiempo,0.27108,0.36303,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_X,1er tiempo,0.32712,0.36686,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,1t_2,1er tiempo,0.4018,0.27011,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,2t_mas:0.5,2º tiempo,0.84369,0.85153,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,2t_menos:0.5,2º tiempo,0.15631,0.14847,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,2t_mas:1.5,2º tiempo,0.54679,0.55651,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,2t_menos:1.5,2º tiempo,0.45321,0.44349,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:2/2,Descanso/final,0.31219,0.18678,1,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:1/1,Descanso/final,0.19545,0.28161,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:X/2,Descanso/final,0.11646,0.10536,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:X/X,Descanso/final,0.10807,0.14368,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:X/1,Descanso/final,0.10259,0.11782,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:2/X,Descanso/final,0.06066,0.05364,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:1/X,Descanso/final,0.04911,0.05843,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:2/1,Descanso/final,0.02895,0.02969,0,1
+N1,2026-12-05,AZ Alkmaar,PSV Eindhoven,htft:1/2,Descanso/final,0.02652,0.02299,0,1
+N1,2026-12-05,Willem II,Feyenoord,goles_mas:1.5,Goles,0.8772,0.8477,0,1
+N1,2026-12-05,Willem II,Feyenoord,goles_menos:1.5,Goles,0.1228,0.1523,1,1
+N1,2026-12-05,Willem II,Feyenoord,goles_mas:2.5,Goles,0.69496,0.6159,0,1
+N1,2026-12-05,Willem II,Feyenoord,goles_menos:2.5,Goles,0.30504,0.3841,1,1
+N1,2026-12-05,Willem II,Feyenoord,goles_mas:3.5,Goles,0.48202,0.41188,0,1
+N1,2026-12-05,Willem II,Feyenoord,goles_menos:3.5,Goles,0.51798,0.58812,1,1
+N1,2026-12-05,Willem II,Feyenoord,btts_si,Ambos marcan,0.5365,0.5977,0,1
+N1,2026-12-05,Willem II,Feyenoord,btts_no,Ambos marcan,0.4635,0.4023,1,1
+N1,2026-12-05,Willem II,Feyenoord,1t_mas:0.5,1er tiempo,0.76582,0.77011,1,1
+N1,2026-12-05,Willem II,Feyenoord,1t_menos:0.5,1er tiempo,0.23418,0.22989,0,1
+N1,2026-12-05,Willem II,Feyenoord,1t_mas:1.5,1er tiempo,0.41665,0.41667,0,1
+N1,2026-12-05,Willem II,Feyenoord,1t_menos:1.5,1er tiempo,0.58335,0.58333,1,1
+N1,2026-12-05,Willem II,Feyenoord,tap_mas:9.5,Tiros a puerta,0.53714,0.53065,1,1
+N1,2026-12-05,Willem II,Feyenoord,tap_menos:9.5,Tiros a puerta,0.46286,0.46935,0,1
+N1,2026-12-05,Willem II,Feyenoord,tap_mas:10.5,Tiros a puerta,0.42098,0.41379,1,1
+N1,2026-12-05,Willem II,Feyenoord,tap_menos:10.5,Tiros a puerta,0.57902,0.58621,0,1
+N1,2026-12-05,Willem II,Feyenoord,tap_mas:11.5,Tiros a puerta,0.32406,0.3228,0,1
+N1,2026-12-05,Willem II,Feyenoord,tap_menos:11.5,Tiros a puerta,0.67594,0.6772,1,1
+N1,2026-12-05,Willem II,Feyenoord,cor_mas:9.5,Córners,0.55913,0.5613,0,1
+N1,2026-12-05,Willem II,Feyenoord,cor_menos:9.5,Córners,0.44087,0.4387,1,1
+N1,2026-12-05,Willem II,Feyenoord,cor_mas:10.5,Córners,0.45394,0.4569,0,1
+N1,2026-12-05,Willem II,Feyenoord,cor_menos:10.5,Córners,0.54606,0.5431,1,1
+N1,2026-12-05,Willem II,Feyenoord,cor_mas:11.5,Córners,0.34656,0.34387,0,1
+N1,2026-12-05,Willem II,Feyenoord,cor_menos:11.5,Córners,0.65344,0.65613,1,1
+N1,2026-12-05,Willem II,Feyenoord,ama_mas:2.5,Amarillas,0.55316,0.58908,0,1
+N1,2026-12-05,Willem II,Feyenoord,ama_menos:2.5,Amarillas,0.44684,0.41092,1,1
+N1,2026-12-05,Willem II,Feyenoord,ama_mas:3.5,Amarillas,0.33021,0.36398,0,1
+N1,2026-12-05,Willem II,Feyenoord,ama_menos:3.5,Amarillas,0.66979,0.63602,1,1
+N1,2026-12-05,Willem II,Feyenoord,ama_mas:4.5,Amarillas,0.18072,0.21264,0,1
+N1,2026-12-05,Willem II,Feyenoord,ama_menos:4.5,Amarillas,0.81928,0.78736,1,1
+N1,2026-12-05,Willem II,Feyenoord,hc_l:-1.5,Hándicap,0.02589,0.26054,0,1
+N1,2026-12-05,Willem II,Feyenoord,hc_v:+1.5,Hándicap,0.97411,0.73946,1,1
+N1,2026-12-05,Willem II,Feyenoord,hc_l:+1.5,Hándicap,0.44086,0.83046,1,1
+N1,2026-12-05,Willem II,Feyenoord,hc_v:-1.5,Hándicap,0.55914,0.16954,0,1
+N1,2026-12-05,Willem II,Feyenoord,hc_l:-2.5,Hándicap,0.00586,0.13793,0,1
+N1,2026-12-05,Willem II,Feyenoord,hc_v:+2.5,Hándicap,0.99414,0.86207,1,1
+N1,2026-12-05,Willem II,Feyenoord,hc_l:+2.5,Hándicap,0.64974,0.91762,1,1
+N1,2026-12-05,Willem II,Feyenoord,hc_v:-2.5,Hándicap,0.35026,0.08238,0,1
+N1,2026-12-05,Willem II,Feyenoord,dnb_1,Empate no válido,0.10086,0.57658,1,1
+N1,2026-12-05,Willem II,Feyenoord,dnb_2,Empate no válido,0.89914,0.42342,0,1
+N1,2026-12-05,Willem II,Feyenoord,gl_mas:0.5,Goles por equipo,0.57226,0.82663,1,1
+N1,2026-12-05,Willem II,Feyenoord,gl_menos:0.5,Goles por equipo,0.42774,0.17337,0,1
+N1,2026-12-05,Willem II,Feyenoord,gl_mas:1.5,Goles por equipo,0.20858,0.50383,0,1
+N1,2026-12-05,Willem II,Feyenoord,gl_menos:1.5,Goles por equipo,0.79142,0.49617,1,1
+N1,2026-12-05,Willem II,Feyenoord,gl_mas:2.5,Goles por equipo,0.05431,0.24713,0,1
+N1,2026-12-05,Willem II,Feyenoord,gl_menos:2.5,Goles por equipo,0.94569,0.75287,1,1
+N1,2026-12-05,Willem II,Feyenoord,gv_mas:0.5,Goles por equipo,0.93339,0.73467,0,1
+N1,2026-12-05,Willem II,Feyenoord,gv_menos:0.5,Goles por equipo,0.06661,0.26533,1,1
+N1,2026-12-05,Willem II,Feyenoord,gv_mas:1.5,Goles por equipo,0.7532,0.43008,0,1
+N1,2026-12-05,Willem II,Feyenoord,gv_menos:1.5,Goles por equipo,0.2468,0.56992,1,1
+N1,2026-12-05,Willem II,Feyenoord,gv_mas:2.5,Goles por equipo,0.51123,0.17529,0,1
+N1,2026-12-05,Willem II,Feyenoord,gv_menos:2.5,Goles por equipo,0.48877,0.82471,1,1
+N1,2026-12-05,Willem II,Feyenoord,gana_cero_1,Goles por equipo,0.03259,0.22893,1,1
+N1,2026-12-05,Willem II,Feyenoord,gana_cero_2,Goles por equipo,0.39372,0.13697,0,1
+N1,2026-12-05,Willem II,Feyenoord,par,Goles,0.51424,0.53257,0,1
+N1,2026-12-05,Willem II,Feyenoord,impar,Goles,0.48576,0.46743,1,1
+N1,2026-12-05,Willem II,Feyenoord,ms:0-2,Marcador exacto,0.10289,0.05172,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:0-3,Marcador exacto,0.09418,0.02299,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:1-2,Marcador exacto,0.08656,0.0728,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:1-3,Marcador exacto,0.07923,0.02969,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:1-1,Marcador exacto,0.07277,0.11398,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:0-1,Marcador exacto,0.07083,0.04023,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:0-4,Marcador exacto,0.06465,0.01341,0,1
+N1,2026-12-05,Willem II,Feyenoord,ms:1-4,Marcador exacto,0.05439,0.0182,0,1
+N1,2026-12-05,Willem II,Feyenoord,1t_1,1er tiempo,0.12158,0.36303,1,1
+N1,2026-12-05,Willem II,Feyenoord,1t_X,1er tiempo,0.34082,0.36686,0,1
+N1,2026-12-05,Willem II,Feyenoord,1t_2,1er tiempo,0.5376,0.27011,0,1
+N1,2026-12-05,Willem II,Feyenoord,2t_mas:0.5,2º tiempo,0.86492,0.85153,0,1
+N1,2026-12-05,Willem II,Feyenoord,2t_menos:0.5,2º tiempo,0.13508,0.14847,1,1
+N1,2026-12-05,Willem II,Feyenoord,2t_mas:1.5,2º tiempo,0.58841,0.55651,0,1
+N1,2026-12-05,Willem II,Feyenoord,2t_menos:1.5,2º tiempo,0.41159,0.44349,1,1
+N1,2026-12-05,Willem II,Feyenoord,htft:2/2,Descanso/final,0.50226,0.18678,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:X/2,Descanso/final,0.22732,0.10536,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:X/X,Descanso/final,0.07836,0.14368,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:1/1,Descanso/final,0.04639,0.28161,1,1
+N1,2026-12-05,Willem II,Feyenoord,htft:1/2,Descanso/final,0.04243,0.02299,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:X/1,Descanso/final,0.03514,0.11782,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:1/X,Descanso/final,0.03276,0.05843,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:2/X,Descanso/final,0.02839,0.05364,0,1
+N1,2026-12-05,Willem II,Feyenoord,htft:2/1,Descanso/final,0.00695,0.02969,0,1
+N1,2026-12-05,For Sittard,Zwolle,goles_mas:1.5,Goles,0.80481,0.8477,0,1
+N1,2026-12-05,For Sittard,Zwolle,goles_menos:1.5,Goles,0.19519,0.1523,1,1
+N1,2026-12-05,For Sittard,Zwolle,goles_mas:2.5,Goles,0.57193,0.6159,0,1
+N1,2026-12-05,For Sittard,Zwolle,goles_menos:2.5,Goles,0.42807,0.3841,1,1
+N1,2026-12-05,For Sittard,Zwolle,goles_mas:3.5,Goles,0.3479,0.41188,0,1
+N1,2026-12-05,For Sittard,Zwolle,goles_menos:3.5,Goles,0.6521,0.58812,1,1
+N1,2026-12-05,For Sittard,Zwolle,btts_si,Ambos marcan,0.59899,0.5977,0,1
+N1,2026-12-05,For Sittard,Zwolle,btts_no,Ambos marcan,0.40101,0.4023,1,1
+N1,2026-12-05,For Sittard,Zwolle,1t_mas:0.5,1er tiempo,0.7546,0.77011,0,1
+N1,2026-12-05,For Sittard,Zwolle,1t_menos:0.5,1er tiempo,0.2454,0.22989,1,1
+N1,2026-12-05,For Sittard,Zwolle,1t_mas:1.5,1er tiempo,0.40128,0.41667,0,1
+N1,2026-12-05,For Sittard,Zwolle,1t_menos:1.5,1er tiempo,0.59872,0.58333,1,1
+N1,2026-12-05,For Sittard,Zwolle,tap_mas:9.5,Tiros a puerta,0.51305,0.53065,0,1
+N1,2026-12-05,For Sittard,Zwolle,tap_menos:9.5,Tiros a puerta,0.48695,0.46935,1,1
+N1,2026-12-05,For Sittard,Zwolle,tap_mas:10.5,Tiros a puerta,0.39733,0.41379,0,1
+N1,2026-12-05,For Sittard,Zwolle,tap_menos:10.5,Tiros a puerta,0.60267,0.58621,1,1
+N1,2026-12-05,For Sittard,Zwolle,tap_mas:11.5,Tiros a puerta,0.30262,0.3228,0,1
+N1,2026-12-05,For Sittard,Zwolle,tap_menos:11.5,Tiros a puerta,0.69738,0.6772,1,1
+N1,2026-12-05,For Sittard,Zwolle,cor_mas:9.5,Córners,0.55182,0.5613,1,1
+N1,2026-12-05,For Sittard,Zwolle,cor_menos:9.5,Córners,0.44818,0.4387,0,1
+N1,2026-12-05,For Sittard,Zwolle,cor_mas:10.5,Córners,0.44662,0.4569,1,1
+N1,2026-12-05,For Sittard,Zwolle,cor_menos:10.5,Córners,0.55338,0.5431,0,1
+N1,2026-12-05,For Sittard,Zwolle,cor_mas:11.5,Córners,0.3397,0.34387,1,1
+N1,2026-12-05,For Sittard,Zwolle,cor_menos:11.5,Córners,0.6603,0.65613,0,1
+N1,2026-12-05,For Sittard,Zwolle,ama_mas:2.5,Amarillas,0.58427,0.58908,1,1
+N1,2026-12-05,For Sittard,Zwolle,ama_menos:2.5,Amarillas,0.41573,0.41092,0,1
+N1,2026-12-05,For Sittard,Zwolle,ama_mas:3.5,Amarillas,0.3596,0.36398,1,1
+N1,2026-12-05,For Sittard,Zwolle,ama_menos:3.5,Amarillas,0.6404,0.63602,0,1
+N1,2026-12-05,For Sittard,Zwolle,ama_mas:4.5,Amarillas,0.20156,0.21264,1,1
+N1,2026-12-05,For Sittard,Zwolle,ama_menos:4.5,Amarillas,0.79844,0.78736,0,1
+N1,2026-12-05,For Sittard,Zwolle,hc_l:-1.5,Hándicap,0.24478,0.26054,0,1
+N1,2026-12-05,For Sittard,Zwolle,hc_v:+1.5,Hándicap,0.75522,0.73946,1,1
+N1,2026-12-05,For Sittard,Zwolle,hc_l:+1.5,Hándicap,0.88054,0.83046,1,1
+N1,2026-12-05,For Sittard,Zwolle,hc_v:-1.5,Hándicap,0.11946,0.16954,0,1
+N1,2026-12-05,For Sittard,Zwolle,hc_l:-2.5,Hándicap,0.10404,0.13793,0,1
+N1,2026-12-05,For Sittard,Zwolle,hc_v:+2.5,Hándicap,0.89596,0.86207,1,1
+N1,2026-12-05,For Sittard,Zwolle,hc_l:+2.5,Hándicap,0.95936,0.91762,1,1
+N1,2026-12-05,For Sittard,Zwolle,hc_v:-2.5,Hándicap,0.04064,0.08238,0,1
+N1,2026-12-05,For Sittard,Zwolle,gl_mas:0.5,Goles por equipo,0.81765,0.82663,0,1
+N1,2026-12-05,For Sittard,Zwolle,gl_menos:0.5,Goles por equipo,0.18235,0.17337,1,1
+N1,2026-12-05,For Sittard,Zwolle,gl_mas:1.5,Goles por equipo,0.50362,0.50383,0,1
+N1,2026-12-05,For Sittard,Zwolle,gl_menos:1.5,Goles por equipo,0.49638,0.49617,1,1
+N1,2026-12-05,For Sittard,Zwolle,gl_mas:2.5,Goles por equipo,0.23842,0.24713,0,1
+N1,2026-12-05,For Sittard,Zwolle,gl_menos:2.5,Goles por equipo,0.76158,0.75287,1,1
+N1,2026-12-05,For Sittard,Zwolle,gv_mas:0.5,Goles por equipo,0.72293,0.73467,0,1
+N1,2026-12-05,For Sittard,Zwolle,gv_menos:0.5,Goles por equipo,0.27707,0.26533,1,1
+N1,2026-12-05,For Sittard,Zwolle,gv_mas:1.5,Goles por equipo,0.36393,0.43008,0,1
+N1,2026-12-05,For Sittard,Zwolle,gv_menos:1.5,Goles por equipo,0.63607,0.56992,1,1
+N1,2026-12-05,For Sittard,Zwolle,gv_mas:2.5,Goles por equipo,0.13675,0.17529,0,1
+N1,2026-12-05,For Sittard,Zwolle,gv_menos:2.5,Goles por equipo,0.86325,0.82471,1,1
+N1,2026-12-05,For Sittard,Zwolle,gana_cero_1,Goles por equipo,0.21513,0.22893,0,1
+N1,2026-12-05,For Sittard,Zwolle,gana_cero_2,Goles por equipo,0.12041,0.13697,0,1
+N1,2026-12-05,For Sittard,Zwolle,par,Goles,0.52717,0.53257,1,1
+N1,2026-12-05,For Sittard,Zwolle,impar,Goles,0.47283,0.46743,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:1-1,Marcador exacto,0.12606,0.11398,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:2-1,Marcador exacto,0.09356,0.06513,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:1-0,Marcador exacto,0.07849,0.07567,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:2-0,Marcador exacto,0.0719,0.06609,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:1-2,Marcador exacto,0.06752,0.0728,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:2-2,Marcador exacto,0.06457,0.08716,0,1
+N1,2026-12-05,For Sittard,Zwolle,ms:0-0,Marcador exacto,0.06194,0.0364,1,1
+N1,2026-12-05,For Sittard,Zwolle,ms:0-1,Marcador exacto,0.05513,0.04023,0,1
+N1,2026-12-05,For Sittard,Zwolle,1t_1,1er tiempo,0.37091,0.36303,0,1
+N1,2026-12-05,For Sittard,Zwolle,1t_X,1er tiempo,0.39381,0.36686,1,1
+N1,2026-12-05,For Sittard,Zwolle,1t_2,1er tiempo,0.23528,0.27011,0,1
+N1,2026-12-05,For Sittard,Zwolle,2t_mas:0.5,2º tiempo,0.83517,0.85153,0,1
+N1,2026-12-05,For Sittard,Zwolle,2t_menos:0.5,2º tiempo,0.16483,0.14847,1,1
+N1,2026-12-05,For Sittard,Zwolle,2t_mas:1.5,2º tiempo,0.53211,0.55651,0,1
+N1,2026-12-05,For Sittard,Zwolle,2t_menos:1.5,2º tiempo,0.46789,0.44349,1,1
+N1,2026-12-05,For Sittard,Zwolle,htft:1/1,Descanso/final,0.29063,0.28161,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:2/2,Descanso/final,0.16195,0.18678,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:X/1,Descanso/final,0.14643,0.11782,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:X/X,Descanso/final,0.13524,0.14368,1,1
+N1,2026-12-05,For Sittard,Zwolle,htft:X/2,Descanso/final,0.11214,0.10536,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:1/X,Descanso/final,0.05649,0.05843,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:2/X,Descanso/final,0.04764,0.05364,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:2/1,Descanso/final,0.0257,0.02969,0,1
+N1,2026-12-05,For Sittard,Zwolle,htft:1/2,Descanso/final,0.02379,0.02299,0,1
+N1,2026-12-06,Ajax,Utrecht,goles_mas:1.5,Goles,0.90354,0.8477,1,1
+N1,2026-12-06,Ajax,Utrecht,goles_menos:1.5,Goles,0.09646,0.1523,0,1
+N1,2026-12-06,Ajax,Utrecht,goles_mas:2.5,Goles,0.74306,0.6159,1,1
+N1,2026-12-06,Ajax,Utrecht,goles_menos:2.5,Goles,0.25694,0.3841,0,1
+N1,2026-12-06,Ajax,Utrecht,goles_mas:3.5,Goles,0.5418,0.41188,1,1
+N1,2026-12-06,Ajax,Utrecht,goles_menos:3.5,Goles,0.4582,0.58812,0,1
+N1,2026-12-06,Ajax,Utrecht,btts_si,Ambos marcan,0.69619,0.5977,0,1
+N1,2026-12-06,Ajax,Utrecht,btts_no,Ambos marcan,0.30381,0.4023,1,1
+N1,2026-12-06,Ajax,Utrecht,1t_mas:0.5,1er tiempo,0.78607,0.77011,1,1
+N1,2026-12-06,Ajax,Utrecht,1t_menos:0.5,1er tiempo,0.21393,0.22989,0,1
+N1,2026-12-06,Ajax,Utrecht,1t_mas:1.5,1er tiempo,0.44778,0.41667,1,1
+N1,2026-12-06,Ajax,Utrecht,1t_menos:1.5,1er tiempo,0.55222,0.58333,0,1
+N1,2026-12-06,Ajax,Utrecht,tap_mas:9.5,Tiros a puerta,0.55177,0.53065,1,1
+N1,2026-12-06,Ajax,Utrecht,tap_menos:9.5,Tiros a puerta,0.44823,0.46935,0,1
+N1,2026-12-06,Ajax,Utrecht,tap_mas:10.5,Tiros a puerta,0.43586,0.41379,1,1
+N1,2026-12-06,Ajax,Utrecht,tap_menos:10.5,Tiros a puerta,0.56414,0.58621,0,1
+N1,2026-12-06,Ajax,Utrecht,tap_mas:11.5,Tiros a puerta,0.33802,0.3228,1,1
+N1,2026-12-06,Ajax,Utrecht,tap_menos:11.5,Tiros a puerta,0.66198,0.6772,0,1
+N1,2026-12-06,Ajax,Utrecht,cor_mas:9.5,Córners,0.53538,0.5613,1,1
+N1,2026-12-06,Ajax,Utrecht,cor_menos:9.5,Córners,0.46462,0.4387,0,1
+N1,2026-12-06,Ajax,Utrecht,cor_mas:10.5,Córners,0.43045,0.4569,1,1
+N1,2026-12-06,Ajax,Utrecht,cor_menos:10.5,Córners,0.56955,0.5431,0,1
+N1,2026-12-06,Ajax,Utrecht,cor_mas:11.5,Córners,0.32485,0.34387,1,1
+N1,2026-12-06,Ajax,Utrecht,cor_menos:11.5,Córners,0.67515,0.65613,0,1
+N1,2026-12-06,Ajax,Utrecht,ama_mas:2.5,Amarillas,0.60456,0.58908,0,1
+N1,2026-12-06,Ajax,Utrecht,ama_menos:2.5,Amarillas,0.39544,0.41092,1,1
+N1,2026-12-06,Ajax,Utrecht,ama_mas:3.5,Amarillas,0.38068,0.36398,0,1
+N1,2026-12-06,Ajax,Utrecht,ama_menos:3.5,Amarillas,0.61932,0.63602,1,1
+N1,2026-12-06,Ajax,Utrecht,ama_mas:4.5,Amarillas,0.218,0.21264,0,1
+N1,2026-12-06,Ajax,Utrecht,ama_menos:4.5,Amarillas,0.782,0.78736,1,1
+N1,2026-12-06,Ajax,Utrecht,hc_l:-1.5,Hándicap,0.40156,0.26054,1,1
+N1,2026-12-06,Ajax,Utrecht,hc_v:+1.5,Hándicap,0.59844,0.73946,0,1
+N1,2026-12-06,Ajax,Utrecht,hc_l:+1.5,Hándicap,0.92311,0.83046,1,1
+N1,2026-12-06,Ajax,Utrecht,hc_v:-1.5,Hándicap,0.07689,0.16954,0,1
+N1,2026-12-06,Ajax,Utrecht,hc_l:-2.5,Hándicap,0.22315,0.13793,1,1
+N1,2026-12-06,Ajax,Utrecht,hc_v:+2.5,Hándicap,0.77685,0.86207,0,1
+N1,2026-12-06,Ajax,Utrecht,hc_l:+2.5,Hándicap,0.97347,0.91762,1,1
+N1,2026-12-06,Ajax,Utrecht,hc_v:-2.5,Hándicap,0.02653,0.08238,0,1
+N1,2026-12-06,Ajax,Utrecht,dnb_1,Empate no válido,0.77432,0.57658,1,1
+N1,2026-12-06,Ajax,Utrecht,dnb_2,Empate no válido,0.22568,0.42342,0,1
+N1,2026-12-06,Ajax,Utrecht,gl_mas:0.5,Goles por equipo,0.92012,0.82663,1,1
+N1,2026-12-06,Ajax,Utrecht,gl_menos:0.5,Goles por equipo,0.07988,0.17337,0,1
+N1,2026-12-06,Ajax,Utrecht,gl_mas:1.5,Goles por equipo,0.71359,0.50383,1,1
+N1,2026-12-06,Ajax,Utrecht,gl_menos:1.5,Goles por equipo,0.28641,0.49617,0,1
+N1,2026-12-06,Ajax,Utrecht,gl_mas:2.5,Goles por equipo,0.4531,0.24713,1,1
+N1,2026-12-06,Ajax,Utrecht,gl_menos:2.5,Goles por equipo,0.5469,0.75287,0,1
+N1,2026-12-06,Ajax,Utrecht,gv_mas:0.5,Goles por equipo,0.75078,0.73467,0,1
+N1,2026-12-06,Ajax,Utrecht,gv_menos:0.5,Goles por equipo,0.24922,0.26533,1,1
+N1,2026-12-06,Ajax,Utrecht,gv_mas:1.5,Goles por equipo,0.39942,0.43008,0,1
+N1,2026-12-06,Ajax,Utrecht,gv_menos:1.5,Goles por equipo,0.60058,0.56992,1,1
+N1,2026-12-06,Ajax,Utrecht,gv_mas:2.5,Goles por equipo,0.15852,0.17529,0,1
+N1,2026-12-06,Ajax,Utrecht,gv_menos:2.5,Goles por equipo,0.84148,0.82471,1,1
+N1,2026-12-06,Ajax,Utrecht,gana_cero_1,Goles por equipo,0.22131,0.22893,1,1
+N1,2026-12-06,Ajax,Utrecht,gana_cero_2,Goles por equipo,0.05197,0.13697,0,1
+N1,2026-12-06,Ajax,Utrecht,par,Goles,0.52318,0.53257,1,1
+N1,2026-12-06,Ajax,Utrecht,impar,Goles,0.47682,0.46743,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:2-1,Marcador exacto,0.08989,0.06513,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:1-1,Marcador exacto,0.08427,0.11398,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:3-1,Marcador exacto,0.07389,0.04215,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:2-2,Marcador exacto,0.06874,0.08716,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:2-0,Marcador exacto,0.06379,0.06609,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:3-0,Marcador exacto,0.05244,0.0431,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:3-2,Marcador exacto,0.05206,0.02299,0,1
+N1,2026-12-06,Ajax,Utrecht,ms:1-0,Marcador exacto,0.04698,0.07567,0,1
+N1,2026-12-06,Ajax,Utrecht,1t_1,1er tiempo,0.55671,0.36303,1,1
+N1,2026-12-06,Ajax,Utrecht,1t_X,1er tiempo,0.3076,0.36686,0,1
+N1,2026-12-06,Ajax,Utrecht,1t_2,1er tiempo,0.13569,0.27011,0,1
+N1,2026-12-06,Ajax,Utrecht,2t_mas:0.5,2º tiempo,0.86725,0.85153,1,1
+N1,2026-12-06,Ajax,Utrecht,2t_menos:0.5,2º tiempo,0.13275,0.14847,0,1
+N1,2026-12-06,Ajax,Utrecht,2t_mas:1.5,2º tiempo,0.59351,0.55651,1,1
+N1,2026-12-06,Ajax,Utrecht,2t_menos:1.5,2º tiempo,0.40649,0.44349,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:1/1,Descanso/final,0.45227,0.28161,1,1
+N1,2026-12-06,Ajax,Utrecht,htft:X/1,Descanso/final,0.13184,0.11782,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:X/X,Descanso/final,0.08805,0.14368,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:X/2,Descanso/final,0.08772,0.10536,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:2/2,Descanso/final,0.08418,0.18678,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:1/X,Descanso/final,0.06871,0.05843,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:1/2,Descanso/final,0.03573,0.02299,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:2/X,Descanso/final,0.02898,0.05364,0,1
+N1,2026-12-06,Ajax,Utrecht,htft:2/1,Descanso/final,0.02253,0.02969,0,1
+N1,2026-12-06,Heerenveen,Cambuur,goles_mas:1.5,Goles,0.86676,0.8477,1,1
+N1,2026-12-06,Heerenveen,Cambuur,goles_menos:1.5,Goles,0.13324,0.1523,0,1
+N1,2026-12-06,Heerenveen,Cambuur,goles_mas:2.5,Goles,0.67336,0.6159,1,1
+N1,2026-12-06,Heerenveen,Cambuur,goles_menos:2.5,Goles,0.32664,0.3841,0,1
+N1,2026-12-06,Heerenveen,Cambuur,goles_mas:3.5,Goles,0.45664,0.41188,0,1
+N1,2026-12-06,Heerenveen,Cambuur,goles_menos:3.5,Goles,0.54336,0.58812,1,1
+N1,2026-12-06,Heerenveen,Cambuur,btts_si,Ambos marcan,0.67308,0.5977,1,1
+N1,2026-12-06,Heerenveen,Cambuur,btts_no,Ambos marcan,0.32692,0.4023,0,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_mas:0.5,1er tiempo,0.77628,0.77011,0,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_menos:0.5,1er tiempo,0.22372,0.22989,1,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_mas:1.5,1er tiempo,0.43214,0.41667,0,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_menos:1.5,1er tiempo,0.56786,0.58333,1,1
+N1,2026-12-06,Heerenveen,Cambuur,tap_mas:9.5,Tiros a puerta,0.55045,0.53065,1,1
+N1,2026-12-06,Heerenveen,Cambuur,tap_menos:9.5,Tiros a puerta,0.44955,0.46935,0,1
+N1,2026-12-06,Heerenveen,Cambuur,tap_mas:10.5,Tiros a puerta,0.4345,0.41379,1,1
+N1,2026-12-06,Heerenveen,Cambuur,tap_menos:10.5,Tiros a puerta,0.5655,0.58621,0,1
+N1,2026-12-06,Heerenveen,Cambuur,tap_mas:11.5,Tiros a puerta,0.33673,0.3228,1,1
+N1,2026-12-06,Heerenveen,Cambuur,tap_menos:11.5,Tiros a puerta,0.66327,0.6772,0,1
+N1,2026-12-06,Heerenveen,Cambuur,cor_mas:9.5,Córners,0.53289,0.5613,1,1
+N1,2026-12-06,Heerenveen,Cambuur,cor_menos:9.5,Córners,0.46711,0.4387,0,1
+N1,2026-12-06,Heerenveen,Cambuur,cor_mas:10.5,Córners,0.42805,0.4569,1,1
+N1,2026-12-06,Heerenveen,Cambuur,cor_menos:10.5,Córners,0.57195,0.5431,0,1
+N1,2026-12-06,Heerenveen,Cambuur,cor_mas:11.5,Córners,0.32268,0.34387,1,1
+N1,2026-12-06,Heerenveen,Cambuur,cor_menos:11.5,Córners,0.67732,0.65613,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ama_mas:2.5,Amarillas,0.58541,0.58908,1,1
+N1,2026-12-06,Heerenveen,Cambuur,ama_menos:2.5,Amarillas,0.41459,0.41092,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ama_mas:3.5,Amarillas,0.36073,0.36398,1,1
+N1,2026-12-06,Heerenveen,Cambuur,ama_menos:3.5,Amarillas,0.63927,0.63602,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ama_mas:4.5,Amarillas,0.20241,0.21264,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ama_menos:4.5,Amarillas,0.79759,0.78736,1,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_l:-1.5,Hándicap,0.30921,0.26054,0,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_v:+1.5,Hándicap,0.69079,0.73946,1,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_l:+1.5,Hándicap,0.8888,0.83046,1,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_v:-1.5,Hándicap,0.1112,0.16954,0,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_l:-2.5,Hándicap,0.1468,0.13793,0,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_v:+2.5,Hándicap,0.8532,0.86207,1,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_l:+2.5,Hándicap,0.95889,0.91762,1,1
+N1,2026-12-06,Heerenveen,Cambuur,hc_v:-2.5,Hándicap,0.04111,0.08238,0,1
+N1,2026-12-06,Heerenveen,Cambuur,dnb_1,Empate no válido,0.69051,0.57658,1,1
+N1,2026-12-06,Heerenveen,Cambuur,dnb_2,Empate no válido,0.30949,0.42342,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gl_mas:0.5,Goles por equipo,0.87842,0.82663,1,1
+N1,2026-12-06,Heerenveen,Cambuur,gl_menos:0.5,Goles por equipo,0.12158,0.17337,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gl_mas:1.5,Goles por equipo,0.61942,0.50383,1,1
+N1,2026-12-06,Heerenveen,Cambuur,gl_menos:1.5,Goles por equipo,0.38058,0.49617,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gl_mas:2.5,Goles por equipo,0.34276,0.24713,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gl_menos:2.5,Goles por equipo,0.65724,0.75287,1,1
+N1,2026-12-06,Heerenveen,Cambuur,gv_mas:0.5,Goles por equipo,0.75596,0.73467,1,1
+N1,2026-12-06,Heerenveen,Cambuur,gv_menos:0.5,Goles por equipo,0.24404,0.26533,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gv_mas:1.5,Goles por equipo,0.40772,0.43008,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gv_menos:1.5,Goles por equipo,0.59228,0.56992,1,1
+N1,2026-12-06,Heerenveen,Cambuur,gv_mas:2.5,Goles por equipo,0.16691,0.17529,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gv_menos:2.5,Goles por equipo,0.83309,0.82471,1,1
+N1,2026-12-06,Heerenveen,Cambuur,gana_cero_1,Goles por equipo,0.20697,0.22893,0,1
+N1,2026-12-06,Heerenveen,Cambuur,gana_cero_2,Goles por equipo,0.08451,0.13697,0,1
+N1,2026-12-06,Heerenveen,Cambuur,par,Goles,0.5145,0.53257,0,1
+N1,2026-12-06,Heerenveen,Cambuur,impar,Goles,0.4855,0.46743,1,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:2-1,Marcador exacto,0.09948,0.06513,1,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:1-1,Marcador exacto,0.0976,0.11398,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:2-2,Marcador exacto,0.06749,0.08716,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:2-0,Marcador exacto,0.067,0.06609,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:3-1,Marcador exacto,0.06579,0.04215,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:1-0,Marcador exacto,0.06101,0.07567,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:1-2,Marcador exacto,0.05736,0.0728,0,1
+N1,2026-12-06,Heerenveen,Cambuur,ms:3-2,Marcador exacto,0.04885,0.02299,0,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_1,1er tiempo,0.38404,0.36303,0,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_X,1er tiempo,0.35829,0.36686,1,1
+N1,2026-12-06,Heerenveen,Cambuur,1t_2,1er tiempo,0.25766,0.27011,0,1
+N1,2026-12-06,Heerenveen,Cambuur,2t_mas:0.5,2º tiempo,0.85282,0.85153,1,1
+N1,2026-12-06,Heerenveen,Cambuur,2t_menos:0.5,2º tiempo,0.14718,0.14847,0,1
+N1,2026-12-06,Heerenveen,Cambuur,2t_mas:1.5,2º tiempo,0.56372,0.55651,1,1
+N1,2026-12-06,Heerenveen,Cambuur,2t_menos:1.5,2º tiempo,0.43628,0.44349,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:1/1,Descanso/final,0.30751,0.28161,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:2/2,Descanso/final,0.16883,0.18678,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:X/1,Descanso/final,0.1501,0.11782,1,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:X/X,Descanso/final,0.11139,0.14368,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:X/2,Descanso/final,0.0968,0.10536,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:2/X,Descanso/final,0.05317,0.05364,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:1/X,Descanso/final,0.05268,0.05843,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:2/1,Descanso/final,0.03566,0.02969,0,1
+N1,2026-12-06,Heerenveen,Cambuur,htft:1/2,Descanso/final,0.02385,0.02299,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,goles_mas:1.5,Goles,0.86513,0.8477,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,goles_menos:1.5,Goles,0.13487,0.1523,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,goles_mas:2.5,Goles,0.67073,0.6159,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,goles_menos:2.5,Goles,0.32927,0.3841,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,goles_mas:3.5,Goles,0.45361,0.41188,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,goles_menos:3.5,Goles,0.54639,0.58812,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,btts_si,Ambos marcan,0.65814,0.5977,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,btts_no,Ambos marcan,0.34186,0.4023,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_mas:0.5,1er tiempo,0.77033,0.77011,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_menos:0.5,1er tiempo,0.22967,0.22989,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_mas:1.5,1er tiempo,0.42317,0.41667,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_menos:1.5,1er tiempo,0.57683,0.58333,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,tap_mas:9.5,Tiros a puerta,0.53974,0.53065,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,tap_menos:9.5,Tiros a puerta,0.46026,0.46935,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,tap_mas:10.5,Tiros a puerta,0.4236,0.41379,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,tap_menos:10.5,Tiros a puerta,0.5764,0.58621,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,tap_mas:11.5,Tiros a puerta,0.32649,0.3228,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,tap_menos:11.5,Tiros a puerta,0.67351,0.6772,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,cor_mas:9.5,Córners,0.55746,0.5613,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,cor_menos:9.5,Córners,0.44254,0.4387,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,cor_mas:10.5,Córners,0.45226,0.4569,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,cor_menos:10.5,Córners,0.54774,0.5431,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,cor_mas:11.5,Córners,0.34498,0.34387,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,cor_menos:11.5,Córners,0.65502,0.65613,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ama_mas:2.5,Amarillas,0.56365,0.58908,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ama_menos:2.5,Amarillas,0.43635,0.41092,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ama_mas:3.5,Amarillas,0.33974,0.36398,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ama_menos:3.5,Amarillas,0.66026,0.63602,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ama_mas:4.5,Amarillas,0.18721,0.21264,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ama_menos:4.5,Amarillas,0.81279,0.78736,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_l:-1.5,Hándicap,0.09418,0.26054,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_v:+1.5,Hándicap,0.90582,0.73946,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_l:+1.5,Hándicap,0.66988,0.83046,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_v:-1.5,Hándicap,0.33012,0.16954,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_l:-2.5,Hándicap,0.0324,0.13793,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_v:+2.5,Hándicap,0.9676,0.86207,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_l:+2.5,Hándicap,0.83569,0.91762,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,hc_v:-2.5,Hándicap,0.16431,0.08238,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,dnb_1,Empate no válido,0.28309,0.57658,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,dnb_2,Empate no válido,0.71691,0.42342,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gl_mas:0.5,Goles por equipo,0.73771,0.82663,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gl_menos:0.5,Goles por equipo,0.26229,0.17337,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gl_mas:1.5,Goles por equipo,0.3819,0.50383,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gl_menos:1.5,Goles por equipo,0.6181,0.49617,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gl_mas:2.5,Goles por equipo,0.1476,0.24713,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gl_menos:2.5,Goles por equipo,0.8524,0.75287,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gv_mas:0.5,Goles por equipo,0.88289,0.73467,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gv_menos:0.5,Goles por equipo,0.11711,0.26533,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gv_mas:1.5,Goles por equipo,0.62708,0.43008,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gv_menos:1.5,Goles por equipo,0.37292,0.56992,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gv_mas:2.5,Goles por equipo,0.35386,0.17529,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gv_menos:2.5,Goles por equipo,0.64614,0.82471,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gana_cero_1,Goles por equipo,0.07666,0.22893,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,gana_cero_2,Goles por equipo,0.22184,0.13697,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,par,Goles,0.52494,0.53257,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,impar,Goles,0.47506,0.46743,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:1-1,Marcador exacto,0.10363,0.11398,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:1-2,Marcador exacto,0.0957,0.0728,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:0-2,Marcador exacto,0.0702,0.05172,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:2-2,Marcador exacto,0.06936,0.08716,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:1-3,Marcador exacto,0.06672,0.02969,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:0-1,Marcador exacto,0.06117,0.04023,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:2-1,Marcador exacto,0.05471,0.06513,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,ms:0-3,Marcador exacto,0.04894,0.02299,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_1,1er tiempo,0.2086,0.36303,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_X,1er tiempo,0.361,0.36686,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,1t_2,1er tiempo,0.4304,0.27011,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,2t_mas:0.5,2º tiempo,0.85583,0.85153,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,2t_menos:0.5,2º tiempo,0.14417,0.14847,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,2t_mas:1.5,2º tiempo,0.5696,0.55651,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,2t_menos:1.5,2º tiempo,0.4304,0.44349,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:2/2,Descanso/final,0.3507,0.18678,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:X/2,Descanso/final,0.1587,0.10536,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:1/1,Descanso/final,0.13015,0.28161,1,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:X/X,Descanso/final,0.10958,0.14368,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:X/1,Descanso/final,0.09272,0.11782,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:2/X,Descanso/final,0.05521,0.05364,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:1/X,Descanso/final,0.04551,0.05843,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:1/2,Descanso/final,0.03294,0.02299,0,1
+N1,2026-12-06,Go Ahead Eagles,Twente,htft:2/1,Descanso/final,0.0245,0.02969,0,1
