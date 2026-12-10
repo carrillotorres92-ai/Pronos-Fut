@@ -17,11 +17,11 @@
  },
  {
   "liga": "Premier League",
-  "rps_base": 0.2282,
-  "rps_modelo": 0.2078,
-  "rps_mercado": 0.206,
-  "partidos": 497,
-  "fecha": "2026-12-02"
+  "rps_base": 0.2269,
+  "rps_modelo": 0.2069,
+  "rps_mercado": 0.2055,
+  "partidos": 516,
+  "fecha": "2026-12-10"
  },
  {
   "liga": "Serie A",

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T22:31",
+ "generado": "2026-12-10T08:58",
  "dias": [
   {
    "fecha": "2026-12-10",
@@ -14,21 +14,22 @@
        "visitante": "Hoffenheim",
        "jornada": "Jornada 6",
        "solo_modelo": false,
-       "seleccion": "Hoffenheim o empate",
-       "etiqueta": "HOFFENHEIM O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6317,
-       "cuota_justa": 1.58,
+       "seleccion": "Ambos marcan: sí",
+       "etiqueta": "AMBOS ANOTAN",
+       "grupo": "Ambos marcan",
+       "prob": 0.6532,
+       "cuota_justa": 1.53,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Anderlecht va 11.º y Hoffenheim 15.º. Con el empate a favor, Hoffenheim solo pierde 37% de las veces. Riesgo medio: lo que la tumba es una derrota de Hoffenheim (37%).",
-       "peligro": "una derrota de Hoffenheim (37%)",
+       "analisis": "Anderlecht va 11.º y Hoffenheim 15.º. Anderlecht (1.7) y Hoffenheim (1.6) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
+       "peligro": "que uno de los dos no anote",
        "factores": [
         "Anderlecht va 11.º del fase de liga (9 pts, DG +5) y Hoffenheim 15.º (7 pts, DG +2).",
         "Racha reciente: Anderlecht PPGGG, Hoffenheim PPGEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.6.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 63% (+12 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 54% de las veces; aquí el modelo da 65% (+11 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Hoffenheim viaja sin Kramaric, por un retroceso en el entrenamiento, y Bernardo tiene un problema muscular. Anderlecht sin Camara, Hey ni Bentayeb. (sin confirmar: probable)"
        ]
       },
       {
@@ -41,17 +42,17 @@
        "seleccion": "Gana Nijmegen",
        "etiqueta": "GANA NIJMEGEN",
        "grupo": "Resultado",
-       "prob": 0.6744,
-       "cuota_justa": 1.48,
-       "cuota_mercado": 1.434782608695652,
+       "prob": 0.6621,
+       "cuota_justa": 1.51,
+       "cuota_mercado": 1.4651162790697674,
        "riesgo": "Medio",
-       "analisis": "Ararat-Armenia sigue sin victorias. Nijmegen gana 67% de las veces según modelo y casas; partido de goles (se esperan 3.5). Riesgo medio: lo que la tumba es el empate (17%).",
-       "peligro": "el empate (17%)",
+       "analisis": "Ararat-Armenia sigue sin victorias. Nijmegen gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.4). Riesgo medio: lo que la tumba es el empate (19%).",
+       "peligro": "el empate (19%)",
        "factores": [
         "Ararat-Armenia va 36.º del fase de liga (0 pts, DG -12) y Nijmegen 8.º (10 pts, DG +1).",
         "Racha reciente: Ararat-Armenia PPPPP, Nijmegen PEGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.1–2.4.",
-        "En esta competición pasa 32% de las veces; aquí el modelo da 67% (+36 pts).",
+        "Goles esperados 1.1–2.3.",
+        "En esta competición pasa 32% de las veces; aquí el modelo da 66% (+35 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -65,18 +66,19 @@
        "seleccion": "Gana AZ Alkmaar",
        "etiqueta": "GANA AZ ALKMAAR",
        "grupo": "Resultado",
-       "prob": 0.6757,
-       "cuota_justa": 1.48,
-       "cuota_mercado": 1.434782608695652,
+       "prob": 0.6823,
+       "cuota_justa": 1.47,
+       "cuota_mercado": 1.425531914893617,
        "riesgo": "Medio",
-       "analisis": "Sturm Graz perdió 3 de sus últimos 5. AZ Alkmaar gana 68% de las veces según modelo y casas; partido de goles (se esperan 3.3). Riesgo medio: lo que la tumba es el empate (18%).",
+       "analisis": "Sturm Graz perdió 3 de sus últimos 5. AZ Alkmaar gana 68% de las veces según modelo y casas; partido de goles (se esperan 3.4). Riesgo medio: lo que la tumba es el empate (18%).",
        "peligro": "el empate (18%)",
        "factores": [
         "AZ Alkmaar va 10.º del fase de liga (9 pts, DG +5) y Sturm Graz 31.º (4 pts, DG -5).",
         "Racha reciente: AZ Alkmaar PGGPG, Sturm Graz EPGPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.2–1.2.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 68% (+19 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 49% de las veces; aquí el modelo da 68% (+20 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: AZ sigue con bajas largas (Resink, Hornkamp, Zoet, Patati). Sturm con técnico interino y posible rotación; Kiteishvili no está al cien. (sin confirmar: duda)"
        ]
       },
       {
@@ -89,18 +91,18 @@
        "seleccion": "Gana Juventus",
        "etiqueta": "GANA JUVENTUS",
        "grupo": "Resultado",
-       "prob": 0.7716,
-       "cuota_justa": 1.3,
-       "cuota_mercado": 1.263157894736842,
+       "prob": 0.776,
+       "cuota_justa": 1.29,
+       "cuota_mercado": 1.2564102564102564,
        "riesgo": "Bajo",
-       "analisis": "Hapoel Be'er sigue sin victorias; Juventus ganó 4 de sus últimos 5. Juventus gana 77% de las veces según modelo y casas; partido de goles (se esperan 3.4). Las casas la reforzaron (73% → 77%).",
+       "analisis": "Hapoel Be'er sigue sin victorias; Juventus ganó 4 de sus últimos 5. Juventus gana 78% de las veces según modelo y casas; partido de goles (se esperan 3.5). Las casas la reforzaron (73% → 78%).",
        "peligro": "el empate (14%)",
        "factores": [
         "Hapoel Be'er va 35.º del fase de liga (1 pts, DG -8) y Juventus 2.º (13 pts, DG +10).",
         "Racha reciente: Hapoel Be'er EPPPP, Juventus GGEGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 0.9–2.5.",
-        "En esta competición pasa 32% de las veces; aquí el modelo da 77% (+46 pts).",
-        "Las casas movieron la cuota hacia Juventus (73% → 77%).",
+        "En esta competición pasa 32% de las veces; aquí el modelo da 78% (+46 pts).",
+        "Las casas movieron la cuota hacia Juventus (73% → 78%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Juventus sin Yildiz, Locatelli, Thuram, Cabal ni Grabara; Woltemade fuera por molestias en la rodilla. Hapoel sin su portero Marciano. Se juega en Bucarest. (sin confirmar: probable)"
        ]
@@ -115,7 +117,7 @@
        "seleccion": "Crystal Palace o empate",
        "etiqueta": "CRYSTAL PALACE O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7952,
+       "prob": 0.796,
        "cuota_justa": 1.26,
        "cuota_mercado": null,
        "riesgo": "Bajo",
@@ -124,9 +126,9 @@
        "factores": [
         "Jagiellonia Bialystok va 30.º del fase de liga (4 pts, DG -3) y Crystal Palace 12.º (8 pts, DG +4).",
         "Racha reciente: Jagiellonia Bialystok PGPPE, Crystal Palace GPEEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.1–2.0.",
+        "Goles esperados 1.0–1.9.",
         "En esta competición pasa 51% de las veces; aquí el modelo da 80% (+28 pts).",
-        "Las casas movieron la cuota en contra de Crystal Palace (62% → 58%).",
+        "Las casas movieron la cuota en contra de Crystal Palace (62% → 57%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Palace sin Riad y con Yéremy Pino suspendido según varias fuentes; Mitchell, Sarr y Tomiyasu en duda; posible descanso para Mateta y Wharton. Jagiellonia completo. (sin confirmar: duda)"
        ]
@@ -141,18 +143,17 @@
        "seleccion": "Celta de Vigo o empate",
        "etiqueta": "CELTA DE VIGO O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.5992,
-       "cuota_justa": 1.67,
+       "prob": 0.5805,
+       "cuota_justa": 1.72,
        "cuota_mercado": null,
        "riesgo": "Alto",
-       "analisis": "Marseille perdió 3 de sus últimos 5; Celta de Vigo perdió 4 de sus últimos 5. Con el empate a favor, Celta de Vigo solo pierde 40% de las veces. Selección frágil: la tumba una derrota de Celta de Vigo (40%).",
-       "peligro": "una derrota de Celta de Vigo (40%)",
+       "analisis": "Marseille perdió 3 de sus últimos 5; Celta de Vigo perdió 4 de sus últimos 5. Con el empate a favor, Celta de Vigo solo pierde 42% de las veces. Selección frágil: la tumba una derrota de Celta de Vigo (42%).",
+       "peligro": "una derrota de Celta de Vigo (42%)",
        "factores": [
         "Marseille va 24.º del fase de liga (6 pts, DG -3) y Celta de Vigo 32.º (3 pts, DG -3).",
         "Racha reciente: Marseille PPPGG, Celta de Vigo PPGPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 60% (+9 pts).",
-        "Las casas movieron la cuota hacia Celta de Vigo (28% → 34%).",
+        "Goles esperados 1.6–1.1.",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 58% (+7 pts).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Marsella sin Cornelius, Emerson ni Koum; partido a puerta cerrada por sanción de la UEFA. Celta sin Aspas, Álvaro Núñez ni Miguel Román; Hugo González en duda. (sin confirmar: probable)"
        ]
@@ -164,20 +165,21 @@
        "visitante": "Olympiacos",
        "jornada": "Jornada 6",
        "solo_modelo": false,
-       "seleccion": "Olympiacos o empate",
-       "etiqueta": "OLYMPIACOS O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.8407,
-       "cuota_justa": 1.19,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "NK Celje va 28.º y Olympiacos 9.º. Con el empate a favor, Olympiacos solo pierde 16% de las veces. Muy por encima de lo típico en la competición (51%).",
-       "peligro": "una derrota de Olympiacos (16%)",
+       "seleccion": "Gana Olympiacos",
+       "etiqueta": "GANA OLYMPIACOS",
+       "grupo": "Resultado",
+       "prob": 0.6542,
+       "cuota_justa": 1.53,
+       "cuota_mercado": 1.4878048780487805,
+       "riesgo": "Medio",
+       "analisis": "NK Celje va 28.º y Olympiacos 9.º. Olympiacos gana 65% de las veces según modelo y casas; se esperan 3.0 goles. Riesgo medio: lo que la tumba es el empate (20%).",
+       "peligro": "el empate (20%)",
        "factores": [
         "NK Celje va 28.º del fase de liga (5 pts, DG -4) y Olympiacos 9.º (10 pts, DG +1).",
         "Racha reciente: NK Celje PPEGE, Olympiacos GGGEP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.0–1.9.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 84% (+33 pts).",
+        "En esta competición pasa 32% de las veces; aquí el modelo da 65% (+34 pts).",
+        "Las casas movieron la cuota hacia Olympiacos (61% → 65%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -202,7 +204,8 @@
         "Racha reciente: Omonia Nicosia GGPPP, Celtic PPPGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.4–1.7.",
         "En esta competición pasa 51% de las veces; aquí el modelo da 69% (+18 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Versiones encontradas sobre Omonia: una previa da cinco bajas (Tanase, Satka y otros) y otra solo a Eiting. Celtic recupera a Hogh y Hassan; Johnston sigue fuera. (sin confirmar: duda)"
        ]
       },
       {
@@ -215,8 +218,8 @@
        "seleccion": "Rennes o empate",
        "etiqueta": "RENNES O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7802,
-       "cuota_justa": 1.28,
+       "prob": 0.7774,
+       "cuota_justa": 1.29,
        "cuota_mercado": null,
        "riesgo": "Bajo",
        "analisis": "Rennes empató 3 de sus últimos 5. Con el empate a favor, Rennes solo pierde 22% de las veces. El empate es buen colchón.",
@@ -224,9 +227,10 @@
        "factores": [
         "Rennes va 22.º del fase de liga (6 pts, DG -1) y Dinamo Zagreb 17.º (7 pts, DG -1).",
         "Racha reciente: Rennes EGEEP, Dinamo Zagreb EGPGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.1.",
-        "En esta competición pasa 68% de las veces; aquí el modelo da 78% (+10 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Goles esperados 2.2–1.2.",
+        "En esta competición pasa 68% de las veces; aquí el modelo da 78% (+9 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Rennes sin su portero Samba (cadera) ni Merlin (aductor); también fuera Camara y Do Marcolino. Dinamo depende de Beljo. (sin confirmar: probable)"
        ]
       },
       {
@@ -239,18 +243,18 @@
        "seleccion": "AC Milan o empate",
        "etiqueta": "AC MILAN O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7912,
-       "cuota_justa": 1.26,
+       "prob": 0.7812,
+       "cuota_justa": 1.28,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "AC Milan perdió 3 de sus últimos 5. Con el empate a favor, AC Milan solo pierde 21% de las veces. Las casas la reforzaron (49% → 54%).",
-       "peligro": "una derrota de AC Milan (21%)",
+       "analisis": "AC Milan perdió 3 de sus últimos 5. Con el empate a favor, AC Milan solo pierde 22% de las veces. Las casas la reforzaron (49% → 52%).",
+       "peligro": "una derrota de AC Milan (22%)",
        "factores": [
         "AC Milan va 20.º del fase de liga (6 pts, DG -1) y Sunderland 13.º (8 pts, DG +0).",
         "Racha reciente: AC Milan PGPPG, Sunderland GGEPE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.5–1.1.",
-        "En esta competición pasa 68% de las veces; aquí el modelo da 79% (+11 pts).",
-        "Las casas movieron la cuota hacia AC Milan (49% → 54%).",
+        "En esta competición pasa 68% de las veces; aquí el modelo da 78% (+10 pts).",
+        "Las casas movieron la cuota en contra de Sunderland (26% → 22%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Milan sin Rabiot y con varias bajas atrás (Gabbia, Gila); vuelven Modric, Pavlovic y Bartesaghi. Sunderland sin Xhaka ni Ballard; Meunier disponible en Europa. (sin confirmar: probable)"
        ]
@@ -265,19 +269,20 @@
        "seleccion": "Gana Bournemouth",
        "etiqueta": "GANA BOURNEMOUTH",
        "grupo": "Resultado",
-       "prob": 0.7716,
-       "cuota_justa": 1.3,
-       "cuota_mercado": 1.263157894736842,
+       "prob": 0.7471,
+       "cuota_justa": 1.34,
+       "cuota_mercado": 1.303030303030303,
        "riesgo": "Bajo",
-       "analisis": "Bournemouth lidera el grupo (15 pts, +10 DG); Viktoria Plzen perdió 3 de sus últimos 5. Bournemouth gana 77% de las veces según modelo y casas; partido de goles (se esperan 3.5). Muy por encima de lo típico en la competición (49%).",
-       "peligro": "el empate (14%)",
+       "analisis": "Bournemouth lidera el grupo (15 pts, +10 DG); Viktoria Plzen perdió 3 de sus últimos 5. Bournemouth gana 75% de las veces según modelo y casas; partido de goles (se esperan 3.3). Muy por encima de lo típico en la competición (49%).",
+       "peligro": "el empate (16%)",
        "factores": [
         "Bournemouth va 1.º del fase de liga (15 pts, DG +10) y Viktoria Plzen 19.º (6 pts, DG +0).",
         "Racha reciente: Bournemouth GGGGG, Viktoria Plzen PPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.4–1.1.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 77% (+29 pts).",
-        "Las casas movieron la cuota en contra de Bournemouth (82% → 77%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Goles esperados 2.3–1.0.",
+        "En esta competición pasa 49% de las veces; aquí el modelo da 75% (+26 pts).",
+        "Las casas movieron la cuota en contra de Bournemouth (82% → 75%).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Diakité suspendido por la roja ante el Celta. Siguen fuera Tóth, Juanlu y Araujo. Plzen solo sin Jemelka."
        ]
       },
       {
@@ -290,18 +295,18 @@
        "seleccion": "Gana Bayer Leverkusen",
        "etiqueta": "GANA BAYER LEVERKUSEN",
        "grupo": "Resultado",
-       "prob": 0.6621,
-       "cuota_justa": 1.51,
-       "cuota_mercado": 1.4651162790697674,
+       "prob": 0.6908,
+       "cuota_justa": 1.45,
+       "cuota_mercado": 1.4081632653061225,
        "riesgo": "Medio",
-       "analisis": "Bayer Leverkusen ganó 4 de sus últimos 5. Bayer Leverkusen gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.5). Riesgo medio: lo que la tumba es el empate (19%).",
-       "peligro": "el empate (19%)",
+       "analisis": "Bayer Leverkusen ganó 4 de sus últimos 5. Bayer Leverkusen gana 69% de las veces según modelo y casas; partido de goles (se esperan 3.7). Riesgo medio: lo que la tumba es el empate (17%).",
+       "peligro": "el empate (17%)",
        "factores": [
         "Bayer Leverkusen va 4.º del fase de liga (12 pts, DG +9) y Besiktas 7.º (10 pts, DG +4).",
         "Racha reciente: Bayer Leverkusen GGGPG, Besiktas GGEPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.2.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 66% (+18 pts).",
-        "Las casas movieron la cuota hacia Bayer Leverkusen (62% → 66%).",
+        "Goles esperados 2.4–1.2.",
+        "En esta competición pasa 49% de las veces; aquí el modelo da 69% (+20 pts).",
+        "Las casas movieron la cuota hacia Bayer Leverkusen (62% → 69%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Leverkusen sin Andrich y con Terrier en duda. Besiktas sin Vlahovic, Murillo ni Agbadou; Oh Hyeon-gyu jugaría arriba. (sin confirmar: probable)"
        ]
@@ -327,7 +332,9 @@
         "Racha reciente: Benfica GGGGP, OFI Crete GPPGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 3.2–0.7.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 75% (+18 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Las casas movieron la cuota hacia Benfica (85% → 89%).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Marco Silva confirmó bajas, entre ellas Lenglet (sobrecarga) y Barreiro. Jhon Durán es duda. OFI sin Kodro ni Bouchalakis (sancionado)."
        ]
       },
       {
@@ -352,7 +359,8 @@
         "Goles esperados 1.4–1.5.",
         "En esta competición pasa 51% de las veces; aquí el modelo da 66% (+14 pts).",
         "Las casas movieron la cuota hacia Ferencvaros (36% → 39%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Versiones encontradas sobre el capitán Ishak (una lo da disponible, otra como duda). Jagiello es duda; siguen fuera Gholizadeh, Douglas y Moutinho. (sin confirmar: duda)"
        ]
       },
       {
@@ -365,18 +373,19 @@
        "seleccion": "Levski Sofia o empate",
        "etiqueta": "LEVSKI SOFIA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.8051,
-       "cuota_justa": 1.24,
+       "prob": 0.7964,
+       "cuota_justa": 1.26,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Lillestrom sigue sin victorias. Con el empate a favor, Levski Sofia solo pierde 19% de las veces. Muy por encima de lo típico en la competición (68%).",
-       "peligro": "una derrota de Levski Sofia (19%)",
+       "analisis": "Lillestrom sigue sin victorias. Con el empate a favor, Levski Sofia solo pierde 20% de las veces. Muy por encima de lo típico en la competición (68%).",
+       "peligro": "una derrota de Levski Sofia (20%)",
        "factores": [
         "Levski Sofia va 16.º del fase de liga (7 pts, DG +0) y Lillestrom 33.º (2 pts, DG -8).",
         "Racha reciente: Levski Sofia PEGGP, Lillestrom PEPPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.1.",
-        "En esta competición pasa 68% de las veces; aquí el modelo da 81% (+12 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Goles esperados 1.6–1.0.",
+        "En esta competición pasa 68% de las veces; aquí el modelo da 80% (+11 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Levski sin Kirilov (baja larga) y posiblemente Sangaré. Lillestrom sin Garnås; Bassi es duda. (sin confirmar: probable)"
        ]
       },
       {
@@ -389,18 +398,18 @@
        "seleccion": "St. Gilloise o empate",
        "etiqueta": "ST. GILLOISE O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6068,
-       "cuota_justa": 1.65,
+       "prob": 0.5902,
+       "cuota_justa": 1.69,
        "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Lyon va 14.º y St. Gilloise 6.º. Con el empate a favor, St. Gilloise solo pierde 39% de las veces. Riesgo medio: lo que la tumba es una derrota de St. Gilloise (39%).",
-       "peligro": "una derrota de St. Gilloise (39%)",
+       "riesgo": "Alto",
+       "analisis": "Lyon va 14.º y St. Gilloise 6.º. Con el empate a favor, St. Gilloise solo pierde 41% de las veces. Selección frágil: la tumba una derrota de St. Gilloise (41%).",
+       "peligro": "una derrota de St. Gilloise (41%)",
        "factores": [
         "Lyon va 14.º del fase de liga (8 pts, DG -1) y St. Gilloise 6.º (11 pts, DG +8).",
         "Racha reciente: Lyon GGPEE, St. Gilloise GEGGE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.3–1.5.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 61% (+9 pts).",
-        "Las casas movieron la cuota en contra de Lyon (46% → 39%).",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 59% (+8 pts).",
+        "Las casas movieron la cuota en contra de Lyon (46% → 41%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: El Lyon confirmó la baja de Bidstrup; también fuera Morton, Sulc y Ouédraogo. Union sin Mac Allister ni Biondic y con Kevin Rodríguez en duda."
        ]
@@ -415,18 +424,19 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.6285,
-       "cuota_justa": 1.59,
+       "prob": 0.6441,
+       "cuota_justa": 1.55,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Sparta Prague perdió 3 de sus últimos 5. Salzburg (1.9) y Sparta Prague (1.3) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
+       "analisis": "Sparta Prague perdió 3 de sus últimos 5. Salzburg (1.9) y Sparta Prague (1.4) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
        "peligro": "que uno de los dos no anote",
        "factores": [
         "Salzburg va 18.º del fase de liga (7 pts, DG -3) y Sparta Prague 29.º (4 pts, DG -2).",
         "Racha reciente: Salzburg GPEPG, Sparta Prague GEPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.9–1.3.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 63% (+9 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Goles esperados 1.9–1.4.",
+        "En esta competición pasa 54% de las veces; aquí el modelo da 64% (+10 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Salzburg sin cinco referentes lesionados: Tabakovic, Boma, Lindström, Schmid y Drexler. Sparta recupera a Guddal. (sin confirmar: probable)"
        ]
       },
       {
@@ -450,16 +460,17 @@
         "Racha reciente: Real Sociedad PEGEP, Torreense GPPGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.9–0.8.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 72% (+15 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
+        "Noticias: Jon Martín cumple sanción de UEFA por doble amarilla. Yangel Herrera lesionado (sóleo) y Óskarsson es duda."
        ]
       }
      ],
      "n_selecciones": 18,
-     "prob_todas": 0.0021,
+     "prob_todas": 0.0016,
      "riesgos": {
-      "Bajo": 9,
+      "Bajo": 8,
       "Medio": 8,
-      "Alto": 1
+      "Alto": 2
      }
     },
     {
@@ -475,18 +486,18 @@
        "seleccion": "Universitatea Craiova o empate",
        "etiqueta": "UNIVERSITATEA CRAIOVA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6977,
-       "cuota_justa": 1.43,
+       "prob": 0.7207,
+       "cuota_justa": 1.39,
        "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Kairat Almaty va 23.º y Universitatea Craiova 15.º. Con el empate a favor, Universitatea Craiova solo pierde 30% de las veces. Riesgo medio: lo que la tumba es una derrota de Universitatea Craiova (30%).",
-       "peligro": "una derrota de Universitatea Craiova (30%)",
+       "riesgo": "Bajo",
+       "analisis": "Kairat Almaty va 23.º y Universitatea Craiova 15.º. Con el empate a favor, Universitatea Craiova solo pierde 28% de las veces. Las casas la reforzaron (37% → 43%).",
+       "peligro": "una derrota de Universitatea Craiova (28%)",
        "factores": [
         "Kairat Almaty va 23.º del fase de liga (5 pts, DG -3) y Universitatea Craiova 15.º (7 pts, DG +0).",
         "Racha reciente: Kairat Almaty EPEG, Universitatea Craiova EGGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.1–1.4.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 70% (+19 pts).",
-        "Las casas movieron la cuota en contra de Kairat Almaty (33% → 30%).",
+        "Goles esperados 1.1–1.5.",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 72% (+21 pts).",
+        "Las casas movieron la cuota hacia Universitatea Craiova (37% → 43%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -497,22 +508,22 @@
        "visitante": "Lugano",
        "jornada": "Jornada 5",
        "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6151,
-       "cuota_justa": 1.63,
+       "seleccion": "FC Copenhagen o empate",
+       "etiqueta": "FC COPENHAGEN O EMPATE",
+       "grupo": "Doble oportunidad",
+       "prob": 0.791,
+       "cuota_justa": 1.26,
        "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "FC Copenhagen va 12.º y Lugano 6.º. Se esperan 9.8 tiros a puerta en total; la línea se cumple 62%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
+       "riesgo": "Bajo",
+       "analisis": "FC Copenhagen va 12.º y Lugano 6.º. Con el empate a favor, FC Copenhagen solo pierde 21% de las veces. El empate es buen colchón.",
+       "peligro": "una derrota de FC Copenhagen (21%)",
        "factores": [
         "FC Copenhagen va 12.º del fase de liga (7 pts, DG +2) y Lugano 6.º (9 pts, DG +5).",
         "Racha reciente: FC Copenhagen GEGP, Lugano GGGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.1.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 62% (+8 pts).",
-        "Las casas movieron la cuota en contra de FC Copenhagen (55% → 50%).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+        "En esta competición pasa 70% de las veces; aquí el modelo da 79% (+9 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Delaney y Markgraf suspendidos por la expulsión de la jornada anterior; el portero Ramaj es duda. Lugano sin Behrens."
        ]
       },
       {
@@ -525,18 +536,19 @@
        "seleccion": "Gana Getafe",
        "etiqueta": "GANA GETAFE",
        "grupo": "Resultado",
-       "prob": 0.8154,
+       "prob": 0.8118,
        "cuota_justa": 1.23,
-       "cuota_mercado": 1.1904761904761905,
+       "cuota_mercado": 1.2,
        "riesgo": "Bajo",
-       "analisis": "Getafe sigue sin victorias; Inter D'Escaldes perdió 3 de sus últimos 4. Getafe gana 82% de las veces según modelo y casas; se esperan 2.8 goles. Muy por encima de lo típico en la competición (49%).",
+       "analisis": "Getafe sigue sin victorias; Inter D'Escaldes perdió 3 de sus últimos 4. Getafe gana 81% de las veces según modelo y casas; se esperan 2.9 goles. Muy por encima de lo típico en la competición (49%).",
        "peligro": "el empate (13%)",
        "factores": [
         "Getafe va 34.º del fase de liga (1 pts, DG -5) y Inter D'Escaldes 28.º (3 pts, DG -3).",
         "Racha reciente: Getafe EPPP, Inter D'Escaldes PPPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.0–0.9.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 82% (+32 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 49% de las veces; aquí el modelo da 81% (+32 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Fuera de la convocatoria de Bordalás: Valou, Femenía, Djené, Abqar y Juanmi; Mangala sancionado."
        ]
       },
       {
@@ -549,18 +561,18 @@
        "seleccion": "Gana Red Star Belgrade",
        "etiqueta": "GANA RED STAR BELGRADE",
        "grupo": "Resultado",
-       "prob": 0.6458,
-       "cuota_justa": 1.55,
-       "cuota_mercado": 1.5,
-       "riesgo": "Medio",
-       "analisis": "Iberia 1999 va 24.º y Red Star Belgrade 19.º. Red Star Belgrade gana 65% de las veces según modelo y casas; se esperan 3.0 goles. Riesgo medio: lo que la tumba es el empate (20%).",
-       "peligro": "el empate (20%)",
+       "prob": 0.7214,
+       "cuota_justa": 1.39,
+       "cuota_mercado": 1.3448275862068966,
+       "riesgo": "Bajo",
+       "analisis": "Iberia 1999 va 24.º y Red Star Belgrade 19.º. Red Star Belgrade gana 72% de las veces según modelo y casas; se esperan 3.0 goles. Las casas la reforzaron (61% → 72%).",
+       "peligro": "el empate (18%)",
        "factores": [
         "Iberia 1999 va 24.º del fase de liga (4 pts, DG -2) y Red Star Belgrade 19.º (5 pts, DG +0).",
         "Racha reciente: Iberia 1999 PEPG, Red Star Belgrade PEGE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.2–1.8.",
-        "En esta competición pasa 30% de las veces; aquí el modelo da 65% (+35 pts).",
-        "Las casas movieron la cuota hacia Red Star Belgrade (61% → 65%).",
+        "En esta competición pasa 30% de las veces; aquí el modelo da 72% (+42 pts).",
+        "Las casas movieron la cuota hacia Red Star Belgrade (61% → 72%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -574,17 +586,17 @@
        "seleccion": "CSKA Sofia o empate",
        "etiqueta": "CSKA SOFIA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.767,
-       "cuota_justa": 1.3,
+       "prob": 0.7762,
+       "cuota_justa": 1.29,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "KuPS Kuopio sigue sin victorias; CSKA Sofia sigue sin victorias. Con el empate a favor, CSKA Sofia solo pierde 23% de las veces. Muy por encima de lo típico en la competición (51%).",
-       "peligro": "una derrota de CSKA Sofia (23%)",
+       "analisis": "KuPS Kuopio sigue sin victorias; CSKA Sofia sigue sin victorias. Con el empate a favor, CSKA Sofia solo pierde 22% de las veces. Muy por encima de lo típico en la competición (51%).",
+       "peligro": "una derrota de CSKA Sofia (22%)",
        "factores": [
         "KuPS Kuopio va 36.º del fase de liga (1 pts, DG -8) y CSKA Sofia 32.º (1 pts, DG -3).",
         "Racha reciente: KuPS Kuopio PPEP, CSKA Sofia PEPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.0–1.9.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 77% (+26 pts).",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 78% (+27 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -608,7 +620,8 @@
         "Lincoln Red Imps va 29.º del fase de liga (3 pts, DG -4) y Midtjylland 25.º (4 pts, DG -4).",
         "Racha reciente: Lincoln Red Imps PPGP, Midtjylland EPPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.0–2.4.",
-        "En esta competición pasa 30% de las veces; aquí el modelo da 72% (+42 pts)."
+        "En esta competición pasa 30% de las veces; aquí el modelo da 72% (+42 pts).",
+        "Noticias: Sin bajas reportadas en Lincoln. Midtjylland llega con seis partidos sin perder. (sin confirmar: probable)"
        ]
       },
       {
@@ -621,18 +634,18 @@
        "seleccion": "Gana Atalanta",
        "etiqueta": "GANA ATALANTA",
        "grupo": "Resultado",
-       "prob": 0.649,
-       "cuota_justa": 1.54,
-       "cuota_mercado": 1.4878048780487805,
+       "prob": 0.665,
+       "cuota_justa": 1.5,
+       "cuota_mercado": 1.4545454545454546,
        "riesgo": "Medio",
-       "analisis": "Riga FC sigue sin victorias. Atalanta gana 65% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (20%).",
+       "analisis": "Riga FC sigue sin victorias. Atalanta gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (20%).",
        "peligro": "el empate (20%)",
        "factores": [
         "Riga FC va 27.º del fase de liga (3 pts, DG -2) y Atalanta 14.º (7 pts, DG +1).",
         "Racha reciente: Riga FC EEEP, Atalanta GPEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.0–2.2.",
-        "En esta competición pasa 30% de las veces; aquí el modelo da 65% (+35 pts).",
-        "Las casas movieron la cuota hacia Atalanta (59% → 65%).",
+        "Goles esperados 0.9–2.1.",
+        "En esta competición pasa 30% de las veces; aquí el modelo da 66% (+37 pts).",
+        "Las casas movieron la cuota hacia Atalanta (59% → 66%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -646,18 +659,20 @@
        "seleccion": "Freiburg o empate",
        "etiqueta": "FREIBURG O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7772,
-       "cuota_justa": 1.29,
+       "prob": 0.8136,
+       "cuota_justa": 1.23,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Freiburg va 9.º y Panathinaikos 5.º. Con el empate a favor, Freiburg solo pierde 22% de las veces. El empate es buen colchón.",
-       "peligro": "una derrota de Freiburg (22%)",
+       "analisis": "Freiburg va 9.º y Panathinaikos 5.º. Con el empate a favor, Freiburg solo pierde 19% de las veces. Las casas la reforzaron (54% → 59%).",
+       "peligro": "una derrota de Freiburg (19%)",
        "factores": [
         "Freiburg va 9.º del fase de liga (9 pts, DG +0) y Panathinaikos 5.º (9 pts, DG +5).",
         "Racha reciente: Freiburg GPGG, Panathinaikos GGGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 70% de las veces; aquí el modelo da 78% (+7 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Goles esperados 1.7–1.2.",
+        "En esta competición pasa 70% de las veces; aquí el modelo da 81% (+11 pts).",
+        "Las casas movieron la cuota hacia Freiburg (54% → 59%).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Panathinaikos con varias bajas en defensa y medio: Ounahi, Ingason y van Drongelen. Freiburg sin Scherhant; Beste es duda. (sin confirmar: probable)"
        ]
       },
       {
@@ -670,17 +685,18 @@
        "seleccion": "Sporting de Braga o empate",
        "etiqueta": "SPORTING DE BRAGA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7692,
-       "cuota_justa": 1.3,
+       "prob": 0.7919,
+       "cuota_justa": 1.26,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Brann va 13.º y Sporting de Braga 10.º. Con el empate a favor, Sporting de Braga solo pierde 23% de las veces. Muy por encima de lo típico en la competición (51%).",
-       "peligro": "una derrota de Sporting de Braga (23%)",
+       "analisis": "Brann va 13.º y Sporting de Braga 10.º. Con el empate a favor, Sporting de Braga solo pierde 21% de las veces. Las casas la reforzaron (54% → 57%).",
+       "peligro": "una derrota de Sporting de Braga (21%)",
        "factores": [
         "Brann va 13.º del fase de liga (7 pts, DG +1) y Sporting de Braga 10.º (7 pts, DG +3).",
         "Racha reciente: Brann GGEP, Sporting de Braga PGEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.3–1.7.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 77% (+26 pts).",
+        "Goles esperados 1.4–1.8.",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 79% (+29 pts).",
+        "Las casas movieron la cuota hacia Sporting de Braga (54% → 57%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -694,19 +710,20 @@
        "seleccion": "Gana Trabzonspor",
        "etiqueta": "GANA TRABZONSPOR",
        "grupo": "Resultado",
-       "prob": 0.6823,
-       "cuota_justa": 1.47,
-       "cuota_mercado": 1.425531914893617,
+       "prob": 0.6918,
+       "cuota_justa": 1.45,
+       "cuota_mercado": 1.4081632653061225,
        "riesgo": "Medio",
-       "analisis": "Trabzonspor va 8.º y Jablonec 18.º. Trabzonspor gana 68% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (18%).",
+       "analisis": "Trabzonspor va 8.º y Jablonec 18.º. Trabzonspor gana 69% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (18%).",
        "peligro": "el empate (18%)",
        "factores": [
         "Trabzonspor va 8.º del fase de liga (9 pts, DG +4) y Jablonec 18.º (5 pts, DG +1).",
         "Racha reciente: Trabzonspor GGPG, Jablonec PEEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.3.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 68% (+19 pts).",
-        "Las casas movieron la cuota hacia Trabzonspor (63% → 68%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 49% de las veces; aquí el modelo da 69% (+20 pts).",
+        "Las casas movieron la cuota hacia Trabzonspor (63% → 69%).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Trabzonspor sin Aral Şimşir, Batagov ni Dju; seis jugadores no están en la lista UEFA. Se espera rotación antes del derbi con Fenerbahçe. (sin confirmar: probable)"
        ]
       },
       {
@@ -719,19 +736,19 @@
        "seleccion": "Ajax o empate",
        "etiqueta": "AJAX O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.726,
-       "cuota_justa": 1.38,
+       "prob": 0.7019,
+       "cuota_justa": 1.42,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "St Truiden va 3.º y Ajax 4.º. Con el empate a favor, Ajax solo pierde 27% de las veces. Las casas la reforzaron (43% → 48%).",
-       "peligro": "una derrota de Ajax (27%)",
+       "analisis": "St Truiden va 3.º y Ajax 4.º. Con el empate a favor, Ajax solo pierde 30% de las veces. Muy por encima de lo típico en la competición (51%).",
+       "peligro": "una derrota de Ajax (30%)",
        "factores": [
         "St Truiden va 3.º del fase de liga (10 pts, DG +5) y Ajax 4.º (9 pts, DG +10).",
         "Racha reciente: St Truiden GGEG, Ajax PGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.6.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 73% (+22 pts).",
-        "Las casas movieron la cuota hacia Ajax (43% → 48%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "En esta competición pasa 51% de las veces; aquí el modelo da 70% (+20 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Ajax viaja sin Berghuis (no está en forma, según Míchel), Blind ni Marcos Leonardo. Se juega en pasto sintético."
        ]
       },
       {
@@ -744,18 +761,18 @@
        "seleccion": "Twente o empate",
        "etiqueta": "TWENTE O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7062,
-       "cuota_justa": 1.42,
+       "prob": 0.6915,
+       "cuota_justa": 1.45,
        "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Aarhus va 17.º y Twente 7.º. Con el empate a favor, Twente solo pierde 29% de las veces. Muy por encima de lo típico en la competición (51%).",
-       "peligro": "una derrota de Twente (29%)",
+       "riesgo": "Medio",
+       "analisis": "Aarhus va 17.º y Twente 7.º. Con el empate a favor, Twente solo pierde 31% de las veces. Riesgo medio: lo que la tumba es una derrota de Twente (31%).",
+       "peligro": "una derrota de Twente (31%)",
        "factores": [
         "Aarhus va 17.º del fase de liga (5 pts, DG +2) y Twente 7.º (9 pts, DG +5).",
         "Racha reciente: Aarhus PEEG, Twente GGGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.3–1.8.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 71% (+20 pts).",
-        "Las casas movieron la cuota en contra de Twente (56% → 45%).",
+        "Goles esperados 1.2–1.7.",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 69% (+18 pts).",
+        "Las casas movieron la cuota en contra de Twente (56% → 42%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -769,18 +786,18 @@
        "seleccion": "Gana Brighton",
        "etiqueta": "GANA BRIGHTON",
        "grupo": "Resultado",
-       "prob": 0.649,
-       "cuota_justa": 1.54,
-       "cuota_mercado": 1.4878048780487805,
+       "prob": 0.6416,
+       "cuota_justa": 1.56,
+       "cuota_mercado": 1.5128205128205128,
        "riesgo": "Medio",
-       "analisis": "Monaco lidera el grupo (12 pts, +7 DG). Brighton gana 65% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (20%).",
-       "peligro": "el empate (20%)",
+       "analisis": "Monaco lidera el grupo (12 pts, +7 DG). Brighton gana 64% de las veces según modelo y casas; se esperan 2.8 goles. Riesgo medio: lo que la tumba es el empate (22%).",
+       "peligro": "el empate (22%)",
        "factores": [
         "Brighton va 2.º del fase de liga (10 pts, DG +9) y Monaco 1.º (12 pts, DG +7).",
         "Racha reciente: Brighton GEGG, Monaco GGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.0.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 65% (+16 pts).",
-        "Las casas movieron la cuota hacia Brighton (61% → 65%).",
+        "Goles esperados 1.9–0.9.",
+        "En esta competición pasa 49% de las veces; aquí el modelo da 64% (+15 pts).",
+        "Las casas movieron la cuota en contra de Monaco (18% → 14%).",
         "Con cuotas: 90% mercado, 10% modelo.",
         "Noticias: Brighton sin Mitoma, O'Riley, Ferguson ni Yalcouyé, y Dunk en duda. Mónaco sin Brunner ni Ansu Fati; Golovin en duda. (sin confirmar: probable)"
        ]
@@ -795,17 +812,17 @@
        "seleccion": "Egnatia o empate",
        "etiqueta": "EGNATIA O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.792,
-       "cuota_justa": 1.26,
+       "prob": 0.7994,
+       "cuota_justa": 1.25,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Kauno Zalgiris perdió 3 de sus últimos 4. Con el empate a favor, Egnatia solo pierde 21% de las veces. El empate es buen colchón.",
-       "peligro": "una derrota de Egnatia (21%)",
+       "analisis": "Kauno Zalgiris perdió 3 de sus últimos 4. Con el empate a favor, Egnatia solo pierde 20% de las veces. El empate es buen colchón.",
+       "peligro": "una derrota de Egnatia (20%)",
        "factores": [
         "Egnatia va 21.º del fase de liga (5 pts, DG -1) y Kauno Zalgiris 31.º (3 pts, DG -8).",
         "Racha reciente: Egnatia EEPG, Kauno Zalgiris PPPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.0–0.8.",
-        "En esta competición pasa 70% de las veces; aquí el modelo da 79% (+9 pts).",
+        "En esta competición pasa 70% de las veces; aquí el modelo da 80% (+10 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -819,18 +836,17 @@
        "seleccion": "Gent o empate",
        "etiqueta": "GENT O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7379,
-       "cuota_justa": 1.36,
+       "prob": 0.7021,
+       "cuota_justa": 1.42,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Thun perdió 3 de sus últimos 4. Con el empate a favor, Gent solo pierde 26% de las veces. Las casas la reforzaron (45% → 49%).",
-       "peligro": "una derrota de Gent (26%)",
+       "analisis": "Thun perdió 3 de sus últimos 4. Con el empate a favor, Gent solo pierde 30% de las veces. Muy por encima de lo típico en la competición (51%).",
+       "peligro": "una derrota de Gent (30%)",
        "factores": [
         "Thun va 30.º del fase de liga (3 pts, DG -4) y Gent 22.º (5 pts, DG -1).",
         "Racha reciente: Thun PPGP, Gent GPEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.4.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 74% (+23 pts).",
-        "Las casas movieron la cuota hacia Gent (45% → 49%).",
+        "Goles esperados 1.6–1.5.",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 70% (+20 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -844,17 +860,18 @@
        "seleccion": "Nordsjaelland o empate",
        "etiqueta": "NORDSJAELLAND O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.5897,
-       "cuota_justa": 1.7,
+       "prob": 0.6258,
+       "cuota_justa": 1.6,
        "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Hajduk Split va 16.º y Nordsjaelland 20.º. Con el empate a favor, Nordsjaelland solo pierde 41% de las veces. Selección frágil: la tumba una derrota de Nordsjaelland (41%).",
-       "peligro": "una derrota de Nordsjaelland (41%)",
+       "riesgo": "Medio",
+       "analisis": "Hajduk Split va 16.º y Nordsjaelland 20.º. Con el empate a favor, Nordsjaelland solo pierde 37% de las veces. Riesgo medio: lo que la tumba es una derrota de Nordsjaelland (37%).",
+       "peligro": "una derrota de Nordsjaelland (37%)",
        "factores": [
         "Hajduk Split va 16.º del fase de liga (6 pts, DG -1) y Nordsjaelland 20.º (5 pts, DG -1).",
         "Racha reciente: Hajduk Split GGPP, Nordsjaelland EEPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 59% (+8 pts).",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 63% (+12 pts).",
+        "Las casas movieron la cuota hacia Nordsjaelland (30% → 35%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
@@ -868,19 +885,20 @@
        "seleccion": "Gana Hearts",
        "etiqueta": "GANA HEARTS",
        "grupo": "Resultado",
-       "prob": 0.664,
-       "cuota_justa": 1.51,
-       "cuota_mercado": 1.4651162790697674,
+       "prob": 0.6372,
+       "cuota_justa": 1.57,
+       "cuota_mercado": 1.526315789473684,
        "riesgo": "Medio",
-       "analisis": "Hearts sigue sin victorias; Borac Banja Luka perdió 3 de sus últimos 4. Hearts gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (19%).",
-       "peligro": "el empate (19%)",
+       "analisis": "Hearts sigue sin victorias; Borac Banja Luka perdió 3 de sus últimos 4. Hearts gana 64% de las veces según modelo y casas; partido de goles (se esperan 3.0). Riesgo medio: lo que la tumba es el empate (21%).",
+       "peligro": "el empate (21%)",
        "factores": [
         "Hearts va 33.º del fase de liga (1 pts, DG -5) y Borac Banja Luka 26.º (3 pts, DG -2).",
         "Racha reciente: Hearts EPPP, Borac Banja Luka PGPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.9–1.3.",
-        "En esta competición pasa 49% de las veces; aquí el modelo da 66% (+17 pts).",
-        "Las casas movieron la cuota hacia Hearts (54% → 66%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Goles esperados 1.8–1.2.",
+        "En esta competición pasa 49% de las veces; aquí el modelo da 64% (+14 pts).",
+        "Las casas movieron la cuota hacia Hearts (54% → 64%).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Hearts recupera a McEntee y Magnusson. Borac llega con 16 triunfos seguidos en su liga. (sin confirmar: probable)"
        ]
       },
       {
@@ -893,26 +911,27 @@
        "seleccion": "Pafos o empate",
        "etiqueta": "PAFOS O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.6082,
-       "cuota_justa": 1.64,
+       "prob": 0.5912,
+       "cuota_justa": 1.69,
        "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Pafos sigue sin victorias. Con el empate a favor, Pafos solo pierde 39% de las veces. Riesgo medio: lo que la tumba es una derrota de Pafos (39%).",
-       "peligro": "una derrota de Pafos (39%)",
+       "riesgo": "Alto",
+       "analisis": "Pafos sigue sin victorias. Con el empate a favor, Pafos solo pierde 41% de las veces. Selección frágil: la tumba una derrota de Pafos (41%).",
+       "peligro": "una derrota de Pafos (41%)",
        "factores": [
         "Mjällby AIF va 11.º del fase de liga (7 pts, DG +3) y Pafos 35.º (1 pts, DG -6).",
         "Racha reciente: Mjällby AIF GEGP, Pafos PEPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–0.9.",
-        "En esta competición pasa 51% de las veces; aquí el modelo da 61% (+10 pts).",
+        "Goles esperados 1.8–0.9.",
+        "En esta competición pasa 51% de las veces; aquí el modelo da 59% (+8 pts).",
+        "Las casas movieron la cuota hacia Mjällby AIF (38% → 41%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
      "n_selecciones": 18,
-     "prob_todas": 0.0015,
+     "prob_todas": 0.0023,
      "riesgos": {
-      "Bajo": 9,
-      "Medio": 8,
+      "Bajo": 11,
+      "Medio": 6,
       "Alto": 1
      }
     },
@@ -926,30 +945,30 @@
        "visitante": "Chivas",
        "jornada": "Jornada 18",
        "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6348,
-       "cuota_justa": 1.58,
+       "seleccion": "Menos de 3.5 goles",
+       "etiqueta": "MENOS DE 3.5 GOLES",
+       "grupo": "Goles",
+       "prob": 0.7739,
+       "cuota_justa": 1.29,
        "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Chivas lidera la tabla (33 pts, +12 DG). Se esperan 9.8 tiros a puerta en total; la línea se cumple 63%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
+       "riesgo": "Bajo",
+       "analisis": "Chivas lidera la tabla (33 pts, +12 DG). Se esperan 2.4 goles; la línea se cumple 77%. Ventaja clara.",
+       "peligro": "un gol tempranero que abra el partido",
        "factores": [
         "Cruz Azul va 2.º (32 pts, DG +10) y Chivas 1.º (33 pts, DG +12).",
         "Racha reciente: Cruz Azul PGEPG, Chivas GPGEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.0.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 63% (+7 pts).",
+        "Goles esperados 1.4–1.0.",
+        "En esta competición pasa 69% de las veces; aquí el modelo da 77% (+9 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
         "Noticias: Chivas pierde a sus dos laterales titulares para la ida; Castillo con molestias. Cruz Azul sin Levy, Morales ni Cristian Jiménez."
        ]
       }
      ],
      "n_selecciones": 1,
-     "prob_todas": 0.6348,
+     "prob_todas": 0.7739,
      "riesgos": {
-      "Bajo": 0,
-      "Medio": 1,
+      "Bajo": 1,
+      "Medio": 0,
       "Alto": 0
      }
     },
@@ -958,54 +977,6 @@
      "partidos": [
       {
        "id": "SAU-01",
-       "hora": "06:30",
-       "local": "Abha",
-       "visitante": "Al Riyadh",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Menos de 3.5 goles",
-       "etiqueta": "MENOS DE 3.5 GOLES",
-       "grupo": "Goles",
-       "prob": 0.7107,
-       "cuota_justa": 1.41,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Abha sigue sin victorias; Al Riyadh perdió 4 de sus últimos 5. Se esperan 2.7 goles; la línea se cumple 71%. Ventaja clara.",
-       "peligro": "un gol tempranero que abra el partido",
-       "factores": [
-        "Abha va 18.º (4 pts, DG -14) y Al Riyadh 14.º (12 pts, DG -19).",
-        "Racha reciente: Abha PEPPE, Al Riyadh PGPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.3–1.4.",
-        "En esta competición pasa 63% de las veces; aquí el modelo da 71% (+8 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "SAU-02",
-       "hora": "08:45",
-       "local": "Al Faisaly",
-       "visitante": "Al Khaleej",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Al Khaleej o empate",
-       "etiqueta": "AL KHALEEJ O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6293,
-       "cuota_justa": 1.59,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Al Faisaly perdió 3 de sus últimos 5. Con el empate a favor, Al Khaleej solo pierde 37% de las veces. Riesgo medio: lo que la tumba es una derrota de Al Khaleej (37%).",
-       "peligro": "una derrota de Al Khaleej (37%)",
-       "factores": [
-        "Al Faisaly va 15.º (11 pts, DG -12) y Al Khaleej 10.º (16 pts, DG -6).",
-        "Racha reciente: Al Faisaly PGPEP, Al Khaleej GPGPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.4.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 63% (+6 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "SAU-03",
        "hora": "11:30",
        "local": "Al Diriyah",
        "visitante": "Al Fayha",
@@ -1014,7 +985,7 @@
        "seleccion": "Al Diriyah o empate",
        "etiqueta": "AL DIRIYAH O EMPATE",
        "grupo": "Doble oportunidad",
-       "prob": 0.7411,
+       "prob": 0.7419,
        "cuota_justa": 1.35,
        "cuota_mercado": null,
        "riesgo": "Bajo",
@@ -1023,17 +994,18 @@
        "factores": [
         "Al Diriyah va 11.º (16 pts, DG -6) y Al Fayha 12.º (14 pts, DG -4).",
         "Racha reciente: Al Diriyah GPPEP, Al Fayha PEGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.3.",
+        "Goles esperados 1.5–1.2.",
         "En esta competición pasa 66% de las veces; aquí el modelo da 74% (+8 pts).",
+        "Las casas movieron la cuota en contra de Al Diriyah (56% → 52%).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.3315,
+     "n_selecciones": 1,
+     "prob_todas": 0.7419,
      "riesgos": {
-      "Bajo": 2,
-      "Medio": 1,
+      "Bajo": 1,
+      "Medio": 0,
       "Alto": 0
      }
     },

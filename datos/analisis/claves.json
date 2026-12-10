@@ -1,49 +1,61 @@
 {
  "general": [
   [
-   "Noche de Champions",
-   "Nueve partidos de la jornada 6. El Madrid llega con puntaje perfecto a la Emirates y el Liverpool recibe a un Porto que suma nueve juegos sin perder."
+   "Jornada europea",
+   "Se juegan 36 partidos de Europa League y Conference League; varios definen el pase a la siguiente fase."
   ],
   [
-   "Bajas que pesan",
-   "Inter sin Bastoni, Fenerbahce sin Asensio ni Oosterwolde y Betis sin Bellerín. En Europa League, la Juventus llega sin Yildiz, Locatelli ni Woltemade."
+   "Bajas de peso",
+   "Hoffenheim sin Kramaric, Salzburg sin cinco titulares y Ajax sin Berghuis cambian el panorama de tres partidos."
   ],
   [
-   "Jueves europeo",
-   "Treinta y seis partidos entre Europa League y Conference. El Marsella-Celta se juega a puerta cerrada y el Celta pierde a Aspas."
+   "Favoritos claros",
+   "Benfica, Real Sociedad y Getafe superan el 80% de probabilidad de ganar según el modelo."
   ],
   [
-   "Divisiones inferiores",
-   "Championship, League One y League Two ya tienen pronósticos, con el modelo entrenado en las cuatro divisiones inglesas."
+   "Partidos parejos",
+   "Anderlecht contra Hoffenheim y Lech contra Ferencvaros no tienen favorito claro."
   ]
  ],
  "ligas": {
-  "Champions League": [
-   [
-    "PSV y Atlético obligados",
-    "Los dos necesitan ganar. Simeone pidió mejorar en defensa tras dos derrotas seguidas en LaLiga."
-   ],
-   [
-    "Dortmund e Inter con bajas",
-    "Al Inter le faltan Bastoni y Carlos Augusto; al Dortmund, Emre Can. Guirassy está apto."
-   ]
-  ],
   "Europa League": [
    [
-    "Juventus en Bucarest",
-    "El partido ante el Hapoel se mudó a Bucarest. La Juventus llega con muchas bajas en ataque y en el medio."
+    "Benfica, el más sólido",
+    "El modelo le da 89% ante un OFI con cuatro lesionados y un suspendido."
    ],
    [
-    "Leverkusen sin Andrich",
-    "El Leverkusen pierde a Andrich y el Besiktas a Vlahovic, su delantero de referencia."
+    "Salzburg mermado",
+    "Cinco bajas por lesión, entre ellas su goleador Tabakovic."
+   ],
+   [
+    "Rennes sin portero titular",
+    "Samba no juega ante Dinamo Zagreb."
    ]
   ],
   "Conference League": [
    [
-    "Duelo de invictos",
-    "Brighton y Mónaco, los dos primeros de la tabla, se miden en la AMEX. Brighton sin Mitoma y Mónaco sin Ansu Fati."
+    "Getafe con plantel corto",
+    "Cinco fuera de la convocatoria y Mangala suspendido, aun así 81% de ganar."
+   ],
+   [
+    "Ajax incompleto",
+    "Viaja sin Berghuis ni Blind a un campo de pasto sintético."
+   ],
+   [
+    "Rotación en Trabzonspor",
+    "Seis jugadores fuera de la lista UEFA y el derbi con Fenerbahçe en puerta."
+   ]
+  ],
+  "Liga MX": [
+   [
+    "Cruz Azul contra Chivas",
+    "El modelo ve a Cruz Azul con 43%, el empate y Chivas con 28% cada uno."
+   ],
+   [
+    "Pocos goles",
+    "Se esperan 1.4 goles de Cruz Azul y 1.0 de Chivas."
    ]
   ]
  },
- "escrito": "2026-12-09"
+ "escrito": "2026-12-10"
 }

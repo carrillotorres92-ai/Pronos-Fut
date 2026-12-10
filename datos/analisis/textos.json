@@ -4410,15 +4410,16 @@
  "Anderlecht|Hoffenheim|2026-12-10": {
   "tag": "Partido parejo entre Anderlecht y Hoffenheim",
   "ctx": "Partido de Europa League. Anderlecht es 11º con 9 puntos en 5 partidos; Hoffenheim es 15º con 7 puntos en 5 partidos. El modelo espera 1.7 goles del local y 1.6 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Anderlecht 36%, empate 25% y victoria de Hoffenheim 39%. Se espera un partido con goles.",
+  "bajas": "Hoffenheim: Kramaric (retroceso en el entrenamiento, duda seria), Bernardo (problema muscular, probable baja). Anderlecht: Camara, Hey y Bentayeb (lesión).",
+  "lectura": "El modelo ve un partido muy parejo: 38% para Anderlecht, 25% de empate y 37% para Hoffenheim. Se esperan 1.7 goles del local y 1.6 de la visita, un perfil de partido abierto.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Anderlecht",
   "visitante": "Hoffenheim",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "kicker reporta que Hoffenheim viaja sin Kramaric, su goleador, y casi seguro sin Bernardo."
  },
  "Ararat-Armenia|Nijmegen|2026-12-10": {
   "tag": "Nijmegen parte como claro favorito",
@@ -4436,15 +4437,16 @@
  "AZ Alkmaar|Sturm Graz|2026-12-10": {
   "tag": "AZ Alkmaar parte como claro favorito",
   "ctx": "Partido de Europa League. AZ Alkmaar es 10º con 9 puntos en 5 partidos; Sturm Graz es 31º con 4 puntos en 5 partidos. El modelo espera 2.2 goles del local y 1.1 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de AZ Alkmaar 69%, empate 18% y victoria de Sturm Graz 13%. Se espera un partido con goles.",
+  "bajas": "AZ: Resink, Hornkamp, Zoet y Patati (lesión); Smit y Schouten en duda. Sturm Graz: Khudyakov, Malić y Grgić (lesión); Kayombo no inscrito.",
+  "lectura": "AZ es favorito con 68%, el empate tiene 18% y Sturm 14%. El modelo espera 2.2 goles de AZ y 1.2 de Sturm.",
   "riesgo": "Aun como favorito, AZ Alkmaar pierde o empata en 31% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "AZ Alkmaar",
   "visitante": "Sturm Graz",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Sturm Graz llega con técnico interino y bajas en defensa."
  },
  "Hapoel Be'er|Juventus|2026-12-10": {
   "tag": "Juventus parte como claro favorito",
@@ -4503,54 +4505,58 @@
  "Omonia Nicosia|Celtic|2026-12-10": {
   "tag": "Partido parejo entre Omonia Nicosia y Celtic",
   "ctx": "Partido de Europa League. Omonia Nicosia es 26º con 6 puntos en 5 partidos; Celtic es 25º con 6 puntos en 5 partidos. El modelo espera 1.4 goles del local y 1.7 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Omonia Nicosia 31%, empate 25% y victoria de Celtic 44%. Se espera un partido con goles.",
+  "bajas": "Omonia Nicosia: versiones encontradas, entre una sola baja (Eiting) y cinco (Tănase, Brouwers, Christou, Šatka y Mayambela). Celtic: Johnston, Baur y Osmand (lesión); regresan Høgh y Hassan.",
+  "lectura": "Celtic es ligero favorito con 44%, contra 31% de Omonia y 25% de empate. El modelo espera 1.4 goles del local y 1.8 de la visita.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Omonia Nicosia",
   "visitante": "Celtic",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Celtic recupera a Høgh y Hassan para el viaje a Chipre."
  },
  "Rennes|Dinamo Zagreb|2026-12-10": {
   "tag": "Rennes llega con ventaja en el modelo",
   "ctx": "Partido de Europa League. Rennes es 22º con 6 puntos en 5 partidos; Dinamo Zagreb es 17º con 7 puntos en 5 partidos. El modelo espera 2.0 goles del local y 1.1 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Rennes 55%, empate 23% y victoria de Dinamo Zagreb 22%. Se espera un partido con goles.",
+  "bajas": "Rennes: Samba (portero, cadera), Merlin (aductor), Do Marcolino y Camara (lesión). Dinamo Zagreb: varios jugadores no inscritos en la lista UEFA.",
+  "lectura": "Rennes tiene 56% de ganar, el empate 22% y Dinamo 22%. Se esperan 2.2 goles del local y 1.2 de la visita.",
   "riesgo": "Aun como favorito, Rennes pierde o empata en 45% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Rennes",
   "visitante": "Dinamo Zagreb",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Según L'Équipe, Rennes juega sin su portero titular Samba ni Merlin."
  },
  "FC Copenhagen|Lugano|2026-12-10": {
   "tag": "FC Copenhagen llega con ventaja en el modelo",
   "ctx": "Partido de Conference League. FC Copenhagen es 12º con 7 puntos en 4 partidos; Lugano es 6º con 9 puntos en 4 partidos. El modelo espera 1.8 goles del local y 1.1 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de FC Copenhagen 55%, empate 24% y victoria de Lugano 21%. La cantidad de goles esperada está en la media.",
+  "bajas": "FC Copenhagen: Delaney y Markgraf (suspendidos), A. Sørensen (lesión); el portero Ramaj en duda. Lugano: Behrens (no jugó los dos últimos partidos).",
+  "lectura": "Copenhague tiene 55% de ganar, el empate 24% y Lugano 21%. El modelo espera 1.7 goles del local y 1.1 de la visita.",
   "riesgo": "Aun como favorito, FC Copenhagen pierde o empata en 45% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Conference League",
   "local": "FC Copenhagen",
   "visitante": "Lugano",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Delaney y Markgraf cumplen suspensión."
  },
  "Getafe|Inter D'Escaldes|2026-12-10": {
   "tag": "Getafe parte como claro favorito",
   "ctx": "Partido de Conference League. Getafe es 34º con 1 puntos en 4 partidos; Inter D'Escaldes es 28º con 3 puntos en 4 partidos. El modelo espera 2.0 goles del local y 0.9 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Getafe 81%, empate 13% y victoria de Inter D'Escaldes 6%. La cantidad de goles esperada está en la media.",
+  "bajas": "Getafe: Valou, Femenía, Djené, Abqar y Juanmi (fuera de la convocatoria); Mangala (suspendido); Carvajal no inscrito.",
+  "lectura": "Getafe tiene 81% de ganar, el empate 13% e Inter 6%. El modelo espera 2.0 goles del local y 0.9 de la visita.",
   "riesgo": "Aun como favorito, Getafe pierde o empata en 19% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Conference League",
   "local": "Getafe",
   "visitante": "Inter D'Escaldes",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Bordalás dejó fuera de la convocatoria a cinco jugadores."
  },
  "Iberia 1999|Red Star Belgrade|2026-12-10": {
   "tag": "Red Star Belgrade parte como claro favorito",
@@ -4582,14 +4588,14 @@
   "tag": "Midtjylland parte como claro favorito",
   "ctx": "Partido de Conference League. Lincoln Red Imps es 29º con 3 puntos en 4 partidos; Midtjylland es 25º con 4 puntos en 4 partidos. El modelo espera 1.0 goles del local y 2.4 del visitante.",
   "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Lincoln Red Imps 12%, empate 17% y victoria de Midtjylland 72%. Se espera un partido con goles.",
+  "lectura": "Midtjylland es claro favorito con 72%, el empate tiene 16% y Lincoln 12%. Se esperan 1.0 goles del local y 2.4 de la visita.",
   "riesgo": "Aun como favorito, Midtjylland pierde o empata en 28% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Conference League",
   "local": "Lincoln Red Imps",
   "visitante": "Midtjylland",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026"
  },
  "Riga FC|Atalanta|2026-12-10": {
   "tag": "Atalanta parte como claro favorito",
@@ -4607,15 +4613,16 @@
  "Freiburg|Panathinaikos|2026-12-10": {
   "tag": "Freiburg llega con ventaja en el modelo",
   "ctx": "Partido de Conference League. Freiburg es 9º con 9 puntos en 4 partidos; Panathinaikos es 5º con 9 puntos en 4 partidos. El modelo espera 1.6 goles del local y 1.1 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Freiburg 54%, empate 24% y victoria de Panathinaikos 22%. La cantidad de goles esperada está en la media.",
+  "bajas": "Freiburg: Scherhant (lesión); Muslija no inscrito; Beste en duda. Panathinaikos: Andino, Ounahi, Ingason, Pantelidis y van Drongelen (lesión).",
+  "lectura": "Freiburg tiene 59% de ganar, el empate 22% y Panathinaikos 19%. Se esperan 1.7 goles del local y 1.2 de la visita.",
   "riesgo": "Aun como favorito, Freiburg pierde o empata en 46% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Conference League",
   "local": "Freiburg",
   "visitante": "Panathinaikos",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Panathinaikos viaja con varias bajas en defensa y medio campo."
  },
  "Brann|Sporting de Braga|2026-12-10": {
   "tag": "Sporting de Braga llega con ventaja en el modelo",
@@ -4633,15 +4640,16 @@
  "Trabzonspor|Jablonec|2026-12-10": {
   "tag": "Trabzonspor parte como claro favorito",
   "ctx": "Partido de Conference League. Trabzonspor es 8º con 9 puntos en 4 partidos; Jablonec es 18º con 5 puntos en 4 partidos. El modelo espera 1.8 goles del local y 1.2 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Trabzonspor 64%, empate 20% y victoria de Jablonec 17%. Se espera un partido con goles.",
+  "bajas": "Trabzonspor: Şimşir, Batagov y Dju (lesión); seis jugadores fuera de la lista UEFA. Jablonec: Hanus (lesión).",
+  "lectura": "Trabzonspor tiene 69% de ganar, el empate 18% y Jablonec 13%. Se esperan 1.9 goles del local y 1.3 de la visita.",
   "riesgo": "Aun como favorito, Trabzonspor pierde o empata en 36% de los casos según el modelo.",
-  "rot": "baja: sin compromisos europeos cercanos registrados.",
+  "rot": "alta: el club cuida titulares antes del derbi de liga.",
   "liga": "Conference League",
   "local": "Trabzonspor",
   "visitante": "Jablonec",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Se espera rotación en Trabzonspor antes del derbi con Fenerbahçe."
  },
  "AC Milan|Sunderland|2026-12-10": {
   "tag": "AC Milan llega con ventaja en el modelo",
@@ -4660,15 +4668,16 @@
  "Bournemouth|Viktoria Plzen|2026-12-10": {
   "tag": "Bournemouth parte como claro favorito",
   "ctx": "Partido de Europa League. Bournemouth es 1º con 15 puntos en 5 partidos; Viktoria Plzen es 19º con 6 puntos en 5 partidos. El modelo espera 2.5 goles del local y 1.1 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Bournemouth 81%, empate 12% y victoria de Viktoria Plzen 7%. Se espera un partido con goles.",
+  "bajas": "Bournemouth: Diakité (suspendido), Tóth, Juanlu Sánchez y Araujo (lesión). Viktoria Plzen: Jemelka (lesión).",
+  "lectura": "Bournemouth tiene 75% de ganar, el empate 16% y Plzen 9%. Se esperan 2.3 goles del local y 1.0 de la visita.",
   "riesgo": "Aun como favorito, Bournemouth pierde o empata en 19% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Bournemouth",
   "visitante": "Viktoria Plzen",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Rose confirmó la suspensión de Diakité por la roja ante el Celta."
  },
  "Bayer Leverkusen|Besiktas|2026-12-10": {
   "tag": "Bayer Leverkusen parte como claro favorito",
@@ -4687,41 +4696,42 @@
  "Benfica|OFI Crete|2026-12-10": {
   "tag": "Benfica parte como claro favorito",
   "ctx": "Partido de Europa League. Benfica es 5º con 12 puntos en 5 partidos; OFI Crete es 21º con 6 puntos en 5 partidos. El modelo espera 3.2 goles del local y 0.7 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Benfica 86%, empate 9% y victoria de OFI Crete 5%. Se espera un partido con goles.",
+  "bajas": "Benfica: Lenglet (sobrecarga) y Barreiro (lesión); Jhon Durán en duda. OFI Crete: Kodro, Borja González, Apostolakis y Poungouras (lesión); Bouchalakis (suspendido).",
+  "lectura": "Benfica tiene 89% de ganar, el empate 8% y OFI 4%. Se esperan 3.2 goles del local y 0.7 de la visita.",
   "riesgo": "Aun como favorito, Benfica pierde o empata en 15% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Benfica",
   "visitante": "OFI Crete",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Marco Silva confirmó tres bajas en conferencia de prensa."
  },
  "Lech Poznan|Ferencvaros|2026-12-10": {
   "tag": "Partido parejo entre Lech Poznan y Ferencvaros",
   "ctx": "Partido de Europa League. Lech Poznan es 34º con 2 puntos en 5 partidos; Ferencvaros es 3º con 13 puntos en 5 partidos. El modelo espera 1.4 goles del local y 1.5 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Lech Poznan 35%, empate 26% y victoria de Ferencvaros 39%. La cantidad de goles esperada está en la media.",
+  "bajas": "Lech Poznan: Gholizadeh, Douglas y Moutinho (lesión); Jagiełło en duda; versiones encontradas sobre Ishak.",
+  "lectura": "Partido parejo: 34% para Lech, 26% de empate y 39% para Ferencvaros. Se esperan 1.4 goles del local y 1.5 de la visita.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Lech Poznan",
   "visitante": "Ferencvaros",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026"
  },
  "Levski Sofia|Lillestrom|2026-12-10": {
   "tag": "Levski Sofia llega con ventaja en el modelo",
   "ctx": "Partido de Europa League. Levski Sofia es 16º con 7 puntos en 5 partidos; Lillestrom es 33º con 2 puntos en 5 partidos. El modelo espera 1.6 goles del local y 1.1 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Levski Sofia 57%, empate 24% y victoria de Lillestrom 20%. La cantidad de goles esperada está en la media.",
+  "bajas": "Levski Sofia: Kirilov (baja larga) y Sangaré (lesión). Lillestrom: Garnås (lesión); Bassi en duda.",
+  "lectura": "Levski tiene 55% de ganar, el empate 25% y Lillestrom 20%. El modelo espera 1.6 goles del local y 1.0 de la visita.",
   "riesgo": "Aun como favorito, Levski Sofia pierde o empata en 43% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Levski Sofia",
   "visitante": "Lillestrom",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026"
  },
  "Lyon|St. Gilloise|2026-12-10": {
   "tag": "Partido parejo entre Lyon y St. Gilloise",
@@ -4739,41 +4749,44 @@
  "Salzburg|Sparta Prague|2026-12-10": {
   "tag": "Salzburg llega con ventaja en el modelo",
   "ctx": "Partido de Europa League. Salzburg es 18º con 7 puntos en 5 partidos; Sparta Prague es 29º con 4 puntos en 5 partidos. El modelo espera 1.9 goles del local y 1.4 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Salzburg 48%, empate 24% y victoria de Sparta Prague 28%. Se espera un partido con goles.",
+  "bajas": "Salzburg: Tabakovic, Boma, Lindström, Schmid y Drexler (lesión).",
+  "lectura": "Salzburg tiene 49% de ganar, el empate 23% y Sparta 27%. El modelo espera 1.9 goles del local y 1.4 de la visita.",
   "riesgo": "Aun como favorito, Salzburg pierde o empata en 52% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Salzburg",
   "visitante": "Sparta Prague",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Salzburg24 reporta cinco lesionados, entre ellos su goleador Tabakovic."
  },
  "Real Sociedad|Torreense|2026-12-10": {
   "tag": "Real Sociedad parte como claro favorito",
   "ctx": "Partido de Europa League. Real Sociedad es 27º con 5 puntos en 5 partidos; Torreense es 23º con 6 puntos en 5 partidos. El modelo espera 2.9 goles del local y 0.8 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Real Sociedad 81%, empate 14% y victoria de Torreense 6%. Se espera un partido con goles.",
+  "bajas": "Real Sociedad: Jon Martín (suspendido), Yangel Herrera (sóleo), Barrenetxea y Odriozola (lesión); Óskarsson en duda.",
+  "lectura": "Real Sociedad es amplio favorito con 85%, el empate tiene 10% y Torreense 5%. El modelo espera 2.9 goles del local y 0.8 de la visita.",
   "riesgo": "Aun como favorito, Real Sociedad pierde o empata en 19% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Europa League",
   "local": "Real Sociedad",
   "visitante": "Torreense",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Jon Martín cumple sanción de la UEFA por doble amarilla."
  },
  "St Truiden|Ajax|2026-12-10": {
   "tag": "Ajax llega con ventaja en el modelo",
   "ctx": "Partido de Conference League. St Truiden es 3º con 10 puntos en 4 partidos; Ajax es 4º con 9 puntos en 4 partidos. El modelo espera 1.5 goles del local y 1.6 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de St Truiden 28%, empate 25% y victoria de Ajax 48%. Se espera un partido con goles.",
+  "bajas": "Ajax: Berghuis (no está en forma), Marcos Leonardo, Blind, ter Stegen, Wijndal, Caio Henrique y Dolberg (lesión); Bissouma no inscrito.",
+  "lectura": "Ajax es ligero favorito con 45%, contra 30% de St Truiden y 25% de empate. Se esperan 1.6 goles por lado.",
   "riesgo": "Aun como favorito, Ajax pierde o empata en 52% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Conference League",
   "local": "St Truiden",
   "visitante": "Ajax",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Míchel confirmó que Berghuis no viaja; el partido se juega en pasto sintético."
  },
  "Aarhus|Twente|2026-12-10": {
   "tag": "Twente llega con ventaja en el modelo",
@@ -4844,14 +4857,15 @@
   "tag": "Hearts parte como claro favorito",
   "ctx": "Partido de Conference League. Hearts es 33º con 1 puntos en 4 partidos; Borac Banja Luka es 26º con 3 puntos en 4 partidos. El modelo espera 1.9 goles del local y 1.3 del visitante.",
   "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
-  "lectura": "Victoria de Hearts 62%, empate 21% y victoria de Borac Banja Luka 16%. Se espera un partido con goles.",
+  "lectura": "Hearts tiene 64% de ganar, el empate 21% y Borac 15%. El modelo espera 1.8 goles del local y 1.2 de la visita.",
   "riesgo": "Aun como favorito, Hearts pierde o empata en 38% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Conference League",
   "local": "Hearts",
   "visitante": "Borac Banja Luka",
   "fecha": "2026-12-10",
-  "escrito": "7 dic 2026"
+  "escrito": "10 dic 2026",
+  "nov": "Hearts recupera a McEntee y Magnusson."
  },
  "Mjällby AIF|Pafos|2026-12-10": {
   "tag": "Partido parejo entre Mjällby AIF y Pafos",
@@ -5048,5 +5062,18 @@
   "visitante": "Arouca",
   "fecha": "2026-12-11",
   "escrito": "8 dic 2026"
+ },
+ "Goztep|Konyaspor|2026-12-13": {
+  "tag": "Göztepe recibe a un Konyaspor sin su medio Melih",
+  "ctx": "Göztepe juega en casa ante Konyaspor por la liga turca. La visita llega con una baja por acumulación de tarjetas.",
+  "bajas": "Konyaspor: Melih İbrahimoğlu (suspendido, acumulación de amarillas).",
+  "lectura": "Göztepe tiene 61% de ganar, el empate 24% y Konyaspor 15%. El modelo espera 1.7 goles del local y 1.0 de la visita.",
+  "riesgo": "La probabilidad sale solo del modelo, sin momios para contrastar.",
+  "rot": "baja: semana sin competición europea para ambos.",
+  "liga": "Superliga de Turquía",
+  "local": "Goztep",
+  "visitante": "Konyaspor",
+  "fecha": "2026-12-13",
+  "escrito": "10 dic 2026"
  }
 }
