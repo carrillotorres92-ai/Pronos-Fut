@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T14:32",
+ "generado": "2026-12-11T16:38",
  "dias": [
   {
    "fecha": "2026-12-12",
@@ -563,7 +563,7 @@
        "analisis": "Lens perdió 3 de sus últimos 5. Se esperan 9.8 tiros a puerta en total; la línea se cumple 62%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
        "peligro": "un partido trabado, con pocas llegadas",
        "factores": [
-        "Nice va 8.º (20 pts, DG +4) y Lens 11.º (17 pts, DG +4).",
+        "Nice va 8.º (20 pts, DG +4) y Lens 12.º (17 pts, DG +4).",
         "Racha reciente: Nice GGPGP, Lens PPEGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.4–1.6.",
         "En esta competición pasa 55% de las veces; aquí el modelo da 62% (+7 pts).",
@@ -728,10 +728,10 @@
        "cuota_justa": 1.74,
        "cuota_mercado": 1.66,
        "riesgo": "Alto",
-       "analisis": "Gil Vicente va 5.º y Sporting de Lisboa 3.º. Sporting de Lisboa gana 57% de las veces según modelo y casas; se esperan 2.8 goles. Selección frágil: la tumba el empate (23%).",
+       "analisis": "Gil Vicente va 6.º y Sporting de Lisboa 3.º. Sporting de Lisboa gana 57% de las veces según modelo y casas; se esperan 2.8 goles. Selección frágil: la tumba el empate (23%).",
        "peligro": "el empate (23%)",
        "factores": [
-        "Gil Vicente va 5.º (21 pts, DG +4) y Sporting de Lisboa 3.º (27 pts, DG +12).",
+        "Gil Vicente va 6.º (21 pts, DG +4) y Sporting de Lisboa 3.º (27 pts, DG +12).",
         "Racha reciente: Gil Vicente PEGGP, Sporting de Lisboa PGGPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.0–1.8.",
         "En esta competición pasa 32% de las veces; aquí el modelo da 57% (+25 pts).",
@@ -1104,7 +1104,7 @@
        "analisis": "Cercle Brugge ganó 4 de sus últimos 5. Se esperan 9.9 tiros a puerta en total; la línea se cumple 64%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
        "peligro": "un partido trabado, con pocas llegadas",
        "factores": [
-        "Beveren va 12.º (14 pts, DG -9) y Cercle Brugge 9.º (15 pts, DG -5).",
+        "Beveren va 13.º (14 pts, DG -9) y Cercle Brugge 10.º (15 pts, DG -5).",
         "Racha reciente: Beveren EPPGE, Cercle Brugge PGGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.5–1.5.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 64% (+8 pts).",
@@ -1128,7 +1128,7 @@
        "analisis": "Waregem perdió 3 de sus últimos 5. Con el empate a favor, Standard solo pierde 37% de las veces. Riesgo medio: lo que la tumba es una derrota de Standard (37%).",
        "peligro": "una derrota de Standard (37%)",
        "factores": [
-        "Waregem va 10.º (15 pts, DG -6) y Standard 6.º (21 pts, DG +5).",
+        "Waregem va 11.º (15 pts, DG -6) y Standard 6.º (21 pts, DG +5).",
         "Racha reciente: Waregem PPPEG, Standard PEGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.2.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 63% (+7 pts).",
@@ -1253,6 +1253,114 @@
      }
     },
     {
+     "liga": "Segunda División",
+     "partidos": [
+      {
+       "id": "SP2-01",
+       "hora": "07:00",
+       "local": "Leganes",
+       "visitante": "Ceuta",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Más de 7.5 tiros a puerta",
+       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
+       "grupo": "Tiros a puerta",
+       "prob": 0.642,
+       "cuota_justa": 1.56,
+       "cuota_mercado": null,
+       "riesgo": "Medio",
+       "analisis": "Ceuta es último (6 pts). Se esperan 9.1 tiros a puerta en total; la línea se cumple 64%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
+       "peligro": "un partido trabado, con pocas llegadas",
+       "factores": [
+        "Leganes va 16.º (19 pts, DG -10) y Ceuta 22.º (6 pts, DG -25).",
+        "Racha reciente: Leganes PGGEP, Ceuta PPPPE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.7–1.0.",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 64% (+9 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+       ]
+      },
+      {
+       "id": "SP2-02",
+       "hora": "09:15",
+       "local": "Cadiz",
+       "visitante": "Sabadell",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Sabadell o empate",
+       "etiqueta": "SABADELL O EMPATE",
+       "grupo": "Doble oportunidad",
+       "prob": 0.6612,
+       "cuota_justa": 1.51,
+       "cuota_mercado": null,
+       "riesgo": "Medio",
+       "analisis": "Cadiz perdió 3 de sus últimos 5; Sabadell empató 4 de sus últimos 5. Con el empate a favor, Sabadell solo pierde 34% de las veces. Riesgo medio: lo que la tumba es una derrota de Sabadell (34%).",
+       "peligro": "una derrota de Sabadell (34%)",
+       "factores": [
+        "Cadiz va 21.º (14 pts, DG -2) y Sabadell 14.º (21 pts, DG -1).",
+        "Racha reciente: Cadiz PEGPP, Sabadell EPEEE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.1–1.2.",
+        "En esta competición pasa 54% de las veces; aquí el modelo da 66% (+12 pts).",
+        "Con cuotas: 90% mercado, 10% modelo."
+       ]
+      },
+      {
+       "id": "SP2-03",
+       "hora": "11:30",
+       "local": "Oviedo",
+       "visitante": "Sociedad B",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Más de 7.5 tiros a puerta",
+       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
+       "grupo": "Tiros a puerta",
+       "prob": 0.6498,
+       "cuota_justa": 1.54,
+       "cuota_mercado": null,
+       "riesgo": "Medio",
+       "analisis": "Oviedo perdió 3 de sus últimos 5. Se esperan 9.3 tiros a puerta en total; la línea se cumple 65%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
+       "peligro": "un partido trabado, con pocas llegadas",
+       "factores": [
+        "Oviedo va 13.º (22 pts, DG -2) y Sociedad B 19.º (16 pts, DG -10).",
+        "Racha reciente: Oviedo GPPEP, Sociedad B EEPPG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.6–1.1.",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 65% (+9 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+       ]
+      },
+      {
+       "id": "SP2-04",
+       "hora": "14:00",
+       "local": "Las Palmas",
+       "visitante": "Celta B",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Gana Las Palmas",
+       "etiqueta": "GANA LAS PALMAS",
+       "grupo": "Resultado",
+       "prob": 0.6026,
+       "cuota_justa": 1.66,
+       "cuota_mercado": 1.56,
+       "riesgo": "Medio",
+       "analisis": "Celta B perdió 3 de sus últimos 5. Las Palmas gana 60% de las veces según modelo y casas; partido de goles (se esperan 3.0). Riesgo medio: lo que la tumba es el empate (22%).",
+       "peligro": "el empate (22%)",
+       "factores": [
+        "Las Palmas va 9.º (26 pts, DG -1) y Celta B 20.º (15 pts, DG -8).",
+        "Racha reciente: Las Palmas GPGGP, Celta B PPEEP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.9–1.1.",
+        "En esta competición pasa 46% de las veces; aquí el modelo da 60% (+14 pts).",
+        "Con cuotas: 90% mercado, 10% modelo."
+       ]
+      }
+     ],
+     "n_selecciones": 4,
+     "prob_todas": 0.1662,
+     "riesgos": {
+      "Bajo": 0,
+      "Medio": 4,
+      "Alto": 0
+     }
+    },
+    {
      "liga": "Liga Profesional Argentina",
      "partidos": [
       {
@@ -1332,7 +1440,7 @@
        "analisis": "Watford perdió 3 de sus últimos 5. QPR gana 63% de las veces según modelo y casas; se esperan 2.9 goles. Riesgo medio: lo que la tumba es el empate (21%).",
        "peligro": "el empate (21%)",
        "factores": [
-        "QPR va 9.º (29 pts, DG +5) y Watford 21.º (17 pts, DG -16).",
+        "QPR va 10.º (29 pts, DG +5) y Watford 21.º (17 pts, DG -16).",
         "Racha reciente: QPR GEEPP, Watford PPEPE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.8–1.2.",
         "En esta competición pasa 44% de las veces; aquí el modelo da 63% (+19 pts).",
@@ -1377,10 +1485,10 @@
        "cuota_justa": 1.68,
        "cuota_mercado": null,
        "riesgo": "Alto",
-       "analisis": "Blackburn va 12.º y Derby 23.º. Se esperan 8.2 tiros a puerta en total; la línea se cumple 60%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
+       "analisis": "Blackburn va 13.º y Derby 23.º. Se esperan 8.2 tiros a puerta en total; la línea se cumple 60%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
        "peligro": "un partido trabado, con pocas llegadas",
        "factores": [
-        "Blackburn va 12.º (29 pts, DG -1) y Derby 23.º (15 pts, DG -18).",
+        "Blackburn va 13.º (29 pts, DG -1) y Derby 23.º (15 pts, DG -18).",
         "Racha reciente: Blackburn EGGPE, Derby PPEEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.5–1.1.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 60% (+3 pts).",
@@ -1453,7 +1561,7 @@
        "analisis": "Birmingham perdió 3 de sus últimos 5. Con el empate a favor, Birmingham solo pierde 32% de las veces. Riesgo medio: lo que la tumba es una derrota de Birmingham (32%).",
        "peligro": "una derrota de Birmingham (32%)",
        "factores": [
-        "Portsmouth va 11.º (29 pts, DG +1) y Birmingham 5.º (33 pts, DG +12).",
+        "Portsmouth va 12.º (29 pts, DG +1) y Birmingham 5.º (33 pts, DG +12).",
         "Racha reciente: Portsmouth EGPPG, Birmingham PGPPE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.2–1.3.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 68% (+12 pts).",
@@ -1477,7 +1585,7 @@
        "analisis": "Sheffield United empató 4 de sus últimos 5; Burnley empató 3 de sus últimos 5. Con el empate a favor, Sheffield United solo pierde 23% de las veces. El empate es buen colchón.",
        "peligro": "una derrota de Sheffield United (23%)",
        "factores": [
-        "Sheffield United va 8.º (29 pts, DG +6) y Burnley 22.º (16 pts, DG -10).",
+        "Sheffield United va 9.º (29 pts, DG +6) y Burnley 22.º (16 pts, DG -10).",
         "Racha reciente: Sheffield United GEEEE, Burnley EPGEE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.2.",
         "En esta competición pasa 70% de las veces; aquí el modelo da 77% (+7 pts).",
@@ -1501,7 +1609,7 @@
        "analisis": "Bristol City perdió 4 de sus últimos 5. West Ham gana 67% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (19%).",
        "peligro": "el empate (19%)",
        "factores": [
-        "West Ham va 13.º (28 pts, DG +12) y Bristol City 20.º (19 pts, DG -16).",
+        "West Ham va 14.º (28 pts, DG +12) y Bristol City 20.º (19 pts, DG -16).",
         "Racha reciente: West Ham EPGEP, Bristol City PEPPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.1–1.0.",
         "En esta competición pasa 44% de las veces; aquí el modelo da 67% (+24 pts).",

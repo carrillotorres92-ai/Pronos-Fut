@@ -16,6 +16,14 @@
   "fecha": "2026-12-08"
  },
  {
+  "liga": "Segunda División",
+  "rps_base": 0.2302,
+  "rps_modelo": 0.2156,
+  "rps_mercado": 0.2078,
+  "partidos": 184,
+  "fecha": "2026-12-11"
+ },
+ {
   "liga": "Premier League",
   "rps_base": 0.2269,
   "rps_modelo": 0.2069,
@@ -62,6 +70,14 @@
   "rps_mercado": 0.1999,
   "partidos": 437,
   "fecha": "2026-12-08"
+ },
+ {
+  "liga": "Eerste Divisie",
+  "rps_base": 0.2338,
+  "rps_modelo": 0.2223,
+  "rps_mercado": null,
+  "partidos": 187,
+  "fecha": "2026-12-11"
  },
  {
   "liga": "Primeira Liga",
