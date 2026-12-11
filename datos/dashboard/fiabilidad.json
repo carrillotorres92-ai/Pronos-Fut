@@ -65,11 +65,11 @@
  },
  {
   "liga": "Primeira Liga",
-  "rps_base": 0.2333,
-  "rps_modelo": 0.1798,
-  "rps_mercado": 0.1752,
-  "partidos": 409,
-  "fecha": "2026-12-03"
+  "rps_base": 0.2327,
+  "rps_modelo": 0.1792,
+  "rps_mercado": 0.1745,
+  "partidos": 418,
+  "fecha": "2026-12-11"
  },
  {
   "liga": "Superliga de Turquía",
@@ -158,14 +158,6 @@
   "rps_mercado": null,
   "partidos": 425,
   "fecha": "2026-12-06"
- },
- {
-  "liga": "Europa League",
-  "rps_base": 0.2337,
-  "rps_modelo": 0.2112,
-  "rps_mercado": null,
-  "partidos": 455,
-  "fecha": "2026-12-08"
  },
  {
   "liga": "Conference League",

@@ -1,11 +1,11 @@
 {
  "liga": "P1",
- "fecha": "2026-12-03",
- "partidos": 409,
- "rps_base": 0.2333,
- "rps_modelo": 0.1798,
- "rps_mercado": 0.1752,
- "sim_apuestas": 288,
- "sim_rendimiento": -0.2297,
- "sim_peor_racha": -68.4
+ "fecha": "2026-12-11",
+ "partidos": 418,
+ "rps_base": 0.2327,
+ "rps_modelo": 0.1792,
+ "rps_mercado": 0.1745,
+ "sim_apuestas": 294,
+ "sim_rendimiento": -0.238,
+ "sim_peor_racha": -71.6
 }

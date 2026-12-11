@@ -1,61 +1,73 @@
 {
  "general": [
   [
-   "Jornada europea",
-   "Se juegan 36 partidos de Europa League y Conference League; varios definen el pase a la siguiente fase."
+   "Fin de semana de clásicos",
+   "City vs Chelsea, Lazio vs Roma, Napoli vs Milan y la final de Liga MX se juegan entre sábado y domingo."
   ],
   [
-   "Bajas de peso",
-   "Hoffenheim sin Kramaric, Salzburg sin cinco titulares y Ajax sin Berghuis cambian el panorama de tres partidos."
+   "Bajas que pesan",
+   "Barcelona juega sin Pedri, Lamine ni De Jong; Bayern sin Kane, Kimmich, Neuer y probablemente Olise."
   ],
   [
-   "Favoritos claros",
-   "Benfica, Real Sociedad y Getafe superan el 80% de probabilidad de ganar según el modelo."
+   "Sancionados",
+   "Mac Allister y Barcola en Liverpool, Tchouaméni en el Madrid, Dele-Bashiru en Lazio y Buonanotte en Elche."
   ],
   [
-   "Partidos parejos",
-   "Anderlecht contra Hoffenheim y Lech contra Ferencvaros no tienen favorito claro."
+   "Dudas de última hora",
+   "Van Dijk, Mancini, Christensen y Kvernadze se deciden cerca del partido."
   ]
  ],
  "ligas": {
-  "Europa League": [
+  "Premier League": [
    [
-    "Benfica, el más sólido",
-    "El modelo le da 89% ante un OFI con cuatro lesionados y un suspendido."
+    "Chelsea sin delantero",
+    "João Pedro no estará ante el City; Lacroix vuelve."
    ],
    [
-    "Salzburg mermado",
-    "Cinco bajas por lesión, entre ellas su goleador Tabakovic."
-   ],
-   [
-    "Rennes sin portero titular",
-    "Samba no juega ante Dinamo Zagreb."
+    "Liverpool sin medio campo",
+    "Mac Allister sancionado y Gravenberch lesionado."
    ]
   ],
-  "Conference League": [
+  "LaLiga": [
    [
-    "Getafe con plantel corto",
-    "Cinco fuera de la convocatoria y Mangala suspendido, aun así 81% de ganar."
+    "Barça con rotaciones",
+    "Flick confirmó seis bajas para Málaga."
    ],
    [
-    "Ajax incompleto",
-    "Viaja sin Berghuis ni Blind a un campo de pasto sintético."
+    "Madrid sin Tchouaméni",
+    "Vinicius volvería al once ante Osasuna."
+   ]
+  ],
+  "Serie A": [
+   [
+    "Derbi con defensas tocadas",
+    "Lazio sin Marusic ni Sutalo; Roma sin Wesley ni Pellegrini."
    ],
    [
-    "Rotación en Trabzonspor",
-    "Seis jugadores fuera de la lista UEFA y el derbi con Fenerbahçe en puerta."
+    "Milan en emergencia",
+    "Cinco bajas y Gila en duda para visitar Nápoles."
+   ]
+  ],
+  "Bundesliga": [
+   [
+    "Bayern sin sus capitanes",
+    "Kane, Neuer y Kimmich fuera ante Hoffenheim."
+   ],
+   [
+    "HSV pierde a Omari",
+    "Operado de sindesmosis, baja larga."
    ]
   ],
   "Liga MX": [
    [
-    "Cruz Azul contra Chivas",
-    "El modelo ve a Cruz Azul con 43%, el empate y Chivas con 28% cada uno."
+    "Final en el Akron",
+    "Cruz Azul ganó la ida 2-1; Chivas sin Ledezma ni Bryan González."
    ],
    [
-    "Pocos goles",
-    "Se esperan 1.4 goles de Cruz Azul y 1.0 de Chivas."
+    "Dudas en Chivas",
+    "Govea y Camberos siguen en duda."
    ]
   ]
  },
- "escrito": "2026-12-10"
+ "escrito": "2026-12-11"
 }

@@ -4962,15 +4962,16 @@
  "Al Ittihad|Al Ahli|2026-12-11": {
   "tag": "Partido parejo entre Al Ittihad y Al Ahli",
   "ctx": "Partido de Saudi Pro League. Al Ittihad es 5º con 28 puntos en 13 partidos; Al Ahli es 4º con 30 puntos en 14 partidos. El modelo espera 1.4 goles del local y 1.9 del visitante.",
-  "bajas": "Al Ittihad: Hamed Al-Ghamdi y Hassan Kadish (lesión); versiones distintas sobre Mukhtar Ali y Roger Fernandes. Al Ahli: Zakaria Hawsawi baja según una fuente.",
-  "lectura": "Al Ittihad 31%, empate 25% y Al Ahli 44%. El modelo espera 1.4 goles del Al Ittihad y 2.0 del Al Ahli.",
+  "bajas": "Al Ittihad: Richard Ríos (tobillo), Hassan Kadesh, Hamed Al-Ghamdi y Saad Al-Mousa (lesión). Al Ahli: Zakaria Hawsawi (lesión); Ibañez y Abu Al-Shamat en duda.",
+  "lectura": "El modelo da 30% a Al Ittihad, 25% al empate y 45% a Al Ahli. Espera 1.3 goles del local y 1.9 de la visita.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
   "liga": "Saudi Pro League",
   "local": "Al Ittihad",
   "visitante": "Al Ahli",
   "fecha": "2026-12-11",
-  "escrito": "9 dic 2026"
+  "escrito": "11 dic 2026",
+  "nov": "Goal reporta que Mukhtar Ali se recuperó y está disponible para el derbi; otra previa lo da como baja."
  },
  "A. Lustenau|Hartberg|2026-12-11": {
   "tag": "Hartberg llega con ventaja en el modelo",
@@ -4988,7 +4989,7 @@
  "Hamburg|Schalke 04|2026-12-11": {
   "tag": "Partido parejo entre Hamburg y Schalke 04",
   "ctx": "Partido de Bundesliga. Hamburg es 11º con 16 puntos en 12 partidos; Schalke 04 es 16º con 7 puntos en 12 partidos. El modelo espera 1.9 goles del local y 1.0 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Hamburg: Omari (sindesmosis, operado, largo plazo), Remberg (ligamento cruzado), Muheim (pantorrilla), Poulsen y Pherai. Schalke: las fuentes no coinciden.",
   "lectura": "Victoria de Hamburg 41%, empate 27% y victoria de Schalke 04 32%. La cantidad de goles esperada está en la media.",
   "riesgo": "Ningún resultado pasa del 45%, así que cualquier desenlace es posible.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -4996,12 +4997,13 @@
   "local": "Hamburg",
   "visitante": "Schalke 04",
   "fecha": "2026-12-11",
-  "escrito": "8 dic 2026"
+  "escrito": "11 dic 2026",
+  "nov": "Polzin confirmó que Omari será operado y estará fuera varias semanas."
  },
  "Udinese|Frosinone|2026-12-11": {
   "tag": "Frosinone llega con ventaja en el modelo",
   "ctx": "Partido de Serie A. Udinese es 19º con 9 puntos en 14 partidos; Frosinone es 6º con 24 puntos en 14 partidos. El modelo espera 1.5 goles del local y 1.8 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Udinese: Gueye, Bertola, Davis, Piotrowski y Zanoli (lesión). Frosinone: Birligea (bíceps femoral); Kvernadze en duda.",
   "lectura": "Victoria de Udinese 30%, empate 24% y victoria de Frosinone 46%. Se espera un partido con goles.",
   "riesgo": "Aun como favorito, Frosinone pierde o empata en 54% de los casos según el modelo.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -5009,7 +5011,8 @@
   "local": "Udinese",
   "visitante": "Frosinone",
   "fecha": "2026-12-11",
-  "escrito": "8 dic 2026"
+  "escrito": "11 dic 2026",
+  "nov": "Zanetti apostaría por Alaba desde el inicio según Mondo Udinese."
  },
  "Auxerre|Toulouse|2026-12-11": {
   "tag": "Toulouse llega con ventaja en el modelo",
@@ -5040,7 +5043,7 @@
  "Elche|Sevilla|2026-12-11": {
   "tag": "Sevilla llega con ventaja en el modelo",
   "ctx": "Partido de LaLiga. Elche es 19º con 11 puntos en 15 partidos; Sevilla es 5º con 25 puntos en 15 partidos. El modelo espera 1.4 goles del local y 1.2 del visitante.",
-  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Elche: Buonanotte (sanción), Rubén Sánchez, Yago de Santiago y Boayar (lesión). Sevilla: Carmona y Alfon (lesión grave), Marcao y Sierra (sin ritmo).",
   "lectura": "Victoria de Elche 27%, empate 28% y victoria de Sevilla 45%. La cantidad de goles esperada está en la media.",
   "riesgo": "El empate tiene un 28%, alto para este tipo de partido.",
   "rot": "baja: sin compromisos europeos cercanos registrados.",
@@ -5048,7 +5051,8 @@
   "local": "Elche",
   "visitante": "Sevilla",
   "fecha": "2026-12-11",
-  "escrito": "8 dic 2026"
+  "escrito": "11 dic 2026",
+  "nov": "Guridi vuelve a la convocatoria del Sevilla tras perderse el partido ante Málaga."
  },
  "Académico de Viseu|Arouca|2026-12-11": {
   "tag": "Partido parejo entre Académico de Viseu y Arouca",
@@ -5075,5 +5079,109 @@
   "visitante": "Konyaspor",
   "fecha": "2026-12-13",
   "escrito": "10 dic 2026"
+ },
+ "Liverpool|Leeds|2026-12-12": {
+  "tag": "Liverpool recibe a Leeds con Van Dijk en duda",
+  "ctx": "Liverpool juega en Anfield con varias ausencias en el medio campo. Leeds llega con bajas en ataque.",
+  "bajas": "Liverpool: Mac Allister y Barcola (sanción), Ekitike, Leoni y Bradley (lesión larga), Gravenberch (tobillo); Van Dijk en duda. Leeds: Aaronson (fractura en el pie, tres meses), Dan James (isquiotibial) y Mateo Joseph (rodilla); Okafor en duda.",
+  "lectura": "El modelo da 52% a Liverpool, 25% al empate y 23% a Leeds. Espera 1.8 goles del local y 1.1 de la visita.",
+  "riesgo": "La rodilla de Van Dijk y el medio campo sin Mac Allister ni Gravenberch dejan dudas en la estructura del local.",
+  "rot": "media: dos sancionados y varias lesiones obligan a cambios en el once.",
+  "liga": "Premier League",
+  "local": "Liverpool",
+  "visitante": "Leeds",
+  "fecha": "2026-12-12",
+  "escrito": "11 dic 2026"
+ },
+ "Málaga|Barcelona|2026-12-12": {
+  "tag": "Barcelona visita La Rosaleda sin Pedri, Lamine ni De Jong",
+  "ctx": "El Barça llega tras ganar a Celta y Manchester City. El Málaga tiene técnico interino mientras negocia con Javi Gracia.",
+  "bajas": "Málaga: Dotor, Lobete, Rafita y Aarón Ochoa (lesión); Pastor y Aznou en duda. Barcelona: Pedri (aductor), Lamine Yamal, Frenkie de Jong, Bardghji, Espart y Abdelkarim; Christensen en duda.",
+  "lectura": "El modelo da 87% al Barcelona, 8% al empate y 4% al Málaga. Espera 3.1 goles del visitante y 0.9 del local.",
+  "riesgo": "El Barça juega sin tres titulares del medio y el ataque, y Flick prepara cambios.",
+  "rot": "alta: Flick confirmó varias bajas y deja en el aire el descanso de Gordon.",
+  "liga": "LaLiga",
+  "local": "Málaga",
+  "visitante": "Barcelona",
+  "fecha": "2026-12-12",
+  "escrito": "11 dic 2026"
+ },
+ "Manchester City|Chelsea|2026-12-12": {
+  "tag": "City recibe a Chelsea; Kovacic y João Pedro, fuera",
+  "ctx": "Duelo grande en el Etihad. Semenyo ya suma tres partidos tras su lesión y Chelsea recupera a Lacroix.",
+  "bajas": "Manchester City: Kovacic (talón o músculo, probable baja). Chelsea: João Pedro, Reece James (rodilla), Hato (espalda) y Anselmino (muslo).",
+  "lectura": "El modelo da 60% al City, 21% al empate y 19% a Chelsea. Espera 2.2 goles del local y 1.2 de la visita.",
+  "riesgo": "Chelsea pierde a su delantero titular, pero recupera a Lacroix atrás.",
+  "rot": "baja: los dos equipos alinearían a su once base salvo las bajas citadas.",
+  "liga": "Premier League",
+  "local": "Manchester City",
+  "visitante": "Chelsea",
+  "fecha": "2026-12-12",
+  "escrito": "11 dic 2026"
+ },
+ "Lazio|Roma|2026-12-13": {
+  "tag": "Derbi de Roma con bajas en las dos defensas",
+  "ctx": "Lazio y Roma juegan el derbi de la capital. Gasperini elige entre Dybala y Soulé en ataque.",
+  "bajas": "Lazio: Dele-Bashiru (sanción), Marusic y Sutalo (lesión); Nuno Tavares y Taylor en duda. Roma: Wesley, Pellegrini y Rensch (lesión); Mancini en duda (tobillo).",
+  "lectura": "El modelo da 27% a Lazio, 26% al empate y 47% a Roma. Espera 1.5 goles del local y 1.6 de la visita.",
+  "riesgo": "Un derbi suele ser cerrado y la defensa de Lazio llega mermada.",
+  "rot": "baja: es un derbi y ambos técnicos usarán a su mejor once disponible.",
+  "liga": "Serie A",
+  "local": "Lazio",
+  "visitante": "Roma",
+  "fecha": "2026-12-13",
+  "escrito": "11 dic 2026"
+ },
+ "Napoli|AC Milan|2026-12-13": {
+  "tag": "Napoli recibe a un Milan con la enfermería llena",
+  "ctx": "Napoli juega en el Maradona. Milan llega con Gonçalo Ramos como referencia en ataque.",
+  "bajas": "Napoli: Buongiorno, Meret, Vergara y Neres (lesión). Milan: Rabiot (resto de la temporada), Saelemaekers, Gabbia, Chukwueze y Loftus-Cheek (lesión); Gila difícilmente llega.",
+  "lectura": "El modelo da 42% al Napoli, 28% al empate y 30% al Milan. Espera 1.6 goles del local y 1.2 de la visita.",
+  "riesgo": "Las fuentes no coinciden en el sistema del Napoli y la defensa del Milan está muy tocada.",
+  "rot": "baja: partido grande, los dos técnicos irán con lo mejor que tienen.",
+  "liga": "Serie A",
+  "local": "Napoli",
+  "visitante": "AC Milan",
+  "fecha": "2026-12-13",
+  "escrito": "11 dic 2026"
+ },
+ "Hoffenheim|Bayern Múnich|2026-12-13": {
+  "tag": "Bayern sin sus tres capitanes ni Olise en Sinsheim",
+  "ctx": "Hoffenheim llega tras golear 4-1 al Anderlecht en Europa League. Bayern acumula ausencias de peso al cierre del año.",
+  "bajas": "Bayern: Kimmich (sanción de tres partidos), Kane y Neuer (lesión), Olise (molestias en el pie, probable baja); Musiala y Saibari no al cien. Hoffenheim: sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 55% al Bayern, 21% al empate y 24% a Hoffenheim. Espera 2.5 goles del visitante y 1.3 del local.",
+  "riesgo": "Sin Kane, Kimmich, Neuer ni Olise el Bayern pierde gol, control y portería.",
+  "rot": "media: las bajas obligan a Kompany a cambiar media alineación.",
+  "liga": "Bundesliga",
+  "local": "Hoffenheim",
+  "visitante": "Bayern Múnich",
+  "fecha": "2026-12-13",
+  "escrito": "11 dic 2026"
+ },
+ "Real Madrid|Osasuna|2026-12-13": {
+  "tag": "Real Madrid recibe a Osasuna sin Tchouaméni",
+  "ctx": "El Madrid juega en el Bernabéu en la jornada 16. Vinicius volvería al once.",
+  "bajas": "Real Madrid: Tchouaméni (sanción). Osasuna: sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 86% al Real Madrid, 9% al empate y 5% a Osasuna. Espera 2.8 goles del local y 0.9 de la visita.",
+  "riesgo": "No hay lista oficial de convocados todavía.",
+  "rot": "baja: solo se reporta la sanción de Tchouaméni.",
+  "liga": "LaLiga",
+  "local": "Real Madrid",
+  "visitante": "Osasuna",
+  "fecha": "2026-12-13",
+  "escrito": "11 dic 2026"
+ },
+ "Arsenal|Bournemouth|2026-12-13": {
+  "tag": "Arsenal sigue sin Saka; Zubimendi vuelve",
+  "ctx": "Arsenal recibe a Bournemouth, que perdió 3-2 ante Viktoria Plzeň en Europa League con varios suplentes.",
+  "bajas": "Arsenal: Saka (muslo, 11 partidos fuera). Bournemouth: una sola previa cita a Juanlu Sánchez, Toth y Araujo, sin confirmar.",
+  "lectura": "El modelo da 61% al Arsenal, 23% al empate y 16% a Bournemouth. Espera 1.9 goles del local y 0.9 de la visita.",
+  "riesgo": "Zubimendi vuelve de lesión y podría empezar en la banca.",
+  "rot": "media: Bournemouth rotó en Europa y Arsenal maneja la carga de Zubimendi.",
+  "liga": "Premier League",
+  "local": "Arsenal",
+  "visitante": "Bournemouth",
+  "fecha": "2026-12-13",
+  "escrito": "11 dic 2026"
  }
 }
