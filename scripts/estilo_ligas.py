@@ -32,7 +32,7 @@ NOMBRE_DASH = {  # nombre de liga en evaluados.json -> código
     "Saudi Pro League": "SAU", "Champions League": "UCL", "Europa League": "UEL", "Conference League": "UECL",
     "Copa del Rey": "CDR", "Carabao Cup": "CRB", "Copa Italia": "CIT", "FA Cup": "FAC", "Copa de Escocia": "SCC", "Championship": "E1", "League One": "E2", "League Two": "E3", "Liga de Naciones UEFA": "UNL", "Liga de Naciones Concacaf": "CNL",
     "Liga Profesional Argentina": "ARG", "Superliga de Turquía": "T1", "Primera División de Bélgica": "B1",
-    "Bundesliga de Austria": "AUT", "Superliga de Grecia": "G1", "Superliga de Dinamarca": "DNK", "2. Bundesliga": "D2", "Eliteserien": "NOR",
+    "Bundesliga de Austria": "AUT", "Superliga de Grecia": "G1", "Superliga de Dinamarca": "DNK", "2. Bundesliga": "D2", "Eliteserien": "NOR", "Segunda División": "SP2", "Eerste Divisie": "N2",
 }
 
 

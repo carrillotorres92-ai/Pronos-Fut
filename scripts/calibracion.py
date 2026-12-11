@@ -43,7 +43,7 @@ NOMBRE = {"E0": "Premier League", "SP1": "LaLiga", "I1": "Serie A", "D1": "Bunde
           "UECL": "Conference League", "MEX": "Liga MX", "USA": "MLS", "SAU": "Saudi Pro League",
           "CDR": "Copa del Rey", "CRB": "Carabao Cup", "CIT": "Copa Italia", "FAC": "FA Cup", "SCC": "Copa de Escocia", "E1": "Championship", "E2": "League One", "E3": "League Two", "UNL": "Liga de Naciones UEFA", "CNL": "Liga de Naciones Concacaf",
           "BRA": "Brasileirão", "ARG": "Liga Profesional Argentina", "T1": "Superliga de Turquía", "AUT": "Bundesliga de Austria", "G1": "Superliga de Grecia", "DNK": "Superliga de Dinamarca", "B1": "Primera División de Bélgica",
-          "D2": "2. Bundesliga", "NOR": "Eliteserien"}
+          "D2": "2. Bundesliga", "NOR": "Eliteserien", "SP2": "Segunda División", "N2": "Eerste Divisie"}
 EXCLUIDAS: set[str] = set()  # BRA y ARG volvieron el 22-nov-2026
 TRAMOS = np.linspace(0, 1, 11)
 VALOR = 0.05

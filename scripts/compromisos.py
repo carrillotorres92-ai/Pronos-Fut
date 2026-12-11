@@ -52,12 +52,12 @@ COMPETICIONES = {
 # ligas del dashboard cuyos equipos pueden jugar cada competición (evita confundir, p. ej., Porto con un club asiático)
 EUROPA = {"LaLiga", "Premier League", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga",
           "Champions League", "Europa League", "Conference League", "Copa del Rey", "Carabao Cup",
-          "Superliga de Turquía", "Bundesliga de Austria", "Primera División de Bélgica", "2. Bundesliga", "Eliteserien"}
+          "Superliga de Turquía", "Bundesliga de Austria", "Primera División de Bélgica", "2. Bundesliga", "Eliteserien", "Segunda División", "Eerste Divisie"}
 REGION = {"uefa": EUROPA, "conmebol": {"Brasileirão", "Liga Profesional Argentina"},
           "concacaf": {"Liga MX", "MLS"}, "afc": {"Saudi Pro League"},
-          "esp": {"LaLiga", "Copa del Rey", "Champions League"}, "eng": {"Premier League", "Carabao Cup", "Champions League"},
+          "esp": {"LaLiga", "Segunda División", "Copa del Rey", "Champions League"}, "eng": {"Premier League", "Carabao Cup", "Champions League"},
           "ita": {"Serie A", "Champions League"}, "ger": {"Bundesliga", "2. Bundesliga", "Champions League"}, "fra": {"Ligue 1", "Champions League"},
-          "por": {"Primeira Liga", "Champions League"}, "ned": {"Eredivisie", "Champions League"}, "bra": {"Brasileirão"},
+          "por": {"Primeira Liga", "Champions League"}, "ned": {"Eredivisie", "Eerste Divisie", "Champions League"}, "bra": {"Brasileirão"},
           "arg": {"Liga Profesional Argentina"}, "usa": {"MLS"}, "ksa": {"Saudi Pro League"},
           "tur": {"Superliga de Turquía", "Champions League"}, "aut": {"Bundesliga de Austria", "Champions League"},
           "bel": {"Primera División de Bélgica", "Champions League"},
@@ -68,10 +68,10 @@ REGION = {"uefa": EUROPA, "conmebol": {"Brasileirão", "Liga Profesional Argenti
 # No cambia las probabilidades: en 3,058 partidos de copa entre clubes (2023–2026) los equipos con liga a ≤3 días
 # rindieron igual o algo mejor que lo esperado por el modelo (+0.07 puntos, z 1.8); ver SKILL.md.
 LIGAS_ESPN = {
-    "esp.1": "LaLiga", "esp.2": "LaLiga 2", "eng.1": "Premier League", "eng.2": "Championship", "eng.3": "League One",
+    "esp.1": "LaLiga", "esp.2": "Segunda División", "eng.1": "Premier League", "eng.2": "Championship", "eng.3": "League One",
     "eng.4": "League Two", "ita.1": "Serie A", "ger.1": "Bundesliga", "fra.1": "Ligue 1", "ned.1": "Eredivisie",
     "por.1": "Primeira Liga", "bel.1": "Primera División de Bélgica", "sco.1": "Liga de Escocia", "tur.1": "Superliga de Turquía",
-    "aut.1": "Bundesliga de Austria", "ger.2": "2. Bundesliga", "nor.1": "Eliteserien",
+    "aut.1": "Bundesliga de Austria", "ger.2": "2. Bundesliga", "nor.1": "Eliteserien", "ned.2": "Eerste Divisie",
 }
 _EUROPA_LIGAS = {"esp.1", "eng.1", "ita.1", "ger.1", "fra.1", "ned.1", "por.1", "bel.1", "sco.1", "tur.1", "aut.1", "nor.1"}
 LIGAS_DE_COPA = {"Copa del Rey": {"esp.1", "esp.2"}, "Carabao Cup": {"eng.1", "eng.2", "eng.3", "eng.4"},

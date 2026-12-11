@@ -23,11 +23,11 @@ from logos import fd_teams, names_map
 
 URL = "https://site.api.espn.com/apis/v2/sports/soccer/{slug}/standings"
 HEADERS = {"User-Agent": "Mozilla/5.0 futbol-predictor"}
-LIGAS = ["SP1", "E0", "I1", "D1", "F1", "N1", "P1", "T1", "AUT", "B1", "UCL", "UEL", "UECL", "MEX", "USA", "BRA", "ARG", "SAU", "UNL", "D2", "NOR", "G1", "DNK", "E1", "E2", "E3"]  # UNL desde 15-nov-2026; T1, AUT, B1, BRA y ARG desde 22-nov-2026
+LIGAS = ["SP1", "E0", "I1", "D1", "F1", "N1", "P1", "T1", "AUT", "B1", "UCL", "UEL", "UECL", "MEX", "USA", "BRA", "ARG", "SAU", "UNL", "D2", "NOR", "G1", "DNK", "E1", "E2", "E3", "SP2", "N2"]  # UNL desde 15-nov-2026; T1, AUT, B1, BRA y ARG desde 22-nov-2026
 NOMBRE_LIGA = {"SP1": "LaLiga", "E0": "Premier League", "I1": "Serie A", "D1": "Bundesliga", "F1": "Ligue 1",
                "N1": "Eredivisie", "P1": "Primeira Liga", "UCL": "Champions League", "UEL": "Europa League", "UECL": "Conference League", "MEX": "Liga MX",
                "BRA": "Brasileirão", "ARG": "Liga Profesional Argentina", "USA": "MLS", "SAU": "Saudi Pro League", "T1": "Superliga de Turquía", "AUT": "Bundesliga de Austria", "G1": "Superliga de Grecia", "DNK": "Superliga de Dinamarca", "E1": "Championship", "E2": "League One", "E3": "League Two", "B1": "Primera División de Bélgica",
-               "D2": "2. Bundesliga", "NOR": "Eliteserien"}
+               "D2": "2. Bundesliga", "NOR": "Eliteserien", "SP2": "Segunda División", "N2": "Eerste Divisie"}
 GRUPOS = {"Eastern Conference": "Conferencia Este", "Western Conference": "Conferencia Oeste",
           "Group A": "Zona A", "Group B": "Zona B", "League Phase": "Fase de liga"}
 # zonas de la tabla (nota de ESPN) en español; se busca la primera palabra clave que aparezca

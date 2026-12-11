@@ -1,11 +1,11 @@
 {
  "liga": "SP2",
- "fecha": "2026-12-08",
- "partidos": 180,
- "rps_base": 0.2304,
- "rps_modelo": 0.2148,
- "rps_mercado": 0.2075,
- "sim_apuestas": 99,
- "sim_rendimiento": -0.238,
- "sim_peor_racha": -31.2
+ "fecha": "2026-12-11",
+ "partidos": 184,
+ "rps_base": 0.2302,
+ "rps_modelo": 0.2156,
+ "rps_mercado": 0.2078,
+ "sim_apuestas": 102,
+ "sim_rendimiento": -0.2604,
+ "sim_peor_racha": -33.8
 }

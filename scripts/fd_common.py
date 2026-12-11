@@ -74,6 +74,7 @@ EXTRA_LEAGUES = {
 # Solo en ESPN (ver espn.py / europa.py): sin cuotas
 ESPN_LEAGUES = {
     "SAU": "Arabia Saudita - Saudi Pro League",
+    "N2": "Países Bajos - Eerste Divisie",
     "UCL": "Europa - UEFA Champions League",
     "UEL": "Europa - UEFA Europa League",
     "UECL": "Europa - UEFA Conference League",

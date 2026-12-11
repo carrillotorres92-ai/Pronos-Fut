@@ -35,7 +35,7 @@ MAIN_SLUGS = {
     "F2": "fra.2", "N1": "ned.1", "B1": "bel.1", "P1": "por.1", "T1": "tur.1", "G1": "gre.1",
 }
 # Competiciones que no están en football-data: todo (resultados y estadísticas) sale de ESPN.
-ESPN_ONLY = {"SAU": "ksa.1", "UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf",
+ESPN_ONLY = {"SAU": "ksa.1", "N2": "ned.2", "UCL": "uefa.champions", "UEL": "uefa.europa", "UECL": "uefa.europa.conf",
              "CDR": "esp.copa_del_rey", "CRB": "eng.league_cup",
              "CIT": "ita.coppa_italia", "FAC": "eng.fa", "SCC": "sco.tennents",
              # selecciones (11-nov-2026): se pronostican UNL y CNL; el resto solo alimenta su conjunto (europa.SELECCIONES)

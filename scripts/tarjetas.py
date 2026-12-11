@@ -33,7 +33,7 @@ RIESGO = ((0.70, "Bajo"), (0.60, "Medio"), (0.0, "Alto"))
 REC_GRUPOS = ("Resultado", "Doble oportunidad", "Goles", "Ambos marcan", "Tiros a puerta")
 ORDEN = ["LaLiga", "Premier League", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga",
          "Champions League", "Europa League", "Conference League", "Copa del Rey", "Carabao Cup", "Liga MX", "MLS",
-         "Saudi Pro League", "Superliga de Turquía", "Bundesliga de Austria", "Primera División de Bélgica", "2. Bundesliga", "Eliteserien",
+         "Saudi Pro League", "Superliga de Turquía", "Bundesliga de Austria", "Primera División de Bélgica", "2. Bundesliga", "Eliteserien", "Segunda División", "Eerste Divisie",
          "Brasileirão", "Liga Profesional Argentina", "Liga de Naciones UEFA", "Liga de Naciones Concacaf"]
 
 

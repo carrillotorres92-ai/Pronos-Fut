@@ -55,7 +55,7 @@ LABEL = {"MEX": "Liga MX", "SP1": "LaLiga", "E0": "Premier League", "I1": "Serie
          "SAU": "Saudi Pro League", "BRA": "Brasileirão", "ARG": "Liga Profesional Argentina", "CDR": "Copa del Rey", "CRB": "Carabao Cup", "CIT": "Copa Italia", "FAC": "FA Cup", "SCC": "Copa de Escocia", "E1": "Championship", "E2": "League One", "E3": "League Two",
          "UNL": "Liga de Naciones UEFA", "CNL": "Liga de Naciones Concacaf",
          "T1": "Superliga de Turquía", "AUT": "Bundesliga de Austria", "G1": "Superliga de Grecia", "DNK": "Superliga de Dinamarca", "B1": "Primera División de Bélgica",
-         "D2": "2. Bundesliga", "NOR": "Eliteserien"}  # D2 y NOR desde 4-dic-2026
+         "D2": "2. Bundesliga", "NOR": "Eliteserien", "SP2": "Segunda División", "N2": "Eerste Divisie"}  # D2 y NOR desde 4-dic-2026; SP2 y N2 desde 11-dic-2026
 # selecciones: nombre de ESPN (inglés) -> español (Ligas de Naciones UEFA y Concacaf, 11-nov-2026)
 SELECCIONES_ES = {
     "Albania": "Albania", "Andorra": "Andorra", "Anguilla": "Anguila", "Antigua and Barbuda": "Antigua y Barbuda",
