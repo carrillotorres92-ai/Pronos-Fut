@@ -1,5 +1,4 @@
 date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
-2026-12-11,Corum,Amedspor,,,,T1,2.4,3.34,2.71,2.4,3.34,2.71,1.75,1.98,1.75,1.98,,,,,,,,,,,,,,11:00
 2026-12-12,Erzurumspor,Kasimpasa,,,,T1,2.45,3.21,2.74,2.45,3.21,2.74,2.0,1.74,2.0,1.74,,,,,,,,,,,,,,04:30
 2026-12-12,Alanyaspor,Samsunspor,,,,T1,2.31,3.32,2.83,2.31,3.32,2.83,1.81,1.92,1.81,1.92,,,,,,,,,,,,,,07:00
 2026-12-12,Eyupspor,Galatasaray,,,,T1,14.22,7.99,1.13,14.22,7.99,1.13,1.33,3.12,1.33,3.12,,,,,,,,,,,,,,10:00
@@ -8,8 +7,8 @@ date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_
 2026-12-13,Rizespor,Buyuksehyr,,,,T1,2.14,3.73,2.85,2.14,3.73,2.85,1.42,2.67,1.42,2.67,,,,,,,,,,,,,,07:00
 2026-12-13,Fenerbahce,Trabzonspor,,,,T1,1.74,4.03,3.79,1.74,4.03,3.79,1.41,2.74,1.41,2.74,,,,,,,,,,,,,,10:00
 2026-12-14,Gaziantep,Besiktas,,,,T1,5.48,4.45,1.47,5.48,4.45,1.47,1.48,2.5,1.48,2.5,,,,,,,,,,,,,,11:00
-2026-12-18,Amedspor,Goztep,,,,,,,,,,,,,,,,,,,,,,,,,,,,11:00
 2026-12-18,Kasimpasa,Fenerbahce,,,,,,,,,,,,,,,,,,,,,,,,,,,,11:00
+2026-12-18,Amedspor,Goztep,,,,,,,,,,,,,,,,,,,,,,,,,,,,11:00
 2026-12-19,Konyaspor,Eyupspor,,,,,,,,,,,,,,,,,,,,,,,,,,,,04:30
 2026-12-19,Buyuksehyr,Erzurumspor,,,,,,,,,,,,,,,,,,,,,,,,,,,,07:00
 2026-12-19,Galatasaray,Alanyaspor,,,,,,,,,,,,,,,,,,,,,,,,,,,,10:00

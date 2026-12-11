@@ -532,5 +532,149 @@
   "fuente": "FotMob y Forebet https://www.fotmob.com/matches/bodoglimt-vs-sarpsborg-08/2d55md",
   "publicado": "2026-12-09",
   "nota": "Agregadores reportan fuera a Evjen y Mikkelsen en Bodø/Glimt. Un triunfo en casa le daría el título."
+ },
+ {
+  "liga": "D1",
+  "local": "Dortmund",
+  "visitante": "Augsburg",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Emre Can",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Gregor Kobel",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Waldemar Anton",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Marcel Sabitzer",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Daniel Svensson",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Banks",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Kicker https://www.kicker.de/dortmund-gegen-augsburg-2026-bundesliga-5226917/aufstellung",
+  "publicado": "2026-12-11",
+  "nota": "Anton, Svensson y Sabitzer en duda; Dos Santos enfermo. Kovac debe improvisar."
+ },
+ {
+  "liga": "D1",
+  "local": "Stuttgart",
+  "visitante": "Union Berlin",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Ramon Hendriks",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Jeff Chabot",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Yannik Spalt",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Rani Khedira",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Kicker https://www.kicker.de/stuttgart-gegen-union-2026-bundesliga-5226918/aufstellung",
+  "publicado": "2026-12-11",
+  "nota": "Mittelstädt en duda en el VfB; Juranovic tocado en Union."
+ },
+ {
+  "liga": "SP1",
+  "local": "Villarreal",
+  "visitante": "Vallecano",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Alassane Diatta",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Nathan Saliba",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Unai López",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Augusto Batalla",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Luiz Felipe",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Comuniate https://www.comuniate.com/noticias/39669/benat-san-jose-confirma-la-baja-de-unai-lopez-y-alerta-de-posibles-rotaciones-ante-el-villarreal",
+  "publicado": "2026-12-11",
+  "nota": "Unai López sancionado; Veiga y Buchanan en duda; vuelven Foyth e Ilias."
+ },
+ {
+  "liga": "SP1",
+  "local": "Betis",
+  "visitante": "Santander",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Antony",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Dani Ceballos",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Pablo Fornals",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Natan",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Giovani Lo Celso",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Infobae https://www.infobae.com/america/agencias/2026/12/11/pellegrini-con-bajas-de-los-brasilenos-natan-y-antony-en-el-regreso-de-sergio-canales/",
+  "publicado": "2026-12-11",
+  "nota": "Pellegrini confirmó las bajas; vuelve Bellerín. Racing con cinco bajas."
  }
 ]
