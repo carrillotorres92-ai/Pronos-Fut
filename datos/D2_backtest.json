@@ -1,11 +1,11 @@
 {
  "liga": "D2",
- "fecha": "2026-12-04",
- "partidos": 417,
- "rps_base": 0.2275,
- "rps_modelo": 0.2218,
- "rps_mercado": 0.2153,
- "sim_apuestas": 225,
- "sim_rendimiento": -0.1094,
- "sim_peor_racha": -43.1
+ "fecha": "2026-12-12",
+ "partidos": 431,
+ "rps_base": 0.2269,
+ "rps_modelo": 0.2215,
+ "rps_mercado": 0.2158,
+ "sim_apuestas": 230,
+ "sim_rendimiento": -0.1077,
+ "sim_peor_racha": -44.1
 }

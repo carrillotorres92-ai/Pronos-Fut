@@ -1,6 +1,4 @@
 date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
-2026-12-12,Chesterfield,Grimsby,,,,E3,1.88,3.65,3.64,1.88,3.65,3.64,1.59,2.24,1.59,2.24,,,,,,,,,,,,,S Stockbridge,06:30
-2026-12-12,Tranmere,York,,,,E3,2.51,3.57,2.48,2.51,3.57,2.48,1.63,2.15,1.63,2.15,,,,,,,,,,,,,L Doughty,06:30
 2026-12-12,Barnet,Northampton,,,,E3,1.67,3.78,4.64,1.67,3.78,4.64,1.8,1.92,1.8,1.92,,,,,,,,,,,,,G Laflin,09:00
 2026-12-12,Bristol Rvs,Accrington,,,,E3,1.89,3.55,3.7,1.89,3.55,3.7,1.78,1.94,1.78,1.94,,,,,,,,,,,,,D Rock,09:00
 2026-12-12,Cheltenham,Crewe,,,,E3,2.45,3.38,2.65,2.45,3.38,2.65,1.72,2.02,1.72,2.02,,,,,,,,,,,,,S Jackson,09:00
@@ -18,9 +16,21 @@ date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_
 2026-12-19,Gillingham,Cheltenham,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
 2026-12-19,Grimsby,Barnet,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
 2026-12-19,Newport County,Oldham,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
-2026-12-19,Port Vale,Rotherham,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
-2026-12-19,Rochdale,Bristol Rvs,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
 2026-12-19,Swindon,Tranmere,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
 2026-12-19,Walsall,Shrewsbury,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
 2026-12-19,York,Crawley Town,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-19,Rochdale,Bristol Rvs,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-19,Port Vale,Rotherham,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
 2026-12-20,Colchester,Fleetwood Town,,,,,,,,,,,,,,,,,,,,,,,,,,,,07:00
+2026-12-26,Crawley Town,Gillingham,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Barnet,Colchester,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Bristol Rvs,Walsall,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Cheltenham,Port Vale,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Shrewsbury,Swindon,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Oldham,York,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Exeter,Newport County,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Fleetwood Town,Crewe,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Rotherham,Rochdale,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Salford,Grimsby,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Chesterfield,Northampton,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00
+2026-12-26,Tranmere,Accrington,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:00

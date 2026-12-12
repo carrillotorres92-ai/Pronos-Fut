@@ -1,73 +1,73 @@
 {
  "general": [
   [
-   "Fin de semana de clásicos",
-   "City vs Chelsea, Lazio vs Roma, Napoli vs Milan y la final de Liga MX se juegan entre sábado y domingo."
+   "Fin de semana con muchas bajas",
+   "En las grandes ligas casi todos los favoritos llegan con ausencias. Atlético, Inter y Juventus pierden a titulares importantes."
   ],
   [
-   "Bajas que pesan",
-   "Barcelona juega sin Pedri, Lamine ni De Jong; Bayern sin Kane, Kimmich, Neuer y probablemente Olise."
+   "Derbis en París y Riad",
+   "El PSG recibe al Paris FC y Al Nassr juega el derbi ante Al Shabab. Los dos locales son favoritos."
   ],
   [
-   "Sancionados",
-   "Mac Allister y Barcola en Liverpool, Tchouaméni en el Madrid, Dele-Bashiru en Lazio y Buonanotte en Elche."
+   "Los dos últimos de la Premier",
+   "Crystal Palace y Manchester United se miden el domingo. El modelo da 45% al United."
   ],
   [
-   "Dudas de última hora",
-   "Van Dijk, Mancini, Christensen y Kvernadze se deciden cerca del partido."
+   "Defensas tocadas en Alemania",
+   "Frankfurt sin Koch y Leverkusen sin Andrich ni Medina. Se esperan partidos abiertos."
   ]
  ],
  "ligas": {
-  "Premier League": [
-   [
-    "Chelsea sin delantero",
-    "João Pedro no estará ante el City; Lacroix vuelve."
-   ],
-   [
-    "Liverpool sin medio campo",
-    "Mac Allister sancionado y Gravenberch lesionado."
-   ]
-  ],
   "LaLiga": [
    [
-    "Barça con rotaciones",
-    "Flick confirmó seis bajas para Málaga."
+    "Atlético sin Julián Álvarez",
+    "Simeone confirmó la baja; el modelo mantiene 74% para el local."
    ],
    [
-    "Madrid sin Tchouaméni",
-    "Vinicius volvería al once ante Osasuna."
+    "Betis mermado",
+    "Cinco bajas en el Betis, que aun así tiene 68% ante el Racing."
+   ]
+  ],
+  "Premier League": [
+   [
+    "Brighton sin Dunk",
+    "El capitán no llega ante el Everton, que recupera a Tarkowski."
+   ],
+   [
+    "Duelo de colistas",
+    "Palace y United llegan con varias bajas a Selhurst Park."
    ]
   ],
   "Serie A": [
    [
-    "Derbi con defensas tocadas",
-    "Lazio sin Marusic ni Sutalo; Roma sin Wesley ni Pellegrini."
+    "Inter y Juventus con bajas",
+    "Inter sin Bastoni ni Calhanoglu; Juventus sin Yildiz ni Locatelli."
    ],
    [
-    "Milan en emergencia",
-    "Cinco bajas y Gila en duda para visitar Nápoles."
+    "Atalanta cambia de portero",
+    "Sin Carnesecchi, juega Sportiello ante el Genoa."
    ]
   ],
   "Bundesliga": [
    [
-    "Bayern sin sus capitanes",
-    "Kane, Neuer y Kimmich fuera ante Hoffenheim."
+    "Frankfurt sin capitán",
+    "Koch se pierde la visita a Gladbach."
    ],
    [
-    "HSV pierde a Omari",
-    "Operado de sindesmosis, baja larga."
+    "Leverkusen recortado",
+    "Sin Andrich y con Medina sancionado en Bremen."
    ]
   ],
-  "Liga MX": [
+  "Ligue 1": [
    [
-    "Final en el Akron",
-    "Cruz Azul ganó la ida 2-1; Chivas sin Ledezma ni Bryan González."
+    "Derbi parisino",
+    "El PSG pierde a Mayulu pero recupera a Fabián Ruiz."
    ],
    [
-    "Dudas en Chivas",
-    "Govea y Camberos siguen en duda."
+    "Olympico desigual en bajas",
+    "El Lyon tiene ocho ausencias ante el Marsella."
    ]
   ]
  },
- "escrito": "2026-12-11"
+ "escrito": "2026-12-12"
 }

@@ -49,11 +49,11 @@
  },
  {
   "liga": "2. Bundesliga",
-  "rps_base": 0.2275,
-  "rps_modelo": 0.2218,
-  "rps_mercado": 0.2153,
-  "partidos": 417,
-  "fecha": "2026-12-04"
+  "rps_base": 0.2269,
+  "rps_modelo": 0.2215,
+  "rps_mercado": 0.2158,
+  "partidos": 431,
+  "fecha": "2026-12-12"
  },
  {
   "liga": "Ligue 1",
@@ -113,11 +113,11 @@
  },
  {
   "liga": "Eliteserien",
-  "rps_base": 0.2309,
-  "rps_modelo": 0.2053,
-  "rps_mercado": 0.1982,
-  "partidos": 223,
-  "fecha": "2026-12-04"
+  "rps_base": 0.2306,
+  "rps_modelo": 0.2046,
+  "rps_mercado": 0.1967,
+  "partidos": 231,
+  "fecha": "2026-12-12"
  },
  {
   "liga": "Superliga de Grecia",

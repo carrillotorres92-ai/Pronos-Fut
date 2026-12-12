@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T16:38",
+ "generado": "2026-12-12T08:58",
  "dias": [
   {
    "fecha": "2026-12-12",
@@ -9,30 +9,6 @@
      "partidos": [
       {
        "id": "SP1-01",
-       "hora": "07:00",
-       "local": "Levante",
-       "visitante": "Alavés",
-       "jornada": "Jornada 16",
-       "solo_modelo": false,
-       "seleccion": "Alavés o empate",
-       "etiqueta": "ALAVÉS O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6403,
-       "cuota_justa": 1.56,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Levante perdió 3 de sus últimos 5. Con el empate a favor, Alavés solo pierde 36% de las veces. Riesgo medio: lo que la tumba es una derrota de Alavés (36%).",
-       "peligro": "una derrota de Alavés (36%)",
-       "factores": [
-        "Levante va 18.º (12 pts, DG -8) y Alavés 9.º (20 pts, DG +1).",
-        "Racha reciente: Levante PEEPP, Alavés PEGGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.3–1.3.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 64% (+9 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "SP1-02",
        "hora": "09:15",
        "local": "Villarreal",
        "visitante": "Rayo Vallecano",
@@ -57,7 +33,7 @@
        ]
       },
       {
-       "id": "SP1-03",
+       "id": "SP1-02",
        "hora": "11:30",
        "local": "Málaga",
        "visitante": "Barcelona",
@@ -70,19 +46,19 @@
        "cuota_justa": 1.31,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Málaga sigue sin victorias; Barcelona lidera la tabla (45 pts, +44 DG). Partido de goles (se esperan 4.0); la línea se cumple 76%. Muy por encima de lo típico en la competición (50%).",
+       "analisis": "Málaga sigue sin victorias; Barcelona lidera la tabla (45 pts, +44 DG). Partido de goles (se esperan 4.0); la línea se cumple 76%. Muy por encima de lo típico en la competición (49%).",
        "peligro": "que el primer gol tarde",
        "factores": [
         "Málaga va 20.º (5 pts, DG -21) y Barcelona 1.º (45 pts, DG +44).",
         "Racha reciente: Málaga PPPPP, Barcelona GGGGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 0.9–3.1.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 76% (+27 pts).",
+        "En esta competición pasa 49% de las veces; aquí el modelo da 76% (+27 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
         "Noticias: Flick confirmó las bajas. Christensen en duda; vuelven Cancelo y Bernal."
        ]
       },
       {
-       "id": "SP1-04",
+       "id": "SP1-03",
        "hora": "14:00",
        "local": "Betis",
        "visitante": "Racing de Santander",
@@ -95,23 +71,23 @@
        "cuota_justa": 1.37,
        "cuota_mercado": null,
        "riesgo": "Bajo",
-       "analisis": "Betis va 4.º y Racing de Santander 10.º. Partido de goles (se esperan 3.8); la línea se cumple 73%. Muy por encima de lo típico en la competición (50%).",
+       "analisis": "Betis va 4.º y Racing de Santander 10.º. Partido de goles (se esperan 3.8); la línea se cumple 73%. Muy por encima de lo típico en la competición (49%).",
        "peligro": "que el primer gol tarde",
        "factores": [
         "Betis va 4.º (30 pts, DG +5) y Racing de Santander 10.º (20 pts, DG -11).",
         "Racha reciente: Betis GGEPG, Racing de Santander PGGGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.5–1.3.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 73% (+23 pts).",
+        "En esta competición pasa 49% de las veces; aquí el modelo da 73% (+24 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
         "Noticias: Pellegrini confirmó las bajas; vuelve Bellerín. Racing con cinco bajas."
        ]
       }
      ],
-     "n_selecciones": 4,
-     "prob_todas": 0.2093,
+     "n_selecciones": 3,
+     "prob_todas": 0.3268,
      "riesgos": {
       "Bajo": 2,
-      "Medio": 1,
+      "Medio": 0,
       "Alto": 1
      }
     },
@@ -140,7 +116,8 @@
         "Goles esperados 1.6–1.3.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 69% (+12 pts).",
         "Las casas movieron la cuota en contra de Fulham (37% → 31%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Arbeloa confirmó las bajas de King y Sessegnon; Bassey suspendido. Brentford sin Collins ni Hickey según previas."
        ]
       },
       {
@@ -164,7 +141,8 @@
         "Racha reciente: Ipswich PPEPP, Newcastle EEGGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.2–1.7.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 74% (+17 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Newcastle sin sus dos laterales derechos; Miley jugaría ahí. Delap y Joelinton, sin confirmar. (sin confirmar: probable)"
        ]
       },
       {
@@ -232,30 +210,6 @@
      "partidos": [
       {
        "id": "I1-01",
-       "hora": "08:00",
-       "local": "Cagliari",
-       "visitante": "Venezia",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6762,
-       "cuota_justa": 1.48,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Cagliari perdió 4 de sus últimos 5. Se esperan 9.1 tiros a puerta en total; la línea se cumple 68%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Cagliari va 12.º (16 pts, DG -10) y Venezia 17.º (10 pts, DG -16).",
-        "Racha reciente: Cagliari PGPPP, Venezia PGPEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.1.",
-        "En esta competición pasa 60% de las veces; aquí el modelo da 68% (+8 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "I1-02",
        "hora": "11:00",
        "local": "Lecce",
        "visitante": "Sassuolo",
@@ -264,7 +218,7 @@
        "seleccion": "Más de 7.5 tiros a puerta",
        "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.679,
+       "prob": 0.6792,
        "cuota_justa": 1.47,
        "cuota_mercado": null,
        "riesgo": "Medio",
@@ -279,7 +233,7 @@
        ]
       },
       {
-       "id": "I1-03",
+       "id": "I1-02",
        "hora": "13:45",
        "local": "Como",
        "visitante": "Bologna",
@@ -299,15 +253,16 @@
         "Racha reciente: Como GPGGP, Bologna GGEEG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.1.",
         "En esta competición pasa 41% de las veces; aquí el modelo da 60% (+19 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Como sin Kean ni Jesús Rodríguez; Baturina en duda. Bologna sin Holm y Vitik. (sin confirmar: probable)"
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.2773,
+     "n_selecciones": 2,
+     "prob_todas": 0.4102,
      "riesgos": {
       "Bajo": 0,
-      "Medio": 3,
+      "Medio": 2,
       "Alto": 0
      }
     },
@@ -316,105 +271,6 @@
      "partidos": [
       {
        "id": "D1-01",
-       "hora": "08:30",
-       "local": "Borussia Dortmund",
-       "visitante": "Augsburg",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Gana Borussia Dortmund",
-       "etiqueta": "GANA BORUSSIA DORTMUND",
-       "grupo": "Resultado",
-       "prob": 0.6271,
-       "cuota_justa": 1.59,
-       "cuota_mercado": 1.53,
-       "riesgo": "Medio",
-       "analisis": "Borussia Dortmund lidera la tabla (27 pts, +10 DG). Borussia Dortmund gana 63% de las veces según modelo y casas; partido de goles (se esperan 3.5). Riesgo medio: lo que la tumba es el empate (19%).",
-       "peligro": "el empate (19%)",
-       "factores": [
-        "Borussia Dortmund va 1.º (27 pts, DG +10) y Augsburg 8.º (18 pts, DG +8).",
-        "Racha reciente: Borussia Dortmund EGGPG, Augsburg PPGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.2.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 63% (+20 pts).",
-        "Las casas movieron la cuota en contra de Borussia Dortmund (66% → 63%).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Anton, Svensson y Sabitzer en duda; Dos Santos enfermo. Kovac debe improvisar. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "D1-02",
-       "hora": "08:30",
-       "local": "Colonia",
-       "visitante": "RB Leipzig",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "RB Leipzig o empate",
-       "etiqueta": "RB LEIPZIG O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7389,
-       "cuota_justa": 1.35,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Colonia va 13.º y RB Leipzig 5.º. Con el empate a favor, RB Leipzig solo pierde 26% de las veces. Muy por encima de lo típico en la competición (57%).",
-       "peligro": "una derrota de RB Leipzig (26%)",
-       "factores": [
-        "Colonia va 13.º (13 pts, DG -1) y RB Leipzig 5.º (22 pts, DG +16).",
-        "Racha reciente: Colonia EPEGP, RB Leipzig GGGEP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.9.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 74% (+17 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "D1-03",
-       "hora": "08:30",
-       "local": "Paderborn",
-       "visitante": "Elversberg",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Más de 9.5 tiros a puerta",
-       "etiqueta": "MÁS DE 9.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.5595,
-       "cuota_justa": 1.79,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Elversberg perdió 3 de sus últimos 5. Se esperan 10.1 tiros a puerta en total; la línea se cumple 56%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Paderborn va 14.º (13 pts, DG -1) y Elversberg 10.º (16 pts, DG -4).",
-        "Racha reciente: Paderborn EEPGP, Elversberg GPPPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.6.",
-        "En esta competición pasa 50% de las veces; aquí el modelo da 56% (+6 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "D1-04",
-       "hora": "08:30",
-       "local": "Stuttgart",
-       "visitante": "Union Berlin",
-       "jornada": "Jornada 13",
-       "solo_modelo": false,
-       "seleccion": "Gana Stuttgart",
-       "etiqueta": "GANA STUTTGART",
-       "grupo": "Resultado",
-       "prob": 0.6957,
-       "cuota_justa": 1.44,
-       "cuota_mercado": 1.38,
-       "riesgo": "Medio",
-       "analisis": "Union Berlin perdió 4 de sus últimos 5. Stuttgart gana 70% de las veces según modelo y casas; partido de goles (se esperan 3.5). Riesgo medio: lo que la tumba es el empate (17%).",
-       "peligro": "el empate (17%)",
-       "factores": [
-        "Stuttgart va 12.º (14 pts, DG -3) y Union Berlin 17.º (7 pts, DG -20).",
-        "Racha reciente: Stuttgart GGEEP, Union Berlin EPPPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.4–1.1.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 70% (+27 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Mittelstädt en duda en el VfB; Juranovic tocado en Union. (sin confirmar: probable)"
-       ]
-      },
-      {
-       "id": "D1-05",
        "hora": "11:30",
        "local": "Borussia Mönchengladbach",
        "visitante": "Eintracht Fráncfort",
@@ -435,16 +291,17 @@
         "Goles esperados 1.7–1.8.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 67% (+10 pts).",
         "Las casas movieron la cuota hacia Eintracht Fráncfort (40% → 43%).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Frankfurt sin su capitán Koch; Maluze entraría en la zaga. Gladbach con varias bajas atrás. (sin confirmar: probable)"
        ]
       }
      ],
-     "n_selecciones": 5,
-     "prob_todas": 0.1217,
+     "n_selecciones": 1,
+     "prob_todas": 0.6748,
      "riesgos": {
-      "Bajo": 1,
-      "Medio": 3,
-      "Alto": 1
+      "Bajo": 0,
+      "Medio": 1,
+      "Alto": 0
      }
     },
     {
@@ -471,7 +328,8 @@
         "Racha reciente: PSG GGGGG, Paris FC GGGPE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.2–1.1.",
         "En esta competición pasa 44% de las veces; aquí el modelo da 68% (+24 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Mayulu suspendido; vuelve Fabian Ruiz. Paris FC sin Chergui; Sangui en duda. (sin confirmar: probable)"
        ]
       },
       {
@@ -556,7 +414,7 @@
        "seleccion": "Más de 8.5 tiros a puerta",
        "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.6176,
+       "prob": 0.6173,
        "cuota_justa": 1.62,
        "cuota_mercado": null,
        "riesgo": "Medio",
@@ -572,7 +430,7 @@
       }
      ],
      "n_selecciones": 5,
-     "prob_todas": 0.1643,
+     "prob_todas": 0.1642,
      "riesgos": {
       "Bajo": 2,
       "Medio": 3,
@@ -700,7 +558,7 @@
        "seleccion": "Más de 7.5 tiros a puerta",
        "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.6624,
+       "prob": 0.6625,
        "cuota_justa": 1.51,
        "cuota_mercado": null,
        "riesgo": "Medio",
@@ -793,7 +651,7 @@
        "factores": [
         "Vancouver Whitecaps va 1.º del conferencia oeste (64 pts, DG +40) y St. Louis City 3.º (54 pts, DG +11).",
         "Racha reciente: Vancouver Whitecaps GGGGG, St. Louis City GGPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.1.",
+        "Goles esperados 1.9–1.1.",
         "En esta competición pasa 46% de las veces; aquí el modelo da 61% (+15 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
@@ -812,81 +670,35 @@
      "partidos": [
       {
        "id": "SAU-01",
-       "hora": "06:40",
-       "local": "Neom SC",
-       "visitante": "Al Taawoun",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Neom SC o empate",
-       "etiqueta": "NEOM SC O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7616,
-       "cuota_justa": 1.31,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Neom SC perdió 3 de sus últimos 5; Al Taawoun perdió 3 de sus últimos 5. Con el empate a favor, Neom SC solo pierde 24% de las veces. Muy por encima de lo típico en la competición (66%).",
-       "peligro": "una derrota de Neom SC (24%)",
-       "factores": [
-        "Neom SC va 6.º (22 pts, DG +5) y Al Taawoun 17.º (8 pts, DG -15).",
-        "Racha reciente: Neom SC PGGPP, Al Taawoun PPEPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.1.",
-        "En esta competición pasa 66% de las veces; aquí el modelo da 76% (+10 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "SAU-02",
-       "hora": "08:25",
-       "local": "Al Ettifaq",
-       "visitante": "Al Hazem",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Al Ettifaq o empate",
-       "etiqueta": "AL ETTIFAQ O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7489,
-       "cuota_justa": 1.34,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Al Ettifaq perdió 3 de sus últimos 5; Al Hazem perdió 3 de sus últimos 5. Con el empate a favor, Al Ettifaq solo pierde 25% de las veces. El empate es buen colchón.",
-       "peligro": "una derrota de Al Ettifaq (25%)",
-       "factores": [
-        "Al Ettifaq va 9.º (19 pts, DG -2) y Al Hazem 14.º (13 pts, DG -3).",
-        "Racha reciente: Al Ettifaq PGEPP, Al Hazem PEPPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 66% de las veces; aquí el modelo da 75% (+9 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "SAU-03",
        "hora": "10:00",
        "local": "Al Nassr",
        "visitante": "Al Shabab",
-       "jornada": "Jornada 15",
+       "jornada": "Jornada 16",
        "solo_modelo": false,
        "seleccion": "Gana Al Nassr",
        "etiqueta": "GANA AL NASSR",
        "grupo": "Resultado",
-       "prob": 0.6708,
-       "cuota_justa": 1.49,
-       "cuota_mercado": 1.4166666666666667,
+       "prob": 0.6318,
+       "cuota_justa": 1.58,
+       "cuota_mercado": 1.5882352941176472,
        "riesgo": "Medio",
-       "analisis": "Al Nassr ganó 4 de sus últimos 5; Al Shabab ganó 4 de sus últimos 5. Al Nassr gana 67% de las veces según modelo y casas; partido de goles (se esperan 3.6). Riesgo medio: lo que la tumba es el empate (18%).",
-       "peligro": "el empate (18%)",
+       "analisis": "Al Nassr ganó 4 de sus últimos 5; Al Shabab ganó 4 de sus últimos 5. Al Nassr gana 63% de las veces según modelo y casas; partido de goles (se esperan 3.5). Riesgo medio: lo que la tumba es el empate (19%).",
+       "peligro": "el empate (19%)",
        "factores": [
         "Al Nassr va 3.º (34 pts, DG +17) y Al Shabab 7.º (20 pts, DG +7).",
         "Racha reciente: Al Nassr GGPGG, Al Shabab EGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.4–1.2.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 67% (+24 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Goles esperados 2.3–1.2.",
+        "En esta competición pasa 43% de las veces; aquí el modelo da 63% (+20 pts).",
+        "Las casas movieron la cuota en contra de Al Nassr (68% → 61%).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Al Nassr sin Coman ni Íñigo Martínez para el derbi. Al Shabab sin Hurbush y Jedvaj. (sin confirmar: probable)"
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.3826,
+     "n_selecciones": 1,
+     "prob_todas": 0.6318,
      "riesgos": {
-      "Bajo": 2,
+      "Bajo": 0,
       "Medio": 1,
       "Alto": 0
      }
@@ -896,55 +708,6 @@
      "partidos": [
       {
        "id": "T1-01",
-       "hora": "04:30",
-       "local": "Erzurumspor",
-       "visitante": "Kasimpasa",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Kasimpasa o empate",
-       "etiqueta": "KASIMPASA O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.621,
-       "cuota_justa": 1.61,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Erzurumspor perdió 4 de sus últimos 5. Con el empate a favor, Kasimpasa solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Kasimpasa (38%).",
-       "peligro": "una derrota de Kasimpasa (38%)",
-       "factores": [
-        "Erzurumspor va 13.º (15 pts, DG -11) y Kasimpasa 7.º (24 pts, DG +6).",
-        "Racha reciente: Erzurumspor PPPPE, Kasimpasa EGGPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.2–1.3.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 62% (+8 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "T1-02",
-       "hora": "07:00",
-       "local": "Alanyaspor",
-       "visitante": "Samsunspor",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Samsunspor o empate",
-       "etiqueta": "SAMSUNSPOR O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.5978,
-       "cuota_justa": 1.67,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Alanyaspor perdió 4 de sus últimos 5; Samsunspor perdió 3 de sus últimos 5. Con el empate a favor, Samsunspor solo pierde 40% de las veces. Selección frágil: la tumba una derrota de Samsunspor (40%).",
-       "peligro": "una derrota de Samsunspor (40%)",
-       "factores": [
-        "Alanyaspor va 15.º (13 pts, DG -11) y Samsunspor 16.º (10 pts, DG -18).",
-        "Racha reciente: Alanyaspor PPPPE, Samsunspor PGPGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.2.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 60% (+5 pts).",
-        "Con cuotas: 90% mercado, 10% modelo.",
-        "Noticias: Samsunspor sin Joe Mendes (sancionado) ni Celil Yüksel (lesionado); el club dice que no tiene más bajas."
-       ]
-      },
-      {
-       "id": "T1-03",
        "hora": "10:00",
        "local": "Eyupspor",
        "visitante": "Galatasaray",
@@ -968,12 +731,12 @@
        ]
       }
      ],
-     "n_selecciones": 3,
-     "prob_todas": 0.3148,
+     "n_selecciones": 1,
+     "prob_todas": 0.848,
      "riesgos": {
       "Bajo": 1,
-      "Medio": 1,
-      "Alto": 1
+      "Medio": 0,
+      "Alto": 0
      }
     },
     {
@@ -986,20 +749,20 @@
        "visitante": "Altach",
        "jornada": "Jornada 16",
        "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.5952,
-       "cuota_justa": 1.68,
+       "seleccion": "Menos de 3.5 goles",
+       "etiqueta": "MENOS DE 3.5 GOLES",
+       "grupo": "Goles",
+       "prob": 0.7451,
+       "cuota_justa": 1.34,
        "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Tirol perdió 3 de sus últimos 5. Se esperan 8.1 tiros a puerta en total; la línea se cumple 60%. Selección frágil: la tumba un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
+       "riesgo": "Bajo",
+       "analisis": "Tirol perdió 3 de sus últimos 5. Se esperan 2.6 goles; la línea se cumple 75%. Ventaja clara.",
+       "peligro": "un gol tempranero que abra el partido",
        "factores": [
         "Tirol va 8.º (16 pts, DG -5) y Altach 7.º (16 pts, DG -12).",
         "Racha reciente: Tirol PEPGP, Altach EPGGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 60% (+3 pts).",
+        "Goles esperados 1.5–1.1.",
+        "En esta competición pasa 71% de las veces; aquí el modelo da 75% (+4 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
       },
@@ -1017,23 +780,23 @@
        "cuota_justa": 1.32,
        "cuota_mercado": 1.25,
        "riesgo": "Bajo",
-       "analisis": "SK Rapid lidera la tabla (39 pts, +33 DG). SK Rapid gana 76% de las veces según modelo y casas; partido de goles (se esperan 3.5). Muy por encima de lo típico en la competición (41%).",
+       "analisis": "SK Rapid lidera la tabla (39 pts, +33 DG). SK Rapid gana 76% de las veces según modelo y casas; partido de goles (se esperan 3.7). Muy por encima de lo típico en la competición (41%).",
        "peligro": "el empate (15%)",
        "factores": [
         "SK Rapid va 1.º (39 pts, DG +33) y Ried 5.º (23 pts, DG +2).",
         "Racha reciente: SK Rapid GGGGP, Ried EPGEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.2–1.3.",
+        "Goles esperados 2.3–1.4.",
         "En esta competición pasa 41% de las veces; aquí el modelo da 76% (+35 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
      "n_selecciones": 2,
-     "prob_todas": 0.4516,
+     "prob_todas": 0.5653,
      "riesgos": {
-      "Bajo": 1,
+      "Bajo": 2,
       "Medio": 0,
-      "Alto": 1
+      "Alto": 0
      }
     },
     {
@@ -1049,8 +812,8 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.6044,
-       "cuota_justa": 1.65,
+       "prob": 0.6042,
+       "cuota_justa": 1.66,
        "cuota_mercado": null,
        "riesgo": "Medio",
        "analisis": "Kortrijk es último (5 pts). Kortrijk (1.4) y Lommel SK (1.6) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
@@ -1059,7 +822,7 @@
         "Kortrijk va 18.º (5 pts, DG -20) y Lommel SK 8.º (16 pts, DG +0).",
         "Racha reciente: Kortrijk EPPPE, Lommel SK EGEPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.4–1.6.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 60% (+7 pts).",
+        "En esta competición pasa 53% de las veces; aquí el modelo da 60% (+7 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
       },
@@ -1073,7 +836,7 @@
        "seleccion": "Más de 8.5 tiros a puerta",
        "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.6112,
+       "prob": 0.6115,
        "cuota_justa": 1.64,
        "cuota_mercado": null,
        "riesgo": "Medio",
@@ -1097,7 +860,7 @@
        "seleccion": "Más de 8.5 tiros a puerta",
        "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.6361,
+       "prob": 0.6365,
        "cuota_justa": 1.57,
        "cuota_mercado": null,
        "riesgo": "Medio",
@@ -1106,7 +869,7 @@
        "factores": [
         "Beveren va 13.º (14 pts, DG -9) y Cercle Brugge 10.º (15 pts, DG -5).",
         "Racha reciente: Beveren EPPGE, Cercle Brugge PGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.5.",
+        "Goles esperados 1.4–1.5.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 64% (+8 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
@@ -1130,14 +893,14 @@
        "factores": [
         "Waregem va 11.º (15 pts, DG -6) y Standard 6.º (21 pts, DG +5).",
         "Racha reciente: Waregem PPPEG, Standard PEGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.2.",
+        "Goles esperados 1.6–1.2.",
         "En esta competición pasa 56% de las veces; aquí el modelo da 63% (+7 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
      "n_selecciones": 4,
-     "prob_todas": 0.1482,
+     "prob_todas": 0.1483,
      "riesgos": {
       "Bajo": 0,
       "Medio": 4,
@@ -1149,94 +912,22 @@
      "partidos": [
       {
        "id": "D2-01",
-       "hora": "06:00",
-       "local": "Braunschweig",
-       "visitante": "Karlsruhe",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6451,
-       "cuota_justa": 1.55,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Karlsruhe es último (12 pts). Se esperan 10.0 tiros a puerta en total; la línea se cumple 65%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Braunschweig va 12.º (15 pts, DG -2) y Karlsruhe 18.º (12 pts, DG -14).",
-        "Racha reciente: Braunschweig PEGEP, Karlsruhe GPEPP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.8–1.3.",
-        "En esta competición pasa 58% de las veces; aquí el modelo da 65% (+7 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "D2-02",
-       "hora": "06:00",
-       "local": "Hertha",
-       "visitante": "Darmstadt",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Gana Hertha",
-       "etiqueta": "GANA HERTHA",
-       "grupo": "Resultado",
-       "prob": 0.7312,
-       "cuota_justa": 1.37,
-       "cuota_mercado": 1.3,
-       "riesgo": "Bajo",
-       "analisis": "Hertha lidera la tabla (38 pts, +24 DG). Hertha gana 73% de las veces según modelo y casas; partido de goles (se esperan 3.4). Muy por encima de lo típico en la competición (45%).",
-       "peligro": "el empate (16%)",
-       "factores": [
-        "Hertha va 1.º (38 pts, DG +24) y Darmstadt 13.º (15 pts, DG -11).",
-        "Racha reciente: Hertha GGGGE, Darmstadt EPGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.3–1.2.",
-        "En esta competición pasa 45% de las veces; aquí el modelo da 73% (+29 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "D2-03",
-       "hora": "06:00",
-       "local": "Holstein Kiel",
-       "visitante": "Hannover",
-       "jornada": "Jornada 15",
-       "solo_modelo": false,
-       "seleccion": "Hannover o empate",
-       "etiqueta": "HANNOVER O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6192,
-       "cuota_justa": 1.61,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Holstein Kiel perdió 3 de sus últimos 5. Con el empate a favor, Hannover solo pierde 38% de las veces. Riesgo medio: lo que la tumba es una derrota de Hannover (38%).",
-       "peligro": "una derrota de Hannover (38%)",
-       "factores": [
-        "Holstein Kiel va 14.º (14 pts, DG -2) y Hannover 9.º (19 pts, DG -4).",
-        "Racha reciente: Holstein Kiel PPPGG, Hannover GEGGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.4.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 62% (+6 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "D2-04",
        "hora": "13:30",
        "local": "Dresden",
        "visitante": "Cottbus",
-       "jornada": "Jornada 15",
+       "jornada": "Jornada 16",
        "solo_modelo": false,
        "seleccion": "Más de 8.5 tiros a puerta",
        "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
        "grupo": "Tiros a puerta",
-       "prob": 0.647,
+       "prob": 0.6469,
        "cuota_justa": 1.55,
        "cuota_mercado": null,
        "riesgo": "Medio",
        "analisis": "Cottbus perdió 3 de sus últimos 5. Se esperan 10.1 tiros a puerta en total; la línea se cumple 65%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
        "peligro": "un partido trabado, con pocas llegadas",
        "factores": [
-        "Dresden va 11.º (16 pts, DG -4) y Cottbus 15.º (14 pts, DG -6).",
+        "Dresden va 13.º (16 pts, DG -4) y Cottbus 15.º (14 pts, DG -6).",
         "Racha reciente: Dresden PGEGE, Cottbus PEPPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 2.0–1.3.",
         "En esta competición pasa 58% de las veces; aquí el modelo da 65% (+7 pts).",
@@ -1244,11 +935,11 @@
        ]
       }
      ],
-     "n_selecciones": 4,
-     "prob_todas": 0.189,
+     "n_selecciones": 1,
+     "prob_todas": 0.6469,
      "riesgos": {
-      "Bajo": 1,
-      "Medio": 3,
+      "Bajo": 0,
+      "Medio": 1,
       "Alto": 0
      }
     },
@@ -1257,30 +948,6 @@
      "partidos": [
       {
        "id": "SP2-01",
-       "hora": "07:00",
-       "local": "Leganes",
-       "visitante": "Ceuta",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.642,
-       "cuota_justa": 1.56,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Ceuta es último (6 pts). Se esperan 9.1 tiros a puerta en total; la línea se cumple 64%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Leganes va 16.º (19 pts, DG -10) y Ceuta 22.º (6 pts, DG -25).",
-        "Racha reciente: Leganes PGGEP, Ceuta PPPPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.0.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 64% (+9 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "SP2-02",
        "hora": "09:15",
        "local": "Cadiz",
        "visitante": "Sabadell",
@@ -1304,7 +971,7 @@
        ]
       },
       {
-       "id": "SP2-03",
+       "id": "SP2-02",
        "hora": "11:30",
        "local": "Oviedo",
        "visitante": "Sociedad B",
@@ -1328,7 +995,7 @@
        ]
       },
       {
-       "id": "SP2-04",
+       "id": "SP2-03",
        "hora": "14:00",
        "local": "Las Palmas",
        "visitante": "Celta B",
@@ -1352,11 +1019,11 @@
        ]
       }
      ],
-     "n_selecciones": 4,
-     "prob_todas": 0.1662,
+     "n_selecciones": 3,
+     "prob_todas": 0.2589,
      "riesgos": {
       "Bajo": 0,
-      "Medio": 4,
+      "Medio": 3,
       "Alto": 0
      }
     },
@@ -1382,7 +1049,7 @@
        "factores": [
         "Rosario Central va 1.º del zona b (34 pts, DG +14) y River Plate 4.º (26 pts, DG +7).",
         "Racha reciente: Rosario Central GGGEG, River Plate PGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.2–1.1.",
+        "Goles esperados 1.1–1.1.",
         "En esta competición pasa 57% de las veces; aquí el modelo da 78% (+20 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
@@ -1401,78 +1068,6 @@
      "partidos": [
       {
        "id": "E1-01",
-       "hora": "06:30",
-       "local": "Preston",
-       "visitante": "Middlesbrough",
-       "jornada": "Jornada 21",
-       "solo_modelo": false,
-       "seleccion": "Gana Middlesbrough",
-       "etiqueta": "GANA MIDDLESBROUGH",
-       "grupo": "Resultado",
-       "prob": 0.6669,
-       "cuota_justa": 1.5,
-       "cuota_mercado": 1.44,
-       "riesgo": "Medio",
-       "analisis": "Preston es último (14 pts). Middlesbrough gana 67% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (19%).",
-       "peligro": "el empate (19%)",
-       "factores": [
-        "Preston va 24.º (14 pts, DG -14) y Middlesbrough 2.º (39 pts, DG +14).",
-        "Racha reciente: Preston EGEEP, Middlesbrough GGPEG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.2–1.9.",
-        "En esta competición pasa 30% de las veces; aquí el modelo da 67% (+37 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "E1-02",
-       "hora": "06:30",
-       "local": "QPR",
-       "visitante": "Watford",
-       "jornada": "Jornada 21",
-       "solo_modelo": false,
-       "seleccion": "Gana QPR",
-       "etiqueta": "GANA QPR",
-       "grupo": "Resultado",
-       "prob": 0.6325,
-       "cuota_justa": 1.58,
-       "cuota_mercado": 1.51,
-       "riesgo": "Medio",
-       "analisis": "Watford perdió 3 de sus últimos 5. QPR gana 63% de las veces según modelo y casas; se esperan 2.9 goles. Riesgo medio: lo que la tumba es el empate (21%).",
-       "peligro": "el empate (21%)",
-       "factores": [
-        "QPR va 10.º (29 pts, DG +5) y Watford 21.º (17 pts, DG -16).",
-        "Racha reciente: QPR GEEPP, Watford PPEPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.8–1.2.",
-        "En esta competición pasa 44% de las veces; aquí el modelo da 63% (+19 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "E1-03",
-       "hora": "06:30",
-       "local": "Stoke",
-       "visitante": "West Brom",
-       "jornada": "Jornada 21",
-       "solo_modelo": false,
-       "seleccion": "West Brom o empate",
-       "etiqueta": "WEST BROM O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.6638,
-       "cuota_justa": 1.51,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Stoke va 4.º y West Brom 3.º. Con el empate a favor, West Brom solo pierde 34% de las veces. Riesgo medio: lo que la tumba es una derrota de West Brom (34%).",
-       "peligro": "una derrota de West Brom (34%)",
-       "factores": [
-        "Stoke va 4.º (38 pts, DG +6) y West Brom 3.º (39 pts, DG +13).",
-        "Racha reciente: Stoke GGPGP, West Brom EGGGE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.2–1.3.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 66% (+10 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "E1-04",
        "hora": "09:00",
        "local": "Blackburn",
        "visitante": "Derby",
@@ -1497,7 +1092,7 @@
        ]
       },
       {
-       "id": "E1-05",
+       "id": "E1-02",
        "hora": "09:00",
        "local": "Cardiff",
        "visitante": "Southampton",
@@ -1506,8 +1101,8 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.6827,
-       "cuota_justa": 1.46,
+       "prob": 0.6821,
+       "cuota_justa": 1.47,
        "cuota_mercado": null,
        "riesgo": "Medio",
        "analisis": "Cardiff perdió 3 de sus últimos 5. Cardiff (1.6) y Southampton (1.9) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
@@ -1521,7 +1116,7 @@
        ]
       },
       {
-       "id": "E1-06",
+       "id": "E1-03",
        "hora": "09:00",
        "local": "Charlton",
        "visitante": "Swansea",
@@ -1545,7 +1140,7 @@
        ]
       },
       {
-       "id": "E1-07",
+       "id": "E1-04",
        "hora": "09:00",
        "local": "Portsmouth",
        "visitante": "Birmingham",
@@ -1569,7 +1164,7 @@
        ]
       },
       {
-       "id": "E1-08",
+       "id": "E1-05",
        "hora": "09:00",
        "local": "Sheffield United",
        "visitante": "Burnley",
@@ -1585,7 +1180,7 @@
        "analisis": "Sheffield United empató 4 de sus últimos 5; Burnley empató 3 de sus últimos 5. Con el empate a favor, Sheffield United solo pierde 23% de las veces. El empate es buen colchón.",
        "peligro": "una derrota de Sheffield United (23%)",
        "factores": [
-        "Sheffield United va 9.º (29 pts, DG +6) y Burnley 22.º (16 pts, DG -10).",
+        "Sheffield United va 10.º (29 pts, DG +6) y Burnley 22.º (16 pts, DG -10).",
         "Racha reciente: Sheffield United GEEEE, Burnley EPGEE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.2.",
         "En esta competición pasa 70% de las veces; aquí el modelo da 77% (+7 pts).",
@@ -1593,7 +1188,7 @@
        ]
       },
       {
-       "id": "E1-09",
+       "id": "E1-06",
        "hora": "09:00",
        "local": "West Ham",
        "visitante": "Bristol City",
@@ -1617,7 +1212,7 @@
        ]
       },
       {
-       "id": "E1-10",
+       "id": "E1-07",
        "hora": "09:00",
        "local": "Wolves",
        "visitante": "Millwall",
@@ -1630,10 +1225,10 @@
        "cuota_justa": 1.52,
        "cuota_mercado": 1.45,
        "riesgo": "Medio",
-       "analisis": "Wolves lidera la tabla (41 pts, +16 DG); Millwall perdió 3 de sus últimos 5. Wolves gana 66% de las veces según modelo y casas; se esperan 3.0 goles. Riesgo medio: lo que la tumba es el empate (20%).",
+       "analisis": "Wolves ganó 4 de sus últimos 5; Millwall perdió 3 de sus últimos 5. Wolves gana 66% de las veces según modelo y casas; se esperan 3.0 goles. Riesgo medio: lo que la tumba es el empate (20%).",
        "peligro": "el empate (20%)",
        "factores": [
-        "Wolves va 1.º (41 pts, DG +16) y Millwall 17.º (22 pts, DG -6).",
+        "Wolves va 2.º (41 pts, DG +16) y Millwall 17.º (22 pts, DG -6).",
         "Racha reciente: Wolves GGEGG, Millwall PPPGE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–1.0.",
         "En esta competición pasa 44% de las veces; aquí el modelo da 66% (+22 pts).",
@@ -1641,11 +1236,11 @@
        ]
       }
      ],
-     "n_selecciones": 10,
-     "prob_todas": 0.0187,
+     "n_selecciones": 7,
+     "prob_todas": 0.0667,
      "riesgos": {
       "Bajo": 2,
-      "Medio": 7,
+      "Medio": 4,
       "Alto": 1
      }
     },
@@ -1654,54 +1249,6 @@
      "partidos": [
       {
        "id": "E2-01",
-       "hora": "06:30",
-       "local": "Burton",
-       "visitante": "Reading",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Gana Reading",
-       "etiqueta": "GANA READING",
-       "grupo": "Resultado",
-       "prob": 0.5812,
-       "cuota_justa": 1.72,
-       "cuota_mercado": 1.64,
-       "riesgo": "Alto",
-       "analisis": "Burton perdió 3 de sus últimos 5; Reading perdió 4 de sus últimos 5. Reading gana 58% de las veces según modelo y casas; se esperan 2.9 goles. Selección frágil: la tumba el empate (23%).",
-       "peligro": "el empate (23%)",
-       "factores": [
-        "Burton va 15.º (21 pts, DG -5) y Reading 10.º (25 pts, DG +9).",
-        "Racha reciente: Burton PPPGE, Reading PPPGP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.5.",
-        "En esta competición pasa 31% de las veces; aquí el modelo da 58% (+27 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "E2-02",
-       "hora": "06:30",
-       "local": "Stevenage",
-       "visitante": "Stockport",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Stockport o empate",
-       "etiqueta": "STOCKPORT O EMPATE",
-       "grupo": "Doble oportunidad",
-       "prob": 0.7924,
-       "cuota_justa": 1.26,
-       "cuota_mercado": null,
-       "riesgo": "Bajo",
-       "analisis": "Stevenage empató 3 de sus últimos 5; Stockport lidera la tabla (35 pts, +18 DG). Con el empate a favor, Stockport solo pierde 21% de las veces. Muy por encima de lo típico en la competición (57%).",
-       "peligro": "una derrota de Stockport (21%)",
-       "factores": [
-        "Stevenage va 13.º (21 pts, DG +4) y Stockport 1.º (35 pts, DG +18).",
-        "Racha reciente: Stevenage EGEEP, Stockport GGGPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.3–1.4.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 79% (+23 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "E2-03",
        "hora": "09:00",
        "local": "Bradford",
        "visitante": "AFC Wimbledon",
@@ -1717,7 +1264,7 @@
        "analisis": "Bradford empató 3 de sus últimos 5. Bradford gana 66% de las veces según modelo y casas; se esperan 2.8 goles. Riesgo medio: lo que la tumba es el empate (21%).",
        "peligro": "el empate (21%)",
        "factores": [
-        "Bradford va 6.º (28 pts, DG +5) y AFC Wimbledon 17.º (20 pts, DG -12).",
+        "Bradford va 7.º (28 pts, DG +5) y AFC Wimbledon 17.º (20 pts, DG -12).",
         "Racha reciente: Bradford PEGEE, AFC Wimbledon PGPGE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.9–0.9.",
         "En esta competición pasa 43% de las veces; aquí el modelo da 66% (+23 pts).",
@@ -1725,51 +1272,99 @@
        ]
       },
       {
-       "id": "E2-04",
+       "id": "E2-02",
        "hora": "09:00",
-       "local": "Doncaster",
-       "visitante": "Bromley",
+       "local": "Oxford",
+       "visitante": "Blackpool",
        "jornada": "Jornada 18",
        "solo_modelo": false,
-       "seleccion": "Gana Doncaster",
-       "etiqueta": "GANA DONCASTER",
+       "seleccion": "Gana Oxford",
+       "etiqueta": "GANA OXFORD",
        "grupo": "Resultado",
-       "prob": 0.5838,
-       "cuota_justa": 1.71,
-       "cuota_mercado": 1.63,
-       "riesgo": "Alto",
-       "analisis": "Doncaster perdió 3 de sus últimos 5. Doncaster gana 58% de las veces según modelo y casas; partido de goles (se esperan 3.0). Selección frágil: la tumba el empate (22%).",
-       "peligro": "el empate (22%)",
+       "prob": 0.6199,
+       "cuota_justa": 1.61,
+       "cuota_mercado": 1.54,
+       "riesgo": "Medio",
+       "analisis": "Blackpool perdió 3 de sus últimos 5. Oxford gana 62% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (21%).",
+       "peligro": "el empate (21%)",
        "factores": [
-        "Doncaster va 20.º (16 pts, DG -8) y Bromley 23.º (14 pts, DG -22).",
-        "Racha reciente: Doncaster PPEPG, Bromley PGEPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.1–0.9.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 58% (+15 pts).",
+        "Oxford va 3.º (34 pts, DG +13) y Blackpool 21.º (14 pts, DG -8).",
+        "Racha reciente: Oxford GGEGE, Blackpool PPEEP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.1–1.0.",
+        "En esta competición pasa 43% de las veces; aquí el modelo da 62% (+19 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
+       ]
+      },
+      {
+       "id": "E2-03",
+       "hora": "09:00",
+       "local": "Notts County",
+       "visitante": "Plymouth",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Ambos marcan: sí",
+       "etiqueta": "AMBOS ANOTAN",
+       "grupo": "Ambos marcan",
+       "prob": 0.5657,
+       "cuota_justa": 1.77,
+       "cuota_mercado": null,
+       "riesgo": "Alto",
+       "analisis": "Notts County empató 3 de sus últimos 5; Plymouth empató 3 de sus últimos 5. Notts County (1.5) y Plymouth (1.3) tienen con qué anotar. Selección frágil: la tumba que uno de los dos no anote.",
+       "peligro": "que uno de los dos no anote",
+       "factores": [
+        "Notts County va 19.º (16 pts, DG -2) y Plymouth 11.º (25 pts, DG -3).",
+        "Racha reciente: Notts County EGPEE, Plymouth EPPEE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.5–1.3.",
+        "En esta competición pasa 52% de las veces; aquí el modelo da 57% (+4 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+       ]
+      },
+      {
+       "id": "E2-04",
+       "hora": "09:00",
+       "local": "Milton Keynes Dons",
+       "visitante": "Cambridge",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Más de 7.5 tiros a puerta",
+       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
+       "grupo": "Tiros a puerta",
+       "prob": 0.6022,
+       "cuota_justa": 1.66,
+       "cuota_mercado": null,
+       "riesgo": "Medio",
+       "analisis": "Milton Keynes Dons empató 3 de sus últimos 5. Se esperan 8.7 tiros a puerta en total; la línea se cumple 60%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
+       "peligro": "un partido trabado, con pocas llegadas",
+       "factores": [
+        "Milton Keynes Dons va 12.º (24 pts, DG +6) y Cambridge 9.º (27 pts, DG +1).",
+        "Racha reciente: Milton Keynes Dons GGEEE, Cambridge EPPGG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.7–1.1.",
+        "En esta competición pasa 53% de las veces; aquí el modelo da 60% (+7 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
       },
       {
        "id": "E2-05",
        "hora": "09:00",
-       "local": "Huddersfield",
-       "visitante": "Leyton Orient",
+       "local": "Peterboro",
+       "visitante": "Barnsley",
        "jornada": "Jornada 18",
        "solo_modelo": false,
-       "seleccion": "Gana Huddersfield",
-       "etiqueta": "GANA HUDDERSFIELD",
-       "grupo": "Resultado",
-       "prob": 0.6579,
-       "cuota_justa": 1.52,
-       "cuota_mercado": 1.45,
+       "seleccion": "Ambos marcan: sí",
+       "etiqueta": "AMBOS ANOTAN",
+       "grupo": "Ambos marcan",
+       "prob": 0.6513,
+       "cuota_justa": 1.54,
+       "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Leyton Orient ganó 4 de sus últimos 5. Huddersfield gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (20%).",
-       "peligro": "el empate (20%)",
+       "analisis": "Peterboro perdió 3 de sus últimos 5; Barnsley es último (10 pts). Peterboro (1.7) y Barnsley (1.5) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
+       "peligro": "que uno de los dos no anote",
        "factores": [
-        "Huddersfield va 2.º (35 pts, DG +17) y Leyton Orient 9.º (26 pts, DG +10).",
-        "Racha reciente: Huddersfield GEPGG, Leyton Orient PGGGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.0–1.2.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 66% (+22 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
+        "Peterboro va 22.º (14 pts, DG -12) y Barnsley 24.º (10 pts, DG -17).",
+        "Racha reciente: Peterboro PGPPE, Barnsley PPPPE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.7–1.5.",
+        "En esta competición pasa 52% de las veces; aquí el modelo da 65% (+13 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
       },
       {
@@ -1799,6 +1394,54 @@
       {
        "id": "E2-07",
        "hora": "09:00",
+       "local": "Huddersfield",
+       "visitante": "Leyton Orient",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Gana Huddersfield",
+       "etiqueta": "GANA HUDDERSFIELD",
+       "grupo": "Resultado",
+       "prob": 0.6579,
+       "cuota_justa": 1.52,
+       "cuota_mercado": 1.45,
+       "riesgo": "Medio",
+       "analisis": "Leyton Orient ganó 4 de sus últimos 5. Huddersfield gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (20%).",
+       "peligro": "el empate (20%)",
+       "factores": [
+        "Huddersfield va 2.º (35 pts, DG +17) y Leyton Orient 10.º (26 pts, DG +10).",
+        "Racha reciente: Huddersfield GEPGG, Leyton Orient PGGGG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.0–1.2.",
+        "En esta competición pasa 43% de las veces; aquí el modelo da 66% (+22 pts).",
+        "Con cuotas: 90% mercado, 10% modelo."
+       ]
+      },
+      {
+       "id": "E2-08",
+       "hora": "09:00",
+       "local": "Doncaster",
+       "visitante": "Bromley",
+       "jornada": "Jornada 18",
+       "solo_modelo": false,
+       "seleccion": "Gana Doncaster",
+       "etiqueta": "GANA DONCASTER",
+       "grupo": "Resultado",
+       "prob": 0.5838,
+       "cuota_justa": 1.71,
+       "cuota_mercado": 1.63,
+       "riesgo": "Alto",
+       "analisis": "Doncaster perdió 3 de sus últimos 5. Doncaster gana 58% de las veces según modelo y casas; partido de goles (se esperan 3.0). Selección frágil: la tumba el empate (22%).",
+       "peligro": "el empate (22%)",
+       "factores": [
+        "Doncaster va 20.º (16 pts, DG -8) y Bromley 23.º (14 pts, DG -22).",
+        "Racha reciente: Doncaster PPEPG, Bromley PGEPE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.1–0.9.",
+        "En esta competición pasa 43% de las veces; aquí el modelo da 58% (+15 pts).",
+        "Con cuotas: 90% mercado, 10% modelo."
+       ]
+      },
+      {
+       "id": "E2-09",
+       "hora": "09:00",
        "local": "Mansfield",
        "visitante": "Wycombe",
        "jornada": "Jornada 18",
@@ -1806,8 +1449,8 @@
        "seleccion": "Ambos marcan: sí",
        "etiqueta": "AMBOS ANOTAN",
        "grupo": "Ambos marcan",
-       "prob": 0.6004,
-       "cuota_justa": 1.67,
+       "prob": 0.6007,
+       "cuota_justa": 1.66,
        "cuota_mercado": null,
        "riesgo": "Medio",
        "analisis": "Mansfield perdió 3 de sus últimos 5; Wycombe empató 3 de sus últimos 5. Mansfield (1.5) y Wycombe (1.4) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
@@ -1819,110 +1462,14 @@
         "En esta competición pasa 52% de las veces; aquí el modelo da 60% (+8 pts).",
         "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
        ]
-      },
-      {
-       "id": "E2-08",
-       "hora": "09:00",
-       "local": "Milton Keynes Dons",
-       "visitante": "Cambridge",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6023,
-       "cuota_justa": 1.66,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Milton Keynes Dons empató 3 de sus últimos 5. Se esperan 8.7 tiros a puerta en total; la línea se cumple 60%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Milton Keynes Dons va 12.º (24 pts, DG +6) y Cambridge 8.º (27 pts, DG +1).",
-        "Racha reciente: Milton Keynes Dons GGEEE, Cambridge EPPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.1.",
-        "En esta competición pasa 53% de las veces; aquí el modelo da 60% (+7 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "E2-09",
-       "hora": "09:00",
-       "local": "Notts County",
-       "visitante": "Plymouth",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Ambos marcan: sí",
-       "etiqueta": "AMBOS ANOTAN",
-       "grupo": "Ambos marcan",
-       "prob": 0.5654,
-       "cuota_justa": 1.77,
-       "cuota_mercado": null,
-       "riesgo": "Alto",
-       "analisis": "Notts County empató 3 de sus últimos 5; Plymouth empató 3 de sus últimos 5. Notts County (1.5) y Plymouth (1.3) tienen con qué anotar. Selección frágil: la tumba que uno de los dos no anote.",
-       "peligro": "que uno de los dos no anote",
-       "factores": [
-        "Notts County va 19.º (16 pts, DG -2) y Plymouth 11.º (25 pts, DG -3).",
-        "Racha reciente: Notts County EGPEE, Plymouth EPPEE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.3.",
-        "En esta competición pasa 52% de las veces; aquí el modelo da 57% (+4 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "E2-10",
-       "hora": "09:00",
-       "local": "Oxford",
-       "visitante": "Blackpool",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Gana Oxford",
-       "etiqueta": "GANA OXFORD",
-       "grupo": "Resultado",
-       "prob": 0.6199,
-       "cuota_justa": 1.61,
-       "cuota_mercado": 1.54,
-       "riesgo": "Medio",
-       "analisis": "Blackpool perdió 3 de sus últimos 5. Oxford gana 62% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (21%).",
-       "peligro": "el empate (21%)",
-       "factores": [
-        "Oxford va 3.º (34 pts, DG +13) y Blackpool 21.º (14 pts, DG -8).",
-        "Racha reciente: Oxford GGEGE, Blackpool PPEEP (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 2.1–1.0.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 62% (+19 pts).",
-        "Con cuotas: 90% mercado, 10% modelo."
-       ]
-      },
-      {
-       "id": "E2-11",
-       "hora": "09:00",
-       "local": "Peterboro",
-       "visitante": "Barnsley",
-       "jornada": "Jornada 18",
-       "solo_modelo": false,
-       "seleccion": "Ambos marcan: sí",
-       "etiqueta": "AMBOS ANOTAN",
-       "grupo": "Ambos marcan",
-       "prob": 0.651,
-       "cuota_justa": 1.54,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Peterboro perdió 3 de sus últimos 5; Barnsley es último (10 pts). Peterboro (1.7) y Barnsley (1.5) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
-       "peligro": "que uno de los dos no anote",
-       "factores": [
-        "Peterboro va 22.º (14 pts, DG -12) y Barnsley 24.º (10 pts, DG -17).",
-        "Racha reciente: Peterboro PGPPE, Barnsley PPPPE (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.5.",
-        "En esta competición pasa 52% de las veces; aquí el modelo da 65% (+13 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
       }
      ],
-     "n_selecciones": 11,
-     "prob_todas": 0.0063,
+     "n_selecciones": 9,
+     "prob_todas": 0.0138,
      "riesgos": {
-      "Bajo": 1,
+      "Bajo": 0,
       "Medio": 7,
-      "Alto": 3
+      "Alto": 2
      }
     },
     {
@@ -1930,54 +1477,6 @@
      "partidos": [
       {
        "id": "E3-01",
-       "hora": "06:30",
-       "local": "Chesterfield",
-       "visitante": "Grimsby",
-       "jornada": "Jornada 19",
-       "solo_modelo": false,
-       "seleccion": "Ambos marcan: sí",
-       "etiqueta": "AMBOS ANOTAN",
-       "grupo": "Ambos marcan",
-       "prob": 0.602,
-       "cuota_justa": 1.66,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Chesterfield ganó 4 de sus últimos 5; Grimsby ganó 4 de sus últimos 5. Chesterfield (1.7) y Grimsby (1.3) tienen con qué anotar. Riesgo medio: lo que la tumba es que uno de los dos no anote.",
-       "peligro": "que uno de los dos no anote",
-       "factores": [
-        "Chesterfield va 3.º (31 pts, DG +11) y Grimsby 4.º (30 pts, DG +11).",
-        "Racha reciente: Chesterfield PGGGG, Grimsby GGEGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.7–1.3.",
-        "En esta competición pasa 54% de las veces; aquí el modelo da 60% (+6 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "E3-02",
-       "hora": "06:30",
-       "local": "Tranmere",
-       "visitante": "York",
-       "jornada": "Jornada 19",
-       "solo_modelo": false,
-       "seleccion": "Más de 7.5 tiros a puerta",
-       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6171,
-       "cuota_justa": 1.62,
-       "cuota_mercado": null,
-       "riesgo": "Medio",
-       "analisis": "Tranmere ganó 4 de sus últimos 5. Se esperan 8.8 tiros a puerta en total; la línea se cumple 62%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
-       "factores": [
-        "Tranmere va 5.º (28 pts, DG +5) y York 7.º (27 pts, DG +6).",
-        "Racha reciente: Tranmere GPGGG, York PGEPG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.5–1.5.",
-        "En esta competición pasa 55% de las veces; aquí el modelo da 62% (+7 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
-       ]
-      },
-      {
-       "id": "E3-03",
        "hora": "09:00",
        "local": "Barnet",
        "visitante": "Northampton",
@@ -1990,18 +1489,18 @@
        "cuota_justa": 1.76,
        "cuota_mercado": 1.67,
        "riesgo": "Alto",
-       "analisis": "Barnet lidera la tabla (33 pts, +13 DG). Barnet gana 57% de las veces según modelo y casas; se esperan 2.7 goles. Selección frágil: la tumba el empate (24%).",
+       "analisis": "Barnet va 2.º y Northampton 19.º. Barnet gana 57% de las veces según modelo y casas; se esperan 2.7 goles. Selección frágil: la tumba el empate (24%).",
        "peligro": "el empate (24%)",
        "factores": [
-        "Barnet va 1.º (33 pts, DG +13) y Northampton 19.º (19 pts, DG -4).",
+        "Barnet va 2.º (33 pts, DG +13) y Northampton 19.º (19 pts, DG -4).",
         "Racha reciente: Barnet EGEPG, Northampton EGEPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.1.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 57% (+13 pts).",
+        "En esta competición pasa 44% de las veces; aquí el modelo da 57% (+13 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "E3-04",
+       "id": "E3-02",
        "hora": "09:00",
        "local": "Bristol Rvs",
        "visitante": "Accrington",
@@ -2025,7 +1524,7 @@
        ]
       },
       {
-       "id": "E3-05",
+       "id": "E3-03",
        "hora": "09:00",
        "local": "Cheltenham",
        "visitante": "Crewe",
@@ -2044,12 +1543,12 @@
         "Cheltenham va 13.º (24 pts, DG -5) y Crewe 9.º (27 pts, DG +1).",
         "Racha reciente: Cheltenham PPPGP, Crewe EEEPG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.4–1.5.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 62% (+5 pts).",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 62% (+6 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "E3-06",
+       "id": "E3-04",
        "hora": "09:00",
        "local": "Crawley Town",
        "visitante": "Newport County",
@@ -2068,12 +1567,12 @@
         "Crawley Town va 22.º (17 pts, DG -8) y Newport County 14.º (23 pts, DG +4).",
         "Racha reciente: Crawley Town GEEPG, Newport County GEGPE (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.6–1.2.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 68% (+12 pts).",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 68% (+12 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "E3-07",
+       "id": "E3-05",
        "hora": "09:00",
        "local": "Exeter",
        "visitante": "Rochdale",
@@ -2097,7 +1596,7 @@
        ]
       },
       {
-       "id": "E3-08",
+       "id": "E3-06",
        "hora": "09:00",
        "local": "Fleetwood Town",
        "visitante": "Swindon",
@@ -2116,12 +1615,12 @@
         "Fleetwood Town va 12.º (24 pts, DG +1) y Swindon 20.º (19 pts, DG -10).",
         "Racha reciente: Fleetwood Town GGPEG, Swindon GPPPP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.2.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 57% (+13 pts).",
+        "En esta competición pasa 44% de las veces; aquí el modelo da 57% (+13 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "E3-09",
+       "id": "E3-07",
        "hora": "09:00",
        "local": "Oldham",
        "visitante": "Gillingham",
@@ -2145,7 +1644,7 @@
        ]
       },
       {
-       "id": "E3-10",
+       "id": "E3-08",
        "hora": "09:00",
        "local": "Rotherham",
        "visitante": "Walsall",
@@ -2164,12 +1663,12 @@
         "Rotherham va 24.º (16 pts, DG -5) y Walsall 6.º (27 pts, DG +10).",
         "Racha reciente: Rotherham EPEGP, Walsall GEGEP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.5–1.4.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 63% (+6 pts).",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 63% (+6 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "E3-11",
+       "id": "E3-09",
        "hora": "09:00",
        "local": "Salford",
        "visitante": "Colchester",
@@ -2185,15 +1684,15 @@
        "analisis": "Colchester perdió 3 de sus últimos 5. Salford gana 58% de las veces según modelo y casas; se esperan 2.9 goles. Selección frágil: la tumba el empate (23%).",
        "peligro": "el empate (23%)",
        "factores": [
-        "Salford va 2.º (33 pts, DG +8) y Colchester 21.º (18 pts, DG -6).",
+        "Salford va 3.º (33 pts, DG +8) y Colchester 21.º (18 pts, DG -6).",
         "Racha reciente: Salford GEEPP, Colchester PGPGP (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.7–1.2.",
-        "En esta competición pasa 43% de las veces; aquí el modelo da 58% (+14 pts).",
+        "En esta competición pasa 44% de las veces; aquí el modelo da 58% (+14 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       },
       {
-       "id": "E3-12",
+       "id": "E3-10",
        "hora": "09:00",
        "local": "Shrewsbury",
        "visitante": "Port Vale",
@@ -2212,16 +1711,16 @@
         "Shrewsbury va 17.º (21 pts, DG -12) y Port Vale 10.º (25 pts, DG +1).",
         "Racha reciente: Shrewsbury PGPPP, Port Vale GPEGG (G gana, E empata, P pierde; la más reciente al final).",
         "Goles esperados 1.1–1.4.",
-        "En esta competición pasa 57% de las veces; aquí el modelo da 66% (+10 pts).",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 66% (+10 pts).",
         "Con cuotas: 90% mercado, 10% modelo."
        ]
       }
      ],
-     "n_selecciones": 12,
-     "prob_todas": 0.0054,
+     "n_selecciones": 10,
+     "prob_todas": 0.0145,
      "riesgos": {
       "Bajo": 3,
-      "Medio": 6,
+      "Medio": 4,
       "Alto": 3
      }
     },
