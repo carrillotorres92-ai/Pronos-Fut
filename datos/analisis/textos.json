@@ -5135,7 +5135,7 @@
  "Napoli|AC Milan|2026-12-13": {
   "tag": "Napoli recibe a un Milan con la enfermería llena",
   "ctx": "Napoli juega en el Maradona. Milan llega con Gonçalo Ramos como referencia en ataque.",
-  "bajas": "Napoli: Buongiorno, Meret, Vergara y Neres (lesión). Milan: Rabiot (resto de la temporada), Saelemaekers, Gabbia, Chukwueze y Loftus-Cheek (lesión); Gila difícilmente llega.",
+  "bajas": "Napoli: Meret, Neres, Buongiorno y Vergara fuera según varios medios; Lobotka y Alisson Santos podrían volver. Milan: Saelemaekers, Gabbia, Chukwueze y Loftus-Cheek; Rabiot y Gila en duda.",
   "lectura": "El modelo da 42% al Napoli, 28% al empate y 30% al Milan. Espera 1.6 goles del local y 1.2 de la visita.",
   "riesgo": "Las fuentes no coinciden en el sistema del Napoli y la defensa del Milan está muy tocada.",
   "rot": "baja: partido grande, los dos técnicos irán con lo mejor que tienen.",
@@ -5143,7 +5143,8 @@
   "local": "Napoli",
   "visitante": "AC Milan",
   "fecha": "2026-12-13",
-  "escrito": "11 dic 2026"
+  "escrito": "13 dic 2026",
+  "nov": "Fantacalcio y Goal coinciden en Milinkovic-Savic en la portería del Napoli y en Maignan en la del Milan."
  },
  "Hoffenheim|Bayern Múnich|2026-12-13": {
   "tag": "Bayern sin sus tres capitanes ni Olise en Sinsheim",
@@ -5161,7 +5162,7 @@
  "Real Madrid|Osasuna|2026-12-13": {
   "tag": "Real Madrid recibe a Osasuna sin Tchouaméni",
   "ctx": "El Madrid juega en el Bernabéu en la jornada 16. Vinicius volvería al once.",
-  "bajas": "Real Madrid: Tchouaméni (sanción). Osasuna: sin bajas relevantes reportadas en las fuentes consultadas.",
+  "bajas": "Real Madrid: Tchouaméni (sanción), Rodrygo (rodilla, hasta enero) y Asencio. Osasuna: Bretones (sóleo), Aitor Fernández (gemelo) y Moi Gómez (muscular).",
   "lectura": "El modelo da 86% al Real Madrid, 9% al empate y 5% a Osasuna. Espera 2.8 goles del local y 0.9 de la visita.",
   "riesgo": "No hay lista oficial de convocados todavía.",
   "rot": "baja: solo se reporta la sanción de Tchouaméni.",
@@ -5169,7 +5170,8 @@
   "local": "Real Madrid",
   "visitante": "Osasuna",
   "fecha": "2026-12-13",
-  "escrito": "11 dic 2026"
+  "escrito": "13 dic 2026",
+  "nov": "Osasuna citó a 23 jugadores; Rockson es la novedad de la lista."
  },
  "Arsenal|Bournemouth|2026-12-13": {
   "tag": "Arsenal sigue sin Saka; Zubimendi vuelve",
@@ -5417,5 +5419,124 @@
   "visitante": "Sporting de Braga",
   "fecha": "2026-12-14",
   "escrito": "12 dic 2026"
+ },
+ "Fenerbahce|Trabzonspor|2026-12-13": {
+  "tag": "Fenerbahçe recibe a Trabzonspor sin Lukaku ni Asensio",
+  "ctx": "Clásico turco en Estambul. Fenerbahçe juega sin su técnico en la banca, Emre Belözoğlu, que cumple sanción. Lo dirige el auxiliar İlker Püren.",
+  "bajas": "Fenerbahçe: Lukaku (molestias), Asensio y Oosterwolde (lesión). Trabzonspor: Okay Yokuşlu, Franculino y Batagov (lesión); Salah y Aral Şimşir en duda.",
+  "lectura": "El modelo da 54% a Fenerbahçe, 22% al empate y 24% a Trabzonspor. Espera 2.1 goles locales contra 1.2 visitantes.",
+  "riesgo": "Las bajas de ataque de Fenerbahçe pueden bajar su producción. Skriniar, Semedo y Fabinho están al límite de tarjetas.",
+  "rot": "media: Fenerbahçe pierde a tres titulares de ataque y defensa.",
+  "nov": "Lukaku quedó fuera de la lista por dolores, según Fotomaç.",
+  "liga": "Superliga de Turquía",
+  "local": "Fenerbahce",
+  "visitante": "Trabzonspor",
+  "fecha": "2026-12-13",
+  "escrito": "13 dic 2026"
+ },
+ "Rennes|Monaco|2026-12-13": {
+  "tag": "Rennes sin su portero titular ante un Monaco en transición",
+  "ctx": "Rennes recibe a Monaco en la jornada 14. Monaco llega con técnico interino, Sébastien Tambouret, y se espera la llegada de Walid Regragui.",
+  "bajas": "Rennes: Samba (cadera), Camara (tobillo), Merlin (muscular) y Do Marcolino. Monaco: Golovin (pantorrilla) y Brunner (muscular).",
+  "lectura": "El modelo da 40% a Rennes, 26% al empate y 34% a Monaco. Es uno de los partidos más parejos del día.",
+  "riesgo": "Kilian Belazzoug sustituye a Samba en la portería. El cambio de técnico en Monaco añade incertidumbre.",
+  "rot": "media: Rennes cambia de portero y pierde dos titulares.",
+  "liga": "Ligue 1",
+  "local": "Rennes",
+  "visitante": "Monaco",
+  "fecha": "2026-12-13",
+  "escrito": "13 dic 2026"
+ },
+ "Parma|Fiorentina|2026-12-13": {
+  "tag": "Fiorentina favorita en el Tardini ante un Parma con bajas",
+  "ctx": "Parma de Gilardino recibe a la Fiorentina de Vanoli en la jornada 15. Parma jugaría con 3-5-2 y Fiorentina con 4-3-3 y Pellegrino en punta.",
+  "bajas": "Parma: Fabbian (sanción), Britschgi y Diego Carlos (molestia muscular). Fiorentina: Pongračić, Valdepeñas y Parisi; Viery en duda.",
+  "lectura": "El modelo da 62% a la Fiorentina, 22% al empate y 16% al Parma.",
+  "riesgo": "Las alineaciones se confirman una hora antes. Atta podría entrar en lugar de un extremo.",
+  "rot": "baja: bajas puntuales en ambos lados.",
+  "liga": "Serie A",
+  "local": "Parma",
+  "visitante": "Fiorentina",
+  "fecha": "2026-12-13",
+  "escrito": "13 dic 2026"
+ },
+ "PAOK|Panathinaikos|2026-12-13": {
+  "tag": "PAOK recibe a Panathinaikos con la enfermería llena",
+  "ctx": "Clásico griego en Toumba por la jornada 14. PAOK recupera a Santamaria, Taylor y Edientaye.",
+  "bajas": "PAOK: Kenny, Despodov, Jakic, Pelkas, Taha Ali, Pavlenka, Meite, Chalov, Sarris y Taison siguen en la lista de lesionados. Panathinaikos: sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 33% a PAOK, 27% al empate y 40% a Panathinaikos.",
+  "riesgo": "No está claro cuántos lesionados de PAOK eran titulares. Partido de alta tensión.",
+  "rot": "media: PAOK con muchas ausencias.",
+  "liga": "Superliga de Grecia",
+  "local": "PAOK",
+  "visitante": "Panathinaikos",
+  "fecha": "2026-12-13",
+  "escrito": "13 dic 2026"
+ },
+ "Porto|Estrela|2026-12-13": {
+  "tag": "Porto vuelve a casa tras el empate en Azores",
+  "ctx": "Porto recibe a Estrela da Amadora en la jornada 14. Farioli recupera a Smalling para la lista y deja fuera a Prpic por decisión técnica.",
+  "bajas": "Porto: Santiago Giménez (tobillo, hasta enero) y Vasco Sousa (lesión). Estrela: Scholze (lesión); Encada, Marcus y Arevalo en duda.",
+  "lectura": "El modelo da 84% a Porto, 11% al empate y 5% a Estrela. Espera 2.5 goles del local.",
+  "riesgo": "Sin Giménez, Porto pierde una referencia en ataque.",
+  "rot": "baja: Porto mantiene casi todo su once.",
+  "liga": "Primeira Liga",
+  "local": "Porto",
+  "visitante": "Estrela",
+  "fecha": "2026-12-13",
+  "escrito": "13 dic 2026"
+ },
+ "Chivas|Cruz Azul|2026-12-13": {
+  "tag": "Final de vuelta en el Akron con Chivas mermado",
+  "ctx": "Chivas recibe a Cruz Azul en la vuelta de la final del Apertura 2026. Milito esperará al último momento para confirmar su once.",
+  "bajas": "Chivas: Govea (expulsado en la ida), Camberos (protocolo por conmoción), Ledezma y Bryan González (molestias musculares); Tapias no convocado por precaución. Cruz Azul: Levy, Amaury Morales y Cristian Jiménez (lesiones largas).",
+  "lectura": "El modelo da 43% a Chivas, 29% al empate y 28% a Cruz Azul en los 90 minutos.",
+  "riesgo": "Partido de eliminación con el marcador de la ida en juego. Las bajas de Chivas cambian su medio campo.",
+  "rot": "media: Chivas pierde a cuatro jugadores del plantel habitual.",
+  "nov": "Camberos fue al hospital tras el golpe en la ida; el club reportó que está estable.",
+  "liga": "Liga MX",
+  "local": "Chivas",
+  "visitante": "Cruz Azul",
+  "fecha": "2026-12-13",
+  "escrito": "13 dic 2026"
+ },
+ "Gaziantep|Besiktas|2026-12-14": {
+  "tag": "Beşiktaş visita Gaziantep sin Trossard",
+  "ctx": "Beşiktaş juega en Gaziantep el lunes. La lista oficial deja fuera a Trossard, Ndidi, Agbadou y Taylan Bulut.",
+  "bajas": "Beşiktaş: Trossard (sanción), Ndidi y Agbadou (lesión); Vlahovic y Murillo viajan en tratamiento. Gaziantep: Bavuk y Tobiasz (lesión).",
+  "lectura": "El modelo da 64% a Beşiktaş, 20% al empate y 16% a Gaziantep.",
+  "riesgo": "Si Vlahovic no está al cien, el ataque visitante pierde fuerza.",
+  "rot": "media: Beşiktaş sin tres titulares.",
+  "liga": "Superliga de Turquía",
+  "local": "Gaziantep",
+  "visitante": "Besiktas",
+  "fecha": "2026-12-14",
+  "escrito": "13 dic 2026"
+ },
+ "Espanyol|Celta de Vigo|2026-12-14": {
+  "tag": "Celta visita Cornellà sin Aspas",
+  "ctx": "Espanyol recibe al Celta el lunes. Es el último desplazamiento del año para el equipo de Giráldez.",
+  "bajas": "Espanyol: El Hilali (sanción), Kike García (bíceps femoral), Moscardo y Calatrava (lesiones largas). Celta: Aspas, Álvaro Núñez y Cáceres (lesión); vuelve Miguel Román.",
+  "lectura": "El modelo da 37% al Espanyol, 30% al empate y 34% al Celta. Es de los partidos más igualados de la jornada.",
+  "riesgo": "Mucho equilibrio y pocos goles esperados, 2.5 en total.",
+  "rot": "baja: bajas puntuales en ambos lados.",
+  "liga": "LaLiga",
+  "local": "Espanyol",
+  "visitante": "Celta de Vigo",
+  "fecha": "2026-12-14",
+  "escrito": "13 dic 2026"
+ },
+ "Manchester City|Bradford|2026-12-15": {
+  "tag": "City recibe a Bradford en cuartos con rotaciones",
+  "ctx": "Cuartos de final de la Carabao Cup en el Etihad. Maresca anticipó cambios, aunque no masivos. Bradford juega antes un partido de League One.",
+  "bajas": "Manchester City: Kovacic (talón). Bradford: sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 89% al City, 7% al empate y 4% a Bradford. Espera 3.3 goles del local.",
+  "riesgo": "Las rotaciones pueden bajar el nivel del City. Es partido de eliminación directa.",
+  "rot": "media: Maresca dijo que habrá cambios.",
+  "liga": "Carabao Cup",
+  "local": "Manchester City",
+  "visitante": "Bradford",
+  "fecha": "2026-12-15",
+  "escrito": "13 dic 2026"
  }
 }

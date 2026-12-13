@@ -1,73 +1,63 @@
 {
  "general": [
   [
-   "Fin de semana con muchas bajas",
-   "En las grandes ligas casi todos los favoritos llegan con ausencias. Atlético, Inter y Juventus pierden a titulares importantes."
+   "Domingo de clásicos",
+   "Fenerbahçe contra Trabzonspor, PAOK contra Panathinaikos y Napoli contra Milan concentran la jornada europea."
   ],
   [
-   "Derbis en París y Riad",
-   "El PSG recibe al Paris FC y Al Nassr juega el derbi ante Al Shabab. Los dos locales son favoritos."
+   "Final en Guadalajara",
+   "Chivas y Cruz Azul definen el Apertura 2026 en el Akron. Chivas llega con cuatro bajas."
   ],
   [
-   "Los dos últimos de la Premier",
-   "Crystal Palace y Manchester United se miden el domingo. El modelo da 45% al United."
+   "Porteros suplentes",
+   "Rennes juega sin Samba. Los cambios en la portería suelen pesar en partidos parejos."
   ],
   [
-   "Defensas tocadas en Alemania",
-   "Frankfurt sin Koch y Leverkusen sin Andrich ni Medina. Se esperan partidos abiertos."
+   "Copas entre semana",
+   "Martes y miércoles hay Copa del Rey, Copa Italia y Carabao Cup. Se esperan rotaciones en los favoritos."
   ]
  ],
  "ligas": {
   "LaLiga": [
    [
-    "Atlético sin Julián Álvarez",
-    "Simeone confirmó la baja; el modelo mantiene 74% para el local."
+    "Madrid sin Tchouaméni",
+    "El mediocampista cumple sanción ante Osasuna. El modelo da 86% al Madrid."
    ],
    [
-    "Betis mermado",
-    "Cinco bajas en el Betis, que aun así tiene 68% ante el Racing."
-   ]
-  ],
-  "Premier League": [
-   [
-    "Brighton sin Dunk",
-    "El capitán no llega ante el Everton, que recupera a Tarkowski."
-   ],
-   [
-    "Duelo de colistas",
-    "Palace y United llegan con varias bajas a Selhurst Park."
+    "Celta sin Aspas",
+    "El Celta viaja a Cornellà sin su capitán, Núñez ni Cáceres."
    ]
   ],
   "Serie A": [
    [
-    "Inter y Juventus con bajas",
-    "Inter sin Bastoni ni Calhanoglu; Juventus sin Yildiz ni Locatelli."
+    "Napoli contra Milan",
+    "Duelo con muchas bajas en los dos equipos. El modelo da 42% al Napoli."
    ],
    [
-    "Atalanta cambia de portero",
-    "Sin Carnesecchi, juega Sportiello ante el Genoa."
+    "Fiorentina favorita",
+    "El modelo da 62% a la Fiorentina en Parma."
    ]
   ],
-  "Bundesliga": [
+  "Liga MX": [
    [
-    "Frankfurt sin capitán",
-    "Koch se pierde la visita a Gladbach."
+    "Final de vuelta",
+    "Chivas sin Govea ni Camberos. El modelo da 43% a Chivas en los 90 minutos."
    ],
    [
-    "Leverkusen recortado",
-    "Sin Andrich y con Medina sancionado en Bremen."
+    "Cruz Azul completo",
+    "Huiqui no reporta bajas nuevas, solo las lesiones largas."
    ]
   ],
-  "Ligue 1": [
+  "Superliga de Turquía": [
    [
-    "Derbi parisino",
-    "El PSG pierde a Mayulu pero recupera a Fabián Ruiz."
+    "Fenerbahçe sin Lukaku",
+    "El delantero quedó fuera de la lista por dolores."
    ],
    [
-    "Olympico desigual en bajas",
-    "El Lyon tiene ocho ausencias ante el Marsella."
+    "Beşiktaş sin Trossard",
+    "Cumple sanción en Gaziantep el lunes."
    ]
   ]
  },
- "escrito": "2026-12-12"
+ "escrito": "2026-12-13"
 }

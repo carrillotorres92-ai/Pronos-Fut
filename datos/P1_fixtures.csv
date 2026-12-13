@@ -1,7 +1,4 @@
 date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
-2026-12-12,Estoril,Santa Clara,,,,P1,2.79,3.19,2.45,2.79,3.19,2.45,2.02,1.73,2.02,1.73,,,,,,,,,,,,,,09:30
-2026-12-12,Maritimo,Rio Ave,,,,P1,2.06,3.32,3.43,2.06,3.32,3.43,1.97,1.76,1.97,1.76,,,,,,,,,,,,,,12:00
-2026-12-12,Gil Vicente,Sp Lisbon,,,,P1,4.62,3.91,1.66,4.62,3.91,1.66,1.74,2.01,1.74,2.01,,,,,,,,,,,,,,14:30
 2026-12-13,Casa Pia,Nacional,,,,P1,2.23,3.14,3.21,2.23,3.14,3.21,2.16,1.64,2.16,1.64,,,,,,,,,,,,,,09:30
 2026-12-13,Moreirense,Famalicao,,,,P1,3.28,3.09,2.22,3.28,3.09,2.22,2.22,1.6,2.22,1.6,,,,,,,,,,,,,,09:30
 2026-12-13,Guimaraes,Alverca,,,,P1,1.93,3.43,3.71,1.93,3.43,3.71,1.92,1.81,1.92,1.81,,,,,,,,,,,,,,12:00
@@ -16,3 +13,4 @@ date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_
 2026-12-21,Famalicao,Porto,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:45
 2026-12-22,Sp Braga,Academico Viseu,,,,,,,,,,,,,,,,,,,,,,,,,,,,12:45
 2026-12-22,Sp Lisbon,Estoril,,,,,,,,,,,,,,,,,,,,,,,,,,,,14:45
+2026-12-27,Santa Clara,Estrela,,,,,,,,,,,,,,,,,,,,,,,,,,,,09:30
