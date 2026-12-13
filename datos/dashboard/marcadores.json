@@ -39,757 +39,901 @@
   "partido": "SP1-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1302
+  "prob": 0.1354
  },
  {
   "partido": "SP1-01",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.0954
+  "prob": 0.0985
  },
  {
   "partido": "SP1-01",
   "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0874
+  "marcador": "1-0",
+  "prob": 0.0944
  },
  {
   "partido": "SP1-01",
   "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0817
+  "marcador": "0-0",
+  "prob": 0.0899
  },
  {
   "partido": "SP1-01",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0783
+  "marcador": "1-2",
+  "prob": 0.0815
  },
  {
   "partido": "SP1-01",
   "orden": 6,
   "marcador": "2-1",
-  "prob": 0.0756
+  "prob": 0.0784
  },
  {
   "partido": "SP1-02",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.118
+  "prob": 0.1028
  },
  {
   "partido": "SP1-02",
   "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1025
+  "marcador": "2-1",
+  "prob": 0.0963
  },
  {
   "partido": "SP1-02",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0977
+  "marcador": "2-0",
+  "prob": 0.0753
  },
  {
   "partido": "SP1-02",
   "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.094
+  "marcador": "1-0",
+  "prob": 0.0711
  },
  {
   "partido": "SP1-02",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0678
+  "marcador": "3-1",
+  "prob": 0.0634
  },
  {
   "partido": "SP1-02",
   "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.059
+  "marcador": "1-2",
+  "prob": 0.0624
  },
  {
   "partido": "SP1-03",
   "orden": 1,
-  "marcador": "2-0",
-  "prob": 0.0948
+  "marcador": "1-1",
+  "prob": 0.1217
  },
  {
   "partido": "SP1-03",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0909
+ },
+ {
+  "partido": "SP1-03",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.0824
+ },
+ {
+  "partido": "SP1-03",
+  "orden": 4,
+  "marcador": "2-1",
+  "prob": 0.0753
+ },
+ {
+  "partido": "SP1-03",
+  "orden": 5,
+  "marcador": "0-2",
+  "prob": 0.0697
+ },
+ {
+  "partido": "SP1-03",
+  "orden": 6,
+  "marcador": "1-0",
+  "prob": 0.0672
+ },
+ {
+  "partido": "SP1-04",
+  "orden": 1,
+  "marcador": "3-1",
+  "prob": 0.0812
+ },
+ {
+  "partido": "SP1-04",
   "orden": 2,
   "marcador": "3-0",
-  "prob": 0.0881
+  "prob": 0.0746
  },
  {
-  "partido": "SP1-03",
+  "partido": "SP1-04",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0877
- },
- {
-  "partido": "SP1-03",
-  "orden": 4,
-  "marcador": "3-1",
-  "prob": 0.0816
- },
- {
-  "partido": "SP1-03",
-  "orden": 5,
-  "marcador": "1-1",
-  "prob": 0.066
- },
- {
-  "partido": "SP1-03",
-  "orden": 6,
-  "marcador": "1-0",
-  "prob": 0.0648
- },
- {
-  "partido": "SP1-04",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.135
- },
- {
-  "partido": "SP1-04",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.0991
- },
- {
-  "partido": "SP1-04",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.0947
+  "prob": 0.0745
  },
  {
   "partido": "SP1-04",
   "orden": 4,
-  "marcador": "0-0",
-  "prob": 0.0895
- },
- {
-  "partido": "SP1-04",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0816
- },
- {
-  "partido": "SP1-04",
-  "orden": 6,
-  "marcador": "2-1",
-  "prob": 0.0782
- },
- {
-  "partido": "SP1-05",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1026
- },
- {
-  "partido": "SP1-05",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0962
- },
- {
-  "partido": "SP1-05",
-  "orden": 3,
   "marcador": "2-0",
-  "prob": 0.075
+  "prob": 0.0684
  },
  {
-  "partido": "SP1-05",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0713
- },
- {
-  "partido": "SP1-05",
+  "partido": "SP1-04",
   "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0632
+  "marcador": "4-1",
+  "prob": 0.0664
+ },
+ {
+  "partido": "SP1-04",
+  "orden": 6,
+  "marcador": "4-0",
+  "prob": 0.061
  },
  {
   "partido": "SP1-05",
-  "orden": 6,
-  "marcador": "1-2",
-  "prob": 0.0627
- },
- {
-  "partido": "SP1-06",
   "orden": 1,
   "marcador": "2-0",
-  "prob": 0.1195
+  "prob": 0.12
  },
  {
-  "partido": "SP1-06",
+  "partido": "SP1-05",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1092
+  "prob": 0.1091
  },
  {
-  "partido": "SP1-06",
+  "partido": "SP1-05",
   "orden": 3,
   "marcador": "1-1",
   "prob": 0.0974
  },
  {
-  "partido": "SP1-06",
+  "partido": "SP1-05",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0974
+  "prob": 0.0973
  },
  {
-  "partido": "SP1-06",
+  "partido": "SP1-05",
   "orden": 5,
   "marcador": "3-0",
-  "prob": 0.0837
+  "prob": 0.0842
+ },
+ {
+  "partido": "SP1-05",
+  "orden": 6,
+  "marcador": "3-1",
+  "prob": 0.0683
+ },
+ {
+  "partido": "SP1-06",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1258
+ },
+ {
+  "partido": "SP1-06",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1031
+ },
+ {
+  "partido": "SP1-06",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0941
+ },
+ {
+  "partido": "SP1-06",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0863
+ },
+ {
+  "partido": "SP1-06",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.0759
  },
  {
   "partido": "SP1-06",
   "orden": 6,
-  "marcador": "3-1",
-  "prob": 0.0682
+  "marcador": "0-1",
+  "prob": 0.0694
  },
  {
   "partido": "SP1-07",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1256
+  "prob": 0.1363
  },
  {
   "partido": "SP1-07",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1033
+  "prob": 0.1073
  },
  {
   "partido": "SP1-07",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.094
+  "marcador": "0-0",
+  "prob": 0.0949
  },
  {
   "partido": "SP1-07",
+  "orden": 4,
+  "marcador": "0-1",
+  "prob": 0.0927
+ },
+ {
+  "partido": "SP1-07",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.084
+ },
+ {
+  "partido": "SP1-07",
+  "orden": 6,
+  "marcador": "2-0",
+  "prob": 0.0742
+ },
+ {
+  "partido": "SP1-08",
+  "orden": 1,
+  "marcador": "1-2",
+  "prob": 0.095
+ },
+ {
+  "partido": "SP1-08",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.0832
+ },
+ {
+  "partido": "SP1-08",
+  "orden": 3,
+  "marcador": "0-2",
+  "prob": 0.0827
+ },
+ {
+  "partido": "SP1-08",
+  "orden": 4,
+  "marcador": "1-3",
+  "prob": 0.0763
+ },
+ {
+  "partido": "SP1-08",
+  "orden": 5,
+  "marcador": "0-3",
+  "prob": 0.0664
+ },
+ {
+  "partido": "SP1-08",
+  "orden": 6,
+  "marcador": "0-1",
+  "prob": 0.0645
+ },
+ {
+  "partido": "SP1-09",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1201
+ },
+ {
+  "partido": "SP1-09",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0936
+ },
+ {
+  "partido": "SP1-09",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0855
+ },
+ {
+  "partido": "SP1-09",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0859
+  "prob": 0.0752
  },
  {
-  "partido": "SP1-07",
+  "partido": "SP1-09",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0755
+  "marcador": "1-2",
+  "prob": 0.0709
  },
  {
-  "partido": "SP1-07",
+  "partido": "SP1-09",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.07
+  "prob": 0.0634
  },
  {
   "partido": "SP2-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1282
+  "prob": 0.1258
  },
  {
   "partido": "SP2-01",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1047
+  "prob": 0.0964
  },
  {
   "partido": "SP2-01",
   "orden": 3,
   "marcador": "0-1",
-  "prob": 0.0948
+  "prob": 0.0885
  },
  {
   "partido": "SP2-01",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0844
+  "prob": 0.0854
  },
  {
   "partido": "SP2-01",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0807
+  "marcador": "1-2",
+  "prob": 0.0785
  },
  {
   "partido": "SP2-01",
   "orden": 6,
-  "marcador": "1-2",
-  "prob": 0.0765
+  "marcador": "0-0",
+  "prob": 0.073
  },
  {
   "partido": "SP2-02",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.106
+  "marcador": "1-0",
+  "prob": 0.1598
  },
  {
   "partido": "SP2-02",
   "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0875
+  "marcador": "0-0",
+  "prob": 0.1583
  },
  {
   "partido": "SP2-02",
   "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0793
+  "marcador": "1-1",
+  "prob": 0.1347
  },
  {
   "partido": "SP2-02",
   "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0688
+  "marcador": "0-1",
+  "prob": 0.1269
  },
  {
   "partido": "SP2-02",
   "orden": 5,
-  "marcador": "2-2",
-  "prob": 0.066
+  "marcador": "2-0",
+  "prob": 0.0834
  },
  {
   "partido": "SP2-02",
   "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0623
+  "marcador": "2-1",
+  "prob": 0.0686
  },
  {
   "partido": "SP2-03",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1252
+ },
+ {
+  "partido": "SP2-03",
+  "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.1034
+ },
+ {
+  "partido": "SP2-03",
+  "orden": 3,
+  "marcador": "1-2",
+  "prob": 0.0893
+ },
+ {
+  "partido": "SP2-03",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.0838
+ },
+ {
+  "partido": "SP2-03",
+  "orden": 5,
+  "marcador": "0-2",
+  "prob": 0.0759
+ },
+ {
+  "partido": "SP2-03",
+  "orden": 6,
+  "marcador": "0-0",
+  "prob": 0.0744
+ },
+ {
+  "partido": "SP2-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.108
+ },
+ {
+  "partido": "SP2-04",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0843
+ },
+ {
+  "partido": "SP2-04",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0831
+ },
+ {
+  "partido": "SP2-04",
+  "orden": 4,
+  "marcador": "0-1",
+  "prob": 0.0668
+ },
+ {
+  "partido": "SP2-04",
+  "orden": 5,
+  "marcador": "1-0",
+  "prob": 0.0658
+ },
+ {
+  "partido": "SP2-04",
+  "orden": 6,
+  "marcador": "2-2",
+  "prob": 0.0658
+ },
+ {
+  "partido": "SP2-05",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1349
+ },
+ {
+  "partido": "SP2-05",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1256
+ },
+ {
+  "partido": "SP2-05",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.1104
+ },
+ {
+  "partido": "SP2-05",
+  "orden": 4,
+  "marcador": "0-0",
+  "prob": 0.1092
+ },
+ {
+  "partido": "SP2-05",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.079
+ },
+ {
+  "partido": "SP2-05",
+  "orden": 6,
+  "marcador": "2-0",
+  "prob": 0.0756
+ },
+ {
+  "partido": "SP2-06",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1074
+ },
+ {
+  "partido": "SP2-06",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0974
+ },
+ {
+  "partido": "SP2-06",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0878
+ },
+ {
+  "partido": "SP2-06",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.082
+ },
+ {
+  "partido": "SP2-06",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0629
+ },
+ {
+  "partido": "SP2-06",
+  "orden": 6,
+  "marcador": "3-1",
+  "prob": 0.0597
+ },
+ {
+  "partido": "SP2-07",
   "orden": 1,
   "marcador": "1-0",
   "prob": 0.1377
  },
  {
-  "partido": "SP2-03",
+  "partido": "SP2-07",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.1256
+  "prob": 0.137
  },
  {
-  "partido": "SP2-03",
+  "partido": "SP2-07",
   "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.1003
- },
- {
-  "partido": "SP2-03",
-  "orden": 4,
   "marcador": "0-0",
-  "prob": 0.097
+  "prob": 0.136
  },
  {
-  "partido": "SP2-03",
-  "orden": 5,
-  "marcador": "2-1",
-  "prob": 0.0901
- },
- {
-  "partido": "SP2-03",
-  "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0852
- },
- {
-  "partido": "SP2-04",
-  "orden": 1,
-  "marcador": "1-0",
-  "prob": 0.1241
- },
- {
-  "partido": "SP2-04",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.123
- },
- {
-  "partido": "SP2-04",
-  "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0955
- },
- {
-  "partido": "SP2-04",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0931
- },
- {
-  "partido": "SP2-04",
-  "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0829
- },
- {
-  "partido": "SP2-04",
-  "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0789
- },
- {
-  "partido": "SP2-05",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1251
- },
- {
-  "partido": "SP2-05",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.0972
- },
- {
-  "partido": "SP2-05",
-  "orden": 3,
-  "marcador": "0-1",
-  "prob": 0.0891
- },
- {
-  "partido": "SP2-05",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0855
- },
- {
-  "partido": "SP2-05",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0784
- },
- {
-  "partido": "SP2-05",
-  "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.0723
- },
- {
-  "partido": "SP2-06",
-  "orden": 1,
-  "marcador": "1-0",
-  "prob": 0.1606
- },
- {
-  "partido": "SP2-06",
-  "orden": 2,
-  "marcador": "0-0",
-  "prob": 0.1572
- },
- {
-  "partido": "SP2-06",
-  "orden": 3,
-  "marcador": "1-1",
-  "prob": 0.1339
- },
- {
-  "partido": "SP2-06",
+  "partido": "SP2-07",
   "orden": 4,
   "marcador": "0-1",
-  "prob": 0.1272
+  "prob": 0.1281
  },
  {
-  "partido": "SP2-06",
+  "partido": "SP2-07",
   "orden": 5,
   "marcador": "2-0",
-  "prob": 0.0837
- },
- {
-  "partido": "SP2-06",
-  "orden": 6,
-  "marcador": "2-1",
-  "prob": 0.0688
- },
- {
-  "partido": "SP2-07",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1245
- },
- {
-  "partido": "SP2-07",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.1028
- },
- {
-  "partido": "SP2-07",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.089
- },
- {
-  "partido": "SP2-07",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0846
- },
- {
-  "partido": "SP2-07",
-  "orden": 5,
-  "marcador": "0-2",
-  "prob": 0.0748
+  "prob": 0.0726
  },
  {
   "partido": "SP2-07",
   "orden": 6,
   "marcador": "2-1",
-  "prob": 0.0734
+  "prob": 0.0703
  },
  {
   "partido": "SP2-08",
   "orden": 1,
-  "marcador": "1-0",
-  "prob": 0.1225
+  "marcador": "1-1",
+  "prob": 0.1363
  },
  {
   "partido": "SP2-08",
   "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1281
+ },
+ {
+  "partido": "SP2-08",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.1193
+ },
+ {
+  "partido": "SP2-08",
+  "orden": 4,
+  "marcador": "0-0",
+  "prob": 0.1189
+ },
+ {
+  "partido": "SP2-08",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0746
+ },
+ {
+  "partido": "SP2-08",
+  "orden": 6,
+  "marcador": "2-0",
+  "prob": 0.0721
+ },
+ {
+  "partido": "SP2-09",
+  "orden": 1,
   "marcador": "1-1",
+  "prob": 0.1231
+ },
+ {
+  "partido": "SP2-09",
+  "orden": 2,
+  "marcador": "1-0",
   "prob": 0.1218
  },
  {
-  "partido": "SP2-08",
+  "partido": "SP2-09",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0959
+  "prob": 0.095
  },
  {
-  "partido": "SP2-08",
+  "partido": "SP2-09",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0939
+  "prob": 0.0935
  },
  {
-  "partido": "SP2-08",
+  "partido": "SP2-09",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0805
+  "prob": 0.0819
  },
  {
-  "partido": "SP2-08",
+  "partido": "SP2-09",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0768
+  "prob": 0.0773
  },
  {
-  "partido": "E0-01",
+  "partido": "SP2-10",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1219
+  "marcador": "1-0",
+  "prob": 0.1151
  },
  {
-  "partido": "E0-01",
+  "partido": "SP2-10",
   "orden": 2,
-  "marcador": "1-2",
-  "prob": 0.0881
- },
- {
-  "partido": "E0-01",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0795
- },
- {
-  "partido": "E0-01",
-  "orden": 4,
-  "marcador": "0-1",
-  "prob": 0.0665
- },
- {
-  "partido": "E0-01",
-  "orden": 5,
-  "marcador": "2-2",
-  "prob": 0.0631
- },
- {
-  "partido": "E0-01",
-  "orden": 6,
-  "marcador": "0-2",
-  "prob": 0.0615
- },
- {
-  "partido": "E0-02",
-  "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1147
+  "prob": 0.1081
  },
  {
-  "partido": "E0-02",
-  "orden": 2,
-  "marcador": "1-2",
-  "prob": 0.0883
- },
- {
-  "partido": "E0-02",
+  "partido": "SP2-10",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0781
+  "marcador": "2-0",
+  "prob": 0.1077
  },
  {
-  "partido": "E0-02",
+  "partido": "SP2-10",
   "orden": 4,
-  "marcador": "2-2",
-  "prob": 0.0661
+  "marcador": "2-1",
+  "prob": 0.0986
  },
  {
-  "partido": "E0-02",
+  "partido": "SP2-10",
   "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0595
+  "marcador": "3-0",
+  "prob": 0.0663
  },
  {
-  "partido": "E0-02",
+  "partido": "SP2-10",
   "orden": 6,
-  "marcador": "0-2",
-  "prob": 0.059
+  "marcador": "0-0",
+  "prob": 0.0645
  },
  {
-  "partido": "E0-03",
+  "partido": "E0-01",
   "orden": 1,
   "marcador": "1-1",
   "prob": 0.1348
  },
  {
-  "partido": "E0-03",
+  "partido": "E0-01",
   "orden": 2,
   "marcador": "1-2",
-  "prob": 0.0852
+  "prob": 0.0857
  },
  {
-  "partido": "E0-03",
+  "partido": "E0-01",
   "orden": 3,
   "marcador": "0-1",
-  "prob": 0.0823
+  "prob": 0.0829
  },
  {
-  "partido": "E0-03",
+  "partido": "E0-01",
   "orden": 4,
   "marcador": "0-0",
   "prob": 0.0801
  },
  {
-  "partido": "E0-03",
+  "partido": "E0-01",
   "orden": 5,
   "marcador": "2-1",
-  "prob": 0.0798
+  "prob": 0.0792
  },
  {
-  "partido": "E0-03",
+  "partido": "E0-01",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.0763
+  "prob": 0.0757
  },
  {
-  "partido": "E0-04",
+  "partido": "E0-02",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.114
+  "prob": 0.1157
  },
  {
-  "partido": "E0-04",
+  "partido": "E0-02",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0904
+  "prob": 0.0906
  },
  {
-  "partido": "E0-04",
+  "partido": "E0-02",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0753
+  "prob": 0.0755
  },
  {
-  "partido": "E0-04",
+  "partido": "E0-02",
   "orden": 4,
   "marcador": "2-2",
-  "prob": 0.0655
+  "prob": 0.0649
  },
  {
-  "partido": "E0-04",
+  "partido": "E0-02",
   "orden": 5,
   "marcador": "2-0",
-  "prob": 0.0623
+  "prob": 0.0632
  },
  {
-  "partido": "E0-04",
+  "partido": "E0-02",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.0613
+  "prob": 0.0631
  },
  {
-  "partido": "E0-05",
+  "partido": "E0-03",
   "orden": 1,
   "marcador": "1-1",
   "prob": 0.1356
  },
  {
-  "partido": "E0-05",
+  "partido": "E0-03",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.0933
+  "prob": 0.0929
  },
  {
-  "partido": "E0-05",
+  "partido": "E0-03",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0896
+  "prob": 0.0894
  },
  {
-  "partido": "E0-05",
+  "partido": "E0-03",
   "orden": 4,
   "marcador": "0-0",
   "prob": 0.0847
  },
  {
-  "partido": "E0-05",
+  "partido": "E0-03",
   "orden": 5,
   "marcador": "2-0",
-  "prob": 0.0766
+  "prob": 0.0761
+ },
+ {
+  "partido": "E0-03",
+  "orden": 6,
+  "marcador": "0-1",
+  "prob": 0.073
+ },
+ {
+  "partido": "E0-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.0988
+ },
+ {
+  "partido": "E0-04",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0986
+ },
+ {
+  "partido": "E0-04",
+  "orden": 3,
+  "marcador": "2-0",
+  "prob": 0.0947
+ },
+ {
+  "partido": "E0-04",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.0775
+ },
+ {
+  "partido": "E0-04",
+  "orden": 5,
+  "marcador": "3-1",
+  "prob": 0.0721
+ },
+ {
+  "partido": "E0-04",
+  "orden": 6,
+  "marcador": "3-0",
+  "prob": 0.0692
  },
  {
   "partido": "E0-05",
-  "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0728
- },
- {
-  "partido": "E0-06",
   "orden": 1,
   "marcador": "2-0",
-  "prob": 0.1114
+  "prob": 0.1116
  },
  {
-  "partido": "E0-06",
+  "partido": "E0-05",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0961
+  "prob": 0.096
  },
  {
-  "partido": "E0-06",
+  "partido": "E0-05",
   "orden": 3,
   "marcador": "1-1",
-  "prob": 0.0904
+  "prob": 0.0901
  },
  {
-  "partido": "E0-06",
+  "partido": "E0-05",
   "orden": 4,
   "marcador": "1-0",
   "prob": 0.0873
  },
  {
-  "partido": "E0-06",
+  "partido": "E0-05",
   "orden": 5,
   "marcador": "3-0",
-  "prob": 0.0867
+  "prob": 0.0871
+ },
+ {
+  "partido": "E0-05",
+  "orden": 6,
+  "marcador": "3-1",
+  "prob": 0.0749
+ },
+ {
+  "partido": "E0-06",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1364
+ },
+ {
+  "partido": "E0-06",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.0963
+ },
+ {
+  "partido": "E0-06",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0897
+ },
+ {
+  "partido": "E0-06",
+  "orden": 4,
+  "marcador": "0-0",
+  "prob": 0.0874
+ },
+ {
+  "partido": "E0-06",
+  "orden": 5,
+  "marcador": "2-0",
+  "prob": 0.0785
  },
  {
   "partido": "E0-06",
   "orden": 6,
-  "marcador": "3-1",
-  "prob": 0.0748
+  "marcador": "0-1",
+  "prob": 0.0736
  },
  {
   "partido": "E0-07",
@@ -801,517 +945,625 @@
   "partido": "E0-07",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.0971
+  "prob": 0.0897
  },
  {
   "partido": "E0-07",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0893
+  "prob": 0.0865
  },
  {
   "partido": "E0-07",
   "orden": 4,
   "marcador": "0-0",
-  "prob": 0.0887
+  "prob": 0.0858
  },
  {
   "partido": "E0-07",
   "orden": 5,
-  "marcador": "2-0",
-  "prob": 0.0783
+  "marcador": "0-1",
+  "prob": 0.0776
  },
  {
   "partido": "E0-07",
   "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0748
+  "marcador": "1-2",
+  "prob": 0.0763
  },
  {
-  "partido": "I1-01",
+  "partido": "E0-08",
+  "orden": 1,
+  "marcador": "2-1",
+  "prob": 0.0978
+ },
+ {
+  "partido": "E0-08",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.0953
+ },
+ {
+  "partido": "E0-08",
+  "orden": 3,
+  "marcador": "2-0",
+  "prob": 0.0911
+ },
+ {
+  "partido": "E0-08",
+  "orden": 4,
+  "marcador": "3-1",
+  "prob": 0.0735
+ },
+ {
+  "partido": "E0-08",
+  "orden": 5,
+  "marcador": "1-0",
+  "prob": 0.0722
+ },
+ {
+  "partido": "E0-08",
+  "orden": 6,
+  "marcador": "3-0",
+  "prob": 0.0685
+ },
+ {
+  "partido": "E0-09",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1152
+  "prob": 0.1125
  },
  {
-  "partido": "I1-01",
+  "partido": "E0-09",
   "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.0922
+  "marcador": "2-1",
+  "prob": 0.0927
  },
  {
-  "partido": "I1-01",
+  "partido": "E0-09",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0921
+  "prob": 0.0715
  },
  {
-  "partido": "I1-01",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0733
- },
- {
-  "partido": "I1-01",
-  "orden": 5,
-  "marcador": "2-1",
-  "prob": 0.0731
- },
- {
-  "partido": "I1-01",
-  "orden": 6,
-  "marcador": "0-2",
-  "prob": 0.0729
- },
- {
-  "partido": "I1-02",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1164
- },
- {
-  "partido": "I1-02",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1014
- },
- {
-  "partido": "I1-02",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0942
- },
- {
-  "partido": "I1-02",
+  "partido": "E0-09",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0813
+  "prob": 0.0664
  },
  {
-  "partido": "I1-02",
+  "partido": "E0-09",
   "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0732
+  "marcador": "2-2",
+  "prob": 0.0647
  },
  {
-  "partido": "I1-02",
+  "partido": "E0-09",
   "orden": 6,
-  "marcador": "1-2",
-  "prob": 0.0678
+  "marcador": "1-0",
+  "prob": 0.0633
  },
  {
-  "partido": "I1-03",
+  "partido": "I1-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1071
+  "prob": 0.107
  },
  {
-  "partido": "I1-03",
+  "partido": "I1-01",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.0984
+  "prob": 0.0986
  },
  {
-  "partido": "I1-03",
+  "partido": "I1-01",
   "orden": 3,
   "marcador": "2-1",
   "prob": 0.0983
  },
  {
-  "partido": "I1-03",
+  "partido": "I1-01",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0895
+  "prob": 0.0894
  },
  {
-  "partido": "I1-03",
+  "partido": "I1-01",
   "orden": 5,
   "marcador": "3-1",
   "prob": 0.0599
  },
  {
-  "partido": "I1-03",
+  "partido": "I1-01",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0594
+  "prob": 0.0596
  },
  {
-  "partido": "I1-04",
+  "partido": "I1-02",
   "orden": 1,
   "marcador": "2-0",
   "prob": 0.1225
  },
  {
-  "partido": "I1-04",
+  "partido": "I1-02",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1166
+  "prob": 0.1167
  },
  {
-  "partido": "I1-04",
+  "partido": "I1-02",
   "orden": 3,
   "marcador": "2-1",
   "prob": 0.0968
  },
  {
-  "partido": "I1-04",
+  "partido": "I1-02",
   "orden": 4,
   "marcador": "1-1",
-  "prob": 0.0913
+  "prob": 0.0912
  },
  {
-  "partido": "I1-04",
+  "partido": "I1-02",
   "orden": 5,
   "marcador": "3-0",
   "prob": 0.0861
  },
  {
-  "partido": "I1-04",
+  "partido": "I1-02",
   "orden": 6,
   "marcador": "3-1",
   "prob": 0.068
  },
  {
-  "partido": "I1-05",
+  "partido": "I1-03",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.0879
+  "prob": 0.0878
  },
  {
-  "partido": "I1-05",
+  "partido": "I1-03",
   "orden": 2,
   "marcador": "2-1",
   "prob": 0.0837
  },
  {
-  "partido": "I1-05",
+  "partido": "I1-03",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0752
+  "prob": 0.0753
  },
  {
-  "partido": "I1-05",
+  "partido": "I1-03",
   "orden": 4,
   "marcador": "2-2",
   "prob": 0.0713
  },
  {
-  "partido": "I1-05",
+  "partido": "I1-03",
   "orden": 5,
   "marcador": "3-1",
   "prob": 0.0529
  },
  {
-  "partido": "I1-05",
+  "partido": "I1-03",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.0523
+  "prob": 0.0524
+ },
+ {
+  "partido": "I1-04",
+  "orden": 1,
+  "marcador": "1-2",
+  "prob": 0.0954
+ },
+ {
+  "partido": "I1-04",
+  "orden": 2,
+  "marcador": "0-2",
+  "prob": 0.0918
+ },
+ {
+  "partido": "I1-04",
+  "orden": 3,
+  "marcador": "1-1",
+  "prob": 0.0776
+ },
+ {
+  "partido": "I1-04",
+  "orden": 4,
+  "marcador": "1-3",
+  "prob": 0.0776
+ },
+ {
+  "partido": "I1-04",
+  "orden": 5,
+  "marcador": "0-1",
+  "prob": 0.0757
+ },
+ {
+  "partido": "I1-04",
+  "orden": 6,
+  "marcador": "0-3",
+  "prob": 0.0747
+ },
+ {
+  "partido": "I1-05",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1189
+ },
+ {
+  "partido": "I1-05",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.0993
+ },
+ {
+  "partido": "I1-05",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0913
+ },
+ {
+  "partido": "I1-05",
+  "orden": 4,
+  "marcador": "0-1",
+  "prob": 0.0792
+ },
+ {
+  "partido": "I1-05",
+  "orden": 5,
+  "marcador": "2-0",
+  "prob": 0.0752
+ },
+ {
+  "partido": "I1-05",
+  "orden": 6,
+  "marcador": "1-2",
+  "prob": 0.0726
  },
  {
   "partido": "I1-06",
   "orden": 1,
-  "marcador": "1-2",
-  "prob": 0.0952
+  "marcador": "1-1",
+  "prob": 0.1171
  },
  {
   "partido": "I1-06",
   "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.0879
+ },
+ {
+  "partido": "I1-06",
+  "orden": 3,
+  "marcador": "1-2",
+  "prob": 0.0872
+ },
+ {
+  "partido": "I1-06",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.0803
+ },
+ {
+  "partido": "I1-06",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0796
+ },
+ {
+  "partido": "I1-06",
+  "orden": 6,
   "marcador": "0-2",
+  "prob": 0.0645
+ },
+ {
+  "partido": "I1-07",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1237
+ },
+ {
+  "partido": "I1-07",
+  "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.0996
+ },
+ {
+  "partido": "I1-07",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0918
+ },
+ {
+  "partido": "I1-07",
+  "orden": 4,
+  "marcador": "1-2",
+  "prob": 0.0852
+ },
+ {
+  "partido": "I1-07",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0784
+ },
+ {
+  "partido": "I1-07",
+  "orden": 6,
+  "marcador": "0-0",
+  "prob": 0.0715
+ },
+ {
+  "partido": "I1-08",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1264
+ },
+ {
+  "partido": "I1-08",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.118
+ },
+ {
+  "partido": "I1-08",
+  "orden": 3,
+  "marcador": "0-1",
   "prob": 0.0928
  },
  {
-  "partido": "I1-06",
-  "orden": 3,
-  "marcador": "1-3",
-  "prob": 0.0779
- },
- {
-  "partido": "I1-06",
-  "orden": 4,
-  "marcador": "1-1",
-  "prob": 0.0772
- },
- {
-  "partido": "I1-06",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0761
- },
- {
-  "partido": "I1-06",
-  "orden": 6,
-  "marcador": "0-3",
-  "prob": 0.0759
- },
- {
-  "partido": "I1-07",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1268
- },
- {
-  "partido": "I1-07",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.117
- },
- {
-  "partido": "I1-07",
-  "orden": 3,
-  "marcador": "0-1",
-  "prob": 0.0935
- },
- {
-  "partido": "I1-07",
+  "partido": "I1-08",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0874
+  "prob": 0.0879
  },
  {
-  "partido": "I1-07",
+  "partido": "I1-08",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0842
+  "prob": 0.0839
  },
  {
-  "partido": "I1-07",
+  "partido": "I1-08",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0798
+  "prob": 0.081
  },
  {
   "partido": "D1-01",
   "orden": 1,
-  "marcador": "1-2",
-  "prob": 0.0917
+  "marcador": "3-0",
+  "prob": 0.0873
  },
  {
   "partido": "D1-01",
   "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0775
- },
- {
-  "partido": "D1-01",
-  "orden": 3,
-  "marcador": "1-3",
-  "prob": 0.0767
- },
- {
-  "partido": "D1-01",
-  "orden": 4,
-  "marcador": "0-2",
-  "prob": 0.0734
- },
- {
-  "partido": "D1-01",
-  "orden": 5,
-  "marcador": "0-3",
-  "prob": 0.0614
- },
- {
-  "partido": "D1-01",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0573
- },
- {
-  "partido": "D1-02",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.0952
- },
- {
-  "partido": "D1-02",
-  "orden": 2,
-  "marcador": "1-2",
-  "prob": 0.0865
- },
- {
-  "partido": "D1-02",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0729
- },
- {
-  "partido": "D1-02",
-  "orden": 4,
-  "marcador": "2-2",
-  "prob": 0.0703
- },
- {
-  "partido": "D1-02",
-  "orden": 5,
-  "marcador": "1-3",
-  "prob": 0.0556
- },
- {
-  "partido": "D1-02",
-  "orden": 6,
-  "marcador": "0-2",
-  "prob": 0.0532
- },
- {
-  "partido": "D1-03",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0939
- },
- {
-  "partido": "D1-03",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0933
- },
- {
-  "partido": "D1-03",
-  "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0688
+  "prob": 0.0864
  },
  {
-  "partido": "D1-03",
-  "orden": 4,
+  "partido": "D1-01",
+  "orden": 3,
   "marcador": "3-1",
-  "prob": 0.0668
+  "prob": 0.0823
  },
  {
-  "partido": "D1-03",
+  "partido": "D1-01",
+  "orden": 4,
+  "marcador": "2-1",
+  "prob": 0.0815
+ },
+ {
+  "partido": "D1-01",
   "orden": 5,
+  "marcador": "4-0",
+  "prob": 0.0662
+ },
+ {
+  "partido": "D1-01",
+  "orden": 6,
+  "marcador": "4-1",
+  "prob": 0.0624
+ },
+ {
+  "partido": "D1-02",
+  "orden": 1,
+  "marcador": "2-1",
+  "prob": 0.0878
+ },
+ {
+  "partido": "D1-02",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.0742
+ },
+ {
+  "partido": "D1-02",
+  "orden": 3,
+  "marcador": "3-1",
+  "prob": 0.0735
+ },
+ {
+  "partido": "D1-02",
+  "orden": 4,
   "marcador": "2-2",
-  "prob": 0.0641
+  "prob": 0.0624
+ },
+ {
+  "partido": "D1-02",
+  "orden": 5,
+  "marcador": "2-0",
+  "prob": 0.0618
+ },
+ {
+  "partido": "D1-02",
+  "orden": 6,
+  "marcador": "3-2",
+  "prob": 0.0522
  },
  {
   "partido": "D1-03",
-  "orden": 6,
-  "marcador": "1-2",
-  "prob": 0.0601
- },
- {
-  "partido": "D1-04",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1078
- },
- {
-  "partido": "D1-04",
-  "orden": 2,
   "marcador": "2-1",
   "prob": 0.092
  },
  {
+  "partido": "D1-03",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.0884
+ },
+ {
+  "partido": "D1-03",
+  "orden": 3,
+  "marcador": "3-1",
+  "prob": 0.0677
+ },
+ {
+  "partido": "D1-03",
+  "orden": 4,
+  "marcador": "2-2",
+  "prob": 0.0653
+ },
+ {
+  "partido": "D1-03",
+  "orden": 5,
+  "marcador": "2-0",
+  "prob": 0.0648
+ },
+ {
+  "partido": "D1-03",
+  "orden": 6,
+  "marcador": "1-2",
+  "prob": 0.0591
+ },
+ {
+  "partido": "D1-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1081
+ },
+ {
+  "partido": "D1-04",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0912
+ },
+ {
   "partido": "D1-04",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0721
+  "prob": 0.0735
  },
  {
   "partido": "D1-04",
   "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0654
+  "marcador": "2-2",
+  "prob": 0.0658
  },
  {
   "partido": "D1-04",
   "orden": 5,
-  "marcador": "2-2",
-  "prob": 0.0653
+  "marcador": "1-0",
+  "prob": 0.0643
  },
  {
   "partido": "D1-04",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0648
+  "prob": 0.0632
  },
  {
   "partido": "D1-05",
   "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0985
+  "marcador": "1-1",
+  "prob": 0.0988
  },
  {
   "partido": "D1-05",
   "orden": 2,
-  "marcador": "1-1",
+  "marcador": "2-1",
   "prob": 0.0985
  },
  {
   "partido": "D1-05",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0874
+  "prob": 0.087
  },
  {
   "partido": "D1-05",
   "orden": 4,
   "marcador": "1-0",
-  "prob": 0.0768
+  "prob": 0.0765
  },
  {
   "partido": "D1-05",
   "orden": 5,
   "marcador": "3-1",
-  "prob": 0.0696
+  "prob": 0.0695
  },
  {
   "partido": "D1-05",
   "orden": 6,
   "marcador": "3-0",
-  "prob": 0.0618
+  "prob": 0.0614
  },
  {
   "partido": "D1-06",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.094
+  "prob": 0.0942
  },
  {
   "partido": "D1-06",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0858
+  "prob": 0.0856
  },
  {
   "partido": "D1-06",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.073
+  "prob": 0.0733
  },
  {
   "partido": "D1-06",
   "orden": 4,
   "marcador": "2-2",
-  "prob": 0.0706
+  "prob": 0.0707
  },
  {
   "partido": "D1-06",
   "orden": 5,
   "marcador": "3-1",
-  "prob": 0.0553
+  "prob": 0.055
  },
  {
   "partido": "D1-06",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0521
+  "prob": 0.0518
  },
  {
   "partido": "D1-07",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.106
+  "prob": 0.1059
  },
  {
   "partido": "D1-07",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0845
+  "prob": 0.0853
  },
  {
   "partido": "D1-07",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.081
+  "prob": 0.08
  },
  {
   "partido": "D1-07",
@@ -1323,49 +1575,85 @@
   "partido": "D1-07",
   "orden": 5,
   "marcador": "1-0",
-  "prob": 0.0556
+  "prob": 0.0561
  },
  {
   "partido": "D1-07",
   "orden": 6,
-  "marcador": "0-1",
+  "marcador": "2-0",
   "prob": 0.0531
  },
  {
   "partido": "D1-08",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1157
+  "prob": 0.1042
  },
  {
   "partido": "D1-08",
   "orden": 2,
   "marcador": "1-2",
-  "prob": 0.085
+  "prob": 0.0863
  },
  {
   "partido": "D1-08",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0828
+  "prob": 0.0781
  },
  {
   "partido": "D1-08",
   "orden": 4,
-  "marcador": "0-1",
-  "prob": 0.0653
+  "marcador": "2-2",
+  "prob": 0.0687
  },
  {
   "partido": "D1-08",
+  "orden": 5,
+  "marcador": "0-1",
+  "prob": 0.0557
+ },
+ {
+  "partido": "D1-08",
+  "orden": 6,
+  "marcador": "0-2",
+  "prob": 0.0542
+ },
+ {
+  "partido": "D1-09",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1158
+ },
+ {
+  "partido": "D1-09",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0853
+ },
+ {
+  "partido": "D1-09",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0826
+ },
+ {
+  "partido": "D1-09",
+  "orden": 4,
+  "marcador": "0-1",
+  "prob": 0.0654
+ },
+ {
+  "partido": "D1-09",
   "orden": 5,
   "marcador": "2-2",
   "prob": 0.0645
  },
  {
-  "partido": "D1-08",
+  "partido": "D1-09",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.0634
+  "prob": 0.0631
  },
  {
   "partido": "D2-01",
@@ -1692,376 +1980,376 @@
   "prob": 0.0626
  },
  {
-  "partido": "F1-01",
+  "partido": "N1-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.112
+  "prob": 0.1092
  },
  {
-  "partido": "F1-01",
+  "partido": "N1-01",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0892
+  "prob": 0.0992
  },
  {
-  "partido": "F1-01",
+  "partido": "N1-01",
   "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0781
- },
- {
-  "partido": "F1-01",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.075
- },
- {
-  "partido": "F1-01",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0654
- },
- {
-  "partido": "F1-01",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0634
- },
- {
-  "partido": "F1-02",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1173
- },
- {
-  "partido": "F1-02",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0871
- },
- {
-  "partido": "F1-02",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0804
- },
- {
-  "partido": "F1-02",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.08
- },
- {
-  "partido": "F1-02",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0736
- },
- {
-  "partido": "F1-02",
-  "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0623
- },
- {
-  "partido": "N1-01",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.0928
- },
- {
-  "partido": "N1-01",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0916
- },
- {
-  "partido": "N1-01",
-  "orden": 3,
-  "marcador": "2-2",
-  "prob": 0.0669
+  "prob": 0.0937
  },
  {
   "partido": "N1-01",
   "orden": 4,
-  "marcador": "1-2",
-  "prob": 0.0642
+  "marcador": "1-0",
+  "prob": 0.0918
  },
  {
   "partido": "N1-01",
   "orden": 5,
   "marcador": "3-1",
-  "prob": 0.0636
+  "prob": 0.0635
  },
  {
   "partido": "N1-01",
-  "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0628
- },
- {
-  "partido": "N1-02",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0897
- },
- {
-  "partido": "N1-02",
-  "orden": 2,
-  "marcador": "3-1",
-  "prob": 0.0767
- },
- {
-  "partido": "N1-02",
-  "orden": 3,
-  "marcador": "1-1",
-  "prob": 0.0738
- },
- {
-  "partido": "N1-02",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0692
- },
- {
-  "partido": "N1-02",
-  "orden": 5,
-  "marcador": "3-0",
-  "prob": 0.0591
- },
- {
-  "partido": "N1-02",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0582
- },
- {
-  "partido": "N1-03",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1059
- },
- {
-  "partido": "N1-03",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0988
- },
- {
-  "partido": "N1-03",
-  "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0879
- },
- {
-  "partido": "N1-03",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0837
- },
- {
-  "partido": "N1-03",
-  "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0649
- },
- {
-  "partido": "N1-03",
   "orden": 6,
   "marcador": "3-0",
-  "prob": 0.0578
+  "prob": 0.06
  },
  {
-  "partido": "N1-04",
+  "partido": "N1-02",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1196
+  "prob": 0.1149
  },
  {
-  "partido": "N1-04",
+  "partido": "N1-02",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0979
+ },
+ {
+  "partido": "N1-02",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.0914
+ },
+ {
+  "partido": "N1-02",
+  "orden": 4,
+  "marcador": "0-2",
+  "prob": 0.0878
+ },
+ {
+  "partido": "N1-02",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0606
+ },
+ {
+  "partido": "N1-02",
+  "orden": 6,
+  "marcador": "0-0",
+  "prob": 0.0603
+ },
+ {
+  "partido": "N1-03",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1198
+ },
+ {
+  "partido": "N1-03",
   "orden": 2,
   "marcador": "2-1",
   "prob": 0.0872
  },
  {
-  "partido": "N1-04",
+  "partido": "N1-03",
   "orden": 3,
   "marcador": "1-2",
   "prob": 0.0805
  },
  {
-  "partido": "N1-04",
+  "partido": "N1-03",
   "orden": 4,
   "marcador": "1-0",
   "prob": 0.0735
  },
  {
-  "partido": "N1-04",
+  "partido": "N1-03",
   "orden": 5,
   "marcador": "0-1",
-  "prob": 0.0674
+  "prob": 0.0673
  },
  {
-  "partido": "N1-04",
+  "partido": "N1-03",
   "orden": 6,
   "marcador": "2-2",
   "prob": 0.0619
  },
  {
-  "partido": "N1-05",
+  "partido": "N1-04",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1037
+  "prob": 0.1039
  },
  {
-  "partido": "N1-05",
+  "partido": "N1-04",
   "orden": 2,
   "marcador": "2-1",
   "prob": 0.0828
  },
  {
-  "partido": "N1-05",
+  "partido": "N1-04",
   "orden": 3,
   "marcador": "1-2",
   "prob": 0.082
  },
  {
-  "partido": "N1-05",
+  "partido": "N1-04",
   "orden": 4,
   "marcador": "2-2",
   "prob": 0.0691
  },
  {
+  "partido": "N1-04",
+  "orden": 5,
+  "marcador": "1-0",
+  "prob": 0.0534
+ },
+ {
+  "partido": "N1-04",
+  "orden": 6,
+  "marcador": "0-1",
+  "prob": 0.0528
+ },
+ {
+  "partido": "N1-05",
+  "orden": 1,
+  "marcador": "2-1",
+  "prob": 0.0965
+ },
+ {
+  "partido": "N1-05",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.0874
+ },
+ {
+  "partido": "N1-05",
+  "orden": 3,
+  "marcador": "2-0",
+  "prob": 0.0858
+ },
+ {
+  "partido": "N1-05",
+  "orden": 4,
+  "marcador": "3-1",
+  "prob": 0.0749
+ },
+ {
   "partido": "N1-05",
   "orden": 5,
   "marcador": "1-0",
-  "prob": 0.0535
+  "prob": 0.0689
  },
  {
   "partido": "N1-05",
   "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0529
+  "marcador": "3-0",
+  "prob": 0.0666
  },
  {
   "partido": "N1-06",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1137
+  "prob": 0.1097
  },
  {
   "partido": "N1-06",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0896
+  "prob": 0.0886
  },
  {
   "partido": "N1-06",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0773
+  "prob": 0.0776
  },
  {
   "partido": "N1-06",
   "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0691
+  "marcador": "2-2",
+  "prob": 0.0662
  },
  {
   "partido": "N1-06",
   "orden": 5,
-  "marcador": "2-2",
-  "prob": 0.0643
+  "marcador": "1-0",
+  "prob": 0.0636
  },
  {
   "partido": "N1-06",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0625
+  "prob": 0.0592
  },
  {
   "partido": "N1-07",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.0814
+ },
+ {
+  "partido": "N1-07",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0752
+ },
+ {
+  "partido": "N1-07",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.075
+ },
+ {
+  "partido": "N1-07",
+  "orden": 4,
+  "marcador": "2-2",
+  "prob": 0.0732
+ },
+ {
+  "partido": "N1-07",
+  "orden": 5,
+  "marcador": "1-3",
+  "prob": 0.0489
+ },
+ {
+  "partido": "N1-07",
+  "orden": 6,
+  "marcador": "3-1",
+  "prob": 0.0486
+ },
+ {
+  "partido": "N1-08",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.099
+ },
+ {
+  "partido": "N1-08",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.092
+ },
+ {
+  "partido": "N1-08",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.068
+ },
+ {
+  "partido": "N1-08",
+  "orden": 4,
+  "marcador": "2-2",
+  "prob": 0.0668
+ },
+ {
+  "partido": "N1-08",
+  "orden": 5,
+  "marcador": "0-2",
+  "prob": 0.0633
+ },
+ {
+  "partido": "N1-08",
+  "orden": 6,
+  "marcador": "1-3",
+  "prob": 0.0602
+ },
+ {
+  "partido": "N1-09",
   "orden": 1,
   "marcador": "3-0",
   "prob": 0.0872
  },
  {
-  "partido": "N1-07",
+  "partido": "N1-09",
   "orden": 2,
   "marcador": "3-1",
   "prob": 0.0817
  },
  {
-  "partido": "N1-07",
+  "partido": "N1-09",
   "orden": 3,
   "marcador": "2-0",
   "prob": 0.0814
  },
  {
-  "partido": "N1-07",
+  "partido": "N1-09",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0762
+  "prob": 0.0763
  },
  {
-  "partido": "N1-07",
+  "partido": "N1-09",
   "orden": 5,
   "marcador": "4-0",
   "prob": 0.0701
  },
  {
-  "partido": "N1-07",
+  "partido": "N1-09",
   "orden": 6,
   "marcador": "4-1",
-  "prob": 0.0657
+  "prob": 0.0656
  },
  {
   "partido": "N2-01",
   "orden": 1,
   "marcador": "2-1",
-  "prob": 0.0923
+  "prob": 0.0921
  },
  {
   "partido": "N2-01",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.0878
+  "prob": 0.0872
  },
  {
   "partido": "N2-01",
   "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.0669
+  "marcador": "2-2",
+  "prob": 0.0667
  },
  {
   "partido": "N2-01",
   "orden": 4,
-  "marcador": "2-2",
-  "prob": 0.0665
+  "marcador": "1-0",
+  "prob": 0.0662
  },
  {
   "partido": "N2-01",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0658
+  "prob": 0.0657
  },
  {
   "partido": "N2-01",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.064
+  "prob": 0.0636
  },
  {
   "partido": "N2-02",
   "orden": 1,
   "marcador": "2-1",
-  "prob": 0.0911
+  "prob": 0.091
  },
  {
   "partido": "N2-02",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.0766
+  "prob": 0.0764
  },
  {
   "partido": "N2-02",
@@ -2079,13 +2367,13 @@
   "partido": "N2-02",
   "orden": 5,
   "marcador": "2-0",
-  "prob": 0.064
+  "prob": 0.0638
  },
  {
   "partido": "N2-02",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.059
+  "prob": 0.0588
  },
  {
   "partido": "N2-03",
@@ -2342,296 +2630,368 @@
  {
   "partido": "P1-01",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1256
- },
- {
-  "partido": "P1-01",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.113
- },
- {
-  "partido": "P1-01",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.1091
- },
- {
-  "partido": "P1-01",
-  "orden": 4,
-  "marcador": "0-0",
-  "prob": 0.0835
- },
- {
-  "partido": "P1-01",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0804
- },
- {
-  "partido": "P1-01",
-  "orden": 6,
-  "marcador": "2-1",
-  "prob": 0.0776
- },
- {
-  "partido": "P1-02",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.126
- },
- {
-  "partido": "P1-02",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.1227
- },
- {
-  "partido": "P1-02",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.1061
- },
- {
-  "partido": "P1-02",
-  "orden": 4,
-  "marcador": "0-0",
-  "prob": 0.0882
- },
- {
-  "partido": "P1-02",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0834
- },
- {
-  "partido": "P1-02",
-  "orden": 6,
-  "marcador": "0-2",
-  "prob": 0.0758
- },
- {
-  "partido": "P1-03",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1172
- },
- {
-  "partido": "P1-03",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.116
- },
- {
-  "partido": "P1-03",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0931
- },
- {
-  "partido": "P1-03",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0861
- },
- {
-  "partido": "P1-03",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0828
- },
- {
-  "partido": "P1-03",
-  "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.0689
- },
- {
-  "partido": "P1-04",
-  "orden": 1,
-  "marcador": "2-0",
-  "prob": 0.1271
- },
- {
-  "partido": "P1-04",
-  "orden": 2,
-  "marcador": "3-0",
-  "prob": 0.1057
- },
- {
-  "partido": "P1-04",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.1043
- },
- {
-  "partido": "P1-04",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0894
- },
- {
-  "partido": "P1-04",
-  "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0743
- },
- {
-  "partido": "P1-04",
-  "orden": 6,
-  "marcador": "1-1",
-  "prob": 0.0693
- },
- {
-  "partido": "P1-05",
-  "orden": 1,
   "marcador": "2-1",
   "prob": 0.0991
  },
  {
-  "partido": "P1-05",
+  "partido": "P1-01",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.0965
+  "prob": 0.096
+ },
+ {
+  "partido": "P1-01",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0948
+ },
+ {
+  "partido": "P1-01",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0903
+ },
+ {
+  "partido": "P1-01",
+  "orden": 5,
+  "marcador": "3-1",
+  "prob": 0.0656
+ },
+ {
+  "partido": "P1-01",
+  "orden": 6,
+  "marcador": "3-0",
+  "prob": 0.0598
+ },
+ {
+  "partido": "P1-02",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1256
+ },
+ {
+  "partido": "P1-02",
+  "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.1141
+ },
+ {
+  "partido": "P1-02",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.1141
+ },
+ {
+  "partido": "P1-02",
+  "orden": 4,
+  "marcador": "0-0",
+  "prob": 0.0858
+ },
+ {
+  "partido": "P1-02",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0784
+ },
+ {
+  "partido": "P1-02",
+  "orden": 6,
+  "marcador": "2-1",
+  "prob": 0.0783
+ },
+ {
+  "partido": "P1-03",
+  "orden": 1,
+  "marcador": "1-0",
+  "prob": 0.1324
+ },
+ {
+  "partido": "P1-03",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.1155
+ },
+ {
+  "partido": "P1-03",
+  "orden": 3,
+  "marcador": "2-0",
+  "prob": 0.0998
+ },
+ {
+  "partido": "P1-03",
+  "orden": 4,
+  "marcador": "2-1",
+  "prob": 0.094
+ },
+ {
+  "partido": "P1-03",
+  "orden": 5,
+  "marcador": "0-1",
+  "prob": 0.0816
+ },
+ {
+  "partido": "P1-03",
+  "orden": 6,
+  "marcador": "0-0",
+  "prob": 0.077
+ },
+ {
+  "partido": "P1-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1209
+ },
+ {
+  "partido": "P1-04",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1117
+ },
+ {
+  "partido": "P1-04",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.0959
+ },
+ {
+  "partido": "P1-04",
+  "orden": 4,
+  "marcador": "2-1",
+  "prob": 0.087
+ },
+ {
+  "partido": "P1-04",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0741
+ },
+ {
+  "partido": "P1-04",
+  "orden": 6,
+  "marcador": "2-0",
+  "prob": 0.0738
+ },
+ {
+  "partido": "P1-05",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1091
+ },
+ {
+  "partido": "P1-05",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1006
  },
  {
   "partido": "P1-05",
   "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.0944
+  "marcador": "2-1",
+  "prob": 0.0954
  },
  {
   "partido": "P1-05",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0905
+  "prob": 0.0808
  },
  {
   "partido": "P1-05",
   "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0657
+  "marcador": "0-1",
+  "prob": 0.072
  },
  {
   "partido": "P1-05",
   "orden": 6,
-  "marcador": "3-0",
-  "prob": 0.0599
+  "marcador": "1-2",
+  "prob": 0.067
  },
  {
   "partido": "P1-06",
   "orden": 1,
-  "marcador": "2-0",
-  "prob": 0.1048
+  "marcador": "1-0",
+  "prob": 0.1446
  },
  {
   "partido": "P1-06",
   "orden": 2,
-  "marcador": "3-0",
-  "prob": 0.0947
+  "marcador": "1-1",
+  "prob": 0.1295
  },
  {
   "partido": "P1-06",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.1295
+ },
+ {
+  "partido": "P1-06",
+  "orden": 4,
+  "marcador": "0-0",
+  "prob": 0.1232
+ },
+ {
+  "partido": "P1-06",
+  "orden": 5,
+  "marcador": "2-0",
+  "prob": 0.0756
+ },
+ {
+  "partido": "P1-06",
+  "orden": 6,
+  "marcador": "2-1",
+  "prob": 0.0731
+ },
+ {
+  "partido": "P1-07",
+  "orden": 1,
+  "marcador": "0-1",
+  "prob": 0.1439
+ },
+ {
+  "partido": "P1-07",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.1163
+ },
+ {
+  "partido": "P1-07",
+  "orden": 3,
+  "marcador": "0-2",
+  "prob": 0.106
+ },
+ {
+  "partido": "P1-07",
+  "orden": 4,
+  "marcador": "1-2",
+  "prob": 0.0922
+ },
+ {
+  "partido": "P1-07",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.0866
+ },
+ {
+  "partido": "P1-07",
+  "orden": 6,
+  "marcador": "1-0",
+  "prob": 0.0841
+ },
+ {
+  "partido": "P1-08",
+  "orden": 1,
+  "marcador": "2-0",
+  "prob": 0.1043
+ },
+ {
+  "partido": "P1-08",
+  "orden": 2,
+  "marcador": "3-0",
+  "prob": 0.0944
+ },
+ {
+  "partido": "P1-08",
   "orden": 3,
   "marcador": "2-1",
   "prob": 0.0887
  },
  {
-  "partido": "P1-06",
+  "partido": "P1-08",
   "orden": 4,
   "marcador": "3-1",
-  "prob": 0.0801
+  "prob": 0.0802
  },
  {
-  "partido": "P1-06",
+  "partido": "P1-08",
   "orden": 5,
   "marcador": "1-0",
-  "prob": 0.0795
+  "prob": 0.0794
  },
  {
-  "partido": "P1-06",
+  "partido": "P1-08",
   "orden": 6,
   "marcador": "4-0",
-  "prob": 0.0642
+  "prob": 0.0641
  },
  {
   "partido": "T1-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.099
+  "prob": 0.1088
  },
  {
   "partido": "T1-01",
   "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0968
+  "marcador": "1-2",
+  "prob": 0.0961
  },
  {
   "partido": "T1-01",
   "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0782
+  "marcador": "0-2",
+  "prob": 0.0747
  },
  {
   "partido": "T1-01",
   "orden": 4,
-  "marcador": "3-1",
-  "prob": 0.0686
+  "marcador": "0-1",
+  "prob": 0.069
  },
  {
   "partido": "T1-01",
   "orden": 5,
-  "marcador": "1-0",
-  "prob": 0.0654
+  "marcador": "2-1",
+  "prob": 0.0643
  },
  {
   "partido": "T1-01",
   "orden": 6,
   "marcador": "2-2",
-  "prob": 0.0599
+  "prob": 0.0617
  },
  {
   "partido": "T1-02",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1087
+  "prob": 0.1114
  },
  {
   "partido": "T1-02",
   "orden": 2,
   "marcador": "1-2",
-  "prob": 0.0962
+  "prob": 0.0979
  },
  {
   "partido": "T1-02",
   "orden": 3,
   "marcador": "0-2",
-  "prob": 0.0752
+  "prob": 0.0826
  },
  {
   "partido": "T1-02",
   "orden": 4,
   "marcador": "0-1",
-  "prob": 0.0693
+  "prob": 0.0774
  },
  {
   "partido": "T1-02",
   "orden": 5,
-  "marcador": "2-1",
-  "prob": 0.0639
+  "marcador": "1-3",
+  "prob": 0.0624
  },
  {
   "partido": "T1-02",
   "orden": 6,
-  "marcador": "1-3",
-  "prob": 0.0618
+  "marcador": "2-1",
+  "prob": 0.0607
  },
  {
   "partido": "T1-03",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1104
+  "prob": 0.1101
  },
  {
   "partido": "T1-03",
@@ -2649,919 +3009,739 @@
   "partido": "T1-03",
   "orden": 4,
   "marcador": "1-0",
-  "prob": 0.0681
+  "prob": 0.0679
  },
  {
   "partido": "T1-03",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0668
+  "prob": 0.0667
  },
  {
   "partido": "T1-03",
   "orden": 6,
   "marcador": "2-2",
-  "prob": 0.0626
+  "prob": 0.0627
  },
  {
   "partido": "T1-04",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1311
+  "prob": 0.1308
  },
  {
   "partido": "T1-04",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.125
+  "prob": 0.1248
  },
  {
   "partido": "T1-04",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.1048
+  "prob": 0.1049
  },
  {
   "partido": "T1-04",
   "orden": 4,
   "marcador": "0-0",
-  "prob": 0.0984
+  "prob": 0.0979
  },
  {
   "partido": "T1-04",
   "orden": 5,
   "marcador": "2-1",
-  "prob": 0.093
+  "prob": 0.0932
  },
  {
   "partido": "T1-04",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0673
+  "prob": 0.067
  },
  {
   "partido": "T1-05",
   "orden": 1,
   "marcador": "2-0",
-  "prob": 0.1153
+  "prob": 0.115
  },
  {
   "partido": "T1-05",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.1107
+  "prob": 0.1122
  },
  {
   "partido": "T1-05",
   "orden": 3,
   "marcador": "1-0",
-  "prob": 0.1103
+  "prob": 0.1118
  },
  {
   "partido": "T1-05",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0983
+  "prob": 0.0982
  },
  {
   "partido": "T1-05",
   "orden": 5,
   "marcador": "3-0",
-  "prob": 0.0743
+  "prob": 0.073
  },
  {
   "partido": "T1-05",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0707
+  "prob": 0.0726
  },
  {
   "partido": "T1-06",
   "orden": 1,
   "marcador": "2-0",
-  "prob": 0.1179
+  "prob": 0.1177
  },
  {
   "partido": "T1-06",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0957
- },
- {
-  "partido": "T1-06",
-  "orden": 3,
-  "marcador": "1-0",
   "prob": 0.0956
  },
  {
   "partido": "T1-06",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.095
+ },
+ {
+  "partido": "T1-06",
   "orden": 4,
-  "marcador": "1-1",
-  "prob": 0.091
+  "marcador": "3-0",
+  "prob": 0.0904
  },
  {
   "partido": "T1-06",
   "orden": 5,
-  "marcador": "3-0",
-  "prob": 0.09
+  "marcador": "1-1",
+  "prob": 0.0903
  },
  {
   "partido": "T1-06",
   "orden": 6,
   "marcador": "3-1",
-  "prob": 0.0731
+  "prob": 0.0734
  },
  {
   "partido": "T1-07",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1228
- },
- {
-  "partido": "T1-07",
-  "orden": 2,
-  "marcador": "1-2",
-  "prob": 0.0892
- },
- {
-  "partido": "T1-07",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0781
- },
- {
-  "partido": "T1-07",
-  "orden": 4,
-  "marcador": "0-1",
-  "prob": 0.0715
- },
- {
-  "partido": "T1-07",
-  "orden": 5,
-  "marcador": "0-2",
-  "prob": 0.0644
- },
- {
-  "partido": "T1-07",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0617
- },
- {
-  "partido": "AUT-01",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.0991
- },
- {
-  "partido": "AUT-01",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0978
- },
- {
-  "partido": "AUT-01",
-  "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0834
- },
- {
-  "partido": "AUT-01",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0703
- },
- {
-  "partido": "AUT-01",
-  "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0697
- },
- {
-  "partido": "AUT-01",
-  "orden": 6,
-  "marcador": "3-0",
-  "prob": 0.0594
- },
- {
-  "partido": "B1-01",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0847
- },
- {
-  "partido": "B1-01",
-  "orden": 2,
-  "marcador": "3-1",
-  "prob": 0.0816
- },
- {
-  "partido": "B1-01",
-  "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0746
- },
- {
-  "partido": "B1-01",
-  "orden": 4,
-  "marcador": "3-0",
-  "prob": 0.0718
- },
- {
-  "partido": "B1-01",
-  "orden": 5,
-  "marcador": "1-1",
-  "prob": 0.0597
- },
- {
-  "partido": "B1-01",
-  "orden": 6,
-  "marcador": "4-1",
-  "prob": 0.0589
- },
- {
-  "partido": "B1-02",
-  "orden": 1,
-  "marcador": "0-2",
-  "prob": 0.1057
- },
- {
-  "partido": "B1-02",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.1002
- },
- {
-  "partido": "B1-02",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0992
- },
- {
-  "partido": "B1-02",
-  "orden": 4,
-  "marcador": "1-1",
-  "prob": 0.0973
- },
- {
-  "partido": "B1-02",
-  "orden": 5,
-  "marcador": "0-3",
-  "prob": 0.0731
- },
- {
-  "partido": "B1-02",
-  "orden": 6,
-  "marcador": "1-3",
-  "prob": 0.0687
- },
- {
-  "partido": "B1-03",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1176
- },
- {
-  "partido": "B1-03",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.089
- },
- {
-  "partido": "B1-03",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.0837
- },
- {
-  "partido": "B1-03",
-  "orden": 4,
-  "marcador": "1-2",
-  "prob": 0.0779
- },
- {
-  "partido": "B1-03",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.073
- },
- {
-  "partido": "B1-03",
-  "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.066
- },
- {
-  "partido": "B1-04",
   "orden": 1,
   "marcador": "1-1",
   "prob": 0.1224
  },
  {
-  "partido": "B1-04",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1052
- },
- {
-  "partido": "B1-04",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0931
- },
- {
-  "partido": "B1-04",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.083
- },
- {
-  "partido": "B1-04",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0756
- },
- {
-  "partido": "B1-04",
-  "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.0714
- },
- {
-  "partido": "B1-05",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1074
- },
- {
-  "partido": "B1-05",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0915
- },
- {
-  "partido": "B1-05",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0741
- },
- {
-  "partido": "B1-05",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0732
- },
- {
-  "partido": "B1-05",
-  "orden": 5,
-  "marcador": "2-0",
-  "prob": 0.0651
- },
- {
-  "partido": "B1-05",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0643
- },
- {
-  "partido": "B1-06",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.129
- },
- {
-  "partido": "B1-06",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1283
- },
- {
-  "partido": "B1-06",
-  "orden": 3,
-  "marcador": "0-0",
-  "prob": 0.0951
- },
- {
-  "partido": "B1-06",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0917
- },
- {
-  "partido": "B1-06",
-  "orden": 5,
-  "marcador": "2-1",
-  "prob": 0.0891
- },
- {
-  "partido": "B1-06",
-  "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.088
- },
- {
-  "partido": "B1-07",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1238
- },
- {
-  "partido": "B1-07",
-  "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.0905
- },
- {
-  "partido": "B1-07",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0857
- },
- {
-  "partido": "B1-07",
-  "orden": 4,
-  "marcador": "0-1",
-  "prob": 0.0841
- },
- {
-  "partido": "B1-07",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0798
- },
- {
-  "partido": "B1-07",
-  "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.0679
- },
- {
-  "partido": "B1-08",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1281
- },
- {
-  "partido": "B1-08",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.1022
- },
- {
-  "partido": "B1-08",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.09
- },
- {
-  "partido": "B1-08",
-  "orden": 4,
-  "marcador": "1-2",
-  "prob": 0.0859
- },
- {
-  "partido": "B1-08",
-  "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0788
- },
- {
-  "partido": "B1-08",
-  "orden": 6,
-  "marcador": "2-1",
-  "prob": 0.0759
- },
- {
-  "partido": "NOR-01",
-  "orden": 1,
-  "marcador": "3-1",
-  "prob": 0.0814
- },
- {
-  "partido": "NOR-01",
-  "orden": 2,
-  "marcador": "3-0",
-  "prob": 0.078
- },
- {
-  "partido": "NOR-01",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0746
- },
- {
-  "partido": "NOR-01",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0715
- },
- {
-  "partido": "NOR-01",
-  "orden": 5,
-  "marcador": "4-1",
-  "prob": 0.0666
- },
- {
-  "partido": "NOR-01",
-  "orden": 6,
-  "marcador": "4-0",
-  "prob": 0.0638
- },
- {
-  "partido": "NOR-02",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0824
- },
- {
-  "partido": "NOR-02",
-  "orden": 2,
-  "marcador": "3-1",
-  "prob": 0.078
- },
- {
-  "partido": "NOR-02",
-  "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0608
- },
- {
-  "partido": "NOR-02",
-  "orden": 4,
-  "marcador": "3-0",
-  "prob": 0.0576
- },
- {
-  "partido": "NOR-02",
-  "orden": 5,
-  "marcador": "1-1",
-  "prob": 0.0572
- },
- {
-  "partido": "NOR-02",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0558
- },
- {
-  "partido": "NOR-03",
-  "orden": 1,
-  "marcador": "1-2",
-  "prob": 0.0778
- },
- {
-  "partido": "NOR-03",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0758
- },
- {
-  "partido": "NOR-03",
-  "orden": 3,
-  "marcador": "2-2",
-  "prob": 0.073
- },
- {
-  "partido": "NOR-03",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0721
- },
- {
-  "partido": "NOR-03",
-  "orden": 5,
-  "marcador": "1-3",
-  "prob": 0.0525
- },
- {
-  "partido": "NOR-03",
-  "orden": 6,
-  "marcador": "2-3",
-  "prob": 0.0492
- },
- {
-  "partido": "NOR-04",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1106
- },
- {
-  "partido": "NOR-04",
+  "partido": "T1-07",
   "orden": 2,
   "marcador": "1-2",
   "prob": 0.089
  },
  {
-  "partido": "NOR-04",
+  "partido": "T1-07",
   "orden": 3,
-  "marcador": "0-1",
-  "prob": 0.082
- },
- {
-  "partido": "NOR-04",
-  "orden": 4,
   "marcador": "2-1",
   "prob": 0.0783
  },
  {
-  "partido": "NOR-04",
+  "partido": "T1-07",
+  "orden": 4,
+  "marcador": "0-1",
+  "prob": 0.0709
+ },
+ {
+  "partido": "T1-07",
   "orden": 5,
-  "marcador": "1-0",
-  "prob": 0.0724
- },
- {
-  "partido": "NOR-04",
-  "orden": 6,
   "marcador": "0-2",
-  "prob": 0.0638
+  "prob": 0.0639
  },
  {
-  "partido": "NOR-05",
+  "partido": "T1-07",
+  "orden": 6,
+  "marcador": "2-2",
+  "prob": 0.0619
+ },
+ {
+  "partido": "T1-08",
   "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0871
+  "marcador": "1-1",
+  "prob": 0.136
  },
  {
-  "partido": "NOR-05",
+  "partido": "T1-08",
   "orden": 2,
-  "marcador": "3-1",
+  "marcador": "1-0",
+  "prob": 0.1266
+ },
+ {
+  "partido": "T1-08",
+  "orden": 3,
+  "marcador": "0-0",
+  "prob": 0.1066
+ },
+ {
+  "partido": "T1-08",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.099
+ },
+ {
+  "partido": "T1-08",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0899
+ },
+ {
+  "partido": "T1-08",
+  "orden": 6,
+  "marcador": "0-1",
+  "prob": 0.0759
+ },
+ {
+  "partido": "B1-01",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1224
+ },
+ {
+  "partido": "B1-01",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1046
+ },
+ {
+  "partido": "B1-01",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.093
+ },
+ {
+  "partido": "B1-01",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0824
+ },
+ {
+  "partido": "B1-01",
+  "orden": 5,
+  "marcador": "0-1",
+  "prob": 0.0758
+ },
+ {
+  "partido": "B1-01",
+  "orden": 6,
+  "marcador": "0-0",
+  "prob": 0.0711
+ },
+ {
+  "partido": "B1-02",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1127
+ },
+ {
+  "partido": "B1-02",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0947
+ },
+ {
+  "partido": "B1-02",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0866
+ },
+ {
+  "partido": "B1-02",
+  "orden": 4,
+  "marcador": "2-0",
   "prob": 0.0757
  },
  {
-  "partido": "NOR-05",
-  "orden": 3,
-  "marcador": "1-1",
-  "prob": 0.0658
- },
- {
-  "partido": "NOR-05",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0634
- },
- {
-  "partido": "NOR-05",
-  "orden": 5,
-  "marcador": "2-2",
-  "prob": 0.0599
- },
- {
-  "partido": "NOR-05",
-  "orden": 6,
-  "marcador": "3-0",
-  "prob": 0.0551
- },
- {
-  "partido": "NOR-06",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0875
- },
- {
-  "partido": "NOR-06",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0765
- },
- {
-  "partido": "NOR-06",
-  "orden": 3,
-  "marcador": "2-2",
-  "prob": 0.0682
- },
- {
-  "partido": "NOR-06",
-  "orden": 4,
-  "marcador": "3-1",
-  "prob": 0.0657
- },
- {
-  "partido": "NOR-06",
+  "partido": "B1-02",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0605
+  "prob": 0.0693
  },
  {
-  "partido": "NOR-06",
+  "partido": "B1-02",
   "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0561
+  "marcador": "0-1",
+  "prob": 0.0629
  },
  {
-  "partido": "NOR-07",
+  "partido": "B1-03",
   "orden": 1,
   "marcador": "1-1",
+  "prob": 0.1073
+ },
+ {
+  "partido": "B1-03",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0913
+ },
+ {
+  "partido": "B1-03",
+  "orden": 3,
+  "marcador": "1-2",
+  "prob": 0.0745
+ },
+ {
+  "partido": "B1-03",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.0729
+ },
+ {
+  "partido": "B1-03",
+  "orden": 5,
+  "marcador": "2-0",
+  "prob": 0.0646
+ },
+ {
+  "partido": "B1-03",
+  "orden": 6,
+  "marcador": "2-2",
+  "prob": 0.0644
+ },
+ {
+  "partido": "B1-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1291
+ },
+ {
+  "partido": "B1-04",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1278
+ },
+ {
+  "partido": "B1-04",
+  "orden": 3,
+  "marcador": "0-0",
   "prob": 0.095
  },
  {
-  "partido": "NOR-07",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0895
- },
- {
-  "partido": "NOR-07",
-  "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0732
- },
- {
-  "partido": "NOR-07",
-  "orden": 4,
-  "marcador": "2-2",
-  "prob": 0.068
- },
- {
-  "partido": "NOR-07",
-  "orden": 5,
-  "marcador": "1-0",
-  "prob": 0.0647
- },
- {
-  "partido": "NOR-07",
-  "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0589
- },
- {
-  "partido": "NOR-08",
-  "orden": 1,
-  "marcador": "3-1",
-  "prob": 0.0815
- },
- {
-  "partido": "NOR-08",
-  "orden": 2,
-  "marcador": "3-0",
-  "prob": 0.0796
- },
- {
-  "partido": "NOR-08",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0748
- },
- {
-  "partido": "NOR-08",
+  "partido": "B1-04",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.073
+  "prob": 0.0912
  },
  {
-  "partido": "NOR-08",
+  "partido": "B1-04",
   "orden": 5,
-  "marcador": "4-1",
-  "prob": 0.0666
+  "marcador": "2-1",
+  "prob": 0.089
  },
  {
-  "partido": "NOR-08",
+  "partido": "B1-04",
   "orden": 6,
-  "marcador": "4-0",
-  "prob": 0.065
+  "marcador": "0-1",
+  "prob": 0.0883
  },
  {
-  "partido": "G1-01",
+  "partido": "B1-05",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1215
+  "prob": 0.1236
  },
  {
-  "partido": "G1-01",
+  "partido": "B1-05",
   "orden": 2,
-  "marcador": "0-2",
-  "prob": 0.1174
+  "marcador": "1-0",
+  "prob": 0.09
  },
  {
-  "partido": "G1-01",
-  "orden": 3,
-  "marcador": "0-1",
-  "prob": 0.1067
- },
- {
-  "partido": "G1-01",
-  "orden": 4,
-  "marcador": "1-2",
-  "prob": 0.0977
- },
- {
-  "partido": "G1-01",
-  "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.084
- },
- {
-  "partido": "G1-01",
-  "orden": 6,
-  "marcador": "0-3",
-  "prob": 0.0738
- },
- {
-  "partido": "G1-02",
-  "orden": 1,
-  "marcador": "2-0",
-  "prob": 0.1243
- },
- {
-  "partido": "G1-02",
-  "orden": 2,
-  "marcador": "3-0",
-  "prob": 0.1147
- },
- {
-  "partido": "G1-02",
+  "partido": "B1-05",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0821
+  "prob": 0.0855
  },
  {
-  "partido": "G1-02",
+  "partido": "B1-05",
   "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0796
+  "marcador": "0-1",
+  "prob": 0.0842
  },
  {
-  "partido": "G1-02",
+  "partido": "B1-05",
   "orden": 5,
-  "marcador": "4-0",
-  "prob": 0.0794
+  "marcador": "1-2",
+  "prob": 0.0801
  },
  {
-  "partido": "G1-02",
+  "partido": "B1-05",
   "orden": 6,
-  "marcador": "3-1",
+  "marcador": "0-0",
+  "prob": 0.0675
+ },
+ {
+  "partido": "B1-06",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1279
+ },
+ {
+  "partido": "B1-06",
+  "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.1022
+ },
+ {
+  "partido": "B1-06",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0894
+ },
+ {
+  "partido": "B1-06",
+  "orden": 4,
+  "marcador": "1-2",
+  "prob": 0.0862
+ },
+ {
+  "partido": "B1-06",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.0783
+ },
+ {
+  "partido": "B1-06",
+  "orden": 6,
+  "marcador": "2-1",
   "prob": 0.0757
  },
  {
-  "partido": "G1-03",
+  "partido": "B1-07",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.14
+  "marcador": "2-0",
+  "prob": 0.1146
  },
  {
-  "partido": "G1-03",
+  "partido": "B1-07",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1101
+ },
+ {
+  "partido": "B1-07",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0984
+ },
+ {
+  "partido": "B1-07",
+  "orden": 4,
+  "marcador": "1-1",
+  "prob": 0.0976
+ },
+ {
+  "partido": "B1-07",
+  "orden": 5,
+  "marcador": "3-0",
+  "prob": 0.0784
+ },
+ {
+  "partido": "B1-07",
+  "orden": 6,
+  "marcador": "3-1",
+  "prob": 0.0673
+ },
+ {
+  "partido": "B1-08",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1214
+ },
+ {
+  "partido": "B1-08",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1121
+ },
+ {
+  "partido": "B1-08",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.0946
+ },
+ {
+  "partido": "B1-08",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0905
+ },
+ {
+  "partido": "B1-08",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.074
+ },
+ {
+  "partido": "B1-08",
+  "orden": 6,
+  "marcador": "0-1",
+  "prob": 0.0731
+ },
+ {
+  "partido": "B1-09",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1083
+ },
+ {
+  "partido": "B1-09",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0871
+  "prob": 0.0919
  },
  {
-  "partido": "G1-03",
+  "partido": "B1-09",
   "orden": 3,
-  "marcador": "0-0",
-  "prob": 0.0822
+  "marcador": "1-0",
+  "prob": 0.0749
  },
  {
-  "partido": "G1-03",
+  "partido": "B1-09",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0792
+  "prob": 0.0738
  },
  {
-  "partido": "G1-03",
+  "partido": "B1-09",
   "orden": 5,
-  "marcador": "1-0",
-  "prob": 0.0692
- },
- {
-  "partido": "G1-03",
-  "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0656
+  "prob": 0.0663
  },
  {
-  "partido": "G1-04",
+  "partido": "B1-09",
+  "orden": 6,
+  "marcador": "2-2",
+  "prob": 0.0637
+ },
+ {
+  "partido": "G1-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1378
+  "prob": 0.1377
  },
  {
-  "partido": "G1-04",
+  "partido": "G1-01",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1024
+  "prob": 0.1025
  },
  {
-  "partido": "G1-04",
+  "partido": "G1-01",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0998
+  "prob": 0.1
  },
  {
-  "partido": "G1-04",
+  "partido": "G1-01",
   "orden": 4,
-  "marcador": "0-0",
-  "prob": 0.0957
- },
- {
-  "partido": "G1-04",
-  "orden": 5,
   "marcador": "2-1",
   "prob": 0.0956
  },
  {
-  "partido": "G1-04",
+  "partido": "G1-01",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.0956
+ },
+ {
+  "partido": "G1-01",
   "orden": 6,
   "marcador": "1-2",
-  "prob": 0.0563
+  "prob": 0.0562
+ },
+ {
+  "partido": "G1-02",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1347
+ },
+ {
+  "partido": "G1-02",
+  "orden": 2,
+  "marcador": "0-1",
+  "prob": 0.1208
+ },
+ {
+  "partido": "G1-02",
+  "orden": 3,
+  "marcador": "0-2",
+  "prob": 0.1152
+ },
+ {
+  "partido": "G1-02",
+  "orden": 4,
+  "marcador": "0-0",
+  "prob": 0.1056
+ },
+ {
+  "partido": "G1-02",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0941
+ },
+ {
+  "partido": "G1-02",
+  "orden": 6,
+  "marcador": "0-3",
+  "prob": 0.0629
+ },
+ {
+  "partido": "G1-03",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1551
+ },
+ {
+  "partido": "G1-03",
+  "orden": 2,
+  "marcador": "0-0",
+  "prob": 0.1242
+ },
+ {
+  "partido": "G1-03",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.1005
+ },
+ {
+  "partido": "G1-03",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.086
+ },
+ {
+  "partido": "G1-03",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0804
+ },
+ {
+  "partido": "G1-03",
+  "orden": 6,
+  "marcador": "0-2",
+  "prob": 0.0749
+ },
+ {
+  "partido": "G1-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1324
+ },
+ {
+  "partido": "G1-04",
+  "orden": 2,
+  "marcador": "0-2",
+  "prob": 0.1014
+ },
+ {
+  "partido": "G1-04",
+  "orden": 3,
+  "marcador": "0-1",
+  "prob": 0.0981
+ },
+ {
+  "partido": "G1-04",
+  "orden": 4,
+  "marcador": "1-2",
+  "prob": 0.0974
+ },
+ {
+  "partido": "G1-04",
+  "orden": 5,
+  "marcador": "0-0",
+  "prob": 0.0876
+ },
+ {
+  "partido": "G1-04",
+  "orden": 6,
+  "marcador": "0-3",
+  "prob": 0.0583
+ },
+ {
+  "partido": "G1-05",
+  "orden": 1,
+  "marcador": "2-0",
+  "prob": 0.1601
+ },
+ {
+  "partido": "G1-05",
+  "orden": 2,
+  "marcador": "3-0",
+  "prob": 0.1306
+ },
+ {
+  "partido": "G1-05",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.12
+ },
+ {
+  "partido": "G1-05",
+  "orden": 4,
+  "marcador": "4-0",
+  "prob": 0.0799
+ },
+ {
+  "partido": "G1-05",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0771
+ },
+ {
+  "partido": "G1-05",
+  "orden": 6,
+  "marcador": "1-1",
+  "prob": 0.0739
+ },
+ {
+  "partido": "G1-06",
+  "orden": 1,
+  "marcador": "2-0",
+  "prob": 0.1395
+ },
+ {
+  "partido": "G1-06",
+  "orden": 2,
+  "marcador": "1-0",
+  "prob": 0.1075
+ },
+ {
+  "partido": "G1-06",
+  "orden": 3,
+  "marcador": "3-0",
+  "prob": 0.1074
+ },
+ {
+  "partido": "G1-06",
+  "orden": 4,
+  "marcador": "1-1",
+  "prob": 0.0908
+ },
+ {
+  "partido": "G1-06",
+  "orden": 5,
+  "marcador": "2-1",
+  "prob": 0.0894
+ },
+ {
+  "partido": "G1-06",
+  "orden": 6,
+  "marcador": "3-1",
+  "prob": 0.0688
  },
  {
   "partido": "E1-01",
@@ -3573,19 +3753,19 @@
   "partido": "E1-01",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1243
+  "prob": 0.1242
  },
  {
   "partido": "E1-01",
   "orden": 3,
   "marcador": "0-0",
-  "prob": 0.0976
+  "prob": 0.0975
  },
  {
   "partido": "E1-01",
   "orden": 4,
   "marcador": "0-1",
-  "prob": 0.0941
+  "prob": 0.094
  },
  {
   "partido": "E1-01",
@@ -3597,7 +3777,7 @@
   "partido": "E1-01",
   "orden": 6,
   "marcador": "2-0",
-  "prob": 0.0847
+  "prob": 0.0848
  },
  {
   "partido": "E1-02",
@@ -3615,7 +3795,7 @@
   "partido": "E1-02",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0739
+  "prob": 0.0738
  },
  {
   "partido": "E1-02",
@@ -3645,7 +3825,7 @@
   "partido": "E1-03",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.1243
+  "prob": 0.1242
  },
  {
   "partido": "E1-03",
@@ -3657,13 +3837,13 @@
   "partido": "E1-03",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0923
+  "prob": 0.0924
  },
  {
   "partido": "E1-03",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0918
+  "prob": 0.0917
  },
  {
   "partido": "E1-03",
@@ -3675,13 +3855,13 @@
   "partido": "E1-04",
   "orden": 1,
   "marcador": "1-0",
-  "prob": 0.1217
+  "prob": 0.1216
  },
  {
   "partido": "E1-04",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.1203
+  "prob": 0.1202
  },
  {
   "partido": "E1-04",
@@ -3699,13 +3879,13 @@
   "partido": "E1-04",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0791
+  "prob": 0.079
  },
  {
   "partido": "E1-04",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0705
+  "prob": 0.0704
  },
  {
   "partido": "E1-05",
@@ -3741,7 +3921,7 @@
   "partido": "E1-05",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0634
+  "prob": 0.0633
  },
  {
   "partido": "E1-06",
@@ -3783,7 +3963,7 @@
   "partido": "E1-07",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1253
+  "prob": 0.1252
  },
  {
   "partido": "E1-07",
@@ -3801,43 +3981,43 @@
   "partido": "E1-07",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0913
+  "prob": 0.0914
  },
  {
   "partido": "E1-07",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0828
+  "prob": 0.0827
  },
  {
   "partido": "E1-07",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0789
+  "prob": 0.0788
  },
  {
   "partido": "E1-08",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1265
+  "prob": 0.1264
  },
  {
   "partido": "E1-08",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.0927
+  "prob": 0.0925
  },
  {
   "partido": "E1-08",
   "orden": 3,
   "marcador": "1-0",
-  "prob": 0.0896
+  "prob": 0.0892
  },
  {
   "partido": "E1-08",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0835
+  "prob": 0.0836
  },
  {
   "partido": "E1-08",
@@ -3849,7 +4029,7 @@
   "partido": "E1-08",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0732
+  "prob": 0.0729
  },
  {
   "partido": "E1-09",
@@ -3861,7 +4041,7 @@
   "partido": "E1-09",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1049
+  "prob": 0.1048
  },
  {
   "partido": "E1-09",
@@ -3873,18 +4053,18 @@
   "partido": "E1-09",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0985
+  "prob": 0.0984
  },
  {
   "partido": "E1-09",
   "orden": 5,
   "marcador": "3-1",
-  "prob": 0.0606
+  "prob": 0.0607
  },
  {
   "partido": "E1-09",
   "orden": 6,
-  "marcador": "0-0",
+  "marcador": "3-0",
   "prob": 0.0604
  },
  {
@@ -3909,7 +4089,7 @@
   "partido": "E1-10",
   "orden": 4,
   "marcador": "0-0",
-  "prob": 0.0869
+  "prob": 0.0868
  },
  {
   "partido": "E1-10",
@@ -3927,7 +4107,7 @@
   "partido": "E1-11",
   "orden": 1,
   "marcador": "1-0",
-  "prob": 0.1254
+  "prob": 0.1253
  },
  {
   "partido": "E1-11",
@@ -3939,19 +4119,19 @@
   "partido": "E1-11",
   "orden": 3,
   "marcador": "1-1",
-  "prob": 0.1115
+  "prob": 0.1114
  },
  {
   "partido": "E1-11",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0971
+  "prob": 0.0972
  },
  {
   "partido": "E1-11",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.074
+  "prob": 0.0739
  },
  {
   "partido": "E1-11",
@@ -3963,37 +4143,37 @@
   "partido": "E1-12",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1217
+  "prob": 0.1215
  },
  {
   "partido": "E1-12",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1188
+  "prob": 0.1177
  },
  {
   "partido": "E1-12",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0963
+  "prob": 0.0958
  },
  {
   "partido": "E1-12",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0948
+  "prob": 0.0949
  },
  {
   "partido": "E1-12",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0786
+  "prob": 0.0777
  },
  {
   "partido": "E1-12",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0726
+  "prob": 0.0723
  },
  {
   "partido": "E2-01",
@@ -4466,38 +4646,38 @@
  {
   "partido": "E3-05",
   "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0935
+  "marcador": "1-1",
+  "prob": 0.0944
  },
  {
   "partido": "E3-05",
   "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0934
+  "marcador": "2-1",
+  "prob": 0.0938
  },
  {
   "partido": "E3-05",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.067
+  "prob": 0.0677
  },
  {
   "partido": "E3-05",
   "orden": 4,
   "marcador": "2-2",
-  "prob": 0.0653
+  "prob": 0.065
  },
  {
   "partido": "E3-05",
   "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0638
+  "marcador": "1-0",
+  "prob": 0.0644
  },
  {
   "partido": "E3-05",
   "orden": 6,
   "marcador": "1-2",
-  "prob": 0.0637
+  "prob": 0.0639
  },
  {
   "partido": "E3-06",
@@ -4863,7 +5043,7 @@
   "partido": "SAU-04",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1238
+  "prob": 0.1243
  },
  {
   "partido": "SAU-04",
@@ -4875,13 +5055,13 @@
   "partido": "SAU-04",
   "orden": 3,
   "marcador": "1-0",
-  "prob": 0.0772
+  "prob": 0.0778
  },
  {
   "partido": "SAU-04",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0732
+  "prob": 0.0735
  },
  {
   "partido": "SAU-04",
@@ -4893,7 +5073,7 @@
   "partido": "SAU-04",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0645
+  "prob": 0.0652
  },
  {
   "partido": "SAU-05",
@@ -5079,259 +5259,259 @@
   "partido": "UECL-01",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1252
+  "prob": 0.1105
  },
  {
   "partido": "UECL-01",
   "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1171
+  "marcador": "2-1",
+  "prob": 0.0975
  },
  {
   "partido": "UECL-01",
   "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.094
+  "marcador": "1-0",
+  "prob": 0.0877
  },
  {
   "partido": "UECL-01",
   "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0938
+  "marcador": "2-0",
+  "prob": 0.0832
  },
  {
   "partido": "UECL-01",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0824
+  "marcador": "1-2",
+  "prob": 0.0626
  },
  {
   "partido": "UECL-01",
   "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0739
+  "marcador": "3-1",
+  "prob": 0.0592
  },
  {
   "partido": "UECL-02",
   "orden": 1,
   "marcador": "3-0",
-  "prob": 0.1193
+  "prob": 0.1243
  },
  {
   "partido": "UECL-02",
   "orden": 2,
   "marcador": "4-0",
-  "prob": 0.1124
+  "prob": 0.1125
  },
  {
   "partido": "UECL-02",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0949
+  "prob": 0.103
  },
  {
   "partido": "UECL-02",
   "orden": 4,
   "marcador": "5-0",
-  "prob": 0.0848
+  "prob": 0.0815
  },
  {
   "partido": "UECL-02",
   "orden": 5,
   "marcador": "3-1",
-  "prob": 0.0653
+  "prob": 0.0664
  },
  {
   "partido": "UECL-02",
   "orden": 6,
   "marcador": "4-1",
-  "prob": 0.0616
+  "prob": 0.0601
  },
  {
   "partido": "UECL-03",
   "orden": 1,
-  "marcador": "1-0",
-  "prob": 0.1392
+  "marcador": "2-1",
+  "prob": 0.0951
  },
  {
   "partido": "UECL-03",
   "orden": 2,
   "marcador": "2-0",
-  "prob": 0.1199
- },
- {
-  "partido": "UECL-03",
-  "orden": 3,
-  "marcador": "1-1",
-  "prob": 0.116
- },
- {
-  "partido": "UECL-03",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0941
- },
- {
-  "partido": "UECL-03",
-  "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0891
- },
- {
-  "partido": "UECL-03",
-  "orden": 6,
-  "marcador": "3-0",
-  "prob": 0.0671
- },
- {
-  "partido": "UECL-04",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0968
- },
- {
-  "partido": "UECL-04",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0907
- },
- {
-  "partido": "UECL-04",
-  "orden": 3,
-  "marcador": "2-0",
-  "prob": 0.0807
- },
- {
-  "partido": "UECL-04",
-  "orden": 4,
-  "marcador": "3-1",
-  "prob": 0.0713
- },
- {
-  "partido": "UECL-04",
-  "orden": 5,
-  "marcador": "1-0",
-  "prob": 0.0701
- },
- {
-  "partido": "UECL-04",
-  "orden": 6,
-  "marcador": "3-0",
-  "prob": 0.0594
- },
- {
-  "partido": "UECL-05",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1041
- },
- {
-  "partido": "UECL-05",
-  "orden": 2,
-  "marcador": "2-0",
-  "prob": 0.1012
- },
- {
-  "partido": "UECL-05",
-  "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0995
- },
- {
-  "partido": "UECL-05",
-  "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.0989
- },
- {
-  "partido": "UECL-05",
-  "orden": 5,
-  "marcador": "3-0",
-  "prob": 0.0667
- },
- {
-  "partido": "UECL-05",
-  "orden": 6,
-  "marcador": "3-1",
-  "prob": 0.0656
- },
- {
-  "partido": "UECL-06",
-  "orden": 1,
-  "marcador": "2-1",
-  "prob": 0.0873
- },
- {
-  "partido": "UECL-06",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.081
- },
- {
-  "partido": "UECL-06",
-  "orden": 3,
-  "marcador": "2-2",
-  "prob": 0.0686
- },
- {
-  "partido": "UECL-06",
-  "orden": 4,
-  "marcador": "3-1",
-  "prob": 0.0648
- },
- {
-  "partido": "UECL-06",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0616
- },
- {
-  "partido": "UECL-06",
-  "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0555
- },
- {
-  "partido": "UECL-07",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1117
- },
- {
-  "partido": "UECL-07",
-  "orden": 2,
-  "marcador": "2-1",
   "prob": 0.0841
  },
  {
+  "partido": "UECL-03",
+  "orden": 3,
+  "marcador": "1-1",
+  "prob": 0.0813
+ },
+ {
+  "partido": "UECL-03",
+  "orden": 4,
+  "marcador": "3-1",
+  "prob": 0.0766
+ },
+ {
+  "partido": "UECL-03",
+  "orden": 5,
+  "marcador": "3-0",
+  "prob": 0.0678
+ },
+ {
+  "partido": "UECL-03",
+  "orden": 6,
+  "marcador": "1-0",
+  "prob": 0.0669
+ },
+ {
+  "partido": "UECL-04",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1047
+ },
+ {
+  "partido": "UECL-04",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0993
+ },
+ {
+  "partido": "UECL-04",
+  "orden": 3,
+  "marcador": "2-0",
+  "prob": 0.0932
+ },
+ {
+  "partido": "UECL-04",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.0916
+ },
+ {
+  "partido": "UECL-04",
+  "orden": 5,
+  "marcador": "3-1",
+  "prob": 0.065
+ },
+ {
+  "partido": "UECL-04",
+  "orden": 6,
+  "marcador": "3-0",
+  "prob": 0.0609
+ },
+ {
+  "partido": "UECL-05",
+  "orden": 1,
+  "marcador": "2-1",
+  "prob": 0.0984
+ },
+ {
+  "partido": "UECL-05",
+  "orden": 2,
+  "marcador": "1-1",
+  "prob": 0.093
+ },
+ {
+  "partido": "UECL-05",
+  "orden": 3,
+  "marcador": "2-0",
+  "prob": 0.0908
+ },
+ {
+  "partido": "UECL-05",
+  "orden": 4,
+  "marcador": "1-0",
+  "prob": 0.08
+ },
+ {
+  "partido": "UECL-05",
+  "orden": 5,
+  "marcador": "3-1",
+  "prob": 0.0718
+ },
+ {
+  "partido": "UECL-05",
+  "orden": 6,
+  "marcador": "3-0",
+  "prob": 0.0662
+ },
+ {
+  "partido": "UECL-06",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1048
+ },
+ {
+  "partido": "UECL-06",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0949
+ },
+ {
+  "partido": "UECL-06",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0732
+ },
+ {
+  "partido": "UECL-06",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0717
+ },
+ {
+  "partido": "UECL-06",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0671
+ },
+ {
+  "partido": "UECL-06",
+  "orden": 6,
+  "marcador": "2-2",
+  "prob": 0.0629
+ },
+ {
+  "partido": "UECL-07",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1064
+ },
+ {
+  "partido": "UECL-07",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0838
+ },
+ {
   "partido": "UECL-07",
   "orden": 3,
-  "marcador": "1-2",
-  "prob": 0.0837
+  "marcador": "2-1",
+  "prob": 0.0827
  },
  {
   "partido": "UECL-07",
   "orden": 4,
-  "marcador": "1-0",
-  "prob": 0.066
+  "marcador": "2-2",
+  "prob": 0.0674
  },
  {
   "partido": "UECL-07",
   "orden": 5,
   "marcador": "0-1",
-  "prob": 0.0657
+  "prob": 0.0606
  },
  {
   "partido": "UECL-07",
   "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0651
+  "marcador": "1-0",
+  "prob": 0.0598
  },
  {
   "partido": "UECL-08",
   "orden": 1,
   "marcador": "1-0",
-  "prob": 0.1408
+  "prob": 0.1411
  },
  {
   "partido": "UECL-08",
@@ -5343,397 +5523,397 @@
   "partido": "UECL-08",
   "orden": 3,
   "marcador": "1-1",
-  "prob": 0.1142
+  "prob": 0.1143
  },
  {
   "partido": "UECL-08",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.094
+  "prob": 0.0939
  },
  {
   "partido": "UECL-08",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0887
+  "prob": 0.089
  },
  {
   "partido": "UECL-08",
   "orden": 6,
   "marcador": "3-0",
-  "prob": 0.0698
+  "prob": 0.0696
  },
  {
   "partido": "UECL-09",
   "orden": 1,
   "marcador": "2-0",
-  "prob": 0.1322
+  "prob": 0.1088
  },
  {
   "partido": "UECL-09",
   "orden": 2,
   "marcador": "3-0",
-  "prob": 0.1093
+  "prob": 0.1037
  },
  {
   "partido": "UECL-09",
   "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.1041
+  "marcador": "2-1",
+  "prob": 0.0835
  },
  {
   "partido": "UECL-09",
   "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0881
+  "marcador": "3-1",
+  "prob": 0.0796
  },
  {
   "partido": "UECL-09",
   "orden": 5,
-  "marcador": "1-1",
-  "prob": 0.0735
+  "marcador": "4-0",
+  "prob": 0.0741
  },
  {
   "partido": "UECL-09",
   "orden": 6,
-  "marcador": "3-1",
-  "prob": 0.0729
+  "marcador": "1-0",
+  "prob": 0.0741
  },
  {
   "partido": "UECL-10",
   "orden": 1,
   "marcador": "2-0",
-  "prob": 0.1194
+  "prob": 0.1071
  },
  {
   "partido": "UECL-10",
   "orden": 2,
   "marcador": "3-0",
+  "prob": 0.0996
+ },
+ {
+  "partido": "UECL-10",
+  "orden": 3,
+  "marcador": "2-1",
+  "prob": 0.086
+ },
+ {
+  "partido": "UECL-10",
+  "orden": 4,
+  "marcador": "3-1",
+  "prob": 0.08
+ },
+ {
+  "partido": "UECL-10",
+  "orden": 5,
+  "marcador": "1-0",
+  "prob": 0.0747
+ },
+ {
+  "partido": "UECL-10",
+  "orden": 6,
+  "marcador": "4-0",
+  "prob": 0.0695
+ },
+ {
+  "partido": "UECL-11",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1038
+ },
+ {
+  "partido": "UECL-11",
+  "orden": 2,
+  "marcador": "1-2",
+  "prob": 0.0985
+ },
+ {
+  "partido": "UECL-11",
+  "orden": 3,
+  "marcador": "0-2",
+  "prob": 0.0857
+ },
+ {
+  "partido": "UECL-11",
+  "orden": 4,
+  "marcador": "0-1",
+  "prob": 0.084
+ },
+ {
+  "partido": "UECL-11",
+  "orden": 5,
+  "marcador": "1-3",
+  "prob": 0.0644
+ },
+ {
+  "partido": "UECL-11",
+  "orden": 6,
+  "marcador": "2-1",
+  "prob": 0.0577
+ },
+ {
+  "partido": "UECL-12",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1067
+ },
+ {
+  "partido": "UECL-12",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0991
+ },
+ {
+  "partido": "UECL-12",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0918
+ },
+ {
+  "partido": "UECL-12",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0914
+ },
+ {
+  "partido": "UECL-12",
+  "orden": 5,
+  "marcador": "3-1",
+  "prob": 0.0634
+ },
+ {
+  "partido": "UECL-12",
+  "orden": 6,
+  "marcador": "3-0",
+  "prob": 0.0585
+ },
+ {
+  "partido": "UECL-13",
+  "orden": 1,
+  "marcador": "1-1",
+  "prob": 0.1034
+ },
+ {
+  "partido": "UECL-13",
+  "orden": 2,
+  "marcador": "2-1",
+  "prob": 0.0944
+ },
+ {
+  "partido": "UECL-13",
+  "orden": 3,
+  "marcador": "1-0",
+  "prob": 0.0706
+ },
+ {
+  "partido": "UECL-13",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.0699
+ },
+ {
+  "partido": "UECL-13",
+  "orden": 5,
+  "marcador": "1-2",
+  "prob": 0.0676
+ },
+ {
+  "partido": "UECL-13",
+  "orden": 6,
+  "marcador": "2-2",
+  "prob": 0.0638
+ },
+ {
+  "partido": "UECL-14",
+  "orden": 1,
+  "marcador": "0-2",
+  "prob": 0.1224
+ },
+ {
+  "partido": "UECL-14",
+  "orden": 2,
+  "marcador": "0-1",
   "prob": 0.1029
  },
  {
-  "partido": "UECL-10",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.09
- },
- {
-  "partido": "UECL-10",
-  "orden": 4,
-  "marcador": "2-1",
-  "prob": 0.0892
- },
- {
-  "partido": "UECL-10",
-  "orden": 5,
-  "marcador": "3-1",
-  "prob": 0.0768
- },
- {
-  "partido": "UECL-10",
-  "orden": 6,
-  "marcador": "1-1",
-  "prob": 0.0714
- },
- {
-  "partido": "UECL-11",
-  "orden": 1,
-  "marcador": "1-2",
-  "prob": 0.0927
- },
- {
-  "partido": "UECL-11",
-  "orden": 2,
-  "marcador": "1-1",
-  "prob": 0.0833
- },
- {
-  "partido": "UECL-11",
-  "orden": 3,
-  "marcador": "1-3",
-  "prob": 0.0712
- },
- {
-  "partido": "UECL-11",
-  "orden": 4,
-  "marcador": "0-2",
-  "prob": 0.0685
- },
- {
-  "partido": "UECL-11",
-  "orden": 5,
-  "marcador": "2-2",
-  "prob": 0.0627
- },
- {
-  "partido": "UECL-11",
-  "orden": 6,
-  "marcador": "0-1",
-  "prob": 0.0567
- },
- {
-  "partido": "UECL-12",
-  "orden": 1,
-  "marcador": "1-0",
-  "prob": 0.1618
- },
- {
-  "partido": "UECL-12",
-  "orden": 2,
-  "marcador": "0-0",
-  "prob": 0.1291
- },
- {
-  "partido": "UECL-12",
-  "orden": 3,
-  "marcador": "1-1",
-  "prob": 0.1289
- },
- {
-  "partido": "UECL-12",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.1104
- },
- {
-  "partido": "UECL-12",
-  "orden": 5,
-  "marcador": "0-1",
-  "prob": 0.0894
- },
- {
-  "partido": "UECL-12",
-  "orden": 6,
-  "marcador": "2-1",
-  "prob": 0.0829
- },
- {
-  "partido": "UECL-13",
-  "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1133
- },
- {
-  "partido": "UECL-13",
-  "orden": 2,
-  "marcador": "2-1",
-  "prob": 0.0952
- },
- {
-  "partido": "UECL-13",
-  "orden": 3,
-  "marcador": "1-0",
-  "prob": 0.0843
- },
- {
-  "partido": "UECL-13",
-  "orden": 4,
-  "marcador": "2-0",
-  "prob": 0.0765
- },
- {
-  "partido": "UECL-13",
-  "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0682
- },
- {
-  "partido": "UECL-13",
-  "orden": 6,
-  "marcador": "2-2",
-  "prob": 0.0593
- },
- {
-  "partido": "UECL-14",
-  "orden": 1,
-  "marcador": "0-2",
-  "prob": 0.1346
- },
- {
-  "partido": "UECL-14",
-  "orden": 2,
-  "marcador": "0-1",
-  "prob": 0.128
- },
- {
   "partido": "UECL-14",
   "orden": 3,
-  "marcador": "1-1",
+  "marcador": "0-3",
   "prob": 0.0946
  },
  {
   "partido": "UECL-14",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0939
+  "prob": 0.0943
  },
  {
   "partido": "UECL-14",
   "orden": 5,
-  "marcador": "0-3",
-  "prob": 0.0921
+  "marcador": "1-1",
+  "prob": 0.0842
  },
  {
   "partido": "UECL-14",
   "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.067
+  "marcador": "1-3",
+  "prob": 0.0729
  },
  {
   "partido": "UECL-15",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1288
+  "prob": 0.1152
  },
  {
   "partido": "UECL-15",
   "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.0963
+  "marcador": "2-1",
+  "prob": 0.0883
  },
  {
   "partido": "UECL-15",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.086
+  "marcador": "1-2",
+  "prob": 0.0793
  },
  {
   "partido": "UECL-15",
   "orden": 4,
-  "marcador": "0-1",
-  "prob": 0.0859
+  "marcador": "1-0",
+  "prob": 0.0745
  },
  {
   "partido": "UECL-15",
   "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0772
+  "marcador": "0-1",
+  "prob": 0.0666
  },
  {
   "partido": "UECL-15",
   "orden": 6,
-  "marcador": "0-0",
-  "prob": 0.077
+  "marcador": "2-2",
+  "prob": 0.0628
  },
  {
   "partido": "UECL-16",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.119
+  "prob": 0.1172
  },
  {
   "partido": "UECL-16",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.1053
+  "prob": 0.1006
  },
  {
   "partido": "UECL-16",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0966
+  "prob": 0.0969
  },
  {
   "partido": "UECL-16",
   "orden": 4,
   "marcador": "0-2",
-  "prob": 0.0917
+  "prob": 0.0893
  },
  {
   "partido": "UECL-16",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.069
+  "prob": 0.0649
  },
  {
   "partido": "UECL-16",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.0646
+  "prob": 0.0625
  },
  {
   "partido": "UECL-17",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.128
+  "prob": 0.1137
  },
  {
   "partido": "UECL-17",
   "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1072
+  "marcador": "2-1",
+  "prob": 0.0939
  },
  {
   "partido": "UECL-17",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0908
- },
- {
-  "partido": "UECL-17",
-  "orden": 4,
-  "marcador": "2-0",
+  "marcador": "1-0",
   "prob": 0.0818
  },
  {
   "partido": "UECL-17",
+  "orden": 4,
+  "marcador": "2-0",
+  "prob": 0.073
+ },
+ {
+  "partido": "UECL-17",
   "orden": 5,
-  "marcador": "0-0",
-  "prob": 0.0802
+  "marcador": "1-2",
+  "prob": 0.0708
  },
  {
   "partido": "UECL-17",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0801
+  "prob": 0.0607
  },
  {
   "partido": "UECL-18",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1239
+  "prob": 0.1303
  },
  {
   "partido": "UECL-18",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.0894
+  "prob": 0.1018
  },
  {
   "partido": "UECL-18",
   "orden": 3,
-  "marcador": "2-1",
-  "prob": 0.0887
+  "marcador": "0-1",
+  "prob": 0.0878
  },
  {
   "partido": "UECL-18",
   "orden": 4,
-  "marcador": "0-1",
-  "prob": 0.0769
+  "marcador": "2-1",
+  "prob": 0.0863
  },
  {
   "partido": "UECL-18",
   "orden": 5,
-  "marcador": "1-2",
-  "prob": 0.0768
+  "marcador": "0-0",
+  "prob": 0.0817
  },
  {
   "partido": "UECL-18",
   "orden": 6,
-  "marcador": "2-0",
-  "prob": 0.0692
+  "marcador": "1-2",
+  "prob": 0.075
  },
  {
   "partido": "CDR-01",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1082
+  "prob": 0.1081
  },
  {
   "partido": "CDR-01",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.0994
+  "prob": 0.099
  },
  {
   "partido": "CDR-01",
@@ -5745,13 +5925,13 @@
   "partido": "CDR-01",
   "orden": 4,
   "marcador": "1-1",
-  "prob": 0.0969
+  "prob": 0.0973
  },
  {
   "partido": "CDR-01",
   "orden": 5,
   "marcador": "0-3",
-  "prob": 0.0761
+  "prob": 0.076
  },
  {
   "partido": "CDR-01",
@@ -5763,13 +5943,13 @@
   "partido": "CDR-02",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1134
+  "prob": 0.1132
  },
  {
   "partido": "CDR-02",
   "orden": 2,
   "marcador": "0-3",
-  "prob": 0.1095
+  "prob": 0.1094
  },
  {
   "partido": "CDR-02",
@@ -5787,19 +5967,19 @@
   "partido": "CDR-02",
   "orden": 5,
   "marcador": "1-3",
-  "prob": 0.0782
+  "prob": 0.0783
  },
  {
   "partido": "CDR-02",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0764
+  "prob": 0.076
  },
  {
   "partido": "CDR-03",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1226
+  "prob": 0.1225
  },
  {
   "partido": "CDR-03",
@@ -5811,19 +5991,19 @@
   "partido": "CDR-03",
   "orden": 3,
   "marcador": "0-4",
-  "prob": 0.0864
+  "prob": 0.0865
  },
  {
   "partido": "CDR-03",
   "orden": 4,
   "marcador": "0-1",
-  "prob": 0.0826
+  "prob": 0.0821
  },
  {
   "partido": "CDR-03",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0776
+  "prob": 0.0775
  },
  {
   "partido": "CDR-03",
@@ -5835,19 +6015,19 @@
   "partido": "CDR-04",
   "orden": 1,
   "marcador": "0-1",
-  "prob": 0.1162
+  "prob": 0.1158
  },
  {
   "partido": "CDR-04",
   "orden": 2,
   "marcador": "0-2",
-  "prob": 0.1152
+  "prob": 0.1153
  },
  {
   "partido": "CDR-04",
   "orden": 3,
   "marcador": "1-1",
-  "prob": 0.1054
+  "prob": 0.1057
  },
  {
   "partido": "CDR-04",
@@ -5859,19 +6039,19 @@
   "partido": "CDR-04",
   "orden": 5,
   "marcador": "0-3",
-  "prob": 0.074
+  "prob": 0.0741
  },
  {
   "partido": "CDR-04",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0655
+  "prob": 0.0658
  },
  {
   "partido": "CDR-05",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1079
+  "prob": 0.1077
  },
  {
   "partido": "CDR-05",
@@ -5883,13 +6063,13 @@
   "partido": "CDR-05",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0908
+  "prob": 0.0907
  },
  {
   "partido": "CDR-05",
   "orden": 4,
   "marcador": "0-1",
-  "prob": 0.0802
+  "prob": 0.0797
  },
  {
   "partido": "CDR-05",
@@ -5901,319 +6081,319 @@
   "partido": "CDR-05",
   "orden": 6,
   "marcador": "1-1",
-  "prob": 0.0717
+  "prob": 0.0719
  },
  {
   "partido": "CDR-06",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1117
+  "prob": 0.1112
  },
  {
   "partido": "CDR-06",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1035
+  "prob": 0.1017
  },
  {
   "partido": "CDR-06",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0988
+  "prob": 0.0989
  },
  {
   "partido": "CDR-06",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0979
+  "prob": 0.0975
  },
  {
   "partido": "CDR-06",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0623
+  "prob": 0.0612
  },
  {
   "partido": "CDR-06",
   "orden": 6,
   "marcador": "3-1",
-  "prob": 0.0602
+  "prob": 0.0609
  },
  {
   "partido": "CDR-07",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.129
+  "prob": 0.1303
  },
  {
   "partido": "CDR-07",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.093
+  "prob": 0.0942
  },
  {
   "partido": "CDR-07",
   "orden": 3,
   "marcador": "0-1",
-  "prob": 0.0893
+  "prob": 0.0902
  },
  {
   "partido": "CDR-07",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0834
+  "prob": 0.0832
  },
  {
   "partido": "CDR-07",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0802
+  "prob": 0.0798
  },
  {
   "partido": "CDR-07",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0769
+  "prob": 0.0793
  },
  {
   "partido": "CDR-08",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1224
+  "prob": 0.1223
  },
  {
   "partido": "CDR-08",
   "orden": 2,
   "marcador": "0-3",
-  "prob": 0.1061
+  "prob": 0.1064
  },
  {
   "partido": "CDR-08",
   "orden": 3,
   "marcador": "0-1",
-  "prob": 0.0918
+  "prob": 0.0913
  },
  {
   "partido": "CDR-08",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0879
+  "prob": 0.0877
  },
  {
   "partido": "CDR-08",
   "orden": 5,
   "marcador": "1-3",
-  "prob": 0.0762
+  "prob": 0.0763
  },
  {
   "partido": "CDR-08",
   "orden": 6,
   "marcador": "1-1",
-  "prob": 0.0699
+  "prob": 0.0697
  },
  {
   "partido": "CDR-09",
   "orden": 1,
   "marcador": "0-3",
-  "prob": 0.1251
+  "prob": 0.1247
  },
  {
   "partido": "CDR-09",
   "orden": 2,
   "marcador": "0-2",
-  "prob": 0.1179
+  "prob": 0.1184
  },
  {
   "partido": "CDR-09",
   "orden": 3,
   "marcador": "0-4",
-  "prob": 0.0996
+  "prob": 0.0986
  },
  {
   "partido": "CDR-09",
   "orden": 4,
   "marcador": "0-1",
+  "prob": 0.0732
+ },
+ {
+  "partido": "CDR-09",
+  "orden": 5,
+  "marcador": "1-3",
   "prob": 0.0726
  },
  {
   "partido": "CDR-09",
-  "orden": 5,
-  "marcador": "1-3",
-  "prob": 0.0723
- },
- {
-  "partido": "CDR-09",
   "orden": 6,
   "marcador": "1-2",
-  "prob": 0.0681
+  "prob": 0.0689
  },
  {
   "partido": "CDR-10",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1282
+  "prob": 0.1292
  },
  {
   "partido": "CDR-10",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.0932
+  "prob": 0.0933
  },
  {
   "partido": "CDR-10",
   "orden": 3,
   "marcador": "1-0",
-  "prob": 0.0865
+  "prob": 0.0871
  },
  {
   "partido": "CDR-10",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0849
+  "prob": 0.0845
  },
  {
   "partido": "CDR-10",
   "orden": 5,
   "marcador": "2-1",
-  "prob": 0.0791
+  "prob": 0.0792
  },
  {
   "partido": "CDR-10",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0753
+  "prob": 0.0768
  },
  {
   "partido": "CDR-11",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1319
+  "prob": 0.1307
  },
  {
   "partido": "CDR-11",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.1104
+  "prob": 0.1102
  },
  {
   "partido": "CDR-11",
   "orden": 3,
   "marcador": "0-3",
-  "prob": 0.1026
+  "prob": 0.1007
  },
  {
   "partido": "CDR-11",
   "orden": 4,
   "marcador": "1-2",
-  "prob": 0.0915
+  "prob": 0.0923
  },
  {
   "partido": "CDR-11",
   "orden": 5,
   "marcador": "1-1",
-  "prob": 0.081
+  "prob": 0.0828
  },
  {
   "partido": "CDR-11",
   "orden": 6,
   "marcador": "1-3",
-  "prob": 0.0712
+  "prob": 0.0711
  },
  {
   "partido": "CDR-12",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1388
+  "prob": 0.1398
  },
  {
   "partido": "CDR-12",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.1364
+  "prob": 0.136
  },
  {
   "partido": "CDR-12",
   "orden": 3,
   "marcador": "1-1",
-  "prob": 0.0963
+  "prob": 0.0955
  },
  {
   "partido": "CDR-12",
   "orden": 4,
-  "marcador": "1-2",
-  "prob": 0.0927
+  "marcador": "0-3",
+  "prob": 0.0935
  },
  {
   "partido": "CDR-12",
   "orden": 5,
-  "marcador": "0-3",
-  "prob": 0.0921
+  "marcador": "1-2",
+  "prob": 0.0924
  },
  {
   "partido": "CDR-12",
   "orden": 6,
   "marcador": "0-0",
-  "prob": 0.0733
+  "prob": 0.0729
  },
  {
   "partido": "CDR-13",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1335
+  "prob": 0.1341
  },
  {
   "partido": "CDR-13",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.103
+  "prob": 0.102
  },
  {
   "partido": "CDR-13",
   "orden": 3,
   "marcador": "1-0",
-  "prob": 0.0984
+  "prob": 0.0987
  },
  {
   "partido": "CDR-13",
   "orden": 4,
   "marcador": "0-0",
-  "prob": 0.0896
+  "prob": 0.0904
  },
  {
   "partido": "CDR-13",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0812
+  "prob": 0.0807
  },
  {
   "partido": "CDR-13",
   "orden": 6,
   "marcador": "2-1",
-  "prob": 0.0777
+  "prob": 0.0782
  },
  {
   "partido": "CDR-14",
   "orden": 1,
   "marcador": "1-0",
-  "prob": 0.1301
+  "prob": 0.1309
  },
  {
   "partido": "CDR-14",
   "orden": 2,
   "marcador": "1-1",
-  "prob": 0.128
+  "prob": 0.1283
  },
  {
   "partido": "CDR-14",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.0989
+  "prob": 0.0998
  },
  {
   "partido": "CDR-14",
   "orden": 4,
   "marcador": "0-0",
-  "prob": 0.0953
+  "prob": 0.0965
  },
  {
   "partido": "CDR-14",
@@ -6225,217 +6405,217 @@
   "partido": "CDR-14",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0799
+  "prob": 0.0793
  },
  {
   "partido": "CDR-15",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1224
+  "prob": 0.1237
  },
  {
   "partido": "CDR-15",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.1101
+  "prob": 0.1128
  },
  {
   "partido": "CDR-15",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0952
+  "prob": 0.0948
  },
  {
   "partido": "CDR-15",
   "orden": 4,
   "marcador": "0-2",
-  "prob": 0.0916
+  "prob": 0.0931
  },
  {
   "partido": "CDR-15",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0749
+  "prob": 0.0782
  },
  {
   "partido": "CDR-15",
   "orden": 6,
   "marcador": "1-0",
-  "prob": 0.0697
+  "prob": 0.0706
  },
  {
   "partido": "CDR-16",
   "orden": 1,
   "marcador": "0-3",
-  "prob": 0.1186
+  "prob": 0.1182
  },
  {
   "partido": "CDR-16",
   "orden": 2,
   "marcador": "0-4",
-  "prob": 0.1146
+  "prob": 0.1156
  },
  {
   "partido": "CDR-16",
   "orden": 3,
   "marcador": "0-2",
-  "prob": 0.092
+  "prob": 0.0906
  },
  {
   "partido": "CDR-16",
   "orden": 4,
   "marcador": "0-5",
-  "prob": 0.0886
+  "prob": 0.0905
  },
  {
   "partido": "CDR-16",
   "orden": 5,
   "marcador": "1-3",
-  "prob": 0.0632
+  "prob": 0.0621
  },
  {
   "partido": "CDR-16",
   "orden": 6,
   "marcador": "1-4",
-  "prob": 0.0611
+  "prob": 0.0608
  },
  {
   "partido": "CRB-01",
   "orden": 1,
   "marcador": "3-0",
-  "prob": 0.1201
+  "prob": 0.1195
  },
  {
   "partido": "CRB-01",
   "orden": 2,
   "marcador": "2-0",
-  "prob": 0.1092
+  "prob": 0.1075
  },
  {
   "partido": "CRB-01",
   "orden": 3,
   "marcador": "4-0",
-  "prob": 0.099
+  "prob": 0.0997
  },
  {
   "partido": "CRB-01",
   "orden": 4,
   "marcador": "3-1",
-  "prob": 0.0733
+  "prob": 0.0731
  },
  {
   "partido": "CRB-01",
   "orden": 5,
-  "marcador": "2-1",
-  "prob": 0.0667
+  "marcador": "5-0",
+  "prob": 0.0665
  },
  {
   "partido": "CRB-01",
   "orden": 6,
-  "marcador": "5-0",
-  "prob": 0.0653
+  "marcador": "2-1",
+  "prob": 0.0658
  },
  {
   "partido": "CRB-02",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1233
+  "prob": 0.125
  },
  {
   "partido": "CRB-02",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.1046
+  "prob": 0.1085
  },
  {
   "partido": "CRB-02",
   "orden": 3,
   "marcador": "2-1",
-  "prob": 0.0941
+  "prob": 0.0934
  },
  {
   "partido": "CRB-02",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.0857
+  "prob": 0.087
  },
  {
   "partido": "CRB-02",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0729
+  "prob": 0.0769
  },
  {
   "partido": "CRB-02",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0715
+  "prob": 0.0741
  },
  {
   "partido": "CRB-03",
   "orden": 1,
   "marcador": "1-1",
-  "prob": 0.1163
+  "prob": 0.1164
  },
  {
   "partido": "CRB-03",
   "orden": 2,
   "marcador": "2-1",
-  "prob": 0.0949
+  "prob": 0.0953
  },
  {
   "partido": "CRB-03",
   "orden": 3,
   "marcador": "1-0",
-  "prob": 0.0887
+  "prob": 0.0901
  },
  {
   "partido": "CRB-03",
   "orden": 4,
   "marcador": "2-0",
-  "prob": 0.078
+  "prob": 0.0794
  },
  {
   "partido": "CRB-03",
   "orden": 5,
   "marcador": "1-2",
-  "prob": 0.0684
+  "prob": 0.0676
  },
  {
   "partido": "CRB-03",
   "orden": 6,
   "marcador": "0-1",
-  "prob": 0.0629
+  "prob": 0.0628
  },
  {
   "partido": "CRB-04",
   "orden": 1,
   "marcador": "0-2",
-  "prob": 0.1217
+  "prob": 0.1221
  },
  {
   "partido": "CRB-04",
   "orden": 2,
   "marcador": "0-1",
-  "prob": 0.1067
+  "prob": 0.1069
  },
  {
   "partido": "CRB-04",
   "orden": 3,
   "marcador": "1-2",
-  "prob": 0.0959
+  "prob": 0.0958
  },
  {
   "partido": "CRB-04",
   "orden": 4,
   "marcador": "0-3",
-  "prob": 0.0901
+  "prob": 0.0905
  },
  {
   "partido": "CRB-04",
   "orden": 5,
   "marcador": "1-1",
-  "prob": 0.0893
+  "prob": 0.089
  },
  {
   "partido": "CRB-04",
@@ -6446,14 +6626,14 @@
  {
   "partido": "CIT-01",
   "orden": 1,
-  "marcador": "1-1",
-  "prob": 0.1111
+  "marcador": "1-0",
+  "prob": 0.1112
  },
  {
   "partido": "CIT-01",
   "orden": 2,
-  "marcador": "1-0",
-  "prob": 0.1109
+  "marcador": "1-1",
+  "prob": 0.1111
  },
  {
   "partido": "CIT-01",
@@ -6465,18 +6645,18 @@
   "partido": "CIT-01",
   "orden": 4,
   "marcador": "2-1",
-  "prob": 0.0987
+  "prob": 0.0986
  },
  {
   "partido": "CIT-01",
   "orden": 5,
-  "marcador": "3-0",
-  "prob": 0.0678
+  "marcador": "0-0",
+  "prob": 0.0679
  },
  {
   "partido": "CIT-01",
   "orden": 6,
-  "marcador": "0-0",
+  "marcador": "3-0",
   "prob": 0.0678
  },
  {
@@ -6489,13 +6669,13 @@
   "partido": "CIT-02",
   "orden": 2,
   "marcador": "1-0",
-  "prob": 0.115
+  "prob": 0.1145
  },
  {
   "partido": "CIT-02",
   "orden": 3,
   "marcador": "2-0",
-  "prob": 0.1071
+  "prob": 0.1066
  },
  {
   "partido": "CIT-02",
@@ -6507,12 +6687,12 @@
   "partido": "CIT-02",
   "orden": 5,
   "marcador": "0-0",
-  "prob": 0.0739
+  "prob": 0.0735
  },
  {
   "partido": "CIT-02",
   "orden": 6,
   "marcador": "3-0",
-  "prob": 0.0633
+  "prob": 0.063
  }
 ]

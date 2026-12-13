@@ -56,14 +56,6 @@
   "fecha": "2026-12-12"
  },
  {
-  "liga": "Ligue 1",
-  "rps_base": 0.2317,
-  "rps_modelo": 0.2058,
-  "rps_mercado": 0.201,
-  "partidos": 420,
-  "fecha": "2026-12-08"
- },
- {
   "liga": "Eredivisie",
   "rps_base": 0.2313,
   "rps_modelo": 0.1993,
@@ -96,28 +88,12 @@
   "fecha": "2026-12-08"
  },
  {
-  "liga": "Bundesliga de Austria",
-  "rps_base": 0.2338,
-  "rps_modelo": 0.2262,
-  "rps_mercado": 0.2157,
-  "partidos": 281,
-  "fecha": "2026-12-08"
- },
- {
   "liga": "Primera División de Bélgica",
   "rps_base": 0.2347,
   "rps_modelo": 0.2097,
   "rps_mercado": 0.2035,
   "partidos": 424,
   "fecha": "2026-12-08"
- },
- {
-  "liga": "Eliteserien",
-  "rps_base": 0.2306,
-  "rps_modelo": 0.2046,
-  "rps_mercado": 0.1967,
-  "partidos": 231,
-  "fecha": "2026-12-12"
  },
  {
   "liga": "Superliga de Grecia",

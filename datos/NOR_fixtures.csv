@@ -1,9 +1,1 @@
-date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee,hora
-2026-12-13,Bodo/Glimt,Sarpsborg 08,,,,NOR,1.08,10.06,15.06,1.08,10.06,15.06,1.217699349303359,5.5934909920494205,,,,,,,,,,,,,,,,10:00
-2026-12-13,Brann,Aalesund,,,,NOR,1.47,4.8,4.75,1.47,4.8,4.75,1.2506862011433213,4.989050835024955,,,,,,,,,,,,,,,,10:00
-2026-12-13,Fredrikstad,Molde,,,,NOR,2.91,4.02,1.98,2.91,4.02,1.98,1.3125385015241031,4.199605792961415,,,,,,,,,,,,,,,,10:00
-2026-12-13,Lillestrom,Tromso,,,,NOR,2.6,3.54,2.34,2.6,3.54,2.34,1.7478005865102644,2.3372549019607836,,,,,,,,,,,,,,,,10:00
-2026-12-13,Rosenborg,KFUM Oslo,,,,NOR,1.17,7.09,10.23,1.17,7.09,10.23,1.2878794799687812,4.47367585945495,,,,,,,,,,,,,,,,10:00
-2026-12-13,Sandefjord,Valerenga,,,,NOR,1.59,4.47,4.11,1.59,4.47,4.11,1.3472163020345562,3.8800491052418287,,,,,,,,,,,,,,,,10:00
-2026-12-13,Start,Kristiansund,,,,NOR,3.78,4.01,1.72,3.78,4.01,1.72,1.5060912179687802,2.9759283791043534,,,,,,,,,,,,,,,,10:00
-2026-12-13,Viking,HamKam,,,,NOR,1.15,7.71,10.97,1.15,7.71,10.97,1.221132702574904,5.52217147602251,,,,,,,,,,,,,,,,10:00
+date,home,away,hg,ag,season,league,odds_h,odds_d,odds_a,open_h,open_d,open_a,ou_o,ou_u,ou_open_o,ou_open_u,hthg,htag,h_shots,a_shots,h_sot,a_sot,h_corners,a_corners,h_fouls,a_fouls,h_yellow,a_yellow,referee
