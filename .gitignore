@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 .venv/
 datos/estilo/cache/
+
+# índice por jugador: archivos grandes que se regeneran con scripts/indice_jugadores.py
+datos/indice_jugadores/jugador_partido.csv.gz
+datos/indice_jugadores/tabla_nota_*.csv.gz
