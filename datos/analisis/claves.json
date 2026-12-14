@@ -1,63 +1,63 @@
 {
  "general": [
   [
-   "Domingo de clásicos",
-   "Fenerbahçe contra Trabzonspor, PAOK contra Panathinaikos y Napoli contra Milan concentran la jornada europea."
-  ],
-  [
-   "Final en Guadalajara",
-   "Chivas y Cruz Azul definen el Apertura 2026 en el Akron. Chivas llega con cuatro bajas."
-  ],
-  [
-   "Porteros suplentes",
-   "Rennes juega sin Samba. Los cambios en la portería suelen pesar en partidos parejos."
+   "Lunes con cierre de jornada",
+   "Atalanta contra Genoa, Juventus contra Monza, Espanyol contra Celta y Hull contra Tottenham cierran la fecha en Europa."
   ],
   [
    "Copas entre semana",
-   "Martes y miércoles hay Copa del Rey, Copa Italia y Carabao Cup. Se esperan rotaciones en los favoritos."
+   "Martes a jueves hay Copa del Rey, Copa Italia y Carabao Cup. Se esperan rotaciones en los favoritos."
+  ],
+  [
+   "Barcelona sin Pedri",
+   "Flick confirmó la baja de Pedri para visitar al Zaragoza y anunció rotaciones."
+  ],
+  [
+   "Última fecha de Conference",
+   "El jueves se juega la jornada 6 de la fase de liga, con 18 partidos al mismo tiempo."
   ]
  ],
  "ligas": {
-  "LaLiga": [
-   [
-    "Madrid sin Tchouaméni",
-    "El mediocampista cumple sanción ante Osasuna. El modelo da 86% al Madrid."
-   ],
-   [
-    "Celta sin Aspas",
-    "El Celta viaja a Cornellà sin su capitán, Núñez ni Cáceres."
-   ]
-  ],
   "Serie A": [
    [
-    "Napoli contra Milan",
-    "Duelo con muchas bajas en los dos equipos. El modelo da 42% al Napoli."
+    "Juventus con bajas",
+    "Juventus no tiene a Thuram, Locatelli ni Cabal, y Kolo Muani cumple sanción."
    ],
    [
-    "Fiorentina favorita",
-    "El modelo da 62% a la Fiorentina en Parma."
+    "Atalanta sin portero titular",
+    "Carnesecchi no está; Sportiello iría en su lugar."
    ]
   ],
-  "Liga MX": [
+  "LaLiga": [
    [
-    "Final de vuelta",
-    "Chivas sin Govea ni Camberos. El modelo da 43% a Chivas en los 90 minutos."
+    "Celta sin Aspas",
+    "Celta visita al Espanyol sin Aspas, Cáceres ni Álvaro Núñez."
    ],
    [
-    "Cruz Azul completo",
-    "Huiqui no reporta bajas nuevas, solo las lesiones largas."
+    "Espanyol busca ganar en casa",
+    "Espanyol no gana en su estadio desde hace cuatro meses."
    ]
   ],
-  "Superliga de Turquía": [
+  "Premier League": [
    [
-    "Fenerbahçe sin Lukaku",
-    "El delantero quedó fuera de la lista por dolores."
+    "Tottenham recupera a Tel",
+    "Siguen fuera Simons, Odobert, Savio y Mudryk."
    ],
    [
-    "Beşiktaş sin Trossard",
-    "Cumple sanción en Gaziantep el lunes."
+    "Hull con cinco atrás",
+    "Hull jugaría con cinco defensas y McBurnie arriba."
+   ]
+  ],
+  "Copa del Rey": [
+   [
+    "Rotaciones esperadas",
+    "Los equipos de Primera visitan a rivales de categorías menores a partido único."
+   ],
+   [
+    "Sporting con duda",
+    "Alejo Sarco es duda para visitar al Cádiz tras lesionarse en Éibar."
    ]
   ]
  },
- "escrito": "2026-12-13"
+ "escrito": "2026-12-14"
 }

@@ -1,36 +1,5 @@
 [
  {
-  "liga": "MEX",
-  "local": "Guadalajara Chivas",
-  "visitante": "Cruz Azul",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Omar Govea",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Hugo Camberos",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Richard Ledezma",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Bryan González",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "La Razón https://www.razon.com.mx/deportes/2026/12/12/en-problemas-chivas-y-las-duras-bajas-que-tenderia-ante-cruz-azul-en-la-final-de-vuelta-de-la-liga-mx/",
-  "publicado": "2026-12-12",
-  "nota": "Final de vuelta. Chivas sin Govea (expulsado en la ida) ni Camberos (protocolo por conmoción); Ledezma y Bryan González con molestias. Cruz Azul solo con bajas largas."
- },
- {
   "liga": "E0",
   "local": "Hull",
   "visitante": "Tottenham",
@@ -287,5 +256,36 @@
   "fuente": "Haberler https://www.haberler.com/spor/besiktas-gaziantep-fk-deplasmani-oncesi-trossard-20521333-haberi/",
   "publicado": "2026-12-13",
   "nota": "Beşiktaş sin Trossard (sanción), Ndidi ni Agbadou en la lista oficial. Vlahovic viaja aún en tratamiento."
+ },
+ {
+  "liga": "CDR",
+  "local": "Zaragoza",
+  "visitante": "Barcelona",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Pedri",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Rotación de Flick",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Sportaragon https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
+  "publicado": "2026-12-14",
+  "nota": "Barcelona sin Pedri ni Xavi Espart; Flick anuncia rotaciones. Zaragoza llega con 17 partidos sin perder."
+ },
+ {
+  "liga": "CDR",
+  "local": "Cadiz",
+  "visitante": "Sp Gijon",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/14/alejo-sarco-duda-para-la-copa-tras-lesionarse-en-eibar/",
+  "publicado": "2026-12-14",
+  "nota": "Sporting con Alejo Sarco en duda tras lesionarse en Éibar."
  }
 ]

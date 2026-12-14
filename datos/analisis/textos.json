@@ -5371,7 +5371,7 @@
  "Atalanta|Genoa|2026-12-14": {
   "tag": "Atalanta sin Carnesecchi recibe al Genoa",
   "ctx": "La Atalanta pierde a su portero titular y a dos jugadores importantes. El Genoa llega sin su delantero.",
-  "bajas": "Atalanta: Carnesecchi, Hien y Raspadori (lesión); Kessié en duda. Genoa: Østigård y Colombo (lesión).",
+  "bajas": "Atalanta: Carnesecchi y Hien (lesión); Kessié en duda (lumbalgia). Genoa: Østigård y Colombo (lesión).",
   "lectura": "El modelo da 53% a la Atalanta, 24% al empate y 22% al Genoa. Espera cerca de 1.8 goles del local.",
   "riesgo": "Sportiello en la portería es un cambio importante. El Genoa puede cerrarse con cinco atrás.",
   "rot": "baja",
@@ -5379,7 +5379,8 @@
   "local": "Atalanta",
   "visitante": "Genoa",
   "fecha": "2026-12-14",
-  "escrito": "12 dic 2026"
+  "escrito": "14 dic 2026",
+  "nov": "Sportiello iría en la portería de Atalanta por la baja de Carnesecchi."
  },
  "Juventus|Monza|2026-12-14": {
   "tag": "Juventus recibe al Monza con cuatro titulares fuera",
@@ -5538,5 +5539,96 @@
   "visitante": "Bradford",
   "fecha": "2026-12-15",
   "escrito": "13 dic 2026"
+ },
+ "Kifisia|OFI Crete|2026-12-14": {
+  "tag": "Kifisia recibe a un OFI que viene de Europa",
+  "ctx": "OFI llega sexto con 23 puntos y Kifisia octavo con 18. OFI viene de jugar la fase de liga de la Europa League, donde suma 6 puntos en 6 partidos.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Kifisia gana en 42%, empate 28% y OFI 30%. Se esperan 1.6 goles del local y 1.0 del visitante.",
+  "riesgo": "Partido parejo. El desgaste europeo de OFI puede pesar, pero no hay datos de rotaciones.",
+  "rot": "baja: liga, sin rotaciones anunciadas.",
+  "liga": "Superliga de Grecia",
+  "local": "Kifisia",
+  "visitante": "OFI Crete",
+  "fecha": "2026-12-14",
+  "escrito": "14 dic 2026"
+ },
+ "FC Emmen|Helmond Sport|2026-12-14": {
+  "tag": "Emmen, séptimo, ante un Helmond en la parte baja",
+  "ctx": "Emmen es séptimo con 28 puntos. Helmond Sport es 18.º con 18 y recibió 43 goles en 18 partidos.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Emmen gana en 52%, empate 22% y Helmond 26%. Se esperan 3.4 goles en total.",
+  "riesgo": "Las dos defensas conceden mucho. Un gol temprano de Helmond cambia el partido.",
+  "rot": "baja: liga, sin rotaciones anunciadas.",
+  "liga": "Eerste Divisie",
+  "local": "FC Emmen",
+  "visitante": "Helmond Sport",
+  "fecha": "2026-12-14",
+  "escrito": "14 dic 2026"
+ },
+ "FC Volendam|FC Eindhoven|2026-12-14": {
+  "tag": "Volendam parte como favorito ante Eindhoven",
+  "ctx": "Volendam es 12.º con 25 puntos y 36 goles a favor. Eindhoven es 17.º con 20 puntos y diferencia de goles de menos 12.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Volendam gana en 57%, empate 20% y Eindhoven 23%. Se esperan 2.4 goles del local y 1.5 del visitante.",
+  "riesgo": "Volendam también recibe goles con frecuencia. El favorito no tiene margen amplio.",
+  "rot": "baja: liga, sin rotaciones anunciadas.",
+  "liga": "Eerste Divisie",
+  "local": "FC Volendam",
+  "visitante": "FC Eindhoven",
+  "fecha": "2026-12-14",
+  "escrito": "14 dic 2026"
+ },
+ "Eldense|Andorra|2026-12-14": {
+  "tag": "Duelo por la permanencia en el Nuevo Pepico Amat",
+  "ctx": "Eldense es 14.º con 21 puntos y Andorra 18.º con 17. Eldense empató 1-1 con el Tenerife y Andorra ganó 1-0 al Mallorca.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Eldense gana en 39%, empate 28% y Andorra 32%. Se esperan 2.6 goles en total.",
+  "riesgo": "Andorra juega Copa del Rey el jueves y podría guardar a alguno. Partido muy abierto.",
+  "rot": "media: Andorra tiene Copa en tres días.",
+  "liga": "Segunda División",
+  "local": "Eldense",
+  "visitante": "Andorra",
+  "fecha": "2026-12-14",
+  "escrito": "14 dic 2026"
+ },
+ "Al Ahli|Al Ettifaq|2026-12-15": {
+  "tag": "Al Ahli, cuarto, recibe a Al Ettifaq",
+  "ctx": "Al Ahli es cuarto con 31 puntos y 37 goles a favor. Al Ettifaq es séptimo con 22 puntos.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Al Ahli gana en 70%, empate 18% y Al Ettifaq 12%. Se esperan 2.4 goles del local y 1.1 del visitante.",
+  "riesgo": "Al Ahli concede bastante para un equipo de arriba: 23 goles en 15 partidos.",
+  "rot": "baja: liga, sin rotaciones anunciadas.",
+  "liga": "Saudi Pro League",
+  "local": "Al Ahli",
+  "visitante": "Al Ettifaq",
+  "fecha": "2026-12-15",
+  "escrito": "14 dic 2026"
+ },
+ "Al Hazem|Al Qadsiah|2026-12-15": {
+  "tag": "Al Qadsiah, tercero, visita al 14.º",
+  "ctx": "Al Qadsiah es tercero con 34 puntos y diferencia de más 22. Al Hazem es 14.º con 13 puntos.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Al Qadsiah gana en 70%, empate 18% y Al Hazem 13%. Se esperan 2.3 goles del visitante.",
+  "riesgo": "Favorito claro de visita. El empate es el escenario de sorpresa más probable.",
+  "rot": "baja: liga, sin rotaciones anunciadas.",
+  "liga": "Saudi Pro League",
+  "local": "Al Hazem",
+  "visitante": "Al Qadsiah",
+  "fecha": "2026-12-15",
+  "escrito": "14 dic 2026"
+ },
+ "Bologna|Palermo|2026-12-15": {
+  "tag": "Bologna recibe a Palermo en partido único de Copa",
+  "ctx": "Octavos de Copa Italia a partido único en el Dall'Ara. Palermo juega en la Serie B.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "Bologna gana en 62%, empate 22% y Palermo 16% en los 90 minutos. Se esperan 1.9 goles del local y 0.9 del visitante.",
+  "riesgo": "En Copa suelen rotar los dos. Si termina empatado se define en tiempo extra o penales.",
+  "rot": "alta: partido de Copa, se esperan cambios en ambos.",
+  "liga": "Copa Italia",
+  "local": "Bologna",
+  "visitante": "Palermo",
+  "fecha": "2026-12-15",
+  "escrito": "14 dic 2026"
  }
 }

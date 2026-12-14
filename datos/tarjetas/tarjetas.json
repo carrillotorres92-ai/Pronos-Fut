@@ -1,40 +1,346 @@
 {
- "generado": "2026-12-13T17:27",
+ "generado": "2026-12-14T09:03",
  "dias": [
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "ligas": [
     {
-     "liga": "Liga MX",
+     "liga": "LaLiga",
      "partidos": [
       {
-       "id": "MEX-01",
-       "hora": "20:07",
-       "local": "Chivas",
-       "visitante": "Cruz Azul",
-       "jornada": "Jornada 18",
+       "id": "SP1-01",
+       "hora": "14:00",
+       "local": "Espanyol",
+       "visitante": "Celta de Vigo",
+       "jornada": "Jornada 17",
        "solo_modelo": false,
-       "seleccion": "Más de 8.5 tiros a puerta",
-       "etiqueta": "MÁS DE 8.5 TIROS A PUERTA",
-       "grupo": "Tiros a puerta",
-       "prob": 0.6329,
-       "cuota_justa": 1.58,
+       "seleccion": "Celta de Vigo o empate",
+       "etiqueta": "CELTA DE VIGO O EMPATE",
+       "grupo": "Doble oportunidad",
+       "prob": 0.6307,
+       "cuota_justa": 1.59,
        "cuota_mercado": null,
        "riesgo": "Medio",
-       "analisis": "Chivas lidera la tabla (33 pts, +12 DG). Se esperan 9.8 tiros a puerta en total; la línea se cumple 63%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
-       "peligro": "un partido trabado, con pocas llegadas",
+       "analisis": "Espanyol empató 3 de sus últimos 5; Celta de Vigo perdió 4 de sus últimos 5. Con el empate a favor, Celta de Vigo solo pierde 37% de las veces. Riesgo medio: lo que la tumba es una derrota de Celta de Vigo (37%).",
+       "peligro": "una derrota de Celta de Vigo (37%)",
        "factores": [
-        "Chivas va 1.º (33 pts, DG +12) y Cruz Azul 2.º (32 pts, DG +10).",
-        "Racha reciente: Chivas PGEEP, Cruz Azul GEPGG (G gana, E empata, P pierde; la más reciente al final).",
-        "Goles esperados 1.4–1.3.",
-        "En esta competición pasa 56% de las veces; aquí el modelo da 63% (+7 pts).",
-        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo.",
-        "Noticias: Final de vuelta. Chivas sin Govea (expulsado en la ida) ni Camberos (protocolo por conmoción); Ledezma y Bryan González con molestias. Cruz Azul solo con bajas largas. (sin confirmar: probable)"
+        "Espanyol va 14.º (17 pts, DG +0) y Celta de Vigo 16.º (13 pts, DG -5).",
+        "Racha reciente: Espanyol GEGEE, Celta de Vigo PEPPP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.2–1.3.",
+        "En esta competición pasa 55% de las veces; aquí el modelo da 63% (+8 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Celta sin Aspas, Álvaro Núñez ni Cáceres; vuelve Miguel Román. Espanyol sin El Hilali (sanción) ni Kike García."
        ]
       }
      ],
      "n_selecciones": 1,
-     "prob_todas": 0.6329,
+     "prob_todas": 0.6307,
+     "riesgos": {
+      "Bajo": 0,
+      "Medio": 1,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Premier League",
+     "partidos": [
+      {
+       "id": "E0-01",
+       "hora": "14:00",
+       "local": "Hull",
+       "visitante": "Tottenham",
+       "jornada": "Jornada 16",
+       "solo_modelo": false,
+       "seleccion": "Tottenham o empate",
+       "etiqueta": "TOTTENHAM O EMPATE",
+       "grupo": "Doble oportunidad",
+       "prob": 0.7985,
+       "cuota_justa": 1.25,
+       "cuota_mercado": null,
+       "riesgo": "Bajo",
+       "analisis": "Hull va 11.º y Tottenham 12.º. Con el empate a favor, Tottenham solo pierde 20% de las veces. Muy por encima de lo típico en la competición (57%).",
+       "peligro": "una derrota de Tottenham (20%)",
+       "factores": [
+        "Hull va 11.º (21 pts, DG +5) y Tottenham 12.º (20 pts, DG +3).",
+        "Racha reciente: Hull PGGEG, Tottenham PGGEE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.3–1.4.",
+        "En esta competición pasa 57% de las veces; aquí el modelo da 80% (+23 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Tottenham recupera a Tel y Udogie; siguen fuera Simons, Odobert, Savio y Mudryk. Hull sin bajas nuevas y con McBurnie de vuelta."
+       ]
+      }
+     ],
+     "n_selecciones": 1,
+     "prob_todas": 0.7985,
+     "riesgos": {
+      "Bajo": 1,
+      "Medio": 0,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Serie A",
+     "partidos": [
+      {
+       "id": "I1-01",
+       "hora": "11:30",
+       "local": "Atalanta",
+       "visitante": "Genoa",
+       "jornada": "Jornada 16",
+       "solo_modelo": false,
+       "seleccion": "Atalanta o empate",
+       "etiqueta": "ATALANTA O EMPATE",
+       "grupo": "Doble oportunidad",
+       "prob": 0.7756,
+       "cuota_justa": 1.29,
+       "cuota_mercado": null,
+       "riesgo": "Bajo",
+       "analisis": "Atalanta va 10.º y Genoa 11.º. Con el empate a favor, Atalanta solo pierde 22% de las veces. El empate es buen colchón.",
+       "peligro": "una derrota de Atalanta (22%)",
+       "factores": [
+        "Atalanta va 10.º (19 pts, DG -2) y Genoa 11.º (17 pts, DG -7).",
+        "Racha reciente: Atalanta PGEGE, Genoa GPGPE (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.8–1.1.",
+        "En esta competición pasa 68% de las veces; aquí el modelo da 78% (+9 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Atalanta sin Carnesecchi, Hien y Raspadori; Kessié en duda. Genoa sin Østigård ni Colombo. (sin confirmar: probable)"
+       ]
+      },
+      {
+       "id": "I1-02",
+       "hora": "13:45",
+       "local": "Juventus",
+       "visitante": "Monza",
+       "jornada": "Jornada 16",
+       "solo_modelo": false,
+       "seleccion": "Gana Juventus",
+       "etiqueta": "GANA JUVENTUS",
+       "grupo": "Resultado",
+       "prob": 0.6833,
+       "cuota_justa": 1.46,
+       "cuota_mercado": 1.41,
+       "riesgo": "Medio",
+       "analisis": "Monza perdió 3 de sus últimos 5. Juventus gana 68% de las veces según modelo y casas; se esperan 2.9 goles. Riesgo medio: lo que la tumba es el empate (19%).",
+       "peligro": "el empate (19%)",
+       "factores": [
+        "Juventus va 7.º (24 pts, DG +8) y Monza 14.º (13 pts, DG -7).",
+        "Racha reciente: Juventus GEGPG, Monza PPGPG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.1–0.8.",
+        "En esta competición pasa 41% de las veces; aquí el modelo da 68% (+27 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Juventus sin Yildiz, Locatelli, Thuram y Kolo Muani (sanción). Monza sin Ngonge; Varela muy en duda. (sin confirmar: probable)"
+       ]
+      }
+     ],
+     "n_selecciones": 2,
+     "prob_todas": 0.53,
+     "riesgos": {
+      "Bajo": 1,
+      "Medio": 1,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Primeira Liga",
+     "partidos": [
+      {
+       "id": "P1-01",
+       "hora": "14:15",
+       "local": "Benfica",
+       "visitante": "Sporting de Braga",
+       "jornada": "Jornada 15",
+       "solo_modelo": false,
+       "seleccion": "Gana Benfica",
+       "etiqueta": "GANA BENFICA",
+       "grupo": "Resultado",
+       "prob": 0.6615,
+       "cuota_justa": 1.51,
+       "cuota_mercado": 1.44,
+       "riesgo": "Medio",
+       "analisis": "Benfica ganó 5 de sus últimos 5. Benfica gana 66% de las veces según modelo y casas; partido de goles (se esperan 3.1). Riesgo medio: lo que la tumba es el empate (20%).",
+       "peligro": "el empate (20%)",
+       "factores": [
+        "Benfica va 2.º (34 pts, DG +28) y Sporting de Braga 8.º (21 pts, DG +3).",
+        "Racha reciente: Benfica GGGGG, Sporting de Braga PGGEG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.0–1.1.",
+        "En esta competición pasa 42% de las veces; aquí el modelo da 66% (+24 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Benfica sin Tomás Araújo ni Durán (sanción); Bah en duda. Braga sin Gabri Martínez. (sin confirmar: probable)"
+       ]
+      }
+     ],
+     "n_selecciones": 1,
+     "prob_todas": 0.6615,
+     "riesgos": {
+      "Bajo": 0,
+      "Medio": 1,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Superliga de Turquía",
+     "partidos": [
+      {
+       "id": "T1-01",
+       "hora": "11:00",
+       "local": "Gaziantep",
+       "visitante": "Besiktas",
+       "jornada": "Jornada 16",
+       "solo_modelo": false,
+       "seleccion": "Gana Besiktas",
+       "etiqueta": "GANA BESIKTAS",
+       "grupo": "Resultado",
+       "prob": 0.6445,
+       "cuota_justa": 1.55,
+       "cuota_mercado": 1.47,
+       "riesgo": "Medio",
+       "analisis": "Gaziantep perdió 5 de sus últimos 5. Besiktas gana 64% de las veces según modelo y casas; partido de goles (se esperan 3.2). Riesgo medio: lo que la tumba es el empate (20%).",
+       "peligro": "el empate (20%)",
+       "factores": [
+        "Gaziantep va 17.º (8 pts, DG -14) y Besiktas 4.º (29 pts, DG +17).",
+        "Racha reciente: Gaziantep PPPPP, Besiktas EGGEG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.3–1.9.",
+        "En esta competición pasa 29% de las veces; aquí el modelo da 64% (+35 pts).",
+        "Con cuotas: 90% mercado, 10% modelo.",
+        "Noticias: Beşiktaş sin Trossard (sanción), Ndidi ni Agbadou en la lista oficial. Vlahovic viaja aún en tratamiento."
+       ]
+      }
+     ],
+     "n_selecciones": 1,
+     "prob_todas": 0.6445,
+     "riesgos": {
+      "Bajo": 0,
+      "Medio": 1,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Segunda División",
+     "partidos": [
+      {
+       "id": "SP2-01",
+       "hora": "13:30",
+       "local": "Eldense",
+       "visitante": "Andorra",
+       "jornada": "Jornada 19",
+       "solo_modelo": false,
+       "seleccion": "Más de 7.5 tiros a puerta",
+       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
+       "grupo": "Tiros a puerta",
+       "prob": 0.6434,
+       "cuota_justa": 1.55,
+       "cuota_mercado": null,
+       "riesgo": "Medio",
+       "analisis": "Andorra perdió 3 de sus últimos 5. Se esperan 9.1 tiros a puerta en total; la línea se cumple 64%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
+       "peligro": "un partido trabado, con pocas llegadas",
+       "factores": [
+        "Eldense va 15.º (21 pts, DG -5) y Andorra 18.º (17 pts, DG -9).",
+        "Racha reciente: Eldense PGPGE, Andorra PPPGG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.4–1.3.",
+        "En esta competición pasa 56% de las veces; aquí el modelo da 64% (+9 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+       ]
+      }
+     ],
+     "n_selecciones": 1,
+     "prob_todas": 0.6434,
+     "riesgos": {
+      "Bajo": 0,
+      "Medio": 1,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Eerste Divisie",
+     "partidos": [
+      {
+       "id": "N2-01",
+       "hora": "13:00",
+       "local": "FC Emmen",
+       "visitante": "Helmond Sport",
+       "jornada": "Jornada 20",
+       "solo_modelo": false,
+       "seleccion": "FC Emmen o empate",
+       "etiqueta": "FC EMMEN O EMPATE",
+       "grupo": "Doble oportunidad",
+       "prob": 0.7441,
+       "cuota_justa": 1.34,
+       "cuota_mercado": null,
+       "riesgo": "Bajo",
+       "analisis": "FC Emmen perdió 4 de sus últimos 5; Helmond Sport perdió 3 de sus últimos 5. Con el empate a favor, FC Emmen solo pierde 26% de las veces. El empate es buen colchón.",
+       "peligro": "una derrota de FC Emmen (26%)",
+       "factores": [
+        "FC Emmen va 7.º (28 pts, DG -7) y Helmond Sport 18.º (18 pts, DG -9).",
+        "Racha reciente: FC Emmen PPPPG, Helmond Sport PPGGP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.0–1.4.",
+        "En esta competición pasa 68% de las veces; aquí el modelo da 74% (+6 pts).",
+        "Con cuotas: 90% mercado, 10% modelo."
+       ]
+      },
+      {
+       "id": "N2-02",
+       "hora": "13:00",
+       "local": "FC Volendam",
+       "visitante": "FC Eindhoven",
+       "jornada": "Jornada 20",
+       "solo_modelo": false,
+       "seleccion": "Más de 2.5 goles",
+       "etiqueta": "MÁS DE 2.5 GOLES",
+       "grupo": "Goles",
+       "prob": 0.7344,
+       "cuota_justa": 1.36,
+       "cuota_mercado": null,
+       "riesgo": "Bajo",
+       "analisis": "FC Volendam perdió 3 de sus últimos 5. Partido de goles (se esperan 3.8); la línea se cumple 73%. Muy por encima de lo típico en la competición (62%).",
+       "peligro": "que el primer gol tarde",
+       "factores": [
+        "FC Volendam va 12.º (25 pts, DG +3) y FC Eindhoven 17.º (20 pts, DG -12).",
+        "Racha reciente: FC Volendam GPPGP, FC Eindhoven PGGGP (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 2.4–1.5.",
+        "En esta competición pasa 62% de las veces; aquí el modelo da 73% (+11 pts).",
+        "Las casas movieron la cuota hacia FC Volendam (53% → 57%).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+       ]
+      }
+     ],
+     "n_selecciones": 2,
+     "prob_todas": 0.5465,
+     "riesgos": {
+      "Bajo": 2,
+      "Medio": 0,
+      "Alto": 0
+     }
+    },
+    {
+     "liga": "Superliga de Grecia",
+     "partidos": [
+      {
+       "id": "G1-01",
+       "hora": "11:00",
+       "local": "Kifisia",
+       "visitante": "OFI Crete",
+       "jornada": "Jornada 15",
+       "solo_modelo": false,
+       "seleccion": "Más de 7.5 tiros a puerta",
+       "etiqueta": "MÁS DE 7.5 TIROS A PUERTA",
+       "grupo": "Tiros a puerta",
+       "prob": 0.6616,
+       "cuota_justa": 1.51,
+       "cuota_mercado": null,
+       "riesgo": "Medio",
+       "analisis": "Kifisia va 8.º y OFI Crete 6.º. Se esperan 9.2 tiros a puerta en total; la línea se cumple 66%. Riesgo medio: lo que la tumba es un partido trabado, con pocas llegadas.",
+       "peligro": "un partido trabado, con pocas llegadas",
+       "factores": [
+        "Kifisia va 8.º (18 pts, DG -1) y OFI Crete 6.º (23 pts, DG +3).",
+        "Racha reciente: Kifisia PGPEG, OFI Crete GEPGG (G gana, E empata, P pierde; la más reciente al final).",
+        "Goles esperados 1.6–1.0.",
+        "En esta competición pasa 61% de las veces; aquí el modelo da 66% (+5 pts).",
+        "Partido con cuotas: su 1X2 es 90% mercado y 10% modelo."
+       ]
+      }
+     ],
+     "n_selecciones": 1,
+     "prob_todas": 0.6616,
      "riesgos": {
       "Bajo": 0,
       "Medio": 1,

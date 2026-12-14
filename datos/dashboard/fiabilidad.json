@@ -1,13 +1,5 @@
 [
  {
-  "liga": "Liga MX",
-  "rps_base": 0.2367,
-  "rps_modelo": 0.2302,
-  "rps_mercado": 0.2186,
-  "partidos": 164,
-  "fecha": "2026-12-08"
- },
- {
   "liga": "LaLiga",
   "rps_base": 0.2374,
   "rps_modelo": 0.1955,
@@ -137,11 +129,11 @@
  },
  {
   "liga": "Saudi Pro League",
-  "rps_base": 0.234,
-  "rps_modelo": 0.1743,
+  "rps_base": 0.2327,
+  "rps_modelo": 0.1737,
   "rps_mercado": null,
-  "partidos": 425,
-  "fecha": "2026-12-06"
+  "partidos": 435,
+  "fecha": "2026-12-14"
  },
  {
   "liga": "Conference League",
@@ -157,7 +149,7 @@
   "rps_modelo": 0.1889,
   "rps_mercado": null,
   "partidos": 269,
-  "fecha": "2026-12-06"
+  "fecha": "2026-12-14"
  },
  {
   "liga": "Carabao Cup",
@@ -165,7 +157,7 @@
   "rps_modelo": 0.2033,
   "rps_mercado": null,
   "partidos": 265,
-  "fecha": "2026-12-06"
+  "fecha": "2026-12-14"
  },
  {
   "liga": "Copa Italia",
