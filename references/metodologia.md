@@ -154,6 +154,20 @@ defecto. `backtest.py` reporta el w, α y el peso de totales óptimos; cambiarlo
   partido anterior. Las cuotas ya incorporan las alineaciones. Repetir la prueba cuando haya
   más temporadas: `alineaciones.py` guarda los planteles en `datos/espn_cache/<liga>/lineups`.
 
+- **Pi-ratings** (Constantinou y Fenton, 2013; 14-dic-2026, a pedido del usuario). Calificación en línea por diferencia
+  de goles, con rating de local y de visitante por equipo (c = 3), y logit ordenado ajustado con los partidos previos a
+  la prueba. Unidos a los `bt_<LIGA>.csv` de las 38 competiciones (11,798 partidos de prueba; en copas con equipos de
+  categoría inferior, el mismo «Categoría inferior» que el backtest). Pesos y potencia de calibración elegidos en la 1ª
+  mitad de fechas, medidos en la 2ª, IC por bootstrap de semanas:
+  - Solos: RPS 0.2085 con λ = 0.05–0.07 y γ = 0.9 (0.2107 con los valores del artículo, 0.035 y 0.7), contra Elo 0.2091
+    y el modelo actual 0.2044. Mezclados con el modelo actual en las ligas: el peso óptimo es 0 (en ligas, +0.15% a
+    +0.18% de RPS si reemplazan al Elo).
+  - Copas y selecciones sin cuotas (1,421 partidos de prueba), con la calibración real (p^1.2; Champions p^1.4) y la
+    potencia reelegida en la 1ª mitad: 95% goles + 5% pi, sin Elo, RPS 0.19220 → 0.19155 (−0.34%, IC −1.45% a +0.78%).
+    El aporte propio de pi frente al mejor repesado sin pi es −0.29% (IC −0.46% a −0.12%): real pero chico.
+  No se incluye: la mejora de lo publicado no es significativa. Repetir cuando haya más partidos de copa.
+  Scripts de la prueba: scratchpad pi/pi_wf.py y pi/evalua.py de la sesión del 14-dic-2026.
+
 ## Rendimiento real: fin de semana 23–25 oct 2026 (80 partidos publicados)
 - 1X2: favorito acertado 51%; RPS publicado 0.2034, mercado 0.2038 y modelo solo 0.2088
   (base 0.2333). Lo publicado iguala al mercado porque es 80% mercado.
