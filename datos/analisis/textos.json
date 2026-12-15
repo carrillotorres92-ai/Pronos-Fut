@@ -5538,7 +5538,8 @@
   "local": "Manchester City",
   "visitante": "Bradford",
   "fecha": "2026-12-15",
-  "escrito": "13 dic 2026"
+  "escrito": "15 dic 2026",
+  "nov": "Las previas del 15 de diciembre esperan una rotación amplia en el City. Kovacic sigue fuera hasta enero."
  },
  "Kifisia|OFI Crete|2026-12-14": {
   "tag": "Kifisia recibe a un OFI que viene de Europa",
@@ -5630,5 +5631,47 @@
   "visitante": "Palermo",
   "fecha": "2026-12-15",
   "escrito": "14 dic 2026"
+ },
+ "Crystal Palace|Sunderland|2026-12-16": {
+  "tag": "Palace recibe a un Sunderland sin Xhaka ni Le Fée",
+  "ctx": "Cuartos de final de la Carabao Cup a partido único en Selhurst Park. Los dos equipos vuelven a verse el domingo en la Premier, así que ambos técnicos piensan en las dos citas.",
+  "bajas": "Sunderland: Xhaka y Le Fée (descartados), Browne (tobillo); Talbi, Isidor y Sadiki en duda. Crystal Palace: Riad (rodilla, larga duración) y Sarr (ingle).",
+  "lectura": "El modelo da 47% a Palace, 27% al empate en los 90 minutos y 26% a Sunderland. Más de 2.5 goles queda en 47% y ambos marcan en 51%.",
+  "riesgo": "Las rotaciones pensando en el domingo pueden cambiar mucho los onces. Un empate lleva el pase a los penales.",
+  "rot": "media: los dos técnicos tienen la liga en mente.",
+  "nov": "El club informó el 15 de diciembre que Xhaka, Le Fée y Browne no juegan. Meunier vuelve tras su sanción.",
+  "liga": "Carabao Cup",
+  "local": "Crystal Palace",
+  "visitante": "Sunderland",
+  "fecha": "2026-12-16",
+  "escrito": "15 dic 2026"
+ },
+ "Liverpool|Bournemouth|2026-12-16": {
+  "tag": "Liverpool sin Van Dijk ni Gravenberch ante Bournemouth",
+  "ctx": "Cuartos de final de la Carabao Cup en Anfield, a partido único. Liverpool llega con varias bajas en defensa y en el medio.",
+  "bajas": "Liverpool: Van Dijk (rodilla) y Gravenberch (pie) descartados; Ekitike (Aquiles, hasta enero), Leoni, Bradley y Endo. Bournemouth: Juanlu (tobillo) y Toth (isquios); Julian Araujo en duda.",
+  "lectura": "El modelo da 52% a Liverpool, 24% al empate en los 90 minutos y 25% a Bournemouth. Más de 2.5 goles queda en 57% y ambos marcan en 59%.",
+  "riesgo": "Sin Van Dijk, la zaga de Liverpool será nueva. Un empate lleva el pase a los penales.",
+  "rot": "media: vuelven Mac Allister y Barcola, pero faltan titulares.",
+  "nov": "El 15 de diciembre se confirmó que Van Dijk y Gravenberch no estarán.",
+  "liga": "Carabao Cup",
+  "local": "Liverpool",
+  "visitante": "Bournemouth",
+  "fecha": "2026-12-16",
+  "escrito": "15 dic 2026"
+ },
+ "Napoli|Fiorentina|2026-12-16": {
+  "tag": "Napoli con bajas y rotación ante la Fiorentina",
+  "ctx": "Octavos de final de la Copa Italia a partido único en el Maradona. Allegri prepara cambios en el once.",
+  "bajas": "Napoli: Meret, Buongiorno, Neres y Vergara; De Bruyne y Beukema en duda. Fiorentina: Pongracic y Parisi; Valdepeñas (larga duración).",
+  "lectura": "El modelo da 56% a Napoli, 23% al empate en los 90 minutos y 21% a la Fiorentina. Más de 2.5 goles queda en 57% y ambos marcan en 55%.",
+  "riesgo": "Con rotación en el Napoli, el once real puede ser más débil de lo que dice el modelo.",
+  "rot": "alta: se esperan varios cambios en el Napoli.",
+  "nov": "Las previas del 15 de diciembre confirman las bajas de Meret, Buongiorno, Neres y Vergara.",
+  "liga": "Copa Italia",
+  "local": "Napoli",
+  "visitante": "Fiorentina",
+  "fecha": "2026-12-16",
+  "escrito": "15 dic 2026"
  }
 }

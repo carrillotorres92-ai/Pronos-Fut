@@ -1,63 +1,53 @@
 {
  "general": [
   [
-   "Lunes con cierre de jornada",
-   "Atalanta contra Genoa, Juventus contra Monza, Espanyol contra Celta y Hull contra Tottenham cierran la fecha en Europa."
+   "Semana de copas",
+   "Entre martes y jueves se juegan dieciseisavos de Copa del Rey, cuartos de la Carabao Cup y octavos de la Copa Italia. Son partidos únicos y los grandes rotan."
   ],
   [
-   "Copas entre semana",
-   "Martes a jueves hay Copa del Rey, Copa Italia y Carabao Cup. Se esperan rotaciones en los favoritos."
+   "Rotaciones confirmadas",
+   "Barcelona, Atlético, Valencia y Osasuna llegan con varios titulares fuera en la Copa del Rey."
   ],
   [
-   "Barcelona sin Pedri",
-   "Flick confirmó la baja de Pedri para visitar al Zaragoza y anunció rotaciones."
+   "Bajas en Inglaterra",
+   "Liverpool pierde a Van Dijk y Gravenberch. Sunderland no tendrá a Xhaka ni a Le Fée."
   ],
   [
-   "Última fecha de Conference",
-   "El jueves se juega la jornada 6 de la fase de liga, con 18 partidos al mismo tiempo."
+   "Ayer",
+   "De 10 partidos comparados, el ganador se acertó en 4 y la recomendación se cumplió en 7."
   ]
  ],
  "ligas": {
-  "Serie A": [
+  "Carabao Cup": [
    [
-    "Juventus con bajas",
-    "Juventus no tiene a Thuram, Locatelli ni Cabal, y Kolo Muani cumple sanción."
+    "City rota",
+    "Se espera una rotación amplia del City ante Bradford."
    ],
    [
-    "Atalanta sin portero titular",
-    "Carnesecchi no está; Sportiello iría en su lugar."
+    "Liverpool tocado",
+    "Van Dijk y Gravenberch no juegan ante Bournemouth."
    ]
   ],
-  "LaLiga": [
+  "Copa Italia": [
    [
-    "Celta sin Aspas",
-    "Celta visita al Espanyol sin Aspas, Cáceres ni Álvaro Núñez."
+    "Napoli con bajas",
+    "Napoli recibe a la Fiorentina sin Meret, Buongiorno, Neres ni Vergara."
    ],
    [
-    "Espanyol busca ganar en casa",
-    "Espanyol no gana en su estadio desde hace cuatro meses."
+    "Bologna",
+    "Bologna recibe a Palermo, líder de la Serie B; el ganador se mide al Inter."
    ]
   ],
-  "Premier League": [
+  "Saudi Pro League": [
    [
-    "Tottenham recupera a Tel",
-    "Siguen fuera Simons, Odobert, Savio y Mudryk."
+    "Jornada a media semana",
+    "Al Nassr visita a Al Fayha y Al Hilal recibe a Abha."
    ],
    [
-    "Hull con cinco atrás",
-    "Hull jugaría con cinco defensas y McBurnie arriba."
-   ]
-  ],
-  "Copa del Rey": [
-   [
-    "Rotaciones esperadas",
-    "Los equipos de Primera visitan a rivales de categorías menores a partido único."
-   ],
-   [
-    "Sporting con duda",
-    "Alejo Sarco es duda para visitar al Cádiz tras lesionarse en Éibar."
+    "Favoritos",
+    "Al Ahli y Al Qadsiah son claros favoritos hoy."
    ]
   ]
  },
- "escrito": "2026-12-14"
+ "escrito": "2026-12-15"
 }
