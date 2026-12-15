@@ -73,14 +73,14 @@
   "bajas": [
    {
     "equipo": "local",
-    "jugador": "Mateo Kovacic",
-    "rol": "clave"
+    "jugador": "Rotación de Maresca",
+    "rol": "rotacion"
    }
   ],
   "estado": "probable",
-  "fuente": "GOAL https://www.goal.com/en-gb/news/enzo-maresca-man-city-bradford-carabao-cup-chelsea/blt711617c995d2a1bb",
-  "publicado": "2026-12-12",
-  "nota": "Maresca anticipó rotaciones, aunque no masivas. City sin Kovacic."
+  "fuente": "Sports Illustrated https://www.si.com/soccer/man-city-predicted-lineup-vs-bradford-12-15-26",
+  "publicado": "2026-12-15",
+  "nota": "Se espera una rotación amplia en el City. Kovacic sigue fuera hasta enero."
  },
  {
   "liga": "CDR",
@@ -89,19 +89,24 @@
   "bajas": [
    {
     "equipo": "visitante",
+    "jugador": "Lamine Yamal",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
     "jugador": "Pedri",
     "rol": "clave"
    },
    {
     "equipo": "visitante",
-    "jugador": "Rotación de Flick",
-    "rol": "rotacion"
+    "jugador": "Frenkie de Jong",
+    "rol": "clave"
    }
   ],
-  "estado": "probable",
-  "fuente": "Sportaragon https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
-  "publicado": "2026-12-14",
-  "nota": "Barcelona sin Pedri ni Xavi Espart; Flick anuncia rotaciones. Zaragoza llega con 17 partidos sin perder."
+  "estado": "confirmada",
+  "fuente": "Infobae https://www.infobae.com/america/agencias/2026/12/15/flick-repite-la-convocatoria-en-el-barcelona-para-el-debut-copero-frente-al-zaragoza/",
+  "publicado": "2026-12-15",
+  "nota": "Flick repite la lista de 22. Fuera por lesión Lamine Yamal, Pedri, Christensen, De Jong y Espart. Se esperan rotaciones."
  },
  {
   "liga": "CDR",
@@ -133,5 +138,193 @@
   "fuente": "COPE https://www.cope.es/emisoras/andalucia/sevilla-provincia/sevilla/sevilla-deportes/noticias/luis-garcia-plaza-anuncia-rotacion-masiva-copa-rey-avisa-cartagena-rival-dificil-20261214_3493748.html",
   "publicado": "2026-12-14",
   "nota": "García Plaza anuncia una rotación masiva con canteranos. Isaac Romero descansa por una molestia. Cartagena sin Abde ni Rubén Serrano, sancionado."
+ },
+ {
+  "liga": "CDR",
+  "local": "Arosa",
+  "visitante": "Ath Madrid",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Julián Álvarez",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Álex Baena",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Rotación de Simeone",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "Infobae (EFE) https://www.infobae.com/america/agencias/2026/12/15/presion-revancha-y-dudas-del-atletico-en-arosa/",
+  "publicado": "2026-12-15",
+  "nota": "Atlético sin Julián Álvarez, Baena, Lookman ni Sorloth, lesionados. Grimaldo descansaría. Se espera un once con muchos cambios."
+ },
+ {
+  "liga": "CDR",
+  "local": "Sant Andreu",
+  "visitante": "Valencia",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Dimitrievski",
+    "rol": "portero"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Gayà",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "VAVEL https://www.vavel.com/es/futbol/2026/12/15/valencia-cf/1283920-el-valencia-busca-trasladar-su-ilusion-actual-a-la-copa.html",
+  "publicado": "2026-12-15",
+  "nota": "Aguirre deja fuera por decisión técnica a Dimitrievski, Guido, Copete y Gayà. Dieng sigue lesionado. Vuelve Jesús Vázquez."
+ },
+ {
+  "liga": "CDR",
+  "local": "Girona",
+  "visitante": "Alaves",
+  "bajas": [],
+  "estado": "duda",
+  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/15/el-girona-quiere-recuperar-su-mejor-version-en-la-copa-contra-un-alaves-que-no-se-fia/",
+  "publicado": "2026-12-15",
+  "nota": "Stuani es duda por un golpe en el tobillo y se esperan rotaciones en el Girona. Alavés recupera a Novoa; Boyé es duda."
+ },
+ {
+  "liga": "CDR",
+  "local": "Rayo Majadahonda",
+  "visitante": "Osasuna",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Del Castillo",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Rotación de Osasuna",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "COPE https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-no-fia-rayo-majadahonda-avisa-copa-no-margen-error-20261215_3494135.html",
+  "publicado": "2026-12-15",
+  "nota": "Osasuna cita a 22. Del Castillo se queda fuera por fiebre. Tampoco van Moi Gómez, Bretones ni Aitor Fernández."
+ },
+ {
+  "liga": "CRB",
+  "local": "Liverpool",
+  "visitante": "Bournemouth",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Van Dijk",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Gravenberch",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "This Is Anfield https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-ruled-out-bournemouth/",
+  "publicado": "2026-12-15",
+  "nota": "El técnico descarta a Van Dijk y Gravenberch. Siguen fuera Ekitike, Leoni, Bradley y Endo. Vuelven Mac Allister y Barcola."
+ },
+ {
+  "liga": "CRB",
+  "local": "Crystal Palace",
+  "visitante": "Sunderland",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Xhaka",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Le Fée",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Sunderland AFC https://www.safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final/",
+  "publicado": "2026-12-15",
+  "nota": "Le Bris descarta a Xhaka, Le Fée y Browne. Meunier vuelve tras sanción. Talbi e Isidor, en duda."
+ },
+ {
+  "liga": "CIT",
+  "local": "Napoli",
+  "visitante": "Fiorentina",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Buongiorno",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Rotación de Allegri",
+    "rol": "rotacion"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Pongracic",
+    "rol": "clave"
+   }
+  ],
+  "estado": "probable",
+  "fuente": "MondoNapoli https://www.mondonapoli.it/editoriali/2026/12/15/napoli-fiorentina-allegri-e-vanoli-si-giocano-tantissimo-de-bruyne-verso-laddio-al-maradona-e-sfida-da-dentro-o-fuori/",
+  "publicado": "2026-12-15",
+  "nota": "Napoli sin Meret, Buongiorno, Neres ni Vergara; De Bruyne en duda y se espera rotación. Fiorentina sin Pongracic ni Parisi."
+ },
+ {
+  "liga": "CDR",
+  "local": "Castellon",
+  "visitante": "Albacete",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Mati",
+    "rol": "clave"
+   },
+   {
+    "equipo": "local",
+    "jugador": "Juanjo Nieto",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Dani Bernabéu",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "El Digital de Albacete https://www.eldigitaldealbacete.com/2026/12/15/pablo-hernandez-pone-sobre-aviso-al-castellon-antes-de-recibir-al-albacete-nos-van-a-exigir-mucho/",
+  "publicado": "2026-12-15",
+  "nota": "Pablo Hernández confirma las bajas de Mati y Juanjo Nieto por molestias. En el Albacete, Bernabéu cumple sanción."
+ },
+ {
+  "liga": "CDR",
+  "local": "Mirandes",
+  "visitante": "La Coruna",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Rotación de Hidalgo",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "El Ideal Gallego https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/antonio-hidalgo-vamos-a-sufrir-muchisimo-en-anduva-habra-que-ir-al-limite-896806.html",
+  "publicado": "2026-12-15",
+  "nota": "Hidalgo anuncia cambios en el once y cuenta con Ochoa y Xabi Campos."
  }
 ]
