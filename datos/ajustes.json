@@ -1,113 +1,5 @@
 [
  {
-  "liga": "E0",
-  "local": "Hull",
-  "visitante": "Tottenham",
-  "bajas": [],
-  "estado": "confirmada",
-  "fuente": "Yahoo Sports https://sports.yahoo.com/soccer/articles/roberto-zerbi-reveals-spurs-injury-075000774.html",
-  "publicado": "2026-12-11",
-  "nota": "Tottenham recupera a Tel y Udogie; siguen fuera Simons, Odobert, Savio y Mudryk. Hull sin bajas nuevas y con McBurnie de vuelta."
- },
- {
-  "liga": "P1",
-  "local": "Benfica",
-  "visitante": "Sp Braga",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Tomas Araujo",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Jhon Duran",
-    "rol": "goleador"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Leandro Barreiro",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Gabri Martinez",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Dia de Jogo https://diadejogo.pt/noticias/benfica-sem-tomas-araujo-e-duran-com-o-braga-2026-12-11",
-  "publicado": "2026-12-11",
-  "nota": "Benfica sin Tomás Araújo ni Durán (sanción); Bah en duda. Braga sin Gabri Martínez."
- },
- {
-  "liga": "I1",
-  "local": "Juventus",
-  "visitante": "Monza",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Kenan Yildiz",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Manuel Locatelli",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Khephren Thuram",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Randal Kolo Muani",
-    "rol": "goleador"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Sky Sport https://sport.sky.it/calcio/serie-a/2026/12/11/probabili-formazioni-serie-a-giornata-15-ultime-news",
-  "publicado": "2026-12-11",
-  "nota": "Juventus sin Yildiz, Locatelli, Thuram y Kolo Muani (sanción). Monza sin Ngonge; Varela muy en duda."
- },
- {
-  "liga": "I1",
-  "local": "Atalanta",
-  "visitante": "Genoa",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Marco Carnesecchi",
-    "rol": "portero"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Isak Hien",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Giacomo Raspadori",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Leo Ostigard",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Lorenzo Colombo",
-    "rol": "goleador"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Sky Sport https://sport.sky.it/calcio/serie-a/2026/12/11/probabili-formazioni-serie-a-giornata-15-ultime-news",
-  "publicado": "2026-12-11",
-  "nota": "Atalanta sin Carnesecchi, Hien y Raspadori; Kessié en duda. Genoa sin Østigård ni Colombo."
- },
- {
   "liga": "CDR",
   "local": "Zamora CF",
   "visitante": "Betis",
@@ -134,19 +26,14 @@
    },
    {
     "equipo": "visitante",
-    "jugador": "Natan",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
     "jugador": "Valentín Gómez",
     "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "MundoBetis https://mundobetis.com/2026/12/13/pellegrini-no-recupera-a-ningun-lesionado-para-zamora/",
-  "publicado": "2026-12-13",
-  "nota": "Pellegrini confirmó que no recupera a ningún lesionado: fuera Antony, Lo Celso, Fornals, Ceballos, Natan y Valentín Gómez. Habló de un equipo fresco."
+  "fuente": "El Pespunte https://www.elpespunte.es/deportes/real-betis/natan-regresa-convocatoria-betis-medirse-zamora-copa-rey/20261214134855168427.html",
+  "publicado": "2026-12-14",
+  "nota": "Betis sin Antony, Lo Celso, Fornals, Ceballos ni Valentín Gómez, lesionados. Natan vuelve a la lista de 22. Se esperan rotaciones."
  },
  {
   "liga": "CDR",
@@ -180,42 +67,6 @@
   "nota": "Málaga prepara la Copa sin Dotor, Lobete, Ochoa ni Rafita, que siguen aparte del grupo. Murillo, en duda."
  },
  {
-  "liga": "SP1",
-  "local": "Espanol",
-  "visitante": "Celta",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Omar El Hilali",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Kike García",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Iago Aspas",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Álvaro Núñez",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Sebastián Cáceres",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "RC Celta https://rccelta.es/equipo/actualidad/convocatoria-celta-espanyol",
-  "publicado": "2026-12-13",
-  "nota": "Celta sin Aspas, Álvaro Núñez ni Cáceres; vuelve Miguel Román. Espanyol sin El Hilali (sanción) ni Kike García."
- },
- {
   "liga": "CRB",
   "local": "Man City",
   "visitante": "Bradford",
@@ -230,32 +81,6 @@
   "fuente": "GOAL https://www.goal.com/en-gb/news/enzo-maresca-man-city-bradford-carabao-cup-chelsea/blt711617c995d2a1bb",
   "publicado": "2026-12-12",
   "nota": "Maresca anticipó rotaciones, aunque no masivas. City sin Kovacic."
- },
- {
-  "liga": "T1",
-  "local": "Gaziantep",
-  "visitante": "Besiktas",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Leandro Trossard",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Wilfred Ndidi",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Emmanuel Agbadou",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Haberler https://www.haberler.com/spor/besiktas-gaziantep-fk-deplasmani-oncesi-trossard-20521333-haberi/",
-  "publicado": "2026-12-13",
-  "nota": "Beşiktaş sin Trossard (sanción), Ndidi ni Agbadou en la lista oficial. Vlahovic viaja aún en tratamiento."
  },
  {
   "liga": "CDR",
@@ -287,5 +112,26 @@
   "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/14/alejo-sarco-duda-para-la-copa-tras-lesionarse-en-eibar/",
   "publicado": "2026-12-14",
   "nota": "Sporting con Alejo Sarco en duda tras lesionarse en Éibar."
+ },
+ {
+  "liga": "CDR",
+  "local": "Cartagena",
+  "visitante": "Sevilla",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Rotación de García Plaza",
+    "rol": "rotacion"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Isaac Romero",
+    "rol": "goleador"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "COPE https://www.cope.es/emisoras/andalucia/sevilla-provincia/sevilla/sevilla-deportes/noticias/luis-garcia-plaza-anuncia-rotacion-masiva-copa-rey-avisa-cartagena-rival-dificil-20261214_3493748.html",
+  "publicado": "2026-12-14",
+  "nota": "García Plaza anuncia una rotación masiva con canteranos. Isaac Romero descansa por una molestia. Cartagena sin Abde ni Rubén Serrano, sancionado."
  }
 ]
