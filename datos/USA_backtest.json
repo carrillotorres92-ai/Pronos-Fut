@@ -1,11 +1,11 @@
 {
  "liga": "USA",
- "fecha": "2026-12-08",
- "partidos": 535,
- "rps_base": 0.2264,
- "rps_modelo": 0.2196,
- "rps_mercado": 0.2123,
- "sim_apuestas": 257,
- "sim_rendimiento": -0.3629,
+ "fecha": "2026-12-16",
+ "partidos": 537,
+ "rps_base": 0.2263,
+ "rps_modelo": 0.2194,
+ "rps_mercado": 0.212,
+ "sim_apuestas": 258,
+ "sim_rendimiento": -0.3653,
  "sim_peor_racha": -103.2
 }

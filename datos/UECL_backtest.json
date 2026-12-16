@@ -1,8 +1,8 @@
 {
  "liga": "UECL",
- "fecha": "2026-12-08",
- "partidos": 340,
- "rps_base": 0.2311,
- "rps_modelo": 0.2105,
+ "fecha": "2026-12-16",
+ "partidos": 358,
+ "rps_base": 0.2325,
+ "rps_modelo": 0.2104,
  "rps_mercado": null
 }

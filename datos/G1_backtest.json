@@ -1,11 +1,11 @@
 {
  "liga": "G1",
- "fecha": "2026-12-08",
- "partidos": 322,
- "rps_base": 0.2288,
- "rps_modelo": 0.1829,
- "rps_mercado": 0.1745,
- "sim_apuestas": 244,
- "sim_rendimiento": -0.2743,
- "sim_peor_racha": -75.9
+ "fecha": "2026-12-16",
+ "partidos": 329,
+ "rps_base": 0.229,
+ "rps_modelo": 0.182,
+ "rps_mercado": 0.1739,
+ "sim_apuestas": 246,
+ "sim_rendimiento": -0.2721,
+ "sim_peor_racha": -75.2
 }

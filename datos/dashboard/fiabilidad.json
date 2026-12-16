@@ -1,11 +1,11 @@
 [
  {
   "liga": "LaLiga",
-  "rps_base": 0.2374,
-  "rps_modelo": 0.1955,
-  "rps_mercado": 0.1874,
-  "partidos": 148,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2344,
+  "rps_modelo": 0.192,
+  "rps_mercado": 0.1839,
+  "partidos": 159,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Segunda División",
@@ -25,19 +25,19 @@
  },
  {
   "liga": "Serie A",
-  "rps_base": 0.2351,
-  "rps_modelo": 0.1976,
-  "rps_mercado": 0.1926,
-  "partidos": 517,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2349,
+  "rps_modelo": 0.1987,
+  "rps_mercado": 0.1942,
+  "partidos": 527,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Bundesliga",
-  "rps_base": 0.232,
-  "rps_modelo": 0.1988,
-  "rps_mercado": 0.1927,
-  "partidos": 410,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2325,
+  "rps_modelo": 0.2004,
+  "rps_mercado": 0.1937,
+  "partidos": 419,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "2. Bundesliga",
@@ -50,10 +50,10 @@
  {
   "liga": "Eredivisie",
   "rps_base": 0.2313,
-  "rps_modelo": 0.1993,
+  "rps_modelo": 0.1994,
   "rps_mercado": 0.1999,
-  "partidos": 437,
-  "fecha": "2026-12-08"
+  "partidos": 445,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Eerste Divisie",
@@ -73,59 +73,59 @@
  },
  {
   "liga": "Superliga de Turquía",
-  "rps_base": 0.2303,
-  "rps_modelo": 0.197,
-  "rps_mercado": 0.1867,
-  "partidos": 428,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2314,
+  "rps_modelo": 0.1967,
+  "rps_mercado": 0.1865,
+  "partidos": 437,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Primera División de Bélgica",
-  "rps_base": 0.2347,
-  "rps_modelo": 0.2097,
-  "rps_mercado": 0.2035,
-  "partidos": 424,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2342,
+  "rps_modelo": 0.2094,
+  "rps_mercado": 0.2031,
+  "partidos": 433,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Superliga de Grecia",
-  "rps_base": 0.2288,
-  "rps_modelo": 0.1829,
-  "rps_mercado": 0.1745,
-  "partidos": 322,
-  "fecha": "2026-12-08"
+  "rps_base": 0.229,
+  "rps_modelo": 0.182,
+  "rps_mercado": 0.1739,
+  "partidos": 329,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Championship",
-  "rps_base": 0.2278,
+  "rps_base": 0.2274,
   "rps_modelo": 0.2251,
-  "rps_mercado": 0.2148,
-  "partidos": 232,
-  "fecha": "2026-12-08"
+  "rps_mercado": 0.2149,
+  "partidos": 248,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "League One",
   "rps_base": 0.2245,
-  "rps_modelo": 0.2161,
-  "rps_mercado": 0.2125,
-  "partidos": 199,
-  "fecha": "2026-12-08"
+  "rps_modelo": 0.2162,
+  "rps_mercado": 0.211,
+  "partidos": 214,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "League Two",
-  "rps_base": 0.2146,
-  "rps_modelo": 0.2156,
-  "rps_mercado": 0.2123,
-  "partidos": 208,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2156,
+  "rps_modelo": 0.2154,
+  "rps_mercado": 0.2114,
+  "partidos": 221,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "MLS",
-  "rps_base": 0.2264,
-  "rps_modelo": 0.2196,
-  "rps_mercado": 0.2123,
-  "partidos": 535,
-  "fecha": "2026-12-08"
+  "rps_base": 0.2263,
+  "rps_modelo": 0.2194,
+  "rps_mercado": 0.212,
+  "partidos": 537,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Saudi Pro League",
@@ -137,11 +137,11 @@
  },
  {
   "liga": "Conference League",
-  "rps_base": 0.2311,
-  "rps_modelo": 0.2105,
+  "rps_base": 0.2325,
+  "rps_modelo": 0.2104,
   "rps_mercado": null,
-  "partidos": 340,
-  "fecha": "2026-12-08"
+  "partidos": 358,
+  "fecha": "2026-12-16"
  },
  {
   "liga": "Copa del Rey",
@@ -161,10 +161,10 @@
  },
  {
   "liga": "Copa Italia",
-  "rps_base": 0.1918,
-  "rps_modelo": 0.1689,
+  "rps_base": 0.1948,
+  "rps_modelo": 0.1826,
   "rps_mercado": null,
-  "partidos": 85,
-  "fecha": "2026-12-08"
+  "partidos": 111,
+  "fecha": "2026-12-16"
  }
 ]

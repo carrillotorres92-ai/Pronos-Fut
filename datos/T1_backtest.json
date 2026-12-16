@@ -1,11 +1,11 @@
 {
  "liga": "T1",
- "fecha": "2026-12-08",
- "partidos": 428,
- "rps_base": 0.2303,
- "rps_modelo": 0.197,
- "rps_mercado": 0.1867,
- "sim_apuestas": 297,
- "sim_rendimiento": -0.2264,
+ "fecha": "2026-12-16",
+ "partidos": 437,
+ "rps_base": 0.2314,
+ "rps_modelo": 0.1967,
+ "rps_mercado": 0.1865,
+ "sim_apuestas": 302,
+ "sim_rendimiento": -0.2298,
  "sim_peor_racha": -76.2
 }

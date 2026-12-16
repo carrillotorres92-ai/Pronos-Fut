@@ -5639,12 +5639,12 @@
   "lectura": "El modelo da 47% a Palace, 27% al empate en los 90 minutos y 26% a Sunderland. Más de 2.5 goles queda en 47% y ambos marcan en 51%.",
   "riesgo": "Las rotaciones pensando en el domingo pueden cambiar mucho los onces. Un empate lleva el pase a los penales.",
   "rot": "media: los dos técnicos tienen la liga en mente.",
-  "nov": "El club informó el 15 de diciembre que Xhaka, Le Fée y Browne no juegan. Meunier vuelve tras su sanción.",
+  "nov": "Sunderland confirma que Jocelin Ta Bi apunta a titular. En Palace, Isidor y Talbi esperan pruebas por molestias musculares.",
   "liga": "Carabao Cup",
   "local": "Crystal Palace",
   "visitante": "Sunderland",
   "fecha": "2026-12-16",
-  "escrito": "15 dic 2026"
+  "escrito": "16 dic 2026"
  },
  "Liverpool|Bournemouth|2026-12-16": {
   "tag": "Liverpool sin Van Dijk ni Gravenberch ante Bournemouth",
@@ -5653,12 +5653,12 @@
   "lectura": "El modelo da 52% a Liverpool, 24% al empate en los 90 minutos y 25% a Bournemouth. Más de 2.5 goles queda en 57% y ambos marcan en 59%.",
   "riesgo": "Sin Van Dijk, la zaga de Liverpool será nueva. Un empate lleva el pase a los penales.",
   "rot": "media: vuelven Mac Allister y Barcola, pero faltan titulares.",
-  "nov": "El 15 de diciembre se confirmó que Van Dijk y Gravenberch no estarán.",
+  "nov": "El club confirma otra vez las bajas de Van Dijk y Gravenberch. Endo sigue fuera por un problema muscular.",
   "liga": "Carabao Cup",
   "local": "Liverpool",
   "visitante": "Bournemouth",
   "fecha": "2026-12-16",
-  "escrito": "15 dic 2026"
+  "escrito": "16 dic 2026"
  },
  "Napoli|Fiorentina|2026-12-16": {
   "tag": "Napoli con bajas y rotación ante la Fiorentina",
@@ -5667,11 +5667,50 @@
   "lectura": "El modelo da 56% a Napoli, 23% al empate en los 90 minutos y 21% a la Fiorentina. Más de 2.5 goles queda en 57% y ambos marcan en 55%.",
   "riesgo": "Con rotación en el Napoli, el once real puede ser más débil de lo que dice el modelo.",
   "rot": "alta: se esperan varios cambios en el Napoli.",
-  "nov": "Las previas del 15 de diciembre confirman las bajas de Meret, Buongiorno, Neres y Vergara.",
+  "nov": "Las alineaciones probables dan a Lucca de titular. De Bruyne figura entre los ausentes del Napoli.",
   "liga": "Copa Italia",
   "local": "Napoli",
   "visitante": "Fiorentina",
   "fecha": "2026-12-16",
-  "escrito": "15 dic 2026"
+  "escrito": "16 dic 2026"
+ },
+ "Al Fayha|Al Nassr|2026-12-16": {
+  "tag": "Al Nassr visita Al Majma'ah como favorito claro",
+  "ctx": "Al Fayha recibe a uno de los equipos más fuertes de la liga. El partido se juega en Al Majma'ah. El modelo ve una diferencia grande entre ambos planteles.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 73% a Al Nassr, 17% al empate y 10% a Al Fayha. Espera cerca de 0.9 goles locales y 2.5 visitantes.",
+  "riesgo": "Un gol temprano del local puede cerrar el partido. La distancia en el modelo no garantiza el resultado.",
+  "rot": "baja: no hay reportes confirmados de rotación.",
+  "liga": "Saudi Pro League",
+  "local": "Al Fayha",
+  "visitante": "Al Nassr",
+  "fecha": "2026-12-16",
+  "escrito": "16 dic 2026"
+ },
+ "Ajax|Getafe|2026-12-17": {
+  "tag": "Getafe llega a Ámsterdam con cinco bajas por lesión",
+  "ctx": "Es la última jornada de la fase de liga. Ajax juega en casa en el Johan Cruyff Arena. Getafe viaja con 23 convocados.",
+  "bajas": "Getafe: Uche, Juanmi, Terrats, Djené y Mangala (lesión). Vuelve Kiko Femenía.",
+  "lectura": "El modelo da 66% a Ajax, 20% al empate y 14% a Getafe. Espera cerca de 1.9 goles del Ajax y 1.2 del Getafe.",
+  "riesgo": "Getafe suele cerrar espacios y cortar el ritmo. Eso puede bajar el marcador.",
+  "rot": "baja: Bordalás lleva casi todo lo disponible.",
+  "liga": "Conference League",
+  "local": "Ajax",
+  "visitante": "Getafe",
+  "fecha": "2026-12-17",
+  "escrito": "16 dic 2026"
+ },
+ "Fleetwood Town|Everton|2026-12-17": {
+  "tag": "Fleetwood recibe a Everton en cuartos de la Copa de la Liga",
+  "ctx": "Fleetwood juega sus primeros cuartos de final de esta copa. Recibe a Everton en Highbury Stadium. Es partido único.",
+  "bajas": "Sin bajas relevantes reportadas en las fuentes consultadas.",
+  "lectura": "El modelo da 76% a Everton, 16% al empate y 8% a Fleetwood. Espera cerca de 0.8 goles locales y 2.2 visitantes.",
+  "riesgo": "En partido único un empate lleva a penales. El local puede competir con un bloque bajo.",
+  "rot": "media: es habitual que el favorito rote en esta copa.",
+  "liga": "Carabao Cup",
+  "local": "Fleetwood Town",
+  "visitante": "Everton",
+  "fecha": "2026-12-17",
+  "escrito": "16 dic 2026"
  }
 }

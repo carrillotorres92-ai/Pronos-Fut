@@ -1,8 +1,8 @@
 {
  "liga": "FAC",
- "fecha": "2026-12-08",
- "partidos": 264,
- "rps_base": 0.2398,
- "rps_modelo": 0.2075,
+ "fecha": "2026-12-16",
+ "partidos": 290,
+ "rps_base": 0.2358,
+ "rps_modelo": 0.1975,
  "rps_mercado": null
 }

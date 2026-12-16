@@ -1,11 +1,11 @@
 {
  "liga": "F1",
- "fecha": "2026-12-08",
- "partidos": 420,
- "rps_base": 0.2317,
- "rps_modelo": 0.2058,
- "rps_mercado": 0.201,
- "sim_apuestas": 362,
- "sim_rendimiento": -0.0963,
- "sim_peor_racha": -41.4
+ "fecha": "2026-12-16",
+ "partidos": 429,
+ "rps_base": 0.2319,
+ "rps_modelo": 0.2071,
+ "rps_mercado": 0.2028,
+ "sim_apuestas": 365,
+ "sim_rendimiento": -0.0879,
+ "sim_peor_racha": -43.4
 }

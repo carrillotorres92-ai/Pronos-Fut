@@ -1,11 +1,11 @@
 {
  "liga": "E3",
- "fecha": "2026-12-08",
- "partidos": 208,
- "rps_base": 0.2146,
- "rps_modelo": 0.2156,
- "rps_mercado": 0.2123,
- "sim_apuestas": 123,
- "sim_rendimiento": -0.0841,
- "sim_peor_racha": -31.4
+ "fecha": "2026-12-16",
+ "partidos": 221,
+ "rps_base": 0.2156,
+ "rps_modelo": 0.2154,
+ "rps_mercado": 0.2114,
+ "sim_apuestas": 129,
+ "sim_rendimiento": -0.0986,
+ "sim_peor_racha": -28.5
 }

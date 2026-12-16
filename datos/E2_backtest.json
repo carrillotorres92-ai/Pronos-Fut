@@ -1,11 +1,11 @@
 {
  "liga": "E2",
- "fecha": "2026-12-08",
- "partidos": 199,
+ "fecha": "2026-12-16",
+ "partidos": 214,
  "rps_base": 0.2245,
- "rps_modelo": 0.2161,
- "rps_mercado": 0.2125,
- "sim_apuestas": 159,
- "sim_rendimiento": -0.1015,
- "sim_peor_racha": -36.7
+ "rps_modelo": 0.2162,
+ "rps_mercado": 0.211,
+ "sim_apuestas": 171,
+ "sim_rendimiento": -0.1085,
+ "sim_peor_racha": -36.5
 }

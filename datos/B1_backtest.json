@@ -1,11 +1,11 @@
 {
  "liga": "B1",
- "fecha": "2026-12-08",
- "partidos": 424,
- "rps_base": 0.2347,
- "rps_modelo": 0.2097,
- "rps_mercado": 0.2035,
- "sim_apuestas": 239,
- "sim_rendimiento": -0.1486,
- "sim_peor_racha": -43.2
+ "fecha": "2026-12-16",
+ "partidos": 433,
+ "rps_base": 0.2342,
+ "rps_modelo": 0.2094,
+ "rps_mercado": 0.2031,
+ "sim_apuestas": 246,
+ "sim_rendimiento": -0.1728,
+ "sim_peor_racha": -48.2
 }

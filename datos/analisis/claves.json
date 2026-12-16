@@ -1,53 +1,35 @@
 {
  "general": [
   [
-   "Semana de copas",
-   "Entre martes y jueves se juegan dieciseisavos de Copa del Rey, cuartos de la Carabao Cup y octavos de la Copa Italia. Son partidos únicos y los grandes rotan."
+   "Copas en el centro",
+   "Hoy y mañana dominan las copas: Copa del Rey, Copa de la Liga inglesa y Copa Italia. En partido único el empate no cierra la eliminatoria."
   ],
   [
-   "Rotaciones confirmadas",
-   "Barcelona, Atlético, Valencia y Osasuna llegan con varios titulares fuera en la Copa del Rey."
+   "Rotaciones",
+   "Varios favoritos llegan con cambios en el once. Las bajas confirmadas ya están en los números."
   ],
   [
-   "Bajas en Inglaterra",
-   "Liverpool pierde a Van Dijk y Gravenberch. Sunderland no tendrá a Xhaka ni a Le Fée."
-  ],
-  [
-   "Ayer",
-   "De 10 partidos comparados, el ganador se acertó en 4 y la recomendación se cumplió en 7."
+   "Cierre de la Conference",
+   "El jueves se juega la última jornada de la fase de liga de la Conference League."
   ]
  ],
  "ligas": {
+  "Conference League": [
+   [
+    "Getafe con bajas",
+    "Getafe viaja a Ámsterdam sin cinco jugadores por lesión."
+   ],
+   [
+    "Jornada simultánea",
+    "Todos los partidos empiezan a la misma hora."
+   ]
+  ],
   "Carabao Cup": [
    [
-    "City rota",
-    "Se espera una rotación amplia del City ante Bradford."
-   ],
-   [
-    "Liverpool tocado",
-    "Van Dijk y Gravenberch no juegan ante Bournemouth."
-   ]
-  ],
-  "Copa Italia": [
-   [
-    "Napoli con bajas",
-    "Napoli recibe a la Fiorentina sin Meret, Buongiorno, Neres ni Vergara."
-   ],
-   [
-    "Bologna",
-    "Bologna recibe a Palermo, líder de la Serie B; el ganador se mide al Inter."
-   ]
-  ],
-  "Saudi Pro League": [
-   [
-    "Jornada a media semana",
-    "Al Nassr visita a Al Fayha y Al Hilal recibe a Abha."
-   ],
-   [
-    "Favoritos",
-    "Al Ahli y Al Qadsiah son claros favoritos hoy."
+    "Cuartos de final",
+    "Palace, Liverpool y Everton buscan las semifinales en partido único."
    ]
   ]
  },
- "escrito": "2026-12-15"
+ "escrito": "2026-12-16"
 }

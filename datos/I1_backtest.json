@@ -1,11 +1,11 @@
 {
  "liga": "I1",
- "fecha": "2026-12-08",
- "partidos": 517,
- "rps_base": 0.2351,
- "rps_modelo": 0.1976,
- "rps_mercado": 0.1926,
- "sim_apuestas": 450,
- "sim_rendimiento": -0.1418,
- "sim_peor_racha": -66.3
+ "fecha": "2026-12-16",
+ "partidos": 527,
+ "rps_base": 0.2349,
+ "rps_modelo": 0.1987,
+ "rps_mercado": 0.1942,
+ "sim_apuestas": 457,
+ "sim_rendimiento": -0.1367,
+ "sim_peor_racha": -70.3
 }
