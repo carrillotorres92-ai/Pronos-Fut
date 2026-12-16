@@ -141,8 +141,11 @@ una entrada por partido):
    si quedan menos de 25 créditos no gasta más y escribe AVISO) y arma con `scripts/parlay_valor.py` el mejor parlay
    de 2 y de 3 patas en una misma casa (cada pata ≥ +3% sobre Pinnacle sin margen, momio 1.50–3.00). Si no hay, la
    imagen dice «Hoy no hay parlay» y muestra las patas sueltas con valor: **no lo fuerces ni bajes los umbrales**.
-2. Resultado: `informes/parlay_valor/parlay_valor_<hoy>.png` (y `.json`). Mírala (Read) y envíala al usuario junto
-   con las imágenes del paso 5b. **No se publica**: no va a `x_diario`, ni a `descripciones.md`, ni al sitio, ni a
+2. Resultado: `informes/parlay_valor/parlay_valor_<hoy>.png`, más `parlay_valor_<hoy>_porque.png` (o `_porque_1`,
+   `_porque_2` si son más de 3 patas) con el porqué de cada pata: precio contra Pinnacle y cuántas casas lo pagan,
+   racha engañosa propia o del rival (goles contra tiros a puerta, últimos 8), si nuestro modelo coincide o no,
+   movimiento del mercado y notas registradas; marca en rojo lo que juega en contra. Todo sale de datos: no agregues
+   razones a mano. Mira todas (Read) y envíalas al usuario junto con las imágenes del paso 5b. **No se publica**: no va a `x_diario`, ni a `descripciones.md`, ni al sitio, ni a
    los dashboards.
 3. En el resumen, una línea: parlay propuesto (casa, momio, EV, monto en % del bank) o «sin parlay» y por qué, y los
    créditos restantes de The Odds API.

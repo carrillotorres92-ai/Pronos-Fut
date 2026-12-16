@@ -88,19 +88,59 @@ for lg in set(v for v in DEPORTES.values() if v and v != '*'):
     for t, g in L.groupby('t'):
         g = g.tail(8)
         if len(g) >= 6:
-            out[t] = (round(float((g.gf - g.ga).mean() - conv[lg] * (g.sf - g.sa).mean()), 2), len(g))
+            out[t] = (round(float((g.gf - g.ga).mean() - conv[lg] * (g.sf - g.sa).mean()), 2), len(g),
+                      round(float((g.gf - g.ga).mean()), 2), round(float((g.sf - g.sa).mean()), 2))
     suerte[lg] = out
 todos = {(lg, t): v for lg, m in suerte.items() for t, v in m.items()}
 nombres = {norm(t): (lg, t) for lg, t in todos}
 
 
-def buscar(equipo, lg):
+ALIAS = {'manchester city': 'man city', 'manchester united': 'man united', 'nottingham forest': "nott'm forest",
+         'wolverhampton wanderers': 'wolves', 'sheffield wednesday': 'sheffield weds', 'queens park rangers': 'qpr',
+         'paris saint germain': 'paris sg', 'athletic bilbao': 'ath bilbao', 'atletico madrid': 'ath madrid',
+         'borussia monchengladbach': "m'gladbach", 'eintracht frankfurt': 'ein frankfurt', 'bayer leverkusen': 'leverkusen',
+         'inter milan': 'inter', 'internazionale': 'inter'}
+# palabras que pueden sobrar en un nombre sin cambiar de equipo (solo se usan en copas, donde se mezclan ligas)
+GENERICAS = set('fc afc cf sc sk club ac as cd ud sd ca bc fk kf pfc aif if bk ksv sv vfl tsg fsv rb town county '
+                'city athletic 1 05 04 1899 1907 1909'.split())
+
+
+def _encaja(k, n):
+    """Cada palabra de k es una palabra (o el inicio de una palabra) de n, en el mismo orden."""
+    tn = n.split(); pos = 0
+    for w in k.split():
+        while pos < len(tn) and not tn[pos].startswith(w):
+            pos += 1
+        if pos == len(tn):
+            return False
+        pos += 1
+    return True
+
+
+def buscar(equipo, lg, completo=False):
+    """Índice de suerte del equipo. 16-dic-2026: antes 'Stoke City' caía en 'Hull City' por parecido de texto;
+    ahora se exige que las palabras coincidan (o alias explícito) y solo al final se usa difflib con corte alto."""
     pool = {norm(t): (l, t) for (l, t) in todos if lg == '*' or l == lg}
-    n = norm(equipo)
-    m = difflib.get_close_matches(n, list(pool), n=1, cutoff=0.72)
-    if not m:  # contiene
-        m = [k for k in pool if k and (k in n or n in k)][:1]
-    return todos[pool[m[0]]][0] if m else None
+    n = norm(equipo); n = ALIAS.get(n, n)
+    m = [n] if n in pool else []
+    if not m:
+        cand = [k for k in pool if k and (_encaja(k, n) or _encaja(n, k))]
+        if lg == '*':  # copas: solo si lo que sobra son palabras genéricas (evita Inter Club d'Escaldes -> Inter)
+            cand = [k for k in cand if set(n.split()) ^ set(k.split()) <= GENERICAS
+                    or all(any(a.startswith(b) or b.startswith(a) for b in k.split()) for a in n.split() if a not in GENERICAS)]
+        m = sorted(cand, key=len, reverse=True)[:1] if len(cand) == 1 or cand and len(set(cand)) == 1 else []
+        if len(cand) > 1:  # varias (p. ej. 'man city' y 'man united'): solo si una sola encaja palabra por palabra en ambos sentidos
+            exact = [k for k in cand if _encaja(k, n) and len(k.split()) == len(n.split())]
+            m = exact[:1] if len(exact) == 1 else []
+    if not m:  # siglas: Queens Park Rangers -> qpr
+        sig = ''.join(w[0] for w in n.split())
+        m = [k for k in pool if len(sig) >= 3 and k.replace(' ', '') == sig][:1]
+    if not m:
+        m = difflib.get_close_matches(n, list(pool), n=1, cutoff=0.88)
+    if not m:
+        return None
+    v = todos[pool[m[0]]]
+    return {'suerte': v[0], 'partidos': v[1], 'dif_goles': v[2], 'dif_tiros_puerta': v[3], 'equipo_fd': v and pool[m[0]][1]} if completo else v[0]
 
 
 # ---------- momios
@@ -151,6 +191,7 @@ for dep, lg in DEPORTES.items():
         justa = {k: v / s for k, v in inv.items()}
         local, visita = ev['home_team'], ev['away_team']
         su = {local: buscar(local, lg) if lg else None, visita: buscar(visita, lg) if lg else None}
+        forma = {local: buscar(local, lg, True) if lg else None, visita: buscar(visita, lg, True) if lg else None}
         for lado, p in justa.items():
             ofertas = [(v[lado], c) for c, v in precios.items() if c not in EXCHANGES and c != 'pinnacle' and lado in v]
             if not ofertas:
@@ -167,6 +208,8 @@ for dep, lg in DEPORTES.items():
                 'mejor_momio': mejor, 'casa': casa, 'casas': len(ofertas), 'ev_pct': round(ev_ * 100, 1),
                 'suerte_equipo': s_lado, 'suerte_rival': s_rival,
                 'inicio_utc': ev['commence_time'], 'precios': {c: o for o, c in ofertas},
+                'local': local, 'visitante': visita, 'forma_equipo': forma.get(lado), 'forma_rival': forma.get(rival) if rival else None,
+                'forma_local': forma[local], 'forma_visitante': forma[visita],
             })
 
 df = pd.DataFrame(filas)
@@ -190,7 +233,7 @@ casas_json = os.path.join(RAIZ, f'datos/momios_casas_{ahora - timedelta(hours=6)
 with open(casas_json, 'w') as fh:
     json.dump({'generado_utc': ahora.strftime('%Y-%m-%dT%H:%M:%SZ'),
                'selecciones': json.loads(df.drop(columns=['senal']).to_json(orient='records'))}, fh, ensure_ascii=False)
-df = df.drop(columns=['precios', 'inicio_utc'])
+df = df.drop(columns=['precios', 'inicio_utc', 'local', 'visitante', 'forma_equipo', 'forma_rival', 'forma_local', 'forma_visitante'])
 df = df.sort_values(['senal', 'ev_pct'], ascending=[False, False])
 os.makedirs(os.path.join(RAIZ, 'informes'), exist_ok=True)
 sal = os.path.join(RAIZ, f'informes/momios_inflados_{ahora - timedelta(hours=6):%Y-%m-%d}.csv')

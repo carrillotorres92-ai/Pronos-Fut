@@ -73,7 +73,9 @@ def armar(df, casas=None, ev_min=EV_PATA, top=5):
                 mala = r.suerte_equipo is not None and not pd.isna(r.suerte_equipo) and r.suerte_equipo <= -0.4
                 patas.append(dict(casa=casa, partido=r.partido, equipos=r.equipos, seleccion=r.seleccion,
                                   competicion=r.competicion, fecha=r.fecha_mx, p=r.prob_justa, o=o, ev=ev,
-                                  justo=r.momio_justo, doble=bool(mala)))
+                                  justo=r.momio_justo, doble=bool(mala), precios=r.precios,
+                                  local=getattr(r, 'local', None), visitante=getattr(r, 'visitante', None),
+                                  forma_equipo=getattr(r, 'forma_equipo', None), forma_rival=getattr(r, 'forma_rival', None)))
     propuestas = []
     for casa in {p['casa'] for p in patas}:
         filas = sorted((p for p in patas if p['casa'] == casa), key=lambda x: -x['ev'])[:25]
@@ -168,6 +170,9 @@ text-shadow:5px 5px 0 oklch(40% 0.12 30);text-align:center;white-space:nowrap}
 .nada h2{font-family:'Jersey 15';font-weight:400;font-size:60px;color:var(--px);line-height:1}
 .nada p{font-size:25px;color:var(--ink2);margin-top:10px;line-height:1.4}
 .relleno{flex:1}
+.porq{background:var(--bg2);border:2px solid var(--bg3);padding:16px 22px;margin-bottom:16px}
+.raz{display:grid;grid-template-columns:30px 1fr;gap:8px;font-size:21px;line-height:1.35;color:var(--ink2);margin-top:8px}
+.raz b{font-family:'Jersey 15';font-weight:400;font-size:34px;line-height:.9}.ok{color:var(--p1)}.no{color:var(--rojo)}.pend{color:var(--mut)}
 .reglas{font-size:21px;color:var(--mut);line-height:1.5;margin-bottom:16px}
 .pie{border-top:3px solid var(--bg3);padding-top:14px;font-size:22px;color:var(--mut);line-height:1.5}
 """
@@ -191,62 +196,186 @@ def _filas(patas):
     return ''.join(out)
 
 
-def imagen(out, df, generado, patas, elegidas):
-    out.mkdir(parents=True, exist_ok=True)
-    hoy = datetime.strptime(generado[:10], '%Y-%m-%d')
-    hoy_mx = (pd.Timestamp(generado) - pd.Timedelta(hours=6)).to_pydatetime()
-    nombre = f'parlay_valor_{hoy_mx:%Y-%m-%d}'
-    bloques = []
-    for n in (2, 3):
-        if elegidas[n]:
-            x = elegidas[n][0]
-            bloques.append(
-                f'<div class="bloque"><div class="tit"><h2>{n} patas · {html.escape(x["casa"])}</h2>'
-                f'<span>todas en la misma casa</span></div><div class="lista">{_filas(x["patas"])}</div>'
-                f'<div class="res"><div><p>Momio</p><b>{x["momio"]:.2f}</b></div><div><p>Prob. justa</p><b>{x["prob"]:.1%}</b></div>'
-                f'<div><p>Valor (EV)</p><b>{x["ev"]:+.1%}</b></div><div><p>Monto</p><b>{x["stake"]:.2%}</b></div></div></div>')
-    if not bloques:
-        sueltas = sorted(patas, key=lambda c: -c['ev'])
-        vistas, unicas = set(), []
-        for c in sueltas:  # la mejor casa de cada selección
-            if (c['partido'], c['seleccion']) not in vistas:
-                vistas.add((c['partido'], c['seleccion'])); unicas.append(c)
-        motivo = ('Ninguna selección paga +3% sobre el precio justo con momio entre 1.50 y 3.00.' if not patas else
-                  'Hay selecciones con valor, pero ninguna casa reúne dos de partidos distintos.')
-        bloques.append(f'<div class="nada"><h2>Hoy no hay parlay</h2><p>{motivo} No forzarlo también es ganar.</p></div>')
-        if unicas:
-            bloques.append(f'<div class="bloque"><div class="tit"><h2>Patas sueltas con valor</h2><span>revisa tu casa</span></div>'
-                           f'<div class="lista">{_filas(unicas[:5])}</div></div>')
-    sub = f'{df.partido.nunique()} partidos revisados · {len({(p["partido"], p["seleccion"]) for p in patas})} patas con valor'
-    h = out / f'{nombre}.html'
-    h.write_text(f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Jersey+15&family=Press+Start+2P&display=swap" rel="stylesheet">
-<style>{CSS}</style></head><body>
-<div class="cab"><div class="marca">PIXELPICKS<b>MX</b></div><div class="fecha">{_fecha_txt(hoy_mx)}</div></div>
-<div class="privado">USO PERSONAL · NO PUBLICAR</div>
-<h1>Parlay con valor</h1><div class="sub">{sub}</div>
-{''.join(bloques)}
-<div class="relleno"></div>
-<div class="reglas">Precio justo = Pinnacle sin margen. Cada pata paga ≥ +3% sobre él, momio 1.50–3.00, partidos
-independientes. Monto = ¼ de Kelly, tope 0.5% del bank. Juega uno al día como máximo y anota el momio de cierre.
-Momios de las {generado[11:16]} UTC: confírmalos antes de jugar.</div>
-<div class="pie">Son probabilidades, no garantías. +18.</div>
-</body></html>""", encoding='utf-8')
-    png = out / f'{nombre}.png'
+# ---------------------------------------------------------------- por qué de cada pata
+_PARTIDOS = None
+
+
+def _sim(a, b):
+    a, b = norm(a), norm(b)
+    if not a or not b:
+        return 0.0
+    if a in b or b in a:
+        return 1.0
+    sig = lambda s: ''.join(w[0] for w in s.split())
+    if len(a.split()) >= 3 and sig(a) == b.replace(' ', '') or len(b.split()) >= 3 and sig(b) == a.replace(' ', ''):
+        return 1.0
+    ta, tb = set(a.split()), set(b.split())
+    return max(difflib.SequenceMatcher(None, a, b).ratio(), len(ta & tb) / max(1, min(len(ta), len(tb))) * 0.9)
+
+
+def _modelo(c):
+    """Partido de nuestro dashboard (datos/dashboard/partidos.json) que corresponde a la pata, o None."""
+    global _PARTIDOS
+    if _PARTIDOS is None:
+        try:
+            _PARTIDOS = json.load(open(os.path.join(RAIZ, 'datos/dashboard/partidos.json'), encoding='utf-8-sig'))
+        except Exception:
+            _PARTIDOS = []
+    dia = c['fecha'][:10]
+    mejor, puntos = None, 0
+    for p in _PARTIDOS:
+        if p.get('fecha') != dia:
+            continue
+        sl, sv = _sim(c['local'], p['local']), _sim(c['visitante'], p['visitante'])
+        if min(sl, sv) >= 0.45 and sl + sv > puntos:
+            mejor, puntos = p, sl + sv
+    return mejor if puntos >= 1.3 else None
+
+
+def razones(c):
+    """Lista de (tono, texto): 'mas' = a favor, 'menos' = en contra, 'info' = contexto. Solo datos, nada inventado."""
+    r = []
+    precios = sorted(c['precios'].values())
+    k = sum(1 for v in precios if v >= c['o'])
+    med = precios[len(precios) // 2]
+    r.append(('mas', f'Precio: {c["casa"]} paga {c["o"]:.2f} y el precio justo (Pinnacle sin margen) es {c["justo"]:.2f}, '
+                     f'{c["ev"]:+.1%}. Solo {k} de {len(precios)} casas pagan eso; la mediana paga {med:.2f}: esa casa se quedó '
+                     f'atrás del mercado.'))
+    eq = c['seleccion'] if c['seleccion'] != 'Empate' else None
+    fe, fr = c.get('forma_equipo'), c.get('forma_rival')
+    if eq and fe:
+        if fe['suerte'] <= -0.4:
+            r.append(('mas', f'Mala racha engañosa: en sus últimos {fe["partidos"]} partidos su diferencia de goles es '
+                             f'{fe["dif_goles"]:+.2f} por partido, {abs(fe["suerte"]):.2f} peor de lo que justifican sus tiros a '
+                             f'puerta ({fe["dif_tiros_puerta"]:+.2f}). El mercado castiga de más esas rachas (21 de 21 ligas).'))
+        elif fe['suerte'] >= 0.4:
+            r.append(('menos', f'Ojo: le va mejor de lo que merece. Diferencia de goles {fe["dif_goles"]:+.2f} por partido con '
+                               f'tiros a puerta {fe["dif_tiros_puerta"]:+.2f} en los últimos {fe["partidos"]}: '
+                               f'{fe["suerte"]:+.2f} de suerte que puede revertirse.'))
+    if eq and fr:
+        if fr['suerte'] >= 0.4:
+            r.append(('mas', f'El rival vive de la suerte: diferencia de goles {fr["dif_goles"]:+.2f} por partido aunque en tiros '
+                             f'a puerta va {fr["dif_tiros_puerta"]:+.2f}. Ese rendimiento suele no sostenerse.'))
+        elif fr['suerte'] <= -0.4:
+            r.append(('menos', f'El rival viene con mala suerte ({fr["suerte"]:+.2f} goles por partido bajo lo que justifican sus '
+                               f'tiros): el mercado también podría estar subestimándolo.'))
+    if c.get('local') and c.get('visitante') and not (fe or fr) and c['seleccion'] != 'Empate':
+        r.append(('info', 'Sin datos de tiros de esta liga: la pata se apoya solo en el precio.'))
+    p = _modelo(c)
+    if p:
+        lado = 'empate' if c['seleccion'] == 'Empate' else ('local' if _sim(c['seleccion'], p['local']) >= _sim(c['seleccion'], p['visitante']) else 'visita')
+        pm = p.get(f'p_{lado}'); mov = p.get(f'mov_{lado}'); act = p.get(f'p_mercado_{lado}')
+        if pm is not None:
+            if pm >= c['p'] - 0.02:
+                r.append(('mas', f'Nuestro modelo le da {pm:.0%} y el mercado {c["p"]:.0%}: coincide o lo ve aún mejor.'))
+            else:
+                r.append(('menos', f'Nuestro modelo le da solo {pm:.0%} contra {c["p"]:.0%} del mercado: no coincide; esta pata '
+                                   f'se sostiene solo por el precio.'))
+        if mov is not None and act is not None and abs(act - mov) >= 0.015:
+            desde = str(p.get('mov_desde', ''))[:10]
+            if act > mov:
+                r.append(('mas', f'El dinero va a su favor: el mercado pasó de {mov:.0%} a {act:.0%} desde el {desde}; '
+                                 f'{c["casa"]} todavía no ajusta.'))
+            else:
+                r.append(('menos', f'El mercado se movió en contra (de {mov:.0%} a {act:.0%} desde el {desde}): la casa podría '
+                                   f'estar por bajar el precio por una razón que no vemos.'))
+        if p.get('nota'):
+            r.append(('info', f'Noticia registrada: {p["nota"]}'))
+    else:
+        r.append(('info', 'Partido fuera de nuestro dashboard: sin opinión del modelo.'))
+    return r
+
+
+def _render(h, png):
     chrome = os.environ.get('XDIARIO_CHROME') or next(iter(sorted(glob.glob('/opt/pw-browsers/chromium-*/chrome-linux64/chrome'))), 'chromium')
     perfil = Path(os.environ.get('TEMP', '/tmp')) / 'chrome_parlay_valor'
     cmd = [chrome] + ([] if chrome.endswith('.sh') else ['--no-sandbox']) + [
         '--headless=new', '--disable-gpu', '--hide-scrollbars', f'--user-data-dir={perfil}', '--window-size=1080,1920',
         '--virtual-time-budget=8000', f'--screenshot={png}', h.resolve().as_uri()]
     subprocess.run(cmd, check=True, capture_output=True, timeout=120)
+
+
+def _pagina(titulo, sub, cuerpo, fecha_txt, pie_reglas):
+    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Jersey+15&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>{CSS}</style></head><body>
+<div class="cab"><div class="marca">PIXELPICKS<b>MX</b></div><div class="fecha">{fecha_txt}</div></div>
+<div class="privado">USO PERSONAL · NO PUBLICAR</div>
+<h1>{titulo}</h1><div class="sub">{sub}</div>
+{cuerpo}
+<div class="relleno"></div>
+<div class="reglas">{pie_reglas}</div>
+<div class="pie">Son probabilidades, no garantías. +18.</div>
+</body></html>"""
+
+
+def imagen(out, df, generado, patas, elegidas):
+    out.mkdir(parents=True, exist_ok=True)
+    hoy_mx = (pd.Timestamp(generado) - pd.Timedelta(hours=6)).to_pydatetime()
+    nombre = f'parlay_valor_{hoy_mx:%Y-%m-%d}'
+    bloques, mostradas = [], []
+    for n in (2, 3):
+        if elegidas[n]:
+            x = elegidas[n][0]
+            mostradas += x['patas']
+            bloques.append(
+                f'<div class="bloque"><div class="tit"><h2>{n} patas · {html.escape(x["casa"])}</h2>'
+                f'<span>todas en la misma casa</span></div><div class="lista">{_filas(x["patas"])}</div>'
+                f'<div class="res"><div><p>Momio</p><b>{x["momio"]:.2f}</b></div><div><p>Prob. justa</p><b>{x["prob"]:.1%}</b></div>'
+                f'<div><p>Valor (EV)</p><b>{x["ev"]:+.1%}</b></div><div><p>Monto</p><b>{x["stake"]:.2%}</b></div></div></div>')
+    if not bloques:
+        vistas, unicas = set(), []
+        for c in sorted(patas, key=lambda c: -c['ev']):  # la mejor casa de cada selección
+            if (c['partido'], c['seleccion']) not in vistas:
+                vistas.add((c['partido'], c['seleccion'])); unicas.append(c)
+        mostradas = unicas[:5]
+        motivo = ('Ninguna selección paga +3% sobre el precio justo con momio entre 1.50 y 3.00.' if not patas else
+                  'Hay selecciones con valor, pero ninguna casa reúne dos de partidos distintos.')
+        bloques.append(f'<div class="nada"><h2>Hoy no hay parlay</h2><p>{motivo} No forzarlo también es ganar.</p></div>')
+        if unicas:
+            bloques.append(f'<div class="bloque"><div class="tit"><h2>Patas sueltas con valor</h2><span>revisa tu casa</span></div>'
+                           f'<div class="lista">{_filas(mostradas)}</div></div>')
+    sub = f'{df.partido.nunique()} partidos revisados · {len({(p["partido"], p["seleccion"]) for p in patas})} patas con valor'
+    reglas = ('Precio justo = Pinnacle sin margen. Cada pata paga ≥ +3% sobre él, momio 1.50–3.00, partidos independientes. '
+              'Monto = ¼ de Kelly, tope 0.5% del bank. Juega uno al día como máximo y anota el momio de cierre. '
+              f'Momios de las {generado[11:16]} UTC: confírmalos antes de jugar.')
+    archivos = []
+    h = out / f'{nombre}.html'
+    h.write_text(_pagina('Parlay con valor', sub, ''.join(bloques), _fecha_txt(hoy_mx), reglas), encoding='utf-8')
+    _render(h, out / f'{nombre}.png'); archivos.append(out / f'{nombre}.png')
+
+    # Segunda imagen: por qué cada pata (lo que vemos y el mercado no, y lo que juega en contra)
+    unicas, vistas = [], set()
+    for c in mostradas:
+        if (c['partido'], c['seleccion']) not in vistas:
+            vistas.add((c['partido'], c['seleccion'])); unicas.append(c)
+    for c in unicas:
+        c['razones'] = razones(c)
+    if unicas:
+        e = html.escape
+        icono = {'mas': ('+', 'ok'), 'menos': ('−', 'no'), 'info': ('·', 'pend')}
+        tarjeta = lambda c: (
+            f'<div class="porq"><div class="meta">{e(c["competicion"])} · {e(c["fecha"][5:])}</div>'
+            f'<div class="par">{e(c["partido"])}</div><div class="pick">{e(c["seleccion"])} @ {c["o"]:.2f} · {e(c["casa"])}</div>'
+            + ''.join(f'<div class="raz"><b class="{icono[t][1]}">{icono[t][0]}</b><span>{e(txt)}</span></div>' for t, txt in c['razones'])
+            + '</div>')
+        grupos = [unicas[i:i + 3] for i in range(0, len(unicas), 3)]  # 3 patas por imagen para que quepa en 1080x1920
+        for i, g in enumerate(grupos, 1):
+            suf = '_porque' if len(grupos) == 1 else f'_porque_{i}'
+            hp = out / f'{nombre}{suf}.html'
+            hp.write_text(_pagina('Por qué cada pata', 'lo que vemos y el mercado no · y lo que juega en contra'
+                                  + (f' · {i}/{len(grupos)}' if len(grupos) > 1 else ''), ''.join(tarjeta(c) for c in g),
+                                  _fecha_txt(hoy_mx), '+ a favor · − en contra · contexto. La ventaja principal siempre es el '
+                                  'precio: si el momio de tu casa ya bajó al precio justo, la pata deja de tener valor.'), encoding='utf-8')
+            _render(hp, out / f'{nombre}{suf}.png'); archivos.append(out / f'{nombre}{suf}.png')
+
+    limpiar = lambda c: {k: v for k, v in c.items() if k not in ('equipos', 'precios')}
     resumen = {'generado_utc': generado, 'patas_con_valor': len(patas),
-               'parlays': {str(n): [{k: v for k, v in x.items()} for x in elegidas[n]] for n in (2, 3)}}
-    for n in resumen['parlays'].values():
-        for x in n:
-            for c in x['patas']:
-                c.pop('equipos', None)
-    (out / f'{nombre}.json').write_text(json.dumps(resumen, ensure_ascii=False, indent=1), encoding='utf-8')
-    print(f'\nimagen: {png}')
+               'parlays': {str(n): [dict(x, patas=[limpiar(c) for c in x['patas']]) for x in elegidas[n]] for n in (2, 3)},
+               'por_que': [limpiar(c) for c in unicas]}
+    (out / f'{nombre}.json').write_text(json.dumps(resumen, ensure_ascii=False, indent=1, default=str), encoding='utf-8')
+    for a in archivos:
+        print(f'imagen: {a}')
 
 
 def evaluar(a):

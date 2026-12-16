@@ -1,8 +1,98 @@
 {
- "generado_utc": "2026-12-16T23:07:44Z",
- "patas_con_valor": 0,
+ "generado_utc": "2026-12-16T23:31:47Z",
+ "patas_con_valor": 2,
  "parlays": {
   "2": [],
   "3": []
- }
+ },
+ "por_que": [
+  {
+   "casa": "unibet_nl",
+   "partido": "Fortuna Sittard vs Sparta Rotterdam",
+   "seleccion": "Sparta Rotterdam",
+   "competicion": "Dutch Eredivisie",
+   "fecha": "2026-12-19 11:45",
+   "p": 0.376,
+   "o": 2.75,
+   "ev": 0.03400000000000003,
+   "justo": 2.66,
+   "doble": true,
+   "local": "Fortuna Sittard",
+   "visitante": "Sparta Rotterdam",
+   "forma_equipo": {
+    "suerte": -0.66,
+    "partidos": 8,
+    "dif_goles": -1.0,
+    "dif_tiros_puerta": -1.0,
+    "equipo_fd": "Sparta Rotterdam"
+   },
+   "forma_rival": {
+    "suerte": 1.14,
+    "partidos": 8,
+    "dif_goles": 0.0,
+    "dif_tiros_puerta": -3.38,
+    "equipo_fd": "For Sittard"
+   },
+   "razones": [
+    [
+     "mas",
+     "Precio: unibet_nl paga 2.75 y el precio justo (Pinnacle sin margen) es 2.66, +3.4%. Solo 1 de 34 casas pagan eso; la mediana paga 2.54: esa casa se quedó atrás del mercado."
+    ],
+    [
+     "mas",
+     "Mala racha engañosa: en sus últimos 8 partidos su diferencia de goles es -1.00 por partido, 0.66 peor de lo que justifican sus tiros a puerta (-1.00). El mercado castiga de más esas rachas (21 de 21 ligas)."
+    ],
+    [
+     "mas",
+     "El rival vive de la suerte: diferencia de goles +0.00 por partido aunque en tiros a puerta va -3.38. Ese rendimiento suele no sostenerse."
+    ],
+    [
+     "menos",
+     "Nuestro modelo le da solo 29% contra 38% del mercado: no coincide; esta pata se sostiene solo por el precio."
+    ]
+   ]
+  },
+  {
+   "casa": "leovegas_se",
+   "partido": "Wrexham AFC vs Queens Park Rangers",
+   "seleccion": "Wrexham AFC",
+   "competicion": "Championship",
+   "fecha": "2026-12-19 09:00",
+   "p": 0.425,
+   "o": 2.43,
+   "ev": 0.03275000000000006,
+   "justo": 2.36,
+   "doble": false,
+   "local": "Wrexham AFC",
+   "visitante": "Queens Park Rangers",
+   "forma_equipo": {
+    "suerte": 0.88,
+    "partidos": 8,
+    "dif_goles": 0.62,
+    "dif_tiros_puerta": -0.88,
+    "equipo_fd": "Wrexham"
+   },
+   "forma_rival": {
+    "suerte": -0.16,
+    "partidos": 8,
+    "dif_goles": 0.12,
+    "dif_tiros_puerta": 1.0,
+    "equipo_fd": "QPR"
+   },
+   "razones": [
+    [
+     "mas",
+     "Precio: leovegas_se paga 2.43 y el precio justo (Pinnacle sin margen) es 2.36, +3.3%. Solo 1 de 34 casas pagan eso; la mediana paga 2.25: esa casa se quedó atrás del mercado."
+    ],
+    [
+     "menos",
+     "Ojo: le va mejor de lo que merece. Diferencia de goles +0.62 por partido con tiros a puerta -0.88 en los últimos 8: +0.88 de suerte que puede revertirse."
+    ],
+    [
+     "mas",
+     "Nuestro modelo le da 42% y el mercado 42%: coincide o lo ve aún mejor."
+    ]
+   ]
+  }
+ ]
 }
