@@ -132,7 +132,21 @@ una entrada por partido):
    no se usa Typefully). Escribe junto a las imágenes `descripciones.md` con dos secciones: «Picks del día» (por cada
    entrada de `picks.json`: imagen, texto exacto y texto alternativo) y «Resultados de ayer» (por cada una de
    `historias.json`). Copia también esos textos, tal cual, al final de tu resumen, para que el usuario los pegue.
-4. Envía al usuario las imágenes del día con `SendUserFile` (`display: attach`), todas en un solo envío.
+4. Después del paso 5c, envía al usuario las imágenes del día con `SendUserFile` (`display: attach`), todas en un
+   solo envío, incluida la del paso 5c.
+
+## 5c. Parlay con valor, uso personal (solo `manana`; pedido del usuario el 16-dic-2026)
+
+1. `bash nube/corrida.sh parlay_valor`: baja momios de hoy y mañana de The Odds API (1 crédito por liga con partidos;
+   si quedan menos de 25 créditos no gasta más y escribe AVISO) y arma con `scripts/parlay_valor.py` el mejor parlay
+   de 2 y de 3 patas en una misma casa (cada pata ≥ +3% sobre Pinnacle sin margen, momio 1.50–3.00). Si no hay, la
+   imagen dice «Hoy no hay parlay» y muestra las patas sueltas con valor: **no lo fuerces ni bajes los umbrales**.
+2. Resultado: `informes/parlay_valor/parlay_valor_<hoy>.png` (y `.json`). Mírala (Read) y envíala al usuario junto
+   con las imágenes del paso 5b. **No se publica**: no va a `x_diario`, ni a `descripciones.md`, ni al sitio, ni a
+   los dashboards.
+3. En el resumen, una línea: parlay propuesto (casa, momio, EV, monto en % del bank) o «sin parlay» y por qué, y los
+   créditos restantes de The Odds API.
+4. `datos/tipsters.csv` lo lleva el usuario a mano: no lo edites ni registres tipsters.
 
 ## 6. Publicar en claude.ai
 

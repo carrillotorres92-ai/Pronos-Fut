@@ -124,6 +124,13 @@ import json; p=json.load(open('$TMP/pendientes.json', encoding='utf-8-sig')); pr
     PK="$PK" SUPABASE_URL=https://fpavfoflrogeydjawfeq.supabase.co SUPABASE_SERVICE_ROLE_KEY=proxy-injected \
       PYTHONPATH="$FUT/scripts" python3 "$NUBE/subir_web.py" herramientas/publicar_web.py --subir
     ;;
+  parlay_valor)      # 16-dic-2026: parlay con valor de USO PERSONAL (PNG solo para el usuario; NO se publica)
+    # momios de hoy y mañana (1 crédito de The Odds API por liga con partidos) -> parlay de 2-3 patas en una casa
+    cd "$FUT"; OUT="$FUT/informes/parlay_valor"; mkdir -p "$OUT"
+    TZ=UTC python3 scripts/valor_hoy.py --rutina 2> "$TMP/valor_hoy.log" | head -1 || true
+    grep -E "AVISO|error|créditos restantes" "$TMP/valor_hoy.log" | tail -3
+    TZ=UTC XDIARIO_CHROME="$NUBE/chrome.sh" python3 scripts/parlay_valor.py proponer --top 3 --png "$OUT" | tail -40
+    ;;
   guardar)           # commit y push de los tres repos
     msg="Corrida en la nube $(TZ=America/Mexico_City date '+%F %H:%M') (México)"
     for d in "$FUT" "$WEB" "$DEP"; do

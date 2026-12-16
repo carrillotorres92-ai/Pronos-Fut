@@ -9,7 +9,9 @@ Método (validado en 87,737 partidos de 22 ligas, 2015-2027, ver informes/valor_
      (coeficiente negativo en 21 de 21 ligas), así que un momio inflado de un equipo "desafortunado" tiene
      doble motivo.
 
-Uso: python3 scripts/valor_hoy.py [dias=3]
+Uso: python3 scripts/valor_hoy.py [dias=3]            (todas las casas de las regiones eu y uk: 2 créditos por liga)
+     python3 scripts/valor_hoy.py --rutina             (rutina diaria: hasta el fin de mañana, hora de México, solo las
+                                                        ligas con partidos y CASAS_RUTINA: 1 crédito por liga)
 La clave de The Odds API la inyecta el proxy del entorno (cabecera x-api-key); nunca se guarda aquí.
 Respuestas en caché en /tmp/tarea/odds_cache para no gastar créditos al repetir.
 """
@@ -18,7 +20,12 @@ from datetime import datetime, timedelta, timezone
 import warnings; warnings.filterwarnings('ignore')
 import numpy as np, pandas as pd
 
-DIAS = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+RUTINA = '--rutina' in sys.argv
+_num = [a for a in sys.argv[1:] if a.isdigit()]
+DIAS = int(_num[0]) if _num else 3
+# Rutina: hasta 10 casas = 1 crédito por liga. Pinnacle (precio justo) + casas con operación en México o muy usadas.
+CASAS_RUTINA = 'pinnacle,onexbet,codere_it,betway,betsson,williamhill,sport888,marathonbet,leovegas,unibet_uk'
+CREDITOS_MIN = 25  # si quedan menos, no se gasta más (se avisa)
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = '/tmp/tarea/odds_cache'; FD = '/tmp/tarea/fd_raw'
 os.makedirs(CACHE, exist_ok=True); os.makedirs(FD, exist_ok=True)
@@ -55,6 +62,8 @@ def bajar(url, archivo):
     req = urllib.request.Request(url, headers={'x-api-key': os.environ.get('ODDS_API_KEY', 'proxy'), 'User-Agent': 'pronos'})
     with urllib.request.urlopen(req, timeout=60) as r:
         data = r.read(); rest = r.headers.get('x-requests-remaining')
+    if rest is not None and rest.replace('.', '').isdigit():
+        RESTANTES[0] = int(float(rest))
     open(archivo, 'wb').write(data)
     print(f'  {os.path.basename(archivo)}: créditos restantes {rest}', file=sys.stderr)
     return data
@@ -96,13 +105,35 @@ def buscar(equipo, lg):
 
 # ---------- momios
 ahora = datetime.now(timezone.utc)
-hasta = (ahora + timedelta(days=DIAS)).strftime('%Y-%m-%dT%H:%M:%SZ')
+if RUTINA:  # fin de mañana en México (UTC-6)
+    mx = ahora - timedelta(hours=6)
+    hasta_dt = datetime(mx.year, mx.month, mx.day, tzinfo=timezone.utc) + timedelta(days=2, hours=6) - timedelta(seconds=1)
+else:
+    hasta_dt = ahora + timedelta(days=DIAS)
+hasta = hasta_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
 filas = []
+RESTANTES = [None]
 for dep, lg in DEPORTES.items():
-    url = (f'https://api.the-odds-api.com/v4/sports/{dep}/odds/?regions=eu,uk&markets=h2h&oddsFormat=decimal'
-           f'&commenceTimeTo={hasta}')
+    if RUTINA:
+        try:  # /events no gasta créditos: solo se piden momios de ligas con partidos en la ventana
+            evs = json.loads(bajar(f'https://api.the-odds-api.com/v4/sports/{dep}/events?commenceTimeTo={hasta}',
+                                   f'{CACHE}/{dep}_eventos_{ahora:%Y%m%d%H}.json'))
+            if not [e for e in evs if e['commence_time'] > ahora.strftime('%Y-%m-%dT%H:%M:%SZ')]:
+                continue
+        except Exception as e:
+            print('  error eventos', dep, e, file=sys.stderr); continue
+        if RESTANTES[0] is not None and RESTANTES[0] < CREDITOS_MIN:
+            print(f'  AVISO: quedan {RESTANTES[0]} créditos de The Odds API; no se piden más momios ({dep} y siguientes)', file=sys.stderr)
+            break
+        url = (f'https://api.the-odds-api.com/v4/sports/{dep}/odds/?bookmakers={CASAS_RUTINA}&markets=h2h'
+               f'&oddsFormat=decimal&commenceTimeTo={hasta}')
+        archivo = f'{CACHE}/{dep}_rutina_{ahora:%Y%m%d}.json'
+    else:
+        url = (f'https://api.the-odds-api.com/v4/sports/{dep}/odds/?regions=eu,uk&markets=h2h&oddsFormat=decimal'
+               f'&commenceTimeTo={hasta}')
+        archivo = f'{CACHE}/{dep}_{ahora:%Y%m%d}.json'
     try:
-        evs = json.loads(bajar(url, f'{CACHE}/{dep}_{ahora:%Y%m%d}.json'))
+        evs = json.loads(bajar(url, archivo))
     except Exception as e:
         print('  error', dep, e, file=sys.stderr); continue
     for ev in evs:

@@ -12,3 +12,4 @@ datos/indice_jugadores/tabla_nota_*.csv.gz
 
 # momios por casa (se regeneran con scripts/valor_hoy.py)
 datos/momios_casas_*.json
+informes/parlay_valor/*.html
