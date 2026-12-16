@@ -1,0 +1,244 @@
+﻿fecha,hora,deporte,liga,partido,mercado,rank,jugador,equipo,probabilidad,prob_simulada,cuota_justa,nota
+2026-12-16,10:00,Fútbol,Saudi Pro League,Al Fayha vs Al Nassr,Primer gol,1,Cristiano Ronaldo,Al Nassr,0.242,0.243,4.13,titular 86%; anota en el partido 57%
+2026-12-16,10:00,Fútbol,Saudi Pro League,Al Fayha vs Al Nassr,Primer gol,2,João Félix,Al Nassr,0.126,0.126,7.94,titular 86%; anota en el partido 36%
+2026-12-16,10:00,Fútbol,Saudi Pro League,Al Fayha vs Al Nassr,Primer gol,3,Samú Costa,Al Nassr,0.097,0.097,10.34,titular 86%; anota en el partido 29%
+2026-12-16,10:00,Fútbol,Saudi Pro League,Al Fayha vs Al Nassr,Recibe tarjeta amarilla,1,Ali Al Hussain,Al Fayha,0.168,,5.97,jugó 5 de los últimos 5 de liga
+2026-12-16,10:00,Fútbol,Saudi Pro League,Al Fayha vs Al Nassr,Recibe tarjeta amarilla,2,Samú Costa,Al Nassr,0.166,,6.02,jugó 4 de los últimos 5 de liga
+2026-12-16,10:00,Fútbol,Saudi Pro League,Al Fayha vs Al Nassr,Recibe tarjeta amarilla,3,João Félix,Al Nassr,0.166,,6.02,jugó 5 de los últimos 5 de liga
+2026-12-16,11:00,Fútbol,Superliga de Grecia,Atromitos vs AEK,Primer gol,1,Luka Jovic,AEK,0.111,0.11,9.01,titular 86%; anota en el partido 29%
+2026-12-16,11:00,Fútbol,Superliga de Grecia,Atromitos vs AEK,Primer gol,2,Juan Perea,Atromitos,0.081,0.081,12.27,titular 86%; anota en el partido 22%
+2026-12-16,11:00,Fútbol,Superliga de Grecia,Atromitos vs AEK,Primer gol,3,Mijat Gacinovic,AEK,0.073,0.073,13.72,titular 56%; anota en el partido 20%
+2026-12-16,11:00,Fútbol,Superliga de Grecia,Atromitos vs AEK,Recibe tarjeta amarilla,1,Lovro Majer,AEK,0.178,,5.61,jugó 5 de los últimos 5 de liga
+2026-12-16,11:00,Fútbol,Superliga de Grecia,Atromitos vs AEK,Recibe tarjeta amarilla,2,Georgios Papadopoulos,Atromitos,0.168,,5.97,jugó 5 de los últimos 5 de liga
+2026-12-16,11:00,Fútbol,Superliga de Grecia,Atromitos vs AEK,Recibe tarjeta amarilla,3,Juan Perea,Atromitos,0.168,,5.97,jugó 5 de los últimos 5 de liga
+2026-12-16,12:00,Fútbol,Copa del Rey,Girona vs Alavés,Primer gol,1,Toni Martínez,Alavés,0.134,0.135,7.44,titular 11%; anota en el partido 33%
+2026-12-16,12:00,Fútbol,Copa del Rey,Girona vs Alavés,Primer gol,2,Viktor Tsygankov,Girona,0.06,0.061,16.59,titular 13%; anota en el partido 17%
+2026-12-16,12:00,Fútbol,Copa del Rey,Girona vs Alavés,Primer gol,3,Azzedine Ounahi,Girona,0.055,0.054,18.24,titular 13%; anota en el partido 15%
+2026-12-16,12:00,Fútbol,Copa del Rey,Girona vs Alavés,Recibe tarjeta amarilla,1,Abde Rebbach,Alavés,0.174,,5.74,jugó 5 de los últimos 5 de liga; sin historial de Girona
+2026-12-16,12:00,Fútbol,Copa del Rey,Girona vs Alavés,Recibe tarjeta amarilla,2,Antonio Blanco,Alavés,0.17,,5.9,jugó 5 de los últimos 5 de liga; sin historial de Girona
+2026-12-16,12:00,Fútbol,Copa del Rey,Girona vs Alavés,Recibe tarjeta amarilla,3,Nahuel Tenaglia,Alavés,0.155,,6.46,jugó 5 de los últimos 5 de liga; sin historial de Girona
+2026-12-16,12:00,Fútbol,Copa del Rey,Reus FC Reddis vs Real Sociedad,Primer gol,1,Orri Óskarsson,Real Sociedad,0.193,0.192,5.18,titular 8%; anota en el partido 49%
+2026-12-16,12:00,Fútbol,Copa del Rey,Reus FC Reddis vs Real Sociedad,Primer gol,2,Mikel Oyarzabal,Real Sociedad,0.143,0.143,7.01,titular 11%; anota en el partido 39%
+2026-12-16,12:00,Fútbol,Copa del Rey,Reus FC Reddis vs Real Sociedad,Primer gol,3,Luka Sucic,Real Sociedad,0.14,0.14,7.15,titular 11%; anota en el partido 38%
+2026-12-16,12:00,Fútbol,Copa del Rey,Reus FC Reddis vs Real Sociedad,Recibe tarjeta amarilla,1,Jon Aramburu,Real Sociedad,0.158,,6.34,jugó 4 de los últimos 5 de liga; sin historial de Reus FC Reddis
+2026-12-16,12:00,Fútbol,Copa del Rey,Reus FC Reddis vs Real Sociedad,Recibe tarjeta amarilla,2,Mamadou Sarr,Real Sociedad,0.158,,6.34,jugó 5 de los últimos 5 de liga; sin historial de Reus FC Reddis
+2026-12-16,12:00,Fútbol,Copa del Rey,Reus FC Reddis vs Real Sociedad,Recibe tarjeta amarilla,3,Jon Martín,Real Sociedad,0.129,,7.77,jugó 4 de los últimos 5 de liga; sin historial de Reus FC Reddis
+2026-12-16,13:30,Fútbol,Carabao Cup,Crystal Palace vs Sunderland,Primer gol,1,Jean-Philippe Mateta,Crystal Palace,0.193,0.192,5.17,titular 31%; anota en el partido 44%
+2026-12-16,13:30,Fútbol,Carabao Cup,Crystal Palace vs Sunderland,Primer gol,2,Wilson Isidor,Sunderland,0.096,0.094,10.46,titular 39%; anota en el partido 25%
+2026-12-16,13:30,Fútbol,Carabao Cup,Crystal Palace vs Sunderland,Primer gol,3,Yéremy Pino,Crystal Palace,0.083,0.084,11.99,titular 39%; anota en el partido 22%
+2026-12-16,13:30,Fútbol,Carabao Cup,Crystal Palace vs Sunderland,Recibe tarjeta amarilla,1,Trai Hume,Sunderland,0.164,,6.1,jugó 5 de los últimos 5 de liga
+2026-12-16,13:30,Fútbol,Carabao Cup,Crystal Palace vs Sunderland,Recibe tarjeta amarilla,2,Jules Ahoka,Sunderland,0.152,,6.57,jugó 5 de los últimos 5 de liga
+2026-12-16,13:30,Fútbol,Carabao Cup,Crystal Palace vs Sunderland,Recibe tarjeta amarilla,3,Yéremy Pino,Crystal Palace,0.151,,6.62,jugó 4 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Copa del Rey,Arosa vs Atlético de Madrid,Primer gol,1,Giuliano Simeone,Atlético de Madrid,0.071,0.071,14.11,titular 13%; anota en el partido 24%
+2026-12-16,14:00,Fútbol,Copa del Rey,Arosa vs Atlético de Madrid,Primer gol,2,Lee Kang-In,Atlético de Madrid,0.065,0.064,15.49,titular 11%; anota en el partido 22%
+2026-12-16,14:00,Fútbol,Copa del Rey,Arosa vs Atlético de Madrid,Primer gol,3,Johnny Cardoso,Atlético de Madrid,0.037,0.037,27.22,titular 11%; anota en el partido 13%
+2026-12-16,14:00,Fútbol,Copa del Rey,Arosa vs Atlético de Madrid,Recibe tarjeta amarilla,1,Johnny Cardoso,Atlético de Madrid,0.15,,6.65,jugó 5 de los últimos 5 de liga; sin historial de Arosa
+2026-12-16,14:00,Fútbol,Copa del Rey,Arosa vs Atlético de Madrid,Recibe tarjeta amarilla,2,Marcos Llorente,Atlético de Madrid,0.134,,7.44,jugó 5 de los últimos 5 de liga; sin historial de Arosa
+2026-12-16,14:00,Fútbol,Copa del Rey,Arosa vs Atlético de Madrid,Recibe tarjeta amarilla,3,Lee Kang-In,Atlético de Madrid,0.132,,7.6,jugó 5 de los últimos 5 de liga; sin historial de Arosa
+2026-12-16,14:00,Fútbol,Carabao Cup,Liverpool vs Bournemouth,Primer gol,1,Alexander Isak,Liverpool,0.15,0.152,6.65,titular 47%; anota en el partido 40%
+2026-12-16,14:00,Fútbol,Carabao Cup,Liverpool vs Bournemouth,Primer gol,2,Víctor Muñoz,Liverpool,0.085,0.086,11.7,titular 31%; anota en el partido 25%
+2026-12-16,14:00,Fútbol,Carabao Cup,Liverpool vs Bournemouth,Primer gol,3,Florian Wirtz,Liverpool,0.083,0.083,12.11,titular 47%; anota en el partido 25%
+2026-12-16,14:00,Fútbol,Carabao Cup,Liverpool vs Bournemouth,Recibe tarjeta amarilla,1,Tyler Adams,Bournemouth,0.174,,5.74,jugó 5 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Carabao Cup,Liverpool vs Bournemouth,Recibe tarjeta amarilla,2,Adrien Truffert,Bournemouth,0.174,,5.74,jugó 5 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Carabao Cup,Liverpool vs Bournemouth,Recibe tarjeta amarilla,3,Alex Scott,Bournemouth,0.17,,5.88,jugó 5 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Copa del Rey,Mirandes vs Deportivo La Coruña,Primer gol,1,Pierre-Emerick Aubameyang,Deportivo La Coruña,0.155,0.157,6.43,titular 8%; anota en el partido 37%
+2026-12-16,14:00,Fútbol,Copa del Rey,Mirandes vs Deportivo La Coruña,Primer gol,2,Bil Nsongo,Deportivo La Coruña,0.088,0.087,11.38,titular 13%; anota en el partido 23%
+2026-12-16,14:00,Fútbol,Copa del Rey,Mirandes vs Deportivo La Coruña,Primer gol,3,Yeremay Hernández,Deportivo La Coruña,0.071,0.071,14.01,titular 11%; anota en el partido 19%
+2026-12-16,14:00,Fútbol,Copa del Rey,Mirandes vs Deportivo La Coruña,Recibe tarjeta amarilla,1,Lorenzo Amatucci,Deportivo La Coruña,0.165,,6.06,jugó 5 de los últimos 5 de liga; sin historial de Mirandes
+2026-12-16,14:00,Fútbol,Copa del Rey,Mirandes vs Deportivo La Coruña,Recibe tarjeta amarilla,2,Giacomo Quagliata,Deportivo La Coruña,0.161,,6.2,jugó 5 de los últimos 5 de liga; sin historial de Mirandes
+2026-12-16,14:00,Fútbol,Copa del Rey,Mirandes vs Deportivo La Coruña,Recibe tarjeta amarilla,3,Luismi Cruz,Deportivo La Coruña,0.152,,6.56,jugó 5 de los últimos 5 de liga; sin historial de Mirandes
+2026-12-16,14:00,Fútbol,Copa Italia,Napoli vs Fiorentina,Primer gol,1,Scott McTominay,Napoli,0.15,0.149,6.68,titular 51%; anota en el partido 39%
+2026-12-16,14:00,Fútbol,Copa Italia,Napoli vs Fiorentina,Primer gol,2,Rasmus Højlund,Napoli,0.122,0.121,8.22,titular 51%; anota en el partido 33%
+2026-12-16,14:00,Fútbol,Copa Italia,Napoli vs Fiorentina,Primer gol,3,Mateo Pellegrino,Fiorentina,0.089,0.09,11.2,titular 51%; anota en el partido 25%
+2026-12-16,14:00,Fútbol,Copa Italia,Napoli vs Fiorentina,Recibe tarjeta amarilla,1,Radu Dragusin,Fiorentina,0.159,,6.28,jugó 5 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Copa Italia,Napoli vs Fiorentina,Recibe tarjeta amarilla,2,Luca Ranieri,Fiorentina,0.158,,6.32,jugó 4 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Copa Italia,Napoli vs Fiorentina,Recibe tarjeta amarilla,3,Alieu Njie,Fiorentina,0.154,,6.51,jugó 5 de los últimos 5 de liga
+2026-12-16,14:00,Fútbol,Copa del Rey,Rayo Majadahonda vs Osasuna,Primer gol,1,Ante Budimir,Osasuna,0.286,0.288,3.49,titular 13%; anota en el partido 57%
+2026-12-16,14:00,Fútbol,Copa del Rey,Rayo Majadahonda vs Osasuna,Primer gol,2,Raúl Moro,Osasuna,0.073,0.073,13.64,titular 11%; anota en el partido 19%
+2026-12-16,14:00,Fútbol,Copa del Rey,Rayo Majadahonda vs Osasuna,Primer gol,3,Jonathan Dubasin,Osasuna,0.066,0.066,15.15,titular 8%; anota en el partido 18%
+2026-12-16,14:00,Fútbol,Copa del Rey,Rayo Majadahonda vs Osasuna,Recibe tarjeta amarilla,1,Valentin Rosier,Osasuna,0.158,,6.31,jugó 5 de los últimos 5 de liga; sin historial de Rayo Majadahonda
+2026-12-16,14:00,Fútbol,Copa del Rey,Rayo Majadahonda vs Osasuna,Recibe tarjeta amarilla,2,Jon Moncayola,Osasuna,0.158,,6.31,jugó 5 de los últimos 5 de liga; sin historial de Rayo Majadahonda
+2026-12-16,14:00,Fútbol,Copa del Rey,Rayo Majadahonda vs Osasuna,Recibe tarjeta amarilla,3,Ante Budimir,Osasuna,0.143,,6.98,jugó 5 de los últimos 5 de liga; sin historial de Rayo Majadahonda
+2026-12-16,14:00,Fútbol,Copa del Rey,Sant Andreu vs Valencia,Primer gol,1,Arnaut Danjuma,Valencia,0.185,0.185,5.42,titular 11%; anota en el partido 42%
+2026-12-16,14:00,Fútbol,Copa del Rey,Sant Andreu vs Valencia,Primer gol,2,Umar Sadiq,Valencia,0.146,0.146,6.84,titular 11%; anota en el partido 35%
+2026-12-16,14:00,Fútbol,Copa del Rey,Sant Andreu vs Valencia,Primer gol,3,Javier Guerra,Valencia,0.06,0.06,16.78,titular 13%; anota en el partido 16%
+2026-12-16,14:00,Fútbol,Copa del Rey,Sant Andreu vs Valencia,Recibe tarjeta amarilla,1,Guido Rodríguez,Valencia,0.154,,6.49,jugó 4 de los últimos 5 de liga; sin historial de Sant Andreu
+2026-12-16,14:00,Fútbol,Copa del Rey,Sant Andreu vs Valencia,Recibe tarjeta amarilla,2,Pepelu,Valencia,0.147,,6.8,jugó 5 de los últimos 5 de liga; sin historial de Sant Andreu
+2026-12-16,14:00,Fútbol,Copa del Rey,Sant Andreu vs Valencia,Recibe tarjeta amarilla,3,César Tárrega,Valencia,0.143,,6.97,jugó 5 de los últimos 5 de liga; sin historial de Sant Andreu
+2026-12-16,18:00,Básquetbol,NBA,Cleveland Cavaliers @ Orlando Magic,Primera canasta,1,Donovan Mitchell,CLE,0.148,0.147,6.74,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Cleveland Cavaliers @ Orlando Magic,Primera canasta,2,Desmond Bane,ORL,0.138,0.137,7.25,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Cleveland Cavaliers @ Orlando Magic,Primera canasta,3,Tristan da Silva,ORL,0.117,0.117,8.53,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Golden State Warriors @ Indiana Pacers,Primera canasta,1,Pascal Siakam,IND,0.2,0.199,5.01,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Golden State Warriors @ Indiana Pacers,Primera canasta,2,Stephen Curry,GS,0.152,0.154,6.56,duda (Day-To-Day)
+2026-12-16,18:00,Básquetbol,NBA,Golden State Warriors @ Indiana Pacers,Primera canasta,3,Ivica Zubac,IND,0.13,0.13,7.68,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,LA Clippers @ Charlotte Hornets,Primera canasta,1,Coby White,CHA,0.133,0.134,7.5,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,LA Clippers @ Charlotte Hornets,Primera canasta,2,Darius Garland,LAC,0.122,0.123,8.18,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,LA Clippers @ Charlotte Hornets,Primera canasta,3,Brandon Ingram,LAC,0.115,0.115,8.69,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Phoenix Suns @ Detroit Pistons,Primera canasta,1,Devin Booker,PHX,0.152,0.153,6.57,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Phoenix Suns @ Detroit Pistons,Primera canasta,2,Dillon Brooks,PHX,0.141,0.14,7.1,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Phoenix Suns @ Detroit Pistons,Primera canasta,3,Miles Bridges,PHX,0.111,0.112,8.98,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Washington Wizards @ Boston Celtics,Primera canasta,1,Jayson Tatum,BOS,0.175,0.176,5.7,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Washington Wizards @ Boston Celtics,Primera canasta,2,Paul George,BOS,0.139,0.139,7.19,titular probable (abrió el último partido)
+2026-12-16,18:00,Básquetbol,NBA,Washington Wizards @ Boston Celtics,Primera canasta,3,Neemias Queta,BOS,0.113,0.112,8.87,titular probable (abrió el último partido)
+2026-12-16,18:30,Básquetbol,NBA,Dallas Mavericks @ Brooklyn Nets,Primera canasta,1,Julius Randle,BKN,0.158,0.158,6.34,titular probable (abrió el último partido)
+2026-12-16,18:30,Básquetbol,NBA,Dallas Mavericks @ Brooklyn Nets,Primera canasta,2,Cooper Flagg,DAL,0.137,0.136,7.32,titular probable (abrió el último partido)
+2026-12-16,18:30,Básquetbol,NBA,Dallas Mavericks @ Brooklyn Nets,Primera canasta,3,Mikel Brown Jr.,BKN,0.125,0.125,8.03,titular probable (abrió el último partido)
+2026-12-16,18:30,Básquetbol,NBA,San Antonio Spurs @ Toronto Raptors,Primera canasta,1,Victor Wembanyama,SA,0.214,0.214,4.66,duda (Day-To-Day)
+2026-12-16,18:30,Básquetbol,NBA,San Antonio Spurs @ Toronto Raptors,Primera canasta,2,Scottie Barnes,TOR,0.151,0.151,6.61,titular probable (abrió el último partido)
+2026-12-16,18:30,Básquetbol,NBA,San Antonio Spurs @ Toronto Raptors,Primera canasta,3,Stephon Castle,SA,0.129,0.13,7.73,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Miami Heat @ Memphis Grizzlies,Primera canasta,1,Giannis Antetokounmpo,MIA,0.172,0.173,5.81,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Miami Heat @ Memphis Grizzlies,Primera canasta,2,Cedric Coward,MEM,0.123,0.122,8.1,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Miami Heat @ Memphis Grizzlies,Primera canasta,3,Bam Adebayo,MIA,0.117,0.117,8.51,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,New York Knicks @ New Orleans Pelicans,Primera canasta,1,Zion Williamson,NO,0.142,0.142,7.06,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,New York Knicks @ New Orleans Pelicans,Primera canasta,2,Jalen Brunson,NY,0.138,0.139,7.24,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,New York Knicks @ New Orleans Pelicans,Primera canasta,3,Karl-Anthony Towns,NY,0.132,0.132,7.55,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Sacramento Kings @ Oklahoma City Thunder,Primera canasta,1,Shai Gilgeous-Alexander,OKC,0.167,0.167,5.99,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Sacramento Kings @ Oklahoma City Thunder,Primera canasta,2,Darius Acuff Jr.,SAC,0.139,0.139,7.2,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Sacramento Kings @ Oklahoma City Thunder,Primera canasta,3,Zach LaVine,SAC,0.121,0.123,8.23,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Utah Jazz @ Chicago Bulls,Primera canasta,1,Norman Powell,CHI,0.127,0.127,7.86,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Utah Jazz @ Chicago Bulls,Primera canasta,2,Brice Sensabaugh,UTAH,0.126,0.126,7.92,titular probable (abrió el último partido)
+2026-12-16,19:00,Básquetbol,NBA,Utah Jazz @ Chicago Bulls,Primera canasta,3,Keyonte George,UTAH,0.126,0.126,7.96,titular probable (abrió el último partido)
+2026-12-16,19:30,Básquetbol,NBA,Milwaukee Bucks @ Houston Rockets,Primera canasta,1,Tyler Herro,MIL,0.155,0.154,6.45,titular probable (abrió el último partido)
+2026-12-16,19:30,Básquetbol,NBA,Milwaukee Bucks @ Houston Rockets,Primera canasta,2,Kyle Kuzma,MIL,0.124,0.124,8.07,duda (Day-To-Day)
+2026-12-16,19:30,Básquetbol,NBA,Milwaukee Bucks @ Houston Rockets,Primera canasta,3,Kevin Durant,HOU,0.124,0.124,8.09,titular probable (abrió el último partido)
+2026-12-16,20:30,Básquetbol,NBA,Los Angeles Lakers @ Minnesota Timberwolves,Primera canasta,1,Austin Reaves,LAL,0.168,0.168,5.95,titular probable (abrió el último partido)
+2026-12-16,20:30,Básquetbol,NBA,Los Angeles Lakers @ Minnesota Timberwolves,Primera canasta,2,LaMelo Ball,MIN,0.128,0.129,7.8,titular probable (abrió el último partido)
+2026-12-16,20:30,Básquetbol,NBA,Los Angeles Lakers @ Minnesota Timberwolves,Primera canasta,3,Quentin Grimes,LAL,0.121,0.121,8.29,titular probable (abrió el último partido)
+2026-12-17,08:45,Fútbol,Saudi Pro League,Al Riyadh vs Al Ittihad,Primer gol,1,George Ilenikhena,Al Ittihad,0.16,0.159,6.27,titular 71%; anota en el partido 42%
+2026-12-17,08:45,Fútbol,Saudi Pro League,Al Riyadh vs Al Ittihad,Primer gol,2,Youssef En-Nesyri,Al Ittihad,0.159,0.158,6.29,titular 56%; anota en el partido 41%
+2026-12-17,08:45,Fútbol,Saudi Pro League,Al Riyadh vs Al Ittihad,Primer gol,3,Steven Bergwijn,Al Ittihad,0.114,0.115,8.8,titular 71%; anota en el partido 32%
+2026-12-17,08:45,Fútbol,Saudi Pro League,Al Riyadh vs Al Ittihad,Recibe tarjeta amarilla,1,Abdi Faris,Al Ittihad,0.154,,6.51,jugó 5 de los últimos 5 de liga
+2026-12-17,08:45,Fútbol,Saudi Pro League,Al Riyadh vs Al Ittihad,Recibe tarjeta amarilla,2,Bernard Mensah,Al Riyadh,0.151,,6.61,jugó 4 de los últimos 5 de liga
+2026-12-17,08:45,Fútbol,Saudi Pro League,Al Riyadh vs Al Ittihad,Recibe tarjeta amarilla,3,Dion Lopy,Al Ittihad,0.141,,7.08,jugó 4 de los últimos 5 de liga
+2026-12-17,10:00,Fútbol,Saudi Pro League,Al Hilal vs Abha,Primer gol,1,Ollie Watkins,Al Hilal,0.238,0.239,4.2,titular 86%; anota en el partido 60%
+2026-12-17,10:00,Fútbol,Saudi Pro League,Al Hilal vs Abha,Primer gol,2,Gabriel Martinelli,Al Hilal,0.181,0.181,5.53,titular 86%; anota en el partido 50%
+2026-12-17,10:00,Fútbol,Saudi Pro League,Al Hilal vs Abha,Primer gol,3,Sergej Milinkovic-Savic,Al Hilal,0.103,0.103,9.71,titular 86%; anota en el partido 33%
+2026-12-17,10:00,Fútbol,Saudi Pro League,Al Hilal vs Abha,Recibe tarjeta amarilla,1,Mateo Borrell,Abha,0.159,,6.3,jugó 5 de los últimos 5 de liga
+2026-12-17,10:00,Fútbol,Saudi Pro League,Al Hilal vs Abha,Recibe tarjeta amarilla,2,Mohammad Al-Dawsari,Abha,0.15,,6.67,jugó 5 de los últimos 5 de liga
+2026-12-17,10:00,Fútbol,Saudi Pro League,Al Hilal vs Abha,Recibe tarjeta amarilla,3,Loreintz Rosier,Abha,0.15,,6.68,jugó 5 de los últimos 5 de liga
+2026-12-17,12:00,Fútbol,Copa del Rey,Cadiz vs Sp Gijon,Primer gol,1,Roger Martí,Cadiz,0.072,0.074,13.89,titular 8%; anota en el partido 18%
+2026-12-17,12:00,Fútbol,Copa del Rey,Cadiz vs Sp Gijon,Primer gol,2,Robert Navarro,Cadiz,0.063,0.064,15.75,titular 13%; anota en el partido 16%
+2026-12-17,12:00,Fútbol,Copa del Rey,Cadiz vs Sp Gijon,Primer gol,3,Rubén Alcaraz,Cadiz,0.048,0.048,20.93,titular 13%; anota en el partido 13%
+2026-12-17,14:00,Fútbol,Conference League,Ajax vs Getafe,Primer gol,1,Tolu Arokodare,Ajax,0.164,0.164,6.1,titular 79%; anota en el partido 42%
+2026-12-17,14:00,Fútbol,Conference League,Ajax vs Getafe,Primer gol,2,Julian Brandt,Ajax,0.079,0.079,12.63,titular 65%; anota en el partido 23%
+2026-12-17,14:00,Fútbol,Conference League,Ajax vs Getafe,Primer gol,3,Oscar Gloukh,Ajax,0.079,0.079,12.71,titular 65%; anota en el partido 23%
+2026-12-17,14:00,Fútbol,Conference League,Ajax vs Getafe,Recibe tarjeta amarilla,1,Lucas Rosa,Ajax,0.182,,5.48,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Ajax vs Getafe,Recibe tarjeta amarilla,2,Nemanja Gudelj,Getafe,0.172,,5.83,jugó 4 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Ajax vs Getafe,Recibe tarjeta amarilla,3,Enes Ünal,Getafe,0.172,,5.83,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Atalanta vs Mjällby AIF,Primer gol,1,Nikola Krstovic,Atalanta,0.212,0.209,4.72,titular 65%; anota en el partido 54%
+2026-12-17,14:00,Fútbol,Conference League,Atalanta vs Mjällby AIF,Primer gol,2,Charles De Ketelaere,Atalanta,0.079,0.08,12.63,titular 65%; anota en el partido 25%
+2026-12-17,14:00,Fútbol,Conference League,Atalanta vs Mjällby AIF,Primer gol,3,Franck Kessié,Atalanta,0.073,0.072,13.7,titular 51%; anota en el partido 24%
+2026-12-17,14:00,Fútbol,Conference League,Atalanta vs Mjällby AIF,Recibe tarjeta amarilla,1,Éderson,Atalanta,0.156,,6.42,jugó 5 de los últimos 5 de liga; sin historial de Mjällby AIF
+2026-12-17,14:00,Fútbol,Conference League,Atalanta vs Mjällby AIF,Recibe tarjeta amarilla,2,Franck Kessié,Atalanta,0.146,,6.86,jugó 5 de los últimos 5 de liga; sin historial de Mjällby AIF
+2026-12-17,14:00,Fútbol,Conference League,Atalanta vs Mjällby AIF,Recibe tarjeta amarilla,3,Giorgio Scalvini,Atalanta,0.14,,7.12,jugó 5 de los últimos 5 de liga; sin historial de Mjällby AIF
+2026-12-17,14:00,Fútbol,Conference League,Borac Banja Luka vs Riga FC,Primer gol,1,Luka Juricic,Borac Banja Luka,0.135,0.134,7.38,titular 65%; anota en el partido 35%
+2026-12-17,14:00,Fútbol,Conference League,Borac Banja Luka vs Riga FC,Primer gol,2,Matej Deket,Borac Banja Luka,0.122,0.122,8.2,titular 51%; anota en el partido 32%
+2026-12-17,14:00,Fútbol,Conference League,Borac Banja Luka vs Riga FC,Primer gol,3,David Vukovic,Borac Banja Luka,0.092,0.091,10.9,titular 65%; anota en el partido 25%
+2026-12-17,14:00,Fútbol,Conference League,CSKA Sofia vs Thun,Primer gol,1,Santiago Godoy,CSKA Sofia,0.167,0.167,5.98,titular 79%; anota en el partido 43%
+2026-12-17,14:00,Fútbol,Conference League,CSKA Sofia vs Thun,Primer gol,2,Nils Reichmuth,Thun,0.107,0.106,9.36,titular 79%; anota en el partido 30%
+2026-12-17,14:00,Fútbol,Conference League,CSKA Sofia vs Thun,Primer gol,3,Ioannis Pittas,CSKA Sofia,0.102,0.101,9.85,titular 65%; anota en el partido 29%
+2026-12-17,14:00,Fútbol,League Two,Crewe vs Salford,Primer gol,1,Charlie McNeill,Crewe,0.093,0.092,10.75,titular 71%; anota en el partido 25%
+2026-12-17,14:00,Fútbol,League Two,Crewe vs Salford,Primer gol,2,Macaulay Langstaff,Salford,0.086,0.088,11.65,titular 86%; anota en el partido 23%
+2026-12-17,14:00,Fútbol,League Two,Crewe vs Salford,Primer gol,3,Jordan Gibson,Crewe,0.08,0.08,12.51,titular 71%; anota en el partido 22%
+2026-12-17,14:00,Fútbol,League Two,Crewe vs Salford,Recibe tarjeta amarilla,1,Brendan Sarpong-Wiredu,Salford,0.173,,5.77,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,League Two,Crewe vs Salford,Recibe tarjeta amarilla,2,Joe White,Crewe,0.146,,6.85,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,League Two,Crewe vs Salford,Recibe tarjeta amarilla,3,Owen Lunt,Crewe,0.141,,7.08,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Carabao Cup,Fleetwood Town vs Everton,Primer gol,1,Thierno Barry,Everton,0.187,0.188,5.34,titular 47%; anota en el partido 44%
+2026-12-17,14:00,Fútbol,Carabao Cup,Fleetwood Town vs Everton,Primer gol,2,Kiernan Dewsbury-Hall,Everton,0.12,0.12,8.31,titular 47%; anota en el partido 31%
+2026-12-17,14:00,Fútbol,Carabao Cup,Fleetwood Town vs Everton,Primer gol,3,Ronan Coughlan,Fleetwood Town,0.058,0.058,17.36,titular 39%; anota en el partido 16%
+2026-12-17,14:00,Fútbol,Carabao Cup,Fleetwood Town vs Everton,Recibe tarjeta amarilla,1,Rhys Bennett,Fleetwood Town,0.157,,6.38,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Carabao Cup,Fleetwood Town vs Everton,Recibe tarjeta amarilla,2,Ched Evans,Fleetwood Town,0.155,,6.44,jugó 4 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Carabao Cup,Fleetwood Town vs Everton,Recibe tarjeta amarilla,3,James Garner,Everton,0.151,,6.64,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Gent vs Brann,Primer gol,1,Josué Yamir Vergara Ortega,Gent,0.133,0.134,7.5,titular 65%; anota en el partido 36%
+2026-12-17,14:00,Fútbol,Conference League,Gent vs Brann,Primer gol,2,Niklas Castro,Brann,0.115,0.113,8.73,titular 65%; anota en el partido 32%
+2026-12-17,14:00,Fútbol,Conference League,Gent vs Brann,Primer gol,3,Noah Holm,Brann,0.093,0.093,10.7,titular 79%; anota en el partido 27%
+2026-12-17,14:00,Fútbol,Conference League,Gent vs Brann,Recibe tarjeta amarilla,1,Siebe van der Heyden,Gent,0.16,,6.27,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Gent vs Brann,Recibe tarjeta amarilla,2,Leo Da Silva Lopes,Gent,0.153,,6.53,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Gent vs Brann,Recibe tarjeta amarilla,3,Niklas Castro,Brann,0.143,,6.97,jugó 4 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Copa del Rey,Granada vs Athletic Club,Primer gol,1,Lucas Boyé,Granada,0.107,0.107,9.35,titular 13%; anota en el partido 27%
+2026-12-17,14:00,Fútbol,Copa del Rey,Granada vs Athletic Club,Primer gol,2,Nico Williams,Athletic Club,0.093,0.092,10.81,titular 13%; anota en el partido 24%
+2026-12-17,14:00,Fútbol,Copa del Rey,Granada vs Athletic Club,Primer gol,3,Álex Berenguer,Athletic Club,0.091,0.091,10.98,titular 13%; anota en el partido 24%
+2026-12-17,14:00,Fútbol,Copa del Rey,Granada vs Athletic Club,Recibe tarjeta amarilla,1,Beñat Gerenabarrena,Athletic Club,0.166,,6.03,jugó 4 de los últimos 5 de liga; sin historial de Granada
+2026-12-17,14:00,Fútbol,Copa del Rey,Granada vs Athletic Club,Recibe tarjeta amarilla,2,Iñigo Ruiz de Galarreta,Athletic Club,0.161,,6.2,jugó 4 de los últimos 5 de liga; sin historial de Granada
+2026-12-17,14:00,Fútbol,Copa del Rey,Granada vs Athletic Club,Recibe tarjeta amarilla,3,Yuri Berchiche,Athletic Club,0.139,,7.2,jugó 5 de los últimos 5 de liga; sin historial de Granada
+2026-12-17,14:00,Fútbol,Conference League,Inter D'Escaldes vs Aarhus,Primer gol,1,Faysal Choaib,Inter D'Escaldes,0.1,0.1,9.97,titular 79%; anota en el partido 28%
+2026-12-17,14:00,Fútbol,Conference League,Inter D'Escaldes vs Aarhus,Primer gol,2,Stefen Tchamche,Aarhus,0.098,0.099,10.2,titular 65%; anota en el partido 27%
+2026-12-17,14:00,Fútbol,Conference League,Inter D'Escaldes vs Aarhus,Primer gol,3,Callum McCowatt,Aarhus,0.092,0.092,10.88,titular 79%; anota en el partido 26%
+2026-12-17,14:00,Fútbol,Conference League,Jablonec vs Iberia 1999,Primer gol,1,Antonin Rusek,Jablonec,0.092,0.092,10.85,titular 51%; anota en el partido 25%
+2026-12-17,14:00,Fútbol,Conference League,Jablonec vs Iberia 1999,Primer gol,2,Amiran Dzagania,Iberia 1999,0.075,0.075,13.36,titular 79%; anota en el partido 21%
+2026-12-17,14:00,Fútbol,Conference League,Jablonec vs Iberia 1999,Primer gol,3,Saidou Alioum Moubarak,Jablonec,0.062,0.061,16.25,titular 65%; anota en el partido 17%
+2026-12-17,14:00,Fútbol,Conference League,Kauno Zalgiris vs Freiburg,Primer gol,1,Igor Matanovic,Freiburg,0.201,0.2,4.98,titular 79%; anota en el partido 48%
+2026-12-17,14:00,Fútbol,Conference League,Kauno Zalgiris vs Freiburg,Primer gol,2,Vincenzo Grifo,Freiburg,0.112,0.113,8.95,titular 51%; anota en el partido 31%
+2026-12-17,14:00,Fútbol,Conference League,Kauno Zalgiris vs Freiburg,Primer gol,3,Yuito Suzuki,Freiburg,0.104,0.103,9.66,titular 65%; anota en el partido 29%
+2026-12-17,14:00,Fútbol,Conference League,Kauno Zalgiris vs Freiburg,Recibe tarjeta amarilla,1,Philipp Lienhart,Freiburg,0.147,,6.82,jugó 5 de los últimos 5 de liga; sin historial de Kauno Zalgiris
+2026-12-17,14:00,Fútbol,Conference League,Kauno Zalgiris vs Freiburg,Recibe tarjeta amarilla,2,Igor Matanovic,Freiburg,0.139,,7.22,jugó 5 de los últimos 5 de liga; sin historial de Kauno Zalgiris
+2026-12-17,14:00,Fútbol,Conference League,Kauno Zalgiris vs Freiburg,Recibe tarjeta amarilla,3,Yannick Engelhardt,Freiburg,0.132,,7.57,jugó 5 de los últimos 5 de liga; sin historial de Kauno Zalgiris
+2026-12-17,14:00,Fútbol,Conference League,Lugano vs St Truiden,Primer gol,1,Samed Bazdar,St Truiden,0.138,0.137,7.26,titular 65%; anota en el partido 38%
+2026-12-17,14:00,Fútbol,Conference League,Lugano vs St Truiden,Primer gol,2,Albian Ajeti,Lugano,0.104,0.104,9.66,titular 51%; anota en el partido 30%
+2026-12-17,14:00,Fútbol,Conference League,Lugano vs St Truiden,Primer gol,3,Shion Shinkawa,St Truiden,0.065,0.065,15.42,titular 65%; anota en el partido 20%
+2026-12-17,14:00,Fútbol,Conference League,Lugano vs St Truiden,Recibe tarjeta amarilla,1,Nelson Ishiwatari,St Truiden,0.162,,6.16,jugó 4 de los últimos 5 de liga; sin historial de Lugano
+2026-12-17,14:00,Fútbol,Conference League,Lugano vs St Truiden,Recibe tarjeta amarilla,2,Samed Bazdar,St Truiden,0.161,,6.23,jugó 5 de los últimos 5 de liga; sin historial de Lugano
+2026-12-17,14:00,Fútbol,Conference League,Lugano vs St Truiden,Recibe tarjeta amarilla,3,Joederik Pupe,St Truiden,0.152,,6.57,jugó 5 de los últimos 5 de liga; sin historial de Lugano
+2026-12-17,14:00,Fútbol,Conference League,Midtjylland vs Hajduk Split,Primer gol,1,Mileta Rajovic,Midtjylland,0.159,0.159,6.3,titular 65%; anota en el partido 35%
+2026-12-17,14:00,Fútbol,Conference League,Midtjylland vs Hajduk Split,Primer gol,2,Friday Etim,Midtjylland,0.151,0.15,6.63,titular 79%; anota en el partido 33%
+2026-12-17,14:00,Fútbol,Conference League,Midtjylland vs Hajduk Split,Primer gol,3,Sofus Johannesen,Midtjylland,0.095,0.095,10.57,titular 51%; anota en el partido 22%
+2026-12-17,14:00,Fútbol,Conference League,Midtjylland vs Hajduk Split,Recibe tarjeta amarilla,1,Rasmus Kristensen,Midtjylland,0.169,,5.93,jugó 5 de los últimos 5 de liga; sin historial de Hajduk Split
+2026-12-17,14:00,Fútbol,Conference League,Midtjylland vs Hajduk Split,Recibe tarjeta amarilla,2,Friday Etim,Midtjylland,0.167,,5.98,jugó 5 de los últimos 5 de liga; sin historial de Hajduk Split
+2026-12-17,14:00,Fútbol,Conference League,Midtjylland vs Hajduk Split,Recibe tarjeta amarilla,3,Andreas Maxsø,Midtjylland,0.155,,6.44,jugó 5 de los últimos 5 de liga; sin historial de Hajduk Split
+2026-12-17,14:00,Fútbol,Conference League,Monaco vs Lincoln Red Imps,Primer gol,1,Folarin Balogun,Monaco,0.251,0.251,3.98,titular 65%; anota en el partido 67%
+2026-12-17,14:00,Fútbol,Conference League,Monaco vs Lincoln Red Imps,Primer gol,2,Matthis Abline,Monaco,0.202,0.202,4.94,titular 79%; anota en el partido 59%
+2026-12-17,14:00,Fútbol,Conference League,Monaco vs Lincoln Red Imps,Primer gol,3,Takumi Minamino,Monaco,0.079,0.079,12.67,titular 65%; anota en el partido 29%
+2026-12-17,14:00,Fútbol,Conference League,Monaco vs Lincoln Red Imps,Recibe tarjeta amarilla,1,Vanderson,Monaco,0.16,,6.27,jugó 4 de los últimos 5 de liga; sin historial de Lincoln Red Imps
+2026-12-17,14:00,Fútbol,Conference League,Monaco vs Lincoln Red Imps,Recibe tarjeta amarilla,2,Názinho,Monaco,0.153,,6.54,jugó 5 de los últimos 5 de liga; sin historial de Lincoln Red Imps
+2026-12-17,14:00,Fútbol,Conference League,Monaco vs Lincoln Red Imps,Recibe tarjeta amarilla,3,Lamine Camara,Monaco,0.153,,6.54,jugó 5 de los últimos 5 de liga; sin historial de Lincoln Red Imps
+2026-12-17,14:00,Fútbol,Conference League,Nordsjaelland vs KuPS Kuopio,Primer gol,1,Ibrahim Adel,Nordsjaelland,0.161,0.16,6.2,titular 79%; anota en el partido 45%
+2026-12-17,14:00,Fútbol,Conference League,Nordsjaelland vs KuPS Kuopio,Primer gol,2,Hjalte Boe Rasmussen,Nordsjaelland,0.093,0.093,10.77,titular 65%; anota en el partido 29%
+2026-12-17,14:00,Fútbol,Conference League,Nordsjaelland vs KuPS Kuopio,Primer gol,3,Runar Norheim,Nordsjaelland,0.087,0.087,11.51,titular 51%; anota en el partido 28%
+2026-12-17,14:00,Fútbol,Conference League,Nordsjaelland vs KuPS Kuopio,Recibe tarjeta amarilla,1,Alexander Lind,Nordsjaelland,0.15,,6.65,jugó 5 de los últimos 5 de liga; sin historial de KuPS Kuopio
+2026-12-17,14:00,Fútbol,Conference League,Nordsjaelland vs KuPS Kuopio,Recibe tarjeta amarilla,2,Noah Markmann,Nordsjaelland,0.136,,7.37,jugó 5 de los últimos 5 de liga; sin historial de KuPS Kuopio
+2026-12-17,14:00,Fútbol,Conference League,Nordsjaelland vs KuPS Kuopio,Recibe tarjeta amarilla,3,Ibrahim Adel,Nordsjaelland,0.133,,7.51,jugó 5 de los últimos 5 de liga; sin historial de KuPS Kuopio
+2026-12-17,14:00,Fútbol,Conference League,Pafos vs Hearts,Primer gol,1,Vlad Dragomir,Pafos,0.085,0.085,11.79,titular 21%; anota en el partido 24%; duda
+2026-12-17,14:00,Fútbol,Conference League,Pafos vs Hearts,Primer gol,2,Anderson Silva,Pafos,0.083,0.083,12.07,titular 65%; anota en el partido 23%
+2026-12-17,14:00,Fútbol,Conference League,Pafos vs Hearts,Primer gol,3,Cláudio Braga,Hearts,0.039,0.039,25.48,titular 65%; anota en el partido 12%
+2026-12-17,14:00,Fútbol,Conference League,Panathinaikos vs Brighton,Primer gol,1,Charalambos Kostoulas,Brighton,0.115,0.116,8.69,titular 51%; anota en el partido 29%
+2026-12-17,14:00,Fútbol,Conference League,Panathinaikos vs Brighton,Primer gol,2,Cyriel Dessers,Panathinaikos,0.096,0.095,10.46,titular 65%; anota en el partido 25%
+2026-12-17,14:00,Fútbol,Conference League,Panathinaikos vs Brighton,Primer gol,3,Georginio Rutter,Brighton,0.081,0.081,12.36,titular 51%; anota en el partido 21%
+2026-12-17,14:00,Fútbol,Conference League,Panathinaikos vs Brighton,Recibe tarjeta amarilla,1,Pascal Gross,Brighton,0.181,,5.52,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Panathinaikos vs Brighton,Recibe tarjeta amarilla,2,Chema Andrés,Brighton,0.181,,5.52,jugó 4 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Conference League,Panathinaikos vs Brighton,Recibe tarjeta amarilla,3,Maxim De Cuyper,Brighton,0.177,,5.64,jugó 5 de los últimos 5 de liga
+2026-12-17,14:00,Fútbol,Copa del Rey,Real Ávila vs Real Madrid,Primer gol,1,Kylian Mbappé,Real Madrid,0.341,0.341,2.93,titular 13%; anota en el partido 79%
+2026-12-17,14:00,Fútbol,Copa del Rey,Real Ávila vs Real Madrid,Primer gol,2,Vinícius Júnior,Real Madrid,0.146,0.145,6.85,titular 11%; anota en el partido 48%
+2026-12-17,14:00,Fútbol,Copa del Rey,Real Ávila vs Real Madrid,Primer gol,3,Jude Bellingham,Real Madrid,0.107,0.107,9.31,titular 11%; anota en el partido 38%
+2026-12-17,14:00,Fútbol,Copa del Rey,Real Ávila vs Real Madrid,Recibe tarjeta amarilla,1,Vinícius Júnior,Real Madrid,0.129,,7.77,jugó 5 de los últimos 5 de liga; sin historial de Real Ávila
+2026-12-17,14:00,Fútbol,Copa del Rey,Real Ávila vs Real Madrid,Recibe tarjeta amarilla,2,Dean Huijsen,Real Madrid,0.121,,8.24,jugó 5 de los últimos 5 de liga; sin historial de Real Ávila
+2026-12-17,14:00,Fútbol,Copa del Rey,Real Ávila vs Real Madrid,Recibe tarjeta amarilla,3,Kylian Mbappé,Real Madrid,0.12,,8.34,jugó 5 de los últimos 5 de liga; sin historial de Real Ávila
+2026-12-17,14:00,Fútbol,Conference League,Red Star Belgrade vs Trabzonspor,Primer gol,1,Mohamed Salah,Trabzonspor,0.105,0.105,9.52,titular 79%; anota en el partido 28%
+2026-12-17,14:00,Fútbol,Conference League,Red Star Belgrade vs Trabzonspor,Primer gol,2,Paul Onuachu,Trabzonspor,0.104,0.105,9.58,titular 79%; anota en el partido 28%
+2026-12-17,14:00,Fútbol,Conference League,Red Star Belgrade vs Trabzonspor,Primer gol,3,Vladimir Lucic,Red Star Belgrade,0.09,0.089,11.12,titular 65%; anota en el partido 25%
+2026-12-17,14:00,Fútbol,Conference League,Red Star Belgrade vs Trabzonspor,Recibe tarjeta amarilla,1,Fabinho,Trabzonspor,0.164,,6.1,jugó 5 de los últimos 5 de liga; sin historial de Red Star Belgrade
+2026-12-17,14:00,Fútbol,Conference League,Red Star Belgrade vs Trabzonspor,Recibe tarjeta amarilla,2,Stefan Savic,Trabzonspor,0.144,,6.93,jugó 4 de los últimos 5 de liga; sin historial de Red Star Belgrade
+2026-12-17,14:00,Fútbol,Conference League,Red Star Belgrade vs Trabzonspor,Recibe tarjeta amarilla,3,Chibuike Nwaiwu,Trabzonspor,0.128,,7.82,jugó 4 de los últimos 5 de liga; sin historial de Red Star Belgrade
+2026-12-17,14:00,Fútbol,Conference League,Sporting de Braga vs Egnatia,Primer gol,1,Pau Víctor,Sporting de Braga,0.119,0.119,8.38,titular 79%; anota en el partido 33%
+2026-12-17,14:00,Fútbol,Conference League,Sporting de Braga vs Egnatia,Primer gol,2,Ricardo Horta,Sporting de Braga,0.118,0.118,8.48,titular 79%; anota en el partido 33%
+2026-12-17,14:00,Fútbol,Conference League,Sporting de Braga vs Egnatia,Primer gol,3,Fran Navarro,Sporting de Braga,0.091,0.091,11.01,titular 65%; anota en el partido 26%
+2026-12-17,14:00,Fútbol,Conference League,Sporting de Braga vs Egnatia,Recibe tarjeta amarilla,1,Pau Víctor,Sporting de Braga,0.146,,6.85,jugó 5 de los últimos 5 de liga; sin historial de Egnatia
+2026-12-17,14:00,Fútbol,Conference League,Sporting de Braga vs Egnatia,Recibe tarjeta amarilla,2,Fran Navarro,Sporting de Braga,0.136,,7.38,jugó 5 de los últimos 5 de liga; sin historial de Egnatia
+2026-12-17,14:00,Fútbol,Conference League,Sporting de Braga vs Egnatia,Recibe tarjeta amarilla,3,Gorby,Sporting de Braga,0.128,,7.82,jugó 5 de los últimos 5 de liga; sin historial de Egnatia
+2026-12-17,14:00,Fútbol,Conference League,Twente vs Kairat Almaty,Primer gol,1,Daouda Weidmann,Twente,0.099,0.098,10.15,titular 65%; anota en el partido 31%
+2026-12-17,14:00,Fútbol,Conference League,Twente vs Kairat Almaty,Primer gol,2,Younes Taha,Twente,0.08,0.081,12.45,titular 79%; anota en el partido 26%
+2026-12-17,14:00,Fútbol,Conference League,Twente vs Kairat Almaty,Primer gol,3,Daan Rots,Twente,0.08,0.08,12.54,titular 79%; anota en el partido 26%
+2026-12-17,14:00,Fútbol,Conference League,Twente vs Kairat Almaty,Recibe tarjeta amarilla,1,Wout Weghorst,Twente,0.139,,7.21,jugó 5 de los últimos 5 de liga; sin historial de Kairat Almaty
+2026-12-17,14:00,Fútbol,Conference League,Twente vs Kairat Almaty,Recibe tarjeta amarilla,2,Robin Pröpper,Twente,0.137,,7.29,jugó 5 de los últimos 5 de liga; sin historial de Kairat Almaty
+2026-12-17,14:00,Fútbol,Conference League,Twente vs Kairat Almaty,Recibe tarjeta amarilla,3,Ramiz Zerrouki,Twente,0.133,,7.54,jugó 5 de los últimos 5 de liga; sin historial de Kairat Almaty
+2026-12-17,14:00,Fútbol,Conference League,Universitatea Craiova vs FC Copenhagen,Primer gol,1,Assad Al-Hamlawi,Universitatea Craiova,0.103,0.103,9.71,titular 51%; anota en el partido 26%
+2026-12-17,14:00,Fútbol,Conference League,Universitatea Craiova vs FC Copenhagen,Primer gol,2,Monday Etim,Universitatea Craiova,0.097,0.097,10.32,titular 51%; anota en el partido 24%
+2026-12-17,14:00,Fútbol,Conference League,Universitatea Craiova vs FC Copenhagen,Primer gol,3,Stefan Baiaram,Universitatea Craiova,0.093,0.093,10.79,titular 79%; anota en el partido 23%
+2026-12-17,18:00,Básquetbol,NBA,Dallas Mavericks @ Philadelphia 76ers,Primera canasta,1,Tyrese Maxey,PHI,0.158,0.158,6.32,titular probable (abrió el último partido)
+2026-12-17,18:00,Básquetbol,NBA,Dallas Mavericks @ Philadelphia 76ers,Primera canasta,2,Joel Embiid,PHI,0.155,0.154,6.45,titular probable (abrió el último partido)
+2026-12-17,18:00,Básquetbol,NBA,Dallas Mavericks @ Philadelphia 76ers,Primera canasta,3,LeBron James,PHI,0.135,0.135,7.42,titular probable (abrió el último partido)
+2026-12-17,18:00,Básquetbol,NBA,Portland Trail Blazers @ Indiana Pacers,Primera canasta,1,Pascal Siakam,IND,0.18,0.181,5.54,titular probable (abrió el último partido)
+2026-12-17,18:00,Básquetbol,NBA,Portland Trail Blazers @ Indiana Pacers,Primera canasta,2,Deni Avdija,POR,0.138,0.139,7.23,titular probable (abrió el último partido)
+2026-12-17,18:00,Básquetbol,NBA,Portland Trail Blazers @ Indiana Pacers,Primera canasta,3,Ivica Zubac,IND,0.118,0.117,8.5,titular probable (abrió el último partido)
+2026-12-17,20:00,Básquetbol,NBA,Atlanta Hawks @ Denver Nuggets,Primera canasta,1,Jamal Murray,DEN,0.151,0.151,6.6,titular probable (abrió el último partido)
+2026-12-17,20:00,Básquetbol,NBA,Atlanta Hawks @ Denver Nuggets,Primera canasta,2,Nikola Jokic,DEN,0.14,0.14,7.15,titular probable (abrió el último partido)
+2026-12-17,20:00,Básquetbol,NBA,Atlanta Hawks @ Denver Nuggets,Primera canasta,3,Nickeil Alexander-Walker,ATL,0.133,0.132,7.51,titular probable (abrió el último partido)
