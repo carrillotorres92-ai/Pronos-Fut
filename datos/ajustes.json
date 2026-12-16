@@ -1,115 +1,6 @@
 [
  {
   "liga": "CDR",
-  "local": "Zamora CF",
-  "visitante": "Betis",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Antony",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Giovani Lo Celso",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Pablo Fornals",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Dani Ceballos",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Valentín Gómez",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "El Pespunte https://www.elpespunte.es/deportes/real-betis/natan-regresa-convocatoria-betis-medirse-zamora-copa-rey/20261214134855168427.html",
-  "publicado": "2026-12-14",
-  "nota": "Betis sin Antony, Lo Celso, Fornals, Ceballos ni Valentín Gómez, lesionados. Natan vuelve a la lista de 22. Se esperan rotaciones."
- },
- {
-  "liga": "CDR",
-  "local": "CE Europa",
-  "visitante": "Malaga",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Carlos Dotor",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Julen Lobete",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Aarón Ochoa",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Rafita",
-    "rol": "clave"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "FútbolFantasy https://www.futbolfantasy.com/copa-del-rey/noticias/157313-el-malaga-vuelve-al-trabajo-para-preparar-la-copa-ante-el-europa",
-  "publicado": "2026-12-13",
-  "nota": "Málaga prepara la Copa sin Dotor, Lobete, Ochoa ni Rafita, que siguen aparte del grupo. Murillo, en duda."
- },
- {
-  "liga": "CRB",
-  "local": "Man City",
-  "visitante": "Bradford",
-  "bajas": [
-   {
-    "equipo": "local",
-    "jugador": "Rotación de Maresca",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Sports Illustrated https://www.si.com/soccer/man-city-predicted-lineup-vs-bradford-12-15-26",
-  "publicado": "2026-12-15",
-  "nota": "Se espera una rotación amplia en el City. Kovacic sigue fuera hasta enero."
- },
- {
-  "liga": "CDR",
-  "local": "Zaragoza",
-  "visitante": "Barcelona",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Lamine Yamal",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Pedri",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Frenkie de Jong",
-    "rol": "clave"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Infobae https://www.infobae.com/america/agencias/2026/12/15/flick-repite-la-convocatoria-en-el-barcelona-para-el-debut-copero-frente-al-zaragoza/",
-  "publicado": "2026-12-15",
-  "nota": "Flick repite la lista de 22. Fuera por lesión Lamine Yamal, Pedri, Christensen, De Jong y Espart. Se esperan rotaciones."
- },
- {
-  "liga": "CDR",
   "local": "Cadiz",
   "visitante": "Sp Gijon",
   "bajas": [],
@@ -117,27 +8,6 @@
   "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/14/alejo-sarco-duda-para-la-copa-tras-lesionarse-en-eibar/",
   "publicado": "2026-12-14",
   "nota": "Sporting con Alejo Sarco en duda tras lesionarse en Éibar."
- },
- {
-  "liga": "CDR",
-  "local": "Cartagena",
-  "visitante": "Sevilla",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Rotación de García Plaza",
-    "rol": "rotacion"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Isaac Romero",
-    "rol": "goleador"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "COPE https://www.cope.es/emisoras/andalucia/sevilla-provincia/sevilla/sevilla-deportes/noticias/luis-garcia-plaza-anuncia-rotacion-masiva-copa-rey-avisa-cartagena-rival-dificil-20261214_3493748.html",
-  "publicado": "2026-12-14",
-  "nota": "García Plaza anuncia una rotación masiva con canteranos. Isaac Romero descansa por una molestia. Cartagena sin Abde ni Rubén Serrano, sancionado."
  },
  {
   "liga": "CDR",
@@ -326,5 +196,57 @@
   "fuente": "El Ideal Gallego https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/antonio-hidalgo-vamos-a-sufrir-muchisimo-en-anduva-habra-que-ir-al-limite-896806.html",
   "publicado": "2026-12-15",
   "nota": "Hidalgo anuncia cambios en el once y cuenta con Ochoa y Xabi Campos."
+ },
+ {
+  "liga": "CDR",
+  "local": "Reus FC Reddis",
+  "visitante": "Sociedad",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Barrenetxea",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Odriozola",
+    "rol": "rotacion"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/15/el-reus-quiere-repetir-sorpresa-ante-una-real-sociedad-que-inicia-la-defensa-del-titulo/",
+  "publicado": "2026-12-15",
+  "nota": "Matarazzo cita a 24 con Oyarzabal, Kubo y Guedes. Barrenetxea y Odriozola siguen lesionados. En el Reus falta Calcagno."
+ },
+ {
+  "liga": "UECL",
+  "local": "Ajax",
+  "visitante": "Getafe",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Uche",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Terrats",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Djené",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Mangala",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/16/kiko-femenia-novedad-en-la-convocatoria-del-getafe-para-visitar-al-ajax/",
+  "publicado": "2026-12-16",
+  "nota": "Bordalás cita a 23. Vuelve Kiko Femenía. No viajan Uche, Juanmi, Terrats, Djené ni Mangala por lesión."
  }
 ]
