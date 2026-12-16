@@ -1,0 +1,66 @@
+fecha,hora,liga,local,visitante,p_local,p_empate,p_visitante,pronostico_1x2,prob_pronostico,momio_justo,goles_local,goles_visitante,over_1_5,over_2_5,over_3_5,ambos_anotan,marcador_probable,fc_local,fc_empate,fc_visitante,fc_over_2_5,fuente
+2026-12-17,11:30,India ISL,Mumbai City FC,Mohun Bagan Super Giant,0.201,0.284,0.515,Visitante,0.515,1.94,1.04,1.56,0.769,0.498,0.277,0.532,1-1,,,,,ESPN
+2026-12-17,14:00,India ISL,Bengaluru FC,East Bengal FC,0.422,0.297,0.28,Local,0.422,2.37,1.46,1.33,0.782,0.516,0.293,0.554,1-1,,,,,ESPN
+2026-12-18,14:15,Argelia Ligue 1,Olympique Akbou,ES Setif,0.573,0.28,0.148,Local,0.573,1.75,1.42,0.66,0.621,0.344,0.168,0.412,1-0,0.5099,0.2819,0.2082,0.394,Football Charts
+2026-12-18,16:00,Argelia Ligue 1,Saoura,Temouchent,0.6,0.288,0.113,Local,0.6,1.67,1.24,0.43,0.574,0.3,0.14,0.365,1-0,0.5347,0.2778,0.1875,0.3867,Football Charts
+2026-12-18,08:40,Australia A-League,Sydney FC,Perth Glory FC,0.487,0.265,0.248,Local,0.487,2.05,1.6,1.01,0.767,0.542,0.328,0.569,1-1,,,,,ESPN
+2026-12-18,20:00,Marruecos Botola Pro,FUS Rabat,Difaa El Jadidi,0.353,0.316,0.331,Local,0.353,2.83,1.25,1.26,0.686,0.407,0.191,0.513,1-1,0.38,0.2926,0.3274,0.4677,Football Charts
+2026-12-19,04:00,Australia A-League,Wellington Phoenix,Auckland FC,0.309,0.275,0.415,Visitante,0.415,2.41,1.1,1.47,0.764,0.537,0.324,0.571,1-1,,,,,ESPN
+2026-12-19,06:00,Australia A-League,Brisbane Roar FC,Western Sydney Wanderers FC,0.374,0.269,0.356,Local,0.374,2.67,1.4,1.41,0.782,0.562,0.346,0.594,1-1,,,,,ESPN
+2026-12-19,08:40,Australia A-League,Melbourne City FC,Melbourne Victory,0.364,0.278,0.357,Local,0.364,2.75,1.27,1.3,0.764,0.538,0.325,0.575,1-1,,,,,ESPN
+2026-12-19,13:00,India I-League,Gokulam Kerala FC,Shillong Lajong FC,0.409,0.253,0.338,Local,0.409,2.45,1.6,1.45,0.81,0.593,0.365,0.616,1-1,,,,,ESPN
+2026-12-19,04:00,Japón J1,JEF United Ichihara-Chiba,Cerezo Osaka,0.386,0.254,0.36,Local,0.386,2.59,1.57,1.56,0.757,0.529,0.307,0.553,1-1,,,,,ESPN
+2026-12-19,04:00,Japón J1,Kyoto Sanga,Fagiano Okayama,0.431,0.272,0.298,Local,0.431,2.32,1.44,1.07,0.715,0.471,0.252,0.503,1-1,,,,,ESPN
+2026-12-19,05:00,Japón J1,Mito Hollyhock,FC Tokyo,0.175,0.236,0.588,Visitante,0.588,1.7,0.81,1.67,0.713,0.468,0.249,0.483,0-1,,,,,ESPN
+2026-12-19,05:00,Japón J1,Nagoya Grampus,Sanfrecce Hiroshima,0.257,0.251,0.492,Visitante,0.492,2.03,1.15,1.72,0.741,0.506,0.283,0.527,1-1,,,,,ESPN
+2026-12-19,05:30,Japón J1,Avispa Fukuoka,Shimizu S-Pulse,0.419,0.28,0.301,Local,0.419,2.38,1.35,0.92,0.695,0.446,0.232,0.481,1-0,,,,,ESPN
+2026-12-19,05:30,Japón J1,V-Varen Nagasaki,Urawa Red Diamonds,0.324,0.27,0.406,Visitante,0.406,2.46,1.17,1.43,0.722,0.48,0.259,0.512,1-1,,,,,ESPN
+2026-12-19,06:00,Japón J1,Kashima Antlers,Tokyo Verdy 1969,0.584,0.242,0.174,Local,0.584,1.71,1.54,0.77,0.698,0.45,0.235,0.471,1-0,,,,,ESPN
+2026-12-19,06:00,Japón J1,Vissel Kobe,Yokohama F. Marinos,0.479,0.262,0.259,Local,0.479,2.09,1.56,1.04,0.722,0.48,0.259,0.506,1-1,,,,,ESPN
+2026-12-19,07:00,Japón J1,Gamba Osaka,Machida Zelvia,0.317,0.258,0.425,Visitante,0.425,2.35,1.36,1.51,0.742,0.506,0.284,0.534,1-1,,,,,ESPN
+2026-12-19,07:00,Japón J1,Kawasaki Frontale,Kashiwa Reysol,0.351,0.256,0.393,Visitante,0.393,2.54,1.44,1.61,0.752,0.522,0.299,0.546,1-1,,,,,ESPN
+2026-12-19,16:00,Marruecos Botola Pro,IR Tanger,Union Touarga,0.392,0.347,0.261,Local,0.392,2.55,1.01,0.83,0.62,0.335,0.139,0.451,0-0,0.401,0.3173,0.2817,0.3716,Football Charts
+2026-12-19,13:30,Sudáfrica Premiership,Marumo Gallants,Kaizer Chiefs,0.202,0.326,0.472,Visitante,0.472,2.12,0.77,1.22,0.608,0.314,0.141,0.393,0-1,,,,,ESPN
+2026-12-19,13:30,Sudáfrica Premiership,Sekhukhune United FC,Golden Arrows,0.452,0.33,0.219,Local,0.452,2.21,1.29,0.79,0.619,0.325,0.148,0.401,1-0,,,,,ESPN
+2026-12-19,16:00,Sudáfrica Premiership,AmaZulu,Kruger United,0.583,0.253,0.164,Local,0.583,1.71,1.57,0.94,0.657,0.369,0.182,0.435,1-1,,,,,ESPN
+2026-12-20,08:00,Australia A-League,Adelaide United FC,Newcastle Jets,0.39,0.238,0.371,Local,0.39,2.56,2.04,1.91,0.835,0.65,0.445,0.662,1-1,,,,,ESPN
+2026-12-20,10:30,India I-League,Real Kashmir,Rajasthan United FC,0.461,0.257,0.282,Local,0.461,2.17,1.64,1.13,0.792,0.567,0.34,0.59,1-1,,,,,ESPN
+2026-12-20,13:00,India I-League,Sreenidi Deccan FC,Dempo Sports Club,0.435,0.277,0.288,Local,0.435,2.3,1.35,0.98,0.757,0.523,0.303,0.557,1-1,,,,,ESPN
+2026-12-20,11:30,India ISL,Sporting Club Delhi,Churchill Brothers,0.548,0.249,0.203,Local,0.548,1.82,2.18,1.38,0.821,0.581,0.361,0.59,1-1,,,,,ESPN
+2026-12-20,14:00,India ISL,Odisha FC,Kerala Blasters FC,0.273,0.306,0.421,Visitante,0.421,2.38,1.21,1.47,0.775,0.506,0.284,0.544,1-1,,,,,ESPN
+2026-12-20,16:00,Marruecos Botola Pro,Hassania Agadir,COD Meknes,0.324,0.324,0.353,Visitante,0.353,2.84,1.15,1.21,0.673,0.391,0.178,0.499,1-1,0.3492,0.3023,0.3484,0.4337,Football Charts
+2026-12-20,18:00,Marruecos Botola Pro,Renaissance Zemamra,Kawkab Marrakech,0.233,0.338,0.429,Visitante,0.429,2.33,0.77,1.14,0.627,0.342,0.143,0.453,0-0,0.2795,0.322,0.3985,0.3567,Football Charts
+2026-12-20,13:30,Sudáfrica Premiership,Richards Bay FC,Siwelele,0.368,0.344,0.287,Local,0.368,2.71,1.14,0.92,0.616,0.322,0.146,0.406,1-1,,,,,ESPN
+2026-12-20,13:30,Sudáfrica Premiership,Stellenbosch,Mamelodi Sundowns,0.155,0.272,0.573,Visitante,0.573,1.75,0.79,1.46,0.634,0.342,0.161,0.409,0-1,,,,,ESPN
+2026-12-20,13:30,Sudáfrica Premiership,TS Galaxy FC,Milford FC,0.27,0.357,0.373,Visitante,0.373,2.68,0.78,1.05,0.591,0.297,0.13,0.383,0-0,,,,,ESPN
+2026-12-20,16:00,Sudáfrica Premiership,Durban City,Chippa United,0.427,0.344,0.229,Local,0.427,2.34,1.19,0.72,0.6,0.306,0.136,0.386,0-0,,,,,ESPN
+2026-12-21,12:25,Arabia División 1,Al Orubah,Al Wehda,0.419,0.301,0.28,Local,0.419,2.39,1.52,1.17,0.78,0.539,0.307,0.576,1-1,0.3159,0.285,0.3991,0.4888,Football Charts
+2026-12-21,12:35,Arabia División 1,Al Ula,Al Taee,0.865,0.097,0.038,Local,0.865,1.16,3.08,0.72,0.832,0.629,0.403,0.551,3-0,0.8356,0.1152,0.0492,0.7279,Football Charts
+2026-12-21,14:35,Arabia División 1,Al Jeel,Al Bukiryah,0.34,0.324,0.336,Local,0.34,2.94,0.95,1.19,0.733,0.482,0.26,0.532,1-1,0.3179,0.3023,0.3798,0.4259,Football Charts
+2026-12-21,08:00,Australia A-League,Macarthur FC,Central Coast Mariners FC,0.509,0.249,0.243,Local,0.509,1.97,1.86,1.13,0.793,0.578,0.362,0.594,1-1,,,,,ESPN
+2026-12-21,13:00,India I-League,Bengaluru United FC,Chanmari FC,0.362,0.233,0.405,Visitante,0.405,2.47,1.79,2.06,0.845,0.653,0.434,0.662,1-2,,,,,ESPN
+2026-12-21,14:00,India ISL,Mumbai City FC,Inter Kashi,0.578,0.285,0.137,Local,0.578,1.73,1.51,0.62,0.726,0.448,0.238,0.471,1-0,,,,,ESPN
+2026-12-22,12:15,Arabia División 1,Al Zulfi,Al Okhdood,0.662,0.213,0.125,Local,0.662,1.51,2.06,0.94,0.799,0.568,0.334,0.572,1-1,0.6599,0.2141,0.126,0.555,Football Charts
+2026-12-22,12:15,Arabia División 1,Al Raed,Al Jandal,0.672,0.213,0.115,Local,0.672,1.49,1.99,0.84,0.788,0.553,0.319,0.556,2-0,0.474,0.2828,0.2432,0.4613,Football Charts
+2026-12-22,15:25,Arabia División 1,Jeddah,Al Anwar,0.171,0.285,0.544,Visitante,0.544,1.84,0.79,1.33,0.731,0.48,0.259,0.521,1-1,0.2528,0.3077,0.4395,0.3843,Football Charts
+2026-12-22,15:00,Egipto Premier League,Abu Qir Semad,Wadi Degla,0.164,0.359,0.476,Visitante,0.476,2.1,0.57,1.09,0.593,0.302,0.128,0.407,0-0,0.2892,0.345,0.3658,0.3596,Football Charts
+2026-12-22,15:00,Egipto Premier League,Asyut Petroleum,Enppi,0.116,0.287,0.597,Visitante,0.597,1.68,0.59,1.68,0.657,0.366,0.17,0.434,0-1,0.2386,0.3342,0.4272,0.3717,Football Charts
+2026-12-22,18:00,Egipto Premier League,Ghazl El Mahallah,Arab Contractors,0.237,0.382,0.381,Empate,0.382,2.62,0.76,0.92,0.595,0.304,0.128,0.42,0-0,0.3281,0.3467,0.3252,0.3586,Football Charts
+2026-12-22,18:00,Egipto Premier League,National Bank Egypt,Al Qanah,0.518,0.297,0.185,Local,0.518,1.93,1.61,1.03,0.69,0.404,0.201,0.496,1-1,0.543,0.2714,0.1857,0.5266,Football Charts
+2026-12-22,11:30,India ISL,Bengaluru FC,Punjab FC,0.427,0.313,0.261,Local,0.427,2.34,1.2,1.1,0.743,0.466,0.251,0.515,1-1,,,,,ESPN
+2026-12-22,14:00,India ISL,FC GOA,Mohun Bagan Super Giant,0.262,0.302,0.435,Visitante,0.435,2.3,1.17,1.6,0.78,0.514,0.291,0.547,1-1,,,,,ESPN
+2026-12-23,12:20,Arabia División 1,Al Najma,Al Saqer,0.576,0.268,0.156,Local,0.576,1.74,1.69,0.8,0.764,0.519,0.289,0.54,1-1,0.5842,0.2399,0.1758,0.5463,Football Charts
+2026-12-23,12:25,Arabia División 1,Al Jabalain,Al Adalah,0.716,0.187,0.097,Local,0.716,1.4,2.21,0.85,0.802,0.574,0.34,0.562,2-0,0.6002,0.2323,0.1675,0.5627,Football Charts
+2026-12-23,14:35,Arabia División 1,Hajer,Damac,0.216,0.284,0.5,Visitante,0.5,2.0,1.06,1.64,0.781,0.54,0.307,0.571,1-1,0.256,0.2836,0.4605,0.4672,Football Charts
+2026-12-23,15:00,Egipto Premier League,Al Masry,El Gouna,0.51,0.33,0.16,Local,0.51,1.96,1.29,0.68,0.629,0.335,0.148,0.434,0-0,0.4686,0.3198,0.2116,0.3961,Football Charts
+2026-12-23,18:00,Egipto Premier League,Smouha,Pyramids,0.091,0.274,0.635,Visitante,0.635,1.58,0.47,1.32,0.606,0.315,0.135,0.399,0-1,0.1322,0.2801,0.5877,0.4184,Football Charts
+2026-12-23,18:00,Egipto Premier League,Zamalek,El Gaish,0.673,0.257,0.07,Local,0.673,1.49,1.45,0.37,0.609,0.318,0.137,0.383,1-0,0.5519,0.283,0.1651,0.4607,Football Charts
+2026-12-23,16:00,Marruecos Botola Pro,Berkane,Widad Temara,0.528,0.279,0.193,Local,0.528,1.89,1.59,0.97,0.689,0.412,0.194,0.505,1-1,0.5037,0.281,0.2153,0.4495,Football Charts
+2026-12-23,18:00,Marruecos Botola Pro,Maghreb Fez,Moghreb Tetouan,0.618,0.294,0.088,Local,0.618,1.62,1.27,0.25,0.577,0.302,0.12,0.369,1-0,0.5387,0.2867,0.1746,0.3881,Football Charts
+2026-12-23,20:00,Marruecos Botola Pro,FAR Rabat,Amal Tiznit,0.671,0.22,0.11,Local,0.671,1.49,2.26,0.73,0.718,0.453,0.233,0.492,2-0,0.6427,0.2229,0.1344,0.5441,Football Charts
+2026-12-24,15:00,Egipto Premier League,Al Ittihad,ZED,0.282,0.352,0.366,Visitante,0.366,2.73,1.06,1.25,0.664,0.371,0.173,0.478,1-1,0.3085,0.3211,0.3703,0.4401,Football Charts
+2026-12-24,18:00,Egipto Premier League,Petrojet,Modern Sport,0.326,0.345,0.329,Empate,0.345,2.9,1.27,1.19,0.677,0.387,0.186,0.492,1-1,0.3527,0.3165,0.3308,0.4588,Football Charts
+2026-12-24,18:00,Egipto Premier League,Ceramica Cleopatra,Al Ahly,0.253,0.331,0.415,Visitante,0.415,2.41,1.14,1.38,0.682,0.394,0.192,0.496,1-1,0.228,0.2978,0.4742,0.4798,Football Charts
+2026-12-24,18:00,Marruecos Botola Pro,Raja Casablanca,Wydad AC,0.464,0.32,0.216,Local,0.464,2.15,1.29,0.81,0.648,0.363,0.157,0.468,1-0,0.3859,0.3021,0.312,0.4305,Football Charts
+2026-12-25,20:00,Marruecos Botola Pro,Kawkab Marrakech,FUS Rabat,0.41,0.353,0.236,Local,0.41,2.44,1.0,0.71,0.604,0.321,0.13,0.436,0-0,,,,,Football Charts
+2026-12-26,08:40,Australia A-League,Western Sydney Wanderers FC,Newcastle Jets,0.412,0.243,0.345,Local,0.412,2.43,1.98,1.7,0.826,0.633,0.422,0.647,1-1,,,,,ESPN
