@@ -135,6 +135,7 @@ for dep, lg in DEPORTES.items():
                 'prob_justa': round(p, 3), 'momio_justo': round(1 / p, 2), 'pinnacle': pin[lado],
                 'mejor_momio': mejor, 'casa': casa, 'casas': len(ofertas), 'ev_pct': round(ev_ * 100, 1),
                 'suerte_equipo': s_lado, 'suerte_rival': s_rival,
+                'inicio_utc': ev['commence_time'], 'precios': {c: o for o, c in ofertas},
             })
 
 df = pd.DataFrame(filas)
@@ -153,6 +154,12 @@ def etiqueta(r):
 
 
 df['senal'] = df.apply(etiqueta, axis=1)
+# momios de todas las casas por selección (para armar parlays en una sola casa: scripts/parlay_valor.py)
+casas_json = os.path.join(RAIZ, f'datos/momios_casas_{ahora - timedelta(hours=6):%Y-%m-%d}.json')
+with open(casas_json, 'w') as fh:
+    json.dump({'generado_utc': ahora.strftime('%Y-%m-%dT%H:%M:%SZ'),
+               'selecciones': json.loads(df.drop(columns=['senal']).to_json(orient='records'))}, fh, ensure_ascii=False)
+df = df.drop(columns=['precios', 'inicio_utc'])
 df = df.sort_values(['senal', 'ev_pct'], ascending=[False, False])
 os.makedirs(os.path.join(RAIZ, 'informes'), exist_ok=True)
 sal = os.path.join(RAIZ, f'informes/momios_inflados_{ahora - timedelta(hours=6):%Y-%m-%d}.csv')

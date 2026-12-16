@@ -9,3 +9,6 @@ datos/estilo/cache/
 # índice por jugador: archivos grandes que se regeneran con scripts/indice_jugadores.py
 datos/indice_jugadores/jugador_partido.csv.gz
 datos/indice_jugadores/tabla_nota_*.csv.gz
+
+# momios por casa (se regeneran con scripts/valor_hoy.py)
+datos/momios_casas_*.json
