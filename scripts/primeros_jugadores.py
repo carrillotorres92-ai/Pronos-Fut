@@ -6,7 +6,9 @@ sin los "Out" del parte de ESPN (se rellena con el de más minutos). Backtest 22
 
 Tarjeta: tasa por aparición de amarillas y de faltas (mezcla 50/50, encogidas a la liga con 10 partidos) x
 P(juega) = apariciones en los últimos 5 del equipo, calibrada con el backtest (2160 equipo-partido, nov-dic) y
-ajustada por las amarillas esperadas del partido. Primer gol: lambda_i = -ln(1 - p_anota) de cada jugador;
+ajustada por las amarillas esperadas del partido. 17-dic-2026: jugador a una amarilla de la suspensión -> x0.69
+(Inglaterra: 4 antes del partido 19 o 9 antes del 32) o x0.77 (España/Alemania: 4, 9, 14... amarillas), medido en
+8 ligas y 5 temporadas (informes/amarillas_riesgo_suspension.md); solo en partidos de esa misma liga. Primer gol: lambda_i = -ln(1 - p_anota) de cada jugador;
 P(primer gol) = lambda_i / lambda_partido x (1 - e^-lambda_partido), verificada con 200 000 simulaciones.
 """
 import json, re, math, glob, os, sys, urllib.request
@@ -122,6 +124,23 @@ cal_x, cal_y = g.p.values, np.maximum.accumulate(g.y.values)
 calibra = lambda p: float(np.interp(p, cal_x, cal_y))
 top3_bt = None
 
+# 17-dic-2026: suspensión por acumulación (informes/amarillas_riesgo_suspension.md). Factor sobre la probabilidad
+# calibrada, medido contra una tasa previa encogida como la del modelo (riesgo / resto): 8 ligas, 2022-2026.
+SUSPENSION = {'eng.1': ('corte', 0.69), 'eng.2': ('corte', 0.69), 'eng.3': ('corte', 0.69), 'eng.4': ('corte', 0.69),
+              'esp.1': ('ciclo5', 0.77), 'esp.2': ('ciclo5', 0.77), 'ger.1': ('ciclo5', 0.77), 'ger.2': ('ciclo5', 0.77)}
+LIGA_SLUG = {'E0': 'eng.1', 'E1': 'eng.2', 'E2': 'eng.3', 'E3': 'eng.4', 'SP1': 'esp.1', 'SP2': 'esp.2', 'D1': 'ger.1', 'D2': 'ger.2'}
+
+
+def riesgo_suspension(slug, acum, n_sig):
+    """Factor por estar a una amarilla de la suspensión (1.0 si no aplica). n_sig = número del próximo partido de liga."""
+    regla, f = SUSPENSION.get(slug, (None, 1.0))
+    if regla == 'corte' and ((acum == 4 and n_sig <= 19) or (acum == 9 and n_sig <= 32)):
+        return f
+    if regla == 'ciclo5' and acum >= 4 and acum % 5 == 4:
+        return f
+    return 1.0
+
+
 ALIAS = {'Atlético de Madrid': 'Atlético Madrid', 'AEK': 'AEK Athens', 'St Truiden': 'Sint-Truidense',
          'Deportivo La Coruña': 'Deportivo', 'Bournemouth': 'AFC Bournemouth', 'Sporting de Braga': 'Braga', 'Ajax': 'Ajax Amsterdam', 'Gent': 'KAA Gent',
          'Nordsjaelland': 'FC Nordsjælland', 'Midtjylland': 'FC Midtjylland', 'Twente': 'FC Twente'}
@@ -152,15 +171,23 @@ for p in P:
         ap5 = l5.groupby('pid').eid.count() / 5; t = tasa(h, slug).reindex(ap5.index)
         fac = math.sqrt(max(ama, 0.5) / ama_liga[slug])
         nombres = h.groupby('pid').jugador.last()
+        misma_liga = LIGA_SLUG.get(p['id'].split('-')[0]) == slug  # amarillas de copa no cuentan para la liga
+        acum = h.groupby('pid').yc1.sum()
         for pid, pr in (ap5 * t).items():
             nm = nombres[pid]
             if any(b and b in nm.lower() for b in baja): continue
-            cand.append((nm, nom, min(calibra(pr) * fac, 0.6), ap5[pid]))
+            fs = riesgo_suspension(slug, int(acum.get(pid, 0)), int(nmax) + 2) if misma_liga else 1.0
+            if fs < 1:
+                print(f'  suspensión: {p["fecha"]} {nm} ({nom}) {int(acum.get(pid, 0))} amarillas, próximo partido nº {int(nmax) + 2}: '
+                      f'{min(calibra(pr) * fac, 0.6):.0%} -> {min(calibra(pr) * fac * fs, 0.6):.0%}', file=sys.stderr)
+            cand.append((nm, nom, min(calibra(pr) * fac * fs, 0.6), ap5[pid], int(acum.get(pid, 0)), fs))
     for r, x in enumerate(sorted(cand, key=lambda x: -x[2])[:3], 1):
         filas.append(dict(fecha=p['fecha'], hora=p['hora'], deporte='Fútbol', liga=p['liga'], partido=f'{loc} vs {vis}',
                           mercado='Recibe tarjeta amarilla', rank=r, jugador=x[0], equipo=x[1], probabilidad=round(x[2], 3),
                           prob_simulada=None, cuota_justa=justa(x[2]),
-                          nota=f'jugó {int(round(x[3]*5))} de los últimos 5 de liga' + ('' if len(con_datos) == 2 else f"; sin historial de {vis if x[1] == loc else loc}")))
+                          nota=f'jugó {int(round(x[3]*5))} de los últimos 5 de liga'
+                          + (f'; a una amarilla de la suspensión ({x[4]} amarillas, x{x[5]:.2f})' if x[5] < 1 else '')
+                          + ('' if len(con_datos) == 2 else f"; sin historial de {vis if x[1] == loc else loc}")))
     # -------- primer gol
     lt = p['goles_local'] + p['goles_visita']
     js = [j for j in js if j.get('p_anota')]

@@ -1,0 +1,688 @@
+﻿fecha,hora,deporte,liga,partido,mercado,rank,jugador,equipo,probabilidad,prob_simulada,cuota_justa,nota
+2026-12-19,04:30,Fútbol,Superliga de Turquía,Konyaspor vs Eyupspor,Primer gol,1,Jackson Muleka,Konyaspor,0.124,0.122,8.09,titular 86%; anota en el partido 31%
+2026-12-19,04:30,Fútbol,Superliga de Turquía,Konyaspor vs Eyupspor,Primer gol,2,Christ Sadia,Eyupspor,0.112,0.112,8.91,titular 56%; anota en el partido 29%
+2026-12-19,04:30,Fútbol,Superliga de Turquía,Konyaspor vs Eyupspor,Primer gol,3,Enis Destan,Konyaspor,0.096,0.097,10.47,titular 56%; anota en el partido 25%
+2026-12-19,04:30,Fútbol,Superliga de Turquía,Konyaspor vs Eyupspor,Recibe tarjeta amarilla,1,Deniz Turuc,Konyaspor,0.151,,6.63,jugó 4 de los últimos 5 de liga
+2026-12-19,04:30,Fútbol,Superliga de Turquía,Konyaspor vs Eyupspor,Recibe tarjeta amarilla,2,Arthur Masuaku,Konyaspor,0.146,,6.83,jugó 5 de los últimos 5 de liga
+2026-12-19,04:30,Fútbol,Superliga de Turquía,Konyaspor vs Eyupspor,Recibe tarjeta amarilla,3,Melih Ibrahimoglu,Konyaspor,0.142,,7.05,jugó 4 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,Karlsruhe vs Dresden,Recibe tarjeta amarilla,1,Simon Straudi,Dresden,0.151,,6.61,jugó 5 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,Karlsruhe vs Dresden,Recibe tarjeta amarilla,2,Santeri Vaananen,Karlsruhe,0.148,,6.76,jugó 5 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,Karlsruhe vs Dresden,Recibe tarjeta amarilla,3,Tim Civeja,Karlsruhe,0.141,,7.09,jugó 5 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,St Pauli vs Hertha,Primer gol,1,Stevan Jovetic,Hertha,0.119,0.12,8.38,titular 12%; anota en el partido 32%; duda
+2026-12-19,06:00,Fútbol,2. Bundesliga,St Pauli vs Hertha,Primer gol,2,Andreas Hountondji,St Pauli,0.093,0.093,10.73,titular 57%; anota en el partido 26%
+2026-12-19,06:00,Fútbol,2. Bundesliga,St Pauli vs Hertha,Primer gol,3,Florian Niederlechner,Hertha,0.061,0.06,16.45,titular 44%; anota en el partido 18%
+2026-12-19,06:00,Fútbol,2. Bundesliga,St Pauli vs Hertha,Recibe tarjeta amarilla,1,Kevin Sessa,Hertha,0.179,,5.57,jugó 5 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,St Pauli vs Hertha,Recibe tarjeta amarilla,2,Joel Chima Fujita,St Pauli,0.166,,6.02,jugó 4 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,St Pauli vs Hertha,Recibe tarjeta amarilla,3,Abdoulie Ceesay,St Pauli,0.166,,6.02,jugó 5 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,Wolfsburg vs Bielefeld,Primer gol,1,Dzenan Pejcinovic,Wolfsburg,0.112,0.113,8.94,titular 57%; anota en el partido 30%
+2026-12-19,06:00,Fútbol,2. Bundesliga,Wolfsburg vs Bielefeld,Primer gol,2,Mohamed Amoura,Wolfsburg,0.094,0.093,10.67,titular 57%; anota en el partido 26%
+2026-12-19,06:00,Fútbol,2. Bundesliga,Wolfsburg vs Bielefeld,Primer gol,3,Christian Eriksen,Wolfsburg,0.051,0.051,19.48,titular 68%; anota en el partido 15%
+2026-12-19,06:00,Fútbol,2. Bundesliga,Wolfsburg vs Bielefeld,Recibe tarjeta amarilla,1,Vinicius Souza,Wolfsburg,0.165,,6.06,jugó 4 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,Wolfsburg vs Bielefeld,Recibe tarjeta amarilla,2,Monju Momuluh,Bielefeld,0.15,,6.67,jugó 5 de los últimos 5 de liga
+2026-12-19,06:00,Fútbol,2. Bundesliga,Wolfsburg vs Bielefeld,Recibe tarjeta amarilla,3,Leon Jensen,Bielefeld,0.142,,7.04,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League One,Barnsley vs Huddersfield,Primer gol,1,Joseph Taylor,Huddersfield,0.184,0.185,5.42,titular 86%; anota en el partido 47%
+2026-12-19,06:30,Fútbol,League One,Barnsley vs Huddersfield,Primer gol,2,Sanches Fernandes,Huddersfield,0.101,0.101,9.88,titular 86%; anota en el partido 29%
+2026-12-19,06:30,Fútbol,League One,Barnsley vs Huddersfield,Primer gol,3,Ashley Fletcher,Huddersfield,0.091,0.092,10.98,titular 71%; anota en el partido 27%
+2026-12-19,06:30,Fútbol,League One,Barnsley vs Huddersfield,Recibe tarjeta amarilla,1,Cameron McGeehan,Barnsley,0.163,,6.15,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League One,Barnsley vs Huddersfield,Recibe tarjeta amarilla,2,Cameron Humphreys,Huddersfield,0.145,,6.9,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League One,Barnsley vs Huddersfield,Recibe tarjeta amarilla,3,Joseph Taylor,Huddersfield,0.135,,7.42,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Birmingham vs West Ham,Primer gol,1,August Priske,Birmingham,0.105,0.104,9.55,titular 71%; anota en el partido 27%
+2026-12-19,06:30,Fútbol,Championship,Birmingham vs West Ham,Primer gol,2,Joël Piroe,West Ham,0.09,0.091,11.1,titular 71%; anota en el partido 24%
+2026-12-19,06:30,Fútbol,Championship,Birmingham vs West Ham,Primer gol,3,Jay Stansfield,Birmingham,0.071,0.07,14.17,titular 86%; anota en el partido 19%
+2026-12-19,06:30,Fútbol,Championship,Birmingham vs West Ham,Recibe tarjeta amarilla,1,Jay Stansfield,Birmingham,0.147,,6.79,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Birmingham vs West Ham,Recibe tarjeta amarilla,2,Arne Engels,West Ham,0.144,,6.93,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Birmingham vs West Ham,Recibe tarjeta amarilla,3,Jhon Solis,Birmingham,0.141,,7.09,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Premier League,Brentford vs Newcastle,Primer gol,1,Igor Thiago,Brentford,0.137,0.137,7.29,titular 71%; anota en el partido 36%
+2026-12-19,06:30,Fútbol,Premier League,Brentford vs Newcastle,Primer gol,2,Kevin Schade,Brentford,0.091,0.092,10.95,titular 56%; anota en el partido 25%
+2026-12-19,06:30,Fútbol,Premier League,Brentford vs Newcastle,Primer gol,3,Harvey Barnes,Newcastle,0.088,0.088,11.36,titular 86%; anota en el partido 25%
+2026-12-19,06:30,Fútbol,Premier League,Brentford vs Newcastle,Recibe tarjeta amarilla,1,Jacob Ramsey,Newcastle,0.167,,5.98,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Premier League,Brentford vs Newcastle,Recibe tarjeta amarilla,2,Lewis Miley,Newcastle,0.152,,6.57,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Premier League,Brentford vs Newcastle,Recibe tarjeta amarilla,3,William Osula,Newcastle,0.145,,6.88,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Bristol City vs Cardiff,Primer gol,1,Dominic Ballard,Bristol City,0.156,0.157,6.4,titular 71%; anota en el partido 41%
+2026-12-19,06:30,Fútbol,Championship,Bristol City vs Cardiff,Primer gol,2,Jack Moylan,Cardiff,0.114,0.114,8.78,titular 86%; anota en el partido 32%
+2026-12-19,06:30,Fútbol,Championship,Bristol City vs Cardiff,Primer gol,3,Yousef Salech,Cardiff,0.102,0.102,9.85,titular 86%; anota en el partido 29%
+2026-12-19,06:30,Fútbol,Championship,Bristol City vs Cardiff,Recibe tarjeta amarilla,1,Krystian Bielik,Cardiff,0.163,,6.12,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Bristol City vs Cardiff,Recibe tarjeta amarilla,2,Joel Bagan,Cardiff,0.163,,6.12,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Bristol City vs Cardiff,Recibe tarjeta amarilla,3,Jason Knight,Bristol City,0.151,,6.6,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Millwall vs Charlton,Primer gol,1,Josh Coburn,Millwall,0.154,0.156,6.47,titular 56%; anota en el partido 37%
+2026-12-19,06:30,Fútbol,Championship,Millwall vs Charlton,Primer gol,2,Kyrell Lisbie,Millwall,0.107,0.107,9.31,titular 71%; anota en el partido 27%
+2026-12-19,06:30,Fútbol,Championship,Millwall vs Charlton,Primer gol,3,Charlie Kelman,Charlton,0.072,0.072,13.82,titular 71%; anota en el partido 19%
+2026-12-19,06:30,Fútbol,Championship,Millwall vs Charlton,Recibe tarjeta amarilla,1,Conor Coventry,Charlton,0.158,,6.32,jugó 4 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Millwall vs Charlton,Recibe tarjeta amarilla,2,Derek Mazou-Sacko,Millwall,0.15,,6.66,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Millwall vs Charlton,Recibe tarjeta amarilla,3,Jenson Metcalfe,Millwall,0.15,,6.66,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League Two,Northampton vs Exeter,Primer gol,1,Joseph O'Brien-Whitmarsh,Northampton,0.079,0.079,12.7,titular 86%; anota en el partido 19%
+2026-12-19,06:30,Fútbol,League Two,Northampton vs Exeter,Primer gol,2,Owen Dale,Northampton,0.058,0.058,17.16,titular 86%; anota en el partido 14%
+2026-12-19,06:30,Fútbol,League Two,Northampton vs Exeter,Primer gol,3,George Birch,Exeter,0.042,0.041,23.96,titular 86%; anota en el partido 10%
+2026-12-19,06:30,Fútbol,League Two,Northampton vs Exeter,Recibe tarjeta amarilla,1,Owen Dale,Northampton,0.149,,6.7,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League Two,Northampton vs Exeter,Recibe tarjeta amarilla,2,Taylor Perry,Exeter,0.134,,7.47,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League Two,Northampton vs Exeter,Recibe tarjeta amarilla,3,Tyrese Fornah,Northampton,0.13,,7.72,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,League One,Sheffield Weds vs Luton,Primer gol,1,Davis Kellior-Dunn,Sheffield Weds,0.144,0.145,6.94,titular 68%; anota en el partido 37%
+2026-12-19,06:30,Fútbol,League One,Sheffield Weds vs Luton,Primer gol,2,Jamal Lowe,Sheffield Weds,0.117,0.116,8.51,titular 44%; anota en el partido 31%
+2026-12-19,06:30,Fútbol,League One,Sheffield Weds vs Luton,Primer gol,3,Nahki Wells,Luton,0.113,0.113,8.82,titular 86%; anota en el partido 30%
+2026-12-19,06:30,Fútbol,League One,Sheffield Weds vs Luton,Recibe tarjeta amarilla,1,Jamie Donley,Luton,0.12,,8.32,jugó 5 de los últimos 5 de liga; sin historial de Sheffield Weds
+2026-12-19,06:30,Fútbol,League One,Sheffield Weds vs Luton,Recibe tarjeta amarilla,2,Callum Marshall,Luton,0.118,,8.49,jugó 5 de los últimos 5 de liga; sin historial de Sheffield Weds
+2026-12-19,06:30,Fútbol,League One,Sheffield Weds vs Luton,Recibe tarjeta amarilla,3,Nahki Wells,Luton,0.116,,8.63,jugó 5 de los últimos 5 de liga; sin historial de Sheffield Weds
+2026-12-19,06:30,Fútbol,Championship,Swansea vs Preston,Primer gol,1,Joseph Opoku,Swansea,0.111,0.112,9.03,titular 71%; anota en el partido 29%
+2026-12-19,06:30,Fútbol,Championship,Swansea vs Preston,Primer gol,2,Eom Ji-Sung,Swansea,0.092,0.091,10.87,titular 71%; anota en el partido 25%
+2026-12-19,06:30,Fútbol,Championship,Swansea vs Preston,Primer gol,3,Alfie Devine,Preston,0.057,0.057,17.53,titular 86%; anota en el partido 16%
+2026-12-19,06:30,Fútbol,Championship,Swansea vs Preston,Recibe tarjeta amarilla,1,Jordan Thompson,Preston,0.179,,5.59,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Swansea vs Preston,Recibe tarjeta amarilla,2,Andrew Hughes,Preston,0.175,,5.71,jugó 4 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Swansea vs Preston,Recibe tarjeta amarilla,3,Andy Moran,Preston,0.171,,5.86,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Watford vs Bolton,Primer gol,1,Iker Bravo,Watford,0.076,0.076,13.2,titular 86%; anota en el partido 20%
+2026-12-19,06:30,Fútbol,Championship,Watford vs Bolton,Primer gol,2,Ruben Rodrigues,Bolton,0.065,0.065,15.42,titular 71%; anota en el partido 18%
+2026-12-19,06:30,Fútbol,Championship,Watford vs Bolton,Primer gol,3,Amin Nabizada,Watford,0.059,0.059,16.96,titular 56%; anota en el partido 16%
+2026-12-19,06:30,Fútbol,Championship,Watford vs Bolton,Recibe tarjeta amarilla,1,Luca Stephenson,Bolton,0.171,,5.84,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Watford vs Bolton,Recibe tarjeta amarilla,2,Hector Kyprianou,Watford,0.154,,6.48,jugó 5 de los últimos 5 de liga
+2026-12-19,06:30,Fútbol,Championship,Watford vs Bolton,Recibe tarjeta amarilla,3,Samuel Iling-Junior,Bolton,0.147,,6.82,jugó 5 de los últimos 5 de liga
+2026-12-19,07:00,Fútbol,Superliga de Turquía,Buyuksehyr vs Erzurumspor,Primer gol,1,Eldor Shomurodov,Buyuksehyr,0.164,0.163,6.11,titular 86%; anota en el partido 40%
+2026-12-19,07:00,Fútbol,Superliga de Turquía,Buyuksehyr vs Erzurumspor,Primer gol,2,Davie Selke,Buyuksehyr,0.132,0.133,7.56,titular 71%; anota en el partido 34%
+2026-12-19,07:00,Fútbol,Superliga de Turquía,Buyuksehyr vs Erzurumspor,Primer gol,3,Ibrahim Diabate,Erzurumspor,0.109,0.11,9.16,titular 56%; anota en el partido 29%
+2026-12-19,07:00,Fútbol,Segunda División,Sabadell vs Las Palmas,Primer gol,1,Oliver McBurnie,Las Palmas,0.107,0.106,9.35,titular 68%; anota en el partido 25%
+2026-12-19,07:00,Fútbol,Segunda División,Sabadell vs Las Palmas,Primer gol,2,Sandro,Las Palmas,0.075,0.075,13.36,titular 12%; anota en el partido 18%; duda
+2026-12-19,07:00,Fútbol,Segunda División,Sabadell vs Las Palmas,Primer gol,3,Javi Muñoz,Las Palmas,0.035,0.035,28.48,titular 12%; anota en el partido 9%; duda
+2026-12-19,07:00,Fútbol,LaLiga,Sevilla vs Racing de Santander,Primer gol,1,Yassir Zabiri,Racing de Santander,0.158,0.158,6.32,titular 86%; anota en el partido 42%
+2026-12-19,07:00,Fútbol,LaLiga,Sevilla vs Racing de Santander,Primer gol,2,Rubén Vargas,Sevilla,0.084,0.083,11.89,titular 71%; anota en el partido 25%
+2026-12-19,07:00,Fútbol,LaLiga,Sevilla vs Racing de Santander,Primer gol,3,Lucas Stassin,Sevilla,0.078,0.078,12.81,titular 86%; anota en el partido 24%
+2026-12-19,07:00,Fútbol,LaLiga,Sevilla vs Racing de Santander,Recibe tarjeta amarilla,1,Isaac Romero,Sevilla,0.173,,5.79,jugó 5 de los últimos 5 de liga; sin historial de Racing de Santander
+2026-12-19,07:00,Fútbol,LaLiga,Sevilla vs Racing de Santander,Recibe tarjeta amarilla,2,Enrique Salas,Sevilla,0.166,,6.01,jugó 5 de los últimos 5 de liga; sin historial de Racing de Santander
+2026-12-19,07:00,Fútbol,LaLiga,Sevilla vs Racing de Santander,Recibe tarjeta amarilla,3,Felix Correia,Sevilla,0.142,,7.06,jugó 5 de los últimos 5 de liga; sin historial de Racing de Santander
+2026-12-19,08:00,Fútbol,Serie A,Sassuolo vs Parma,Primer gol,1,Domenico Berardi,Sassuolo,0.114,0.113,8.75,titular 86%; anota en el partido 28%
+2026-12-19,08:00,Fútbol,Serie A,Sassuolo vs Parma,Primer gol,2,Armand Laurienté,Sassuolo,0.095,0.096,10.48,titular 86%; anota en el partido 24%
+2026-12-19,08:00,Fútbol,Serie A,Sassuolo vs Parma,Primer gol,3,Sebastiano Esposito,Sassuolo,0.091,0.09,11.04,titular 71%; anota en el partido 23%
+2026-12-19,08:00,Fútbol,Serie A,Sassuolo vs Parma,Recibe tarjeta amarilla,1,Mariano Troilo,Parma,0.158,,6.31,jugó 5 de los últimos 5 de liga
+2026-12-19,08:00,Fútbol,Serie A,Sassuolo vs Parma,Recibe tarjeta amarilla,2,Enrico Del Prato,Parma,0.141,,7.1,jugó 5 de los últimos 5 de liga
+2026-12-19,08:00,Fútbol,Serie A,Sassuolo vs Parma,Recibe tarjeta amarilla,3,Jay Idzes,Sassuolo,0.135,,7.43,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Augsburg vs Paderborn,Primer gol,1,Anton Kade,Augsburg,0.137,0.136,7.32,titular 86%; anota en el partido 40%
+2026-12-19,08:30,Fútbol,Bundesliga,Augsburg vs Paderborn,Primer gol,2,Michael Gregoritsch,Augsburg,0.134,0.134,7.44,titular 56%; anota en el partido 39%
+2026-12-19,08:30,Fútbol,Bundesliga,Augsburg vs Paderborn,Primer gol,3,Rodrigo Ribeiro,Augsburg,0.088,0.088,11.39,titular 56%; anota en el partido 28%
+2026-12-19,08:30,Fútbol,Bundesliga,Augsburg vs Paderborn,Recibe tarjeta amarilla,1,Fabian Rieder,Augsburg,0.15,,6.65,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Augsburg vs Paderborn,Recibe tarjeta amarilla,2,Robin Fellhauer,Augsburg,0.146,,6.83,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Augsburg vs Paderborn,Recibe tarjeta amarilla,3,Hennes Behrens,Augsburg,0.135,,7.43,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Bayer Leverkusen vs Eintracht Fráncfort,Primer gol,1,Younes Ebnoutalib,Eintracht Fráncfort,0.1,0.099,9.99,titular 86%; anota en el partido 34%
+2026-12-19,08:30,Fútbol,Bundesliga,Bayer Leverkusen vs Eintracht Fráncfort,Primer gol,2,Jonathan Burkardt,Eintracht Fráncfort,0.096,0.098,10.38,titular 86%; anota en el partido 33%
+2026-12-19,08:30,Fútbol,Bundesliga,Bayer Leverkusen vs Eintracht Fráncfort,Primer gol,3,Afonso Moreira,Bayer Leverkusen,0.077,0.076,13.03,titular 71%; anota en el partido 27%
+2026-12-19,08:30,Fútbol,Bundesliga,Bayer Leverkusen vs Eintracht Fráncfort,Recibe tarjeta amarilla,1,Ezequiel Fernández,Bayer Leverkusen,0.139,,7.21,jugó 5 de los últimos 5 de liga; sin historial de Eintracht Fráncfort
+2026-12-19,08:30,Fútbol,Bundesliga,Bayer Leverkusen vs Eintracht Fráncfort,Recibe tarjeta amarilla,2,Miguel Gutiérrez,Bayer Leverkusen,0.134,,7.47,jugó 5 de los últimos 5 de liga; sin historial de Eintracht Fráncfort
+2026-12-19,08:30,Fútbol,Bundesliga,Bayer Leverkusen vs Eintracht Fráncfort,Recibe tarjeta amarilla,3,Ibrahim Maza,Bayer Leverkusen,0.132,,7.6,jugó 4 de los últimos 5 de liga; sin historial de Eintracht Fráncfort
+2026-12-19,08:30,Fútbol,Bundesliga,Elversberg vs Hamburg,Primer gol,1,Francis-Ikechukwu Onyeka,Elversberg,0.108,0.108,9.28,titular 71%; anota en el partido 31%
+2026-12-19,08:30,Fútbol,Bundesliga,Elversberg vs Hamburg,Primer gol,2,Lukas Petkov,Elversberg,0.096,0.096,10.4,titular 86%; anota en el partido 28%
+2026-12-19,08:30,Fútbol,Bundesliga,Elversberg vs Hamburg,Primer gol,3,Fabio Vieira,Hamburg,0.062,0.062,16.09,titular 56%; anota en el partido 19%
+2026-12-19,08:30,Fútbol,Bundesliga,Elversberg vs Hamburg,Recibe tarjeta amarilla,1,Martin Adeline,Hamburg,0.17,,5.89,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Elversberg vs Hamburg,Recibe tarjeta amarilla,2,Zakaria El Ouahdi,Hamburg,0.153,,6.52,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Elversberg vs Hamburg,Recibe tarjeta amarilla,3,Francis-Ikechukwu Onyeka,Elversberg,0.15,,6.65,jugó 5 de los últimos 5 de liga
+2026-12-19,08:30,Fútbol,Bundesliga,Mainz vs Colonia,Primer gol,1,Said El Mala,Colonia,0.129,0.128,7.78,titular 86%; anota en el partido 35%
+2026-12-19,08:30,Fútbol,Bundesliga,Mainz vs Colonia,Primer gol,2,Phillip Tietz,Mainz,0.122,0.122,8.2,titular 71%; anota en el partido 34%
+2026-12-19,08:30,Fútbol,Bundesliga,Mainz vs Colonia,Primer gol,3,Mikey Moore,Colonia,0.089,0.088,11.26,titular 71%; anota en el partido 26%
+2026-12-19,08:30,Fútbol,Bundesliga,Mainz vs Colonia,Recibe tarjeta amarilla,1,Anthony Caci,Mainz,0.171,,5.86,jugó 5 de los últimos 5 de liga; sin historial de Colonia
+2026-12-19,08:30,Fútbol,Bundesliga,Mainz vs Colonia,Recibe tarjeta amarilla,2,Ransford-Yeboah Königsdörffer,Mainz,0.155,,6.44,jugó 5 de los últimos 5 de liga; sin historial de Colonia
+2026-12-19,08:30,Fútbol,Bundesliga,Mainz vs Colonia,Recibe tarjeta amarilla,3,Phillip Tietz,Mainz,0.153,,6.54,jugó 5 de los últimos 5 de liga; sin historial de Colonia
+2026-12-19,09:00,Fútbol,League One,AFC Wimbledon vs Oxford,Primer gol,1,Mark Harris,Oxford,0.103,0.104,9.67,titular 71%; anota en el partido 27%
+2026-12-19,09:00,Fútbol,League One,AFC Wimbledon vs Oxford,Primer gol,2,Jayden Stockley,AFC Wimbledon,0.101,0.1,9.92,titular 86%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,League One,AFC Wimbledon vs Oxford,Primer gol,3,Cameron Brannagan,Oxford,0.08,0.081,12.52,titular 71%; anota en el partido 21%
+2026-12-19,09:00,Fútbol,League One,AFC Wimbledon vs Oxford,Recibe tarjeta amarilla,1,Sam Long,Oxford,0.147,,6.82,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,AFC Wimbledon vs Oxford,Recibe tarjeta amarilla,2,Louie Sibley,Oxford,0.145,,6.9,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,AFC Wimbledon vs Oxford,Recibe tarjeta amarilla,3,Mark Harris,Oxford,0.139,,7.2,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Accrington vs Chesterfield,Primer gol,1,Charlie Caton,Accrington,0.122,0.122,8.19,titular 56%; anota en el partido 30%
+2026-12-19,09:00,Fútbol,League Two,Accrington vs Chesterfield,Primer gol,2,Lee Bonis,Chesterfield,0.117,0.116,8.55,titular 56%; anota en el partido 29%
+2026-12-19,09:00,Fútbol,League Two,Accrington vs Chesterfield,Primer gol,3,Louie Marsh,Chesterfield,0.085,0.085,11.75,titular 86%; anota en el partido 22%
+2026-12-19,09:00,Fútbol,League Two,Accrington vs Chesterfield,Recibe tarjeta amarilla,1,Stefan Mols,Accrington,0.163,,6.12,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Accrington vs Chesterfield,Recibe tarjeta amarilla,2,Devon Matthews,Accrington,0.152,,6.58,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Accrington vs Chesterfield,Recibe tarjeta amarilla,3,Donald Love,Accrington,0.145,,6.9,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Primera División de Bélgica,Beveren vs Mechelen,Primer gol,1,Chris Lokesa,Beveren,0.134,0.134,7.46,titular 71%; anota en el partido 34%
+2026-12-19,09:00,Fútbol,Primera División de Bélgica,Beveren vs Mechelen,Primer gol,2,Jearl Margaritha,Beveren,0.124,0.124,8.07,titular 86%; anota en el partido 32%
+2026-12-19,09:00,Fútbol,Primera División de Bélgica,Beveren vs Mechelen,Primer gol,3,Myron van Brederode,Mechelen,0.088,0.088,11.37,titular 86%; anota en el partido 24%
+2026-12-19,09:00,Fútbol,Primera División de Bélgica,Beveren vs Mechelen,Recibe tarjeta amarilla,1,Fredrik Hammar,Mechelen,0.161,,6.21,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Primera División de Bélgica,Beveren vs Mechelen,Recibe tarjeta amarilla,2,Christophe Janssens,Beveren,0.16,,6.27,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Primera División de Bélgica,Beveren vs Mechelen,Recibe tarjeta amarilla,3,Sieben Dewaele,Beveren,0.159,,6.28,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Blackpool vs Burton,Primer gol,1,Josh Bowler,Blackpool,0.082,0.082,12.15,titular 71%; anota en el partido 23%
+2026-12-19,09:00,Fútbol,League One,Blackpool vs Burton,Primer gol,2,Gbemi Kingslyn Arubi,Burton,0.076,0.076,13.19,titular 71%; anota en el partido 21%
+2026-12-19,09:00,Fútbol,League One,Blackpool vs Burton,Primer gol,3,Emeka Adeile,Burton,0.068,0.068,14.72,titular 71%; anota en el partido 19%
+2026-12-19,09:00,Fútbol,League One,Blackpool vs Burton,Recibe tarjeta amarilla,1,Curtis Tilt,Burton,0.163,,6.14,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Blackpool vs Burton,Recibe tarjeta amarilla,2,Sulyman Krubally,Burton,0.163,,6.14,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Blackpool vs Burton,Recibe tarjeta amarilla,3,Harvey Araujo,Burton,0.136,,7.33,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Bournemouth vs Coventry,Primer gol,1,Evanilson,Bournemouth,0.121,0.12,8.28,titular 71%; anota en el partido 33%
+2026-12-19,09:00,Fútbol,Premier League,Bournemouth vs Coventry,Primer gol,2,Marcus Tavernier,Bournemouth,0.116,0.116,8.65,titular 71%; anota en el partido 32%
+2026-12-19,09:00,Fútbol,Premier League,Bournemouth vs Coventry,Primer gol,3,Rayan,Bournemouth,0.111,0.111,8.99,titular 71%; anota en el partido 31%
+2026-12-19,09:00,Fútbol,Premier League,Bournemouth vs Coventry,Recibe tarjeta amarilla,1,Alex Scott,Bournemouth,0.146,,6.86,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Bournemouth vs Coventry,Recibe tarjeta amarilla,2,Tatsuhiro Sakamoto,Coventry,0.13,,7.68,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Bournemouth vs Coventry,Recibe tarjeta amarilla,3,Milan van Ewijk,Coventry,0.122,,8.2,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Bromley vs Bradford,Primer gol,1,Stephen Humphrys,Bradford,0.155,0.155,6.45,titular 56%; anota en el partido 36%
+2026-12-19,09:00,Fútbol,League One,Bromley vs Bradford,Primer gol,2,Nick Powell,Bradford,0.111,0.112,8.97,titular 56%; anota en el partido 28%
+2026-12-19,09:00,Fútbol,League One,Bromley vs Bradford,Primer gol,3,Will Swan,Bradford,0.103,0.102,9.74,titular 71%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,League One,Bromley vs Bradford,Recibe tarjeta amarilla,1,Callum Connolly,Bradford,0.173,,5.79,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Bromley vs Bradford,Recibe tarjeta amarilla,2,George Saville,Bromley,0.167,,5.98,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Bromley vs Bradford,Recibe tarjeta amarilla,3,Kamil Conteh,Bromley,0.158,,6.32,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Burnley vs Stoke,Primer gol,1,Largie Ramazani,Burnley,0.137,0.136,7.31,titular 86%; anota en el partido 33%
+2026-12-19,09:00,Fútbol,Championship,Burnley vs Stoke,Primer gol,2,Zeki Amdouni,Burnley,0.094,0.093,10.59,titular 56%; anota en el partido 24%
+2026-12-19,09:00,Fútbol,Championship,Burnley vs Stoke,Primer gol,3,George Hirst,Stoke,0.086,0.086,11.64,titular 71%; anota en el partido 22%
+2026-12-19,09:00,Fútbol,Championship,Burnley vs Stoke,Recibe tarjeta amarilla,1,Ethan Galbraith,Stoke,0.175,,5.72,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Burnley vs Stoke,Recibe tarjeta amarilla,2,Bosun Lawal,Stoke,0.172,,5.81,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Burnley vs Stoke,Recibe tarjeta amarilla,3,Luke Graham,Stoke,0.165,,6.06,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Derby vs Lincoln,Primer gol,1,Carlton Morris,Derby,0.108,0.107,9.3,titular 86%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,Championship,Derby vs Lincoln,Primer gol,2,Rhian Brewster,Derby,0.093,0.094,10.74,titular 71%; anota en el partido 23%
+2026-12-19,09:00,Fútbol,Championship,Derby vs Lincoln,Primer gol,3,Recco Hackett-Fairchild,Lincoln,0.076,0.076,13.2,titular 71%; anota en el partido 19%
+2026-12-19,09:00,Fútbol,Championship,Derby vs Lincoln,Recibe tarjeta amarilla,1,Ben House,Lincoln,0.167,,6.0,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Derby vs Lincoln,Recibe tarjeta amarilla,2,Freddie Draper,Lincoln,0.167,,6.0,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Derby vs Lincoln,Recibe tarjeta amarilla,3,Carlton Morris,Derby,0.154,,6.49,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Gillingham vs Cheltenham,Primer gol,1,Ronan Hale,Gillingham,0.178,0.179,5.61,titular 86%; anota en el partido 40%
+2026-12-19,09:00,Fútbol,League Two,Gillingham vs Cheltenham,Primer gol,2,Tom Eaves,Gillingham,0.125,0.126,7.97,titular 56%; anota en el partido 30%
+2026-12-19,09:00,Fútbol,League Two,Gillingham vs Cheltenham,Primer gol,3,Jake Evans,Cheltenham,0.079,0.08,12.59,titular 86%; anota en el partido 20%
+2026-12-19,09:00,Fútbol,League Two,Gillingham vs Cheltenham,Recibe tarjeta amarilla,1,Armani Little,Gillingham,0.16,,6.25,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Gillingham vs Cheltenham,Recibe tarjeta amarilla,2,Shaun McWilliams,Cheltenham,0.149,,6.73,jugó 3 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Gillingham vs Cheltenham,Recibe tarjeta amarilla,3,Jake Evans,Cheltenham,0.148,,6.75,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Grimsby vs Barnet,Primer gol,1,Iwan Morgan,Grimsby,0.123,0.124,8.11,titular 86%; anota en el partido 33%
+2026-12-19,09:00,Fútbol,League Two,Grimsby vs Barnet,Primer gol,2,Jack Reagan Maskell,Barnet,0.105,0.106,9.56,titular 71%; anota en el partido 29%
+2026-12-19,09:00,Fútbol,League Two,Grimsby vs Barnet,Primer gol,3,Tom Knowles,Barnet,0.068,0.068,14.7,titular 71%; anota en el partido 20%
+2026-12-19,09:00,Fútbol,League Two,Grimsby vs Barnet,Recibe tarjeta amarilla,1,Idris Kanu,Barnet,0.174,,5.76,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Grimsby vs Barnet,Recibe tarjeta amarilla,2,Oisin Gallagher,Barnet,0.174,,5.76,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Grimsby vs Barnet,Recibe tarjeta amarilla,3,Michael Williams,Barnet,0.137,,7.29,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Leeds vs Fulham,Primer gol,1,Dominic Calvert-Lewin,Leeds,0.157,0.157,6.37,titular 86%; anota en el partido 36%
+2026-12-19,09:00,Fútbol,Premier League,Leeds vs Fulham,Primer gol,2,Rodrigo Muniz,Fulham,0.094,0.095,10.65,titular 71%; anota en el partido 23%
+2026-12-19,09:00,Fútbol,Premier League,Leeds vs Fulham,Primer gol,3,Sean Longstaff,Leeds,0.074,0.074,13.55,titular 71%; anota en el partido 19%
+2026-12-19,09:00,Fútbol,Premier League,Leeds vs Fulham,Recibe tarjeta amarilla,1,David Affengruber,Fulham,0.156,,6.4,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Leeds vs Fulham,Recibe tarjeta amarilla,2,Calvin Bassey,Fulham,0.15,,6.68,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Leeds vs Fulham,Recibe tarjeta amarilla,3,Dominic Calvert-Lewin,Leeds,0.14,,7.17,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Leyton Orient vs Notts County,Primer gol,1,Jaze Kabia,Leyton Orient,0.117,0.116,8.54,titular 71%; anota en el partido 29%
+2026-12-19,09:00,Fútbol,League One,Leyton Orient vs Notts County,Primer gol,2,Aaron Connolly,Leyton Orient,0.097,0.097,10.3,titular 86%; anota en el partido 25%
+2026-12-19,09:00,Fútbol,League One,Leyton Orient vs Notts County,Primer gol,3,Luka Smyth,Notts County,0.088,0.088,11.35,titular 86%; anota en el partido 23%
+2026-12-19,09:00,Fútbol,League One,Leyton Orient vs Notts County,Recibe tarjeta amarilla,1,Rory Finneran,Notts County,0.178,,5.62,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Leyton Orient vs Notts County,Recibe tarjeta amarilla,2,Lucas Ness,Notts County,0.163,,6.15,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Leyton Orient vs Notts County,Recibe tarjeta amarilla,3,Luka Smyth,Notts County,0.152,,6.56,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Premier League,Manchester City vs Hull,Primer gol,1,Erling Haaland,Manchester City,0.27,0.269,3.7,titular 86%; anota en el partido 62%
+2026-12-19,09:00,Fútbol,Premier League,Manchester City vs Hull,Primer gol,2,Enzo Fernández,Manchester City,0.088,0.088,11.37,titular 86%; anota en el partido 27%
+2026-12-19,09:00,Fútbol,Premier League,Manchester City vs Hull,Primer gol,3,Oliver McBurnie,Hull,0.082,0.082,12.13,titular 86%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,Premier League,Manchester City vs Hull,Recibe tarjeta amarilla,1,Elliot Anderson,Manchester City,0.13,,7.71,jugó 5 de los últimos 5 de liga; sin historial de Hull
+2026-12-19,09:00,Fútbol,Premier League,Manchester City vs Hull,Recibe tarjeta amarilla,2,Josko Gvardiol,Manchester City,0.12,,8.33,jugó 5 de los últimos 5 de liga; sin historial de Hull
+2026-12-19,09:00,Fútbol,Premier League,Manchester City vs Hull,Recibe tarjeta amarilla,3,Enzo Fernández,Manchester City,0.118,,8.44,jugó 5 de los últimos 5 de liga; sin historial de Hull
+2026-12-19,09:00,Fútbol,Championship,Middlesbrough vs Portsmouth,Primer gol,1,David Strelec,Middlesbrough,0.108,0.109,9.27,titular 71%; anota en el partido 28%
+2026-12-19,09:00,Fútbol,Championship,Middlesbrough vs Portsmouth,Primer gol,2,Amario Cozier-Duberry,Middlesbrough,0.092,0.093,10.82,titular 86%; anota en el partido 24%
+2026-12-19,09:00,Fútbol,Championship,Middlesbrough vs Portsmouth,Primer gol,3,Tommy Conway,Middlesbrough,0.071,0.07,14.18,titular 71%; anota en el partido 19%
+2026-12-19,09:00,Fútbol,Championship,Middlesbrough vs Portsmouth,Recibe tarjeta amarilla,1,Ebrima Adams,Portsmouth,0.172,,5.83,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Middlesbrough vs Portsmouth,Recibe tarjeta amarilla,2,Iyad Mohamed,Portsmouth,0.172,,5.83,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Middlesbrough vs Portsmouth,Recibe tarjeta amarilla,3,Terry Devlin,Portsmouth,0.143,,6.98,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Newport County vs Oldham,Primer gol,1,Mike Fondop-Talom,Oldham,0.118,0.116,8.49,titular 71%; anota en el partido 28%
+2026-12-19,09:00,Fútbol,League Two,Newport County vs Oldham,Primer gol,2,Calum Kavanagh,Oldham,0.097,0.097,10.35,titular 23%; anota en el partido 24%; duda
+2026-12-19,09:00,Fútbol,League Two,Newport County vs Oldham,Primer gol,3,Yahya Bamba,Newport County,0.062,0.063,16.1,titular 86%; anota en el partido 16%
+2026-12-19,09:00,Fútbol,League Two,Newport County vs Oldham,Recibe tarjeta amarilla,1,Mike Fondop-Talom,Oldham,0.151,,6.61,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Newport County vs Oldham,Recibe tarjeta amarilla,2,Kion Etete,Newport County,0.144,,6.93,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Newport County vs Oldham,Recibe tarjeta amarilla,3,Jamie Robson,Oldham,0.139,,7.2,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Norwich vs Wolves,Primer gol,1,Adam Armstrong,Wolves,0.126,0.125,7.96,titular 86%; anota en el partido 31%
+2026-12-19,09:00,Fútbol,Championship,Norwich vs Wolves,Primer gol,2,Mathias Kvistgaarden,Norwich,0.084,0.085,11.87,titular 86%; anota en el partido 22%
+2026-12-19,09:00,Fútbol,Championship,Norwich vs Wolves,Primer gol,3,Rafiki Said,Wolves,0.07,0.07,14.3,titular 71%; anota en el partido 19%
+2026-12-19,09:00,Fútbol,Championship,Norwich vs Wolves,Recibe tarjeta amarilla,1,Mathias Kvistgaarden,Norwich,0.143,,6.99,jugó 5 de los últimos 5 de liga; sin historial de Wolves
+2026-12-19,09:00,Fútbol,Championship,Norwich vs Wolves,Recibe tarjeta amarilla,2,Kenny McLean,Norwich,0.134,,7.47,jugó 5 de los últimos 5 de liga; sin historial de Wolves
+2026-12-19,09:00,Fútbol,Championship,Norwich vs Wolves,Recibe tarjeta amarilla,3,Harry Darling,Norwich,0.128,,7.8,jugó 5 de los últimos 5 de liga; sin historial de Wolves
+2026-12-19,09:00,Fútbol,League One,Plymouth vs Mansfield,Primer gol,1,Aribim Pepple,Plymouth,0.137,0.137,7.3,titular 71%; anota en el partido 35%
+2026-12-19,09:00,Fútbol,League One,Plymouth vs Mansfield,Primer gol,2,Michael Smith,Mansfield,0.111,0.111,9.0,titular 71%; anota en el partido 29%
+2026-12-19,09:00,Fútbol,League One,Plymouth vs Mansfield,Primer gol,3,Will Evans,Plymouth,0.094,0.094,10.61,titular 86%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,League One,Plymouth vs Mansfield,Recibe tarjeta amarilla,1,Ronan Curtis,Plymouth,0.16,,6.25,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Plymouth vs Mansfield,Recibe tarjeta amarilla,2,Will Evans,Plymouth,0.159,,6.28,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Plymouth vs Mansfield,Recibe tarjeta amarilla,3,Mathias Ross,Plymouth,0.145,,6.91,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Port Vale vs Rotherham,Primer gol,1,Paul Mullin,Rotherham,0.1,0.1,9.96,titular 86%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,League Two,Port Vale vs Rotherham,Primer gol,2,Onel Hernández,Port Vale,0.075,0.076,13.33,titular 86%; anota en el partido 20%
+2026-12-19,09:00,Fútbol,League Two,Port Vale vs Rotherham,Primer gol,3,Kyle Dempsey,Port Vale,0.066,0.067,15.2,titular 86%; anota en el partido 18%
+2026-12-19,09:00,Fútbol,League Two,Port Vale vs Rotherham,Recibe tarjeta amarilla,1,Kieran Ngwenya,Rotherham,0.174,,5.75,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Port Vale vs Rotherham,Recibe tarjeta amarilla,2,Jayce Fitzgerald,Rotherham,0.166,,6.04,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Port Vale vs Rotherham,Recibe tarjeta amarilla,3,Dominic Iorfa,Rotherham,0.165,,6.08,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Reading vs Leicester,Primer gol,1,Jack Marriott,Reading,0.171,0.172,5.85,titular 71%; anota en el partido 44%
+2026-12-19,09:00,Fútbol,League One,Reading vs Leicester,Primer gol,2,Emil Riis Jakobsen,Leicester,0.116,0.115,8.64,titular 68%; anota en el partido 32%
+2026-12-19,09:00,Fútbol,League One,Reading vs Leicester,Primer gol,3,Kyreece Lisbie,Reading,0.082,0.083,12.18,titular 86%; anota en el partido 24%
+2026-12-19,09:00,Fútbol,League One,Reading vs Leicester,Recibe tarjeta amarilla,1,Caleb Okoli,Leicester,0.143,,7.01,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Reading vs Leicester,Recibe tarjeta amarilla,2,Warren O'Hora,Leicester,0.138,,7.23,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Reading vs Leicester,Recibe tarjeta amarilla,3,Paudie O'Conner,Reading,0.136,,7.35,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Rochdale vs Bristol Rvs,Primer gol,1,Fabrizio Cavegn,Bristol Rvs,0.119,0.118,8.43,titular 71%; anota en el partido 30%
+2026-12-19,09:00,Fútbol,League Two,Rochdale vs Bristol Rvs,Primer gol,2,Dajaune Brown,Rochdale,0.116,0.116,8.62,titular 86%; anota en el partido 29%
+2026-12-19,09:00,Fútbol,League Two,Rochdale vs Bristol Rvs,Primer gol,3,Shaqai Forde,Bristol Rvs,0.061,0.061,16.51,titular 86%; anota en el partido 16%
+2026-12-19,09:00,Fútbol,League Two,Rochdale vs Bristol Rvs,Recibe tarjeta amarilla,1,Glenn Middleton,Rochdale,0.123,,8.15,jugó 5 de los últimos 5 de liga; sin historial de Bristol Rvs
+2026-12-19,09:00,Fútbol,League Two,Rochdale vs Bristol Rvs,Recibe tarjeta amarilla,2,Jamie Allen,Rochdale,0.122,,8.21,jugó 5 de los últimos 5 de liga; sin historial de Bristol Rvs
+2026-12-19,09:00,Fútbol,League Two,Rochdale vs Bristol Rvs,Recibe tarjeta amarilla,3,Harvey Gilmour,Rochdale,0.118,,8.45,jugó 3 de los últimos 5 de liga; sin historial de Bristol Rvs
+2026-12-19,09:00,Fútbol,Championship,Southampton vs Blackburn,Primer gol,1,Cyle Larin,Southampton,0.171,0.17,5.86,titular 71%; anota en el partido 42%
+2026-12-19,09:00,Fútbol,Championship,Southampton vs Blackburn,Primer gol,2,Lewis Dobbin,Southampton,0.103,0.102,9.75,titular 71%; anota en el partido 28%
+2026-12-19,09:00,Fútbol,Championship,Southampton vs Blackburn,Primer gol,3,Andri Gudjohnsen,Blackburn,0.093,0.092,10.76,titular 86%; anota en el partido 26%
+2026-12-19,09:00,Fútbol,Championship,Southampton vs Blackburn,Recibe tarjeta amarilla,1,Gady Beyuku,Blackburn,0.184,,5.43,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Southampton vs Blackburn,Recibe tarjeta amarilla,2,Kristi Montgomery,Blackburn,0.167,,6.0,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Southampton vs Blackburn,Recibe tarjeta amarilla,3,Todd Cantwell,Blackburn,0.166,,6.01,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Stockport vs Milton Keynes Dons,Primer gol,1,Kyle Wootton,Stockport,0.137,0.138,7.31,titular 86%; anota en el partido 35%
+2026-12-19,09:00,Fútbol,League One,Stockport vs Milton Keynes Dons,Primer gol,2,Aaron Collins,Milton Keynes Dons,0.121,0.121,8.25,titular 86%; anota en el partido 32%
+2026-12-19,09:00,Fútbol,League One,Stockport vs Milton Keynes Dons,Primer gol,3,Jack Diamond,Stockport,0.083,0.083,12.04,titular 86%; anota en el partido 23%
+2026-12-19,09:00,Fútbol,League One,Stockport vs Milton Keynes Dons,Recibe tarjeta amarilla,1,Alex Gilbey,Milton Keynes Dons,0.161,,6.23,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Stockport vs Milton Keynes Dons,Recibe tarjeta amarilla,2,Jack Sanders,Milton Keynes Dons,0.151,,6.6,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Stockport vs Milton Keynes Dons,Recibe tarjeta amarilla,3,Aaron Collins,Milton Keynes Dons,0.144,,6.95,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Swindon vs Tranmere,Primer gol,1,Aaron Drinan,Swindon,0.186,0.185,5.37,titular 86%; anota en el partido 44%
+2026-12-19,09:00,Fútbol,League Two,Swindon vs Tranmere,Primer gol,2,Dylan Jones,Tranmere,0.089,0.09,11.18,titular 86%; anota en el partido 24%
+2026-12-19,09:00,Fútbol,League Two,Swindon vs Tranmere,Primer gol,3,Tom Ince,Tranmere,0.073,0.073,13.68,titular 86%; anota en el partido 20%
+2026-12-19,09:00,Fútbol,League Two,Swindon vs Tranmere,Recibe tarjeta amarilla,1,Will Vaulks,Tranmere,0.134,,7.46,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Swindon vs Tranmere,Recibe tarjeta amarilla,2,Dan Butler,Swindon,0.13,,7.7,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Swindon vs Tranmere,Recibe tarjeta amarilla,3,Jacob Slater,Tranmere,0.127,,7.85,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Superliga de Grecia,Volos NFC vs Levadeiakos,Primer gol,1,Moses Cobnan,Levadeiakos,0.14,0.139,7.15,titular 71%; anota en el partido 31%
+2026-12-19,09:00,Fútbol,Superliga de Grecia,Volos NFC vs Levadeiakos,Primer gol,2,Jan Hurtado,Volos NFC,0.107,0.108,9.32,titular 71%; anota en el partido 25%
+2026-12-19,09:00,Fútbol,Superliga de Grecia,Volos NFC vs Levadeiakos,Primer gol,3,Maximiliano Comba,Volos NFC,0.054,0.054,18.54,titular 86%; anota en el partido 13%
+2026-12-19,09:00,Fútbol,Superliga de Grecia,Volos NFC vs Levadeiakos,Recibe tarjeta amarilla,1,Jan Hurtado,Volos NFC,0.181,,5.52,jugó 5 de los últimos 5 de liga; sin historial de Levadeiakos
+2026-12-19,09:00,Fútbol,Superliga de Grecia,Volos NFC vs Levadeiakos,Recibe tarjeta amarilla,2,Yvan Neyou,Volos NFC,0.18,,5.55,jugó 5 de los últimos 5 de liga; sin historial de Levadeiakos
+2026-12-19,09:00,Fútbol,Superliga de Grecia,Volos NFC vs Levadeiakos,Recibe tarjeta amarilla,3,Georgios Mygas,Volos NFC,0.171,,5.85,jugó 5 de los últimos 5 de liga; sin historial de Levadeiakos
+2026-12-19,09:00,Fútbol,League Two,Walsall vs Shrewsbury,Primer gol,1,Aaron Pressley,Walsall,0.171,0.169,5.86,titular 86%; anota en el partido 41%
+2026-12-19,09:00,Fútbol,League Two,Walsall vs Shrewsbury,Primer gol,2,Andrew Dallas,Walsall,0.107,0.107,9.36,titular 56%; anota en el partido 28%
+2026-12-19,09:00,Fútbol,League Two,Walsall vs Shrewsbury,Primer gol,3,Kian McMahon-Brown,Shrewsbury,0.091,0.092,11.01,titular 86%; anota en el partido 24%
+2026-12-19,09:00,Fútbol,League Two,Walsall vs Shrewsbury,Recibe tarjeta amarilla,1,Luca Hoole,Shrewsbury,0.176,,5.69,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Walsall vs Shrewsbury,Recibe tarjeta amarilla,2,Josh Davison,Shrewsbury,0.176,,5.69,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,Walsall vs Shrewsbury,Recibe tarjeta amarilla,3,George Lloyd,Shrewsbury,0.174,,5.75,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Wigan vs Peterboro,Primer gol,1,Harry Leonard,Peterboro,0.142,0.142,7.05,titular 86%; anota en el partido 36%
+2026-12-19,09:00,Fútbol,League One,Wigan vs Peterboro,Primer gol,2,Scott Hogan,Wigan,0.142,0.142,7.05,titular 71%; anota en el partido 36%
+2026-12-19,09:00,Fútbol,League One,Wigan vs Peterboro,Primer gol,3,Bradley Burrowes,Wigan,0.099,0.098,10.12,titular 86%; anota en el partido 27%
+2026-12-19,09:00,Fútbol,League One,Wigan vs Peterboro,Recibe tarjeta amarilla,1,Josh Feeney,Peterboro,0.155,,6.47,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Wigan vs Peterboro,Recibe tarjeta amarilla,2,Jensen Weir,Wigan,0.145,,6.88,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Wigan vs Peterboro,Recibe tarjeta amarilla,3,James Carragher,Wigan,0.145,,6.91,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,Championship,Wrexham vs QPR,Primer gol,1,Kieffer Moore,Wrexham,0.109,0.108,9.2,titular 86%; anota en el partido 25%
+2026-12-19,09:00,Fútbol,Championship,Wrexham vs QPR,Primer gol,2,Rumarn Burrell,QPR,0.093,0.093,10.73,titular 56%; anota en el partido 22%
+2026-12-19,09:00,Fútbol,Championship,Wrexham vs QPR,Primer gol,3,Richard Kone,QPR,0.091,0.09,11.01,titular 71%; anota en el partido 22%
+2026-12-19,09:00,Fútbol,Championship,Wrexham vs QPR,Recibe tarjeta amarilla,1,Kieffer Moore,Wrexham,0.118,,8.46,jugó 5 de los últimos 5 de liga; sin historial de QPR
+2026-12-19,09:00,Fútbol,Championship,Wrexham vs QPR,Recibe tarjeta amarilla,2,Benjamin Whiteman,Wrexham,0.118,,8.49,jugó 5 de los últimos 5 de liga; sin historial de QPR
+2026-12-19,09:00,Fútbol,Championship,Wrexham vs QPR,Recibe tarjeta amarilla,3,Bailey Cadamarteri,Wrexham,0.116,,8.61,jugó 5 de los últimos 5 de liga; sin historial de QPR
+2026-12-19,09:00,Fútbol,League One,Wycombe vs Doncaster,Primer gol,1,Jayden Wareham,Wycombe,0.194,0.193,5.15,titular 86%; anota en el partido 44%
+2026-12-19,09:00,Fútbol,League One,Wycombe vs Doncaster,Primer gol,2,Malik Mothersille,Wycombe,0.086,0.087,11.57,titular 71%; anota en el partido 23%
+2026-12-19,09:00,Fútbol,League One,Wycombe vs Doncaster,Primer gol,3,Fred Onyedinma,Wycombe,0.084,0.085,11.83,titular 71%; anota en el partido 22%
+2026-12-19,09:00,Fútbol,League One,Wycombe vs Doncaster,Recibe tarjeta amarilla,1,Daniel Harvie,Wycombe,0.151,,6.63,jugó 4 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Wycombe vs Doncaster,Recibe tarjeta amarilla,2,Matty Pearson,Doncaster,0.149,,6.71,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League One,Wycombe vs Doncaster,Recibe tarjeta amarilla,3,Jayden Wareham,Wycombe,0.133,,7.53,jugó 5 de los últimos 5 de liga
+2026-12-19,09:00,Fútbol,League Two,York vs Crawley Town,Primer gol,1,Josh Stones,York,0.175,0.177,5.7,titular 56%; anota en el partido 45%
+2026-12-19,09:00,Fútbol,League Two,York vs Crawley Town,Primer gol,2,Ollie Pearce,York,0.126,0.126,7.93,titular 86%; anota en el partido 35%
+2026-12-19,09:00,Fútbol,League Two,York vs Crawley Town,Primer gol,3,Dylan Morgan,Crawley Town,0.096,0.095,10.37,titular 86%; anota en el partido 28%
+2026-12-19,09:00,Fútbol,League Two,York vs Crawley Town,Recibe tarjeta amarilla,1,Charlie Barker,Crawley Town,0.174,,5.74,jugó 5 de los últimos 5 de liga; sin historial de York
+2026-12-19,09:00,Fútbol,League Two,York vs Crawley Town,Recibe tarjeta amarilla,2,Jonathan Russell,Crawley Town,0.155,,6.45,jugó 4 de los últimos 5 de liga; sin historial de York
+2026-12-19,09:00,Fútbol,League Two,York vs Crawley Town,Recibe tarjeta amarilla,3,Jude Arthurs,Crawley Town,0.145,,6.89,jugó 4 de los últimos 5 de liga; sin historial de York
+2026-12-19,09:15,Fútbol,LaLiga,Valencia vs Espanyol,Primer gol,1,Arnaut Danjuma,Valencia,0.138,0.138,7.26,titular 71%; anota en el partido 31%
+2026-12-19,09:15,Fútbol,LaLiga,Valencia vs Espanyol,Primer gol,2,Umar Sadiq,Valencia,0.109,0.108,9.16,titular 71%; anota en el partido 26%
+2026-12-19,09:15,Fútbol,LaLiga,Valencia vs Espanyol,Primer gol,3,Roberto Fernández,Espanyol,0.107,0.108,9.33,titular 86%; anota en el partido 25%
+2026-12-19,09:15,Fútbol,LaLiga,Valencia vs Espanyol,Recibe tarjeta amarilla,1,Javi Hernandez,Espanyol,0.174,,5.74,jugó 5 de los últimos 5 de liga
+2026-12-19,09:15,Fútbol,LaLiga,Valencia vs Espanyol,Recibe tarjeta amarilla,2,Alejandro Santiago,Espanyol,0.171,,5.85,jugó 5 de los últimos 5 de liga
+2026-12-19,09:15,Fútbol,LaLiga,Valencia vs Espanyol,Recibe tarjeta amarilla,3,Guido Rodríguez,Valencia,0.162,,6.18,jugó 4 de los últimos 5 de liga
+2026-12-19,09:30,Fútbol,Eredivisie,Excelsior vs AZ Alkmaar,Primer gol,1,Mexx Meerdink,AZ Alkmaar,0.138,0.138,7.24,titular 86%; anota en el partido 37%
+2026-12-19,09:30,Fútbol,Eredivisie,Excelsior vs AZ Alkmaar,Primer gol,2,Mario Dominguez,Excelsior,0.089,0.09,11.23,titular 56%; anota en el partido 26%
+2026-12-19,09:30,Fútbol,Eredivisie,Excelsior vs AZ Alkmaar,Primer gol,3,Aymen Sliti,Excelsior,0.087,0.087,11.52,titular 86%; anota en el partido 25%
+2026-12-19,09:30,Fútbol,Eredivisie,Excelsior vs AZ Alkmaar,Recibe tarjeta amarilla,1,Peer Koopmeiners,AZ Alkmaar,0.145,,6.88,jugó 5 de los últimos 5 de liga
+2026-12-19,09:30,Fútbol,Eredivisie,Excelsior vs AZ Alkmaar,Recibe tarjeta amarilla,2,Wouter Goes,AZ Alkmaar,0.132,,7.56,jugó 5 de los últimos 5 de liga
+2026-12-19,09:30,Fútbol,Eredivisie,Excelsior vs AZ Alkmaar,Recibe tarjeta amarilla,3,Ayoub Oufkir,AZ Alkmaar,0.129,,7.77,jugó 4 de los últimos 5 de liga
+2026-12-19,09:30,Fútbol,Eerste Divisie,VVV-Venlo vs Jong FC Utrecht,Recibe tarjeta amarilla,1,Dani de Wit,Jong FC Utrecht,0.163,,6.13,jugó 4 de los últimos 5 de liga; sin historial de VVV-Venlo
+2026-12-19,09:30,Fútbol,Eerste Divisie,VVV-Venlo vs Jong FC Utrecht,Recibe tarjeta amarilla,2,Artem Stepanov,Jong FC Utrecht,0.162,,6.16,jugó 5 de los últimos 5 de liga; sin historial de VVV-Venlo
+2026-12-19,09:30,Fútbol,Eerste Divisie,VVV-Venlo vs Jong FC Utrecht,Recibe tarjeta amarilla,3,Nordin Amrabat,Jong FC Utrecht,0.149,,6.71,jugó 5 de los últimos 5 de liga; sin historial de VVV-Venlo
+2026-12-19,10:00,Fútbol,Superliga de Turquía,Galatasaray vs Alanyaspor,Primer gol,1,Alexey Batrakov,Galatasaray,0.104,0.103,9.6,titular 86%; anota en el partido 32%
+2026-12-19,10:00,Fútbol,Superliga de Turquía,Galatasaray vs Alanyaspor,Primer gol,2,Baris Alper Yilmaz,Galatasaray,0.097,0.098,10.32,titular 86%; anota en el partido 30%
+2026-12-19,10:00,Fútbol,Superliga de Turquía,Galatasaray vs Alanyaspor,Primer gol,3,Yunus Akgün,Galatasaray,0.067,0.066,15.04,titular 86%; anota en el partido 22%
+2026-12-19,10:00,Fútbol,Superliga de Turquía,Galatasaray vs Alanyaspor,Recibe tarjeta amarilla,1,Maestro,Alanyaspor,0.17,,5.89,jugó 5 de los últimos 5 de liga
+2026-12-19,10:00,Fútbol,Superliga de Turquía,Galatasaray vs Alanyaspor,Recibe tarjeta amarilla,2,Fidan Aliti,Alanyaspor,0.166,,6.04,jugó 5 de los últimos 5 de liga
+2026-12-19,10:00,Fútbol,Superliga de Turquía,Galatasaray vs Alanyaspor,Recibe tarjeta amarilla,3,Nuno Lima,Alanyaspor,0.15,,6.67,jugó 4 de los últimos 5 de liga
+2026-12-19,11:00,Fútbol,Serie A,AC Milan vs Como,Primer gol,1,Tasos Douvikas,Como,0.125,0.125,8.01,titular 86%; anota en el partido 31%
+2026-12-19,11:00,Fútbol,Serie A,AC Milan vs Como,Primer gol,2,Alphadjo Cissè,AC Milan,0.105,0.105,9.53,titular 56%; anota en el partido 27%
+2026-12-19,11:00,Fútbol,Serie A,AC Milan vs Como,Primer gol,3,Nico Paz,Como,0.096,0.095,10.46,titular 86%; anota en el partido 25%
+2026-12-19,11:00,Fútbol,Serie A,AC Milan vs Como,Recibe tarjeta amarilla,1,Gonçalo Ramos,AC Milan,0.161,,6.23,jugó 5 de los últimos 5 de liga
+2026-12-19,11:00,Fútbol,Serie A,AC Milan vs Como,Recibe tarjeta amarilla,2,Koni De Winter,AC Milan,0.145,,6.88,jugó 5 de los últimos 5 de liga
+2026-12-19,11:00,Fútbol,Serie A,AC Milan vs Como,Recibe tarjeta amarilla,3,Álex Valle,Como,0.128,,7.8,jugó 5 de los últimos 5 de liga
+2026-12-19,11:15,Fútbol,Primera División de Bélgica,Cercle Brugge vs Waregem,Primer gol,1,Steve Ngoura,Cercle Brugge,0.142,0.142,7.03,titular 86%; anota en el partido 35%
+2026-12-19,11:15,Fútbol,Primera División de Bélgica,Cercle Brugge vs Waregem,Primer gol,2,Tobias Hedl,Waregem,0.12,0.119,8.33,titular 71%; anota en el partido 30%
+2026-12-19,11:15,Fútbol,Primera División de Bélgica,Cercle Brugge vs Waregem,Primer gol,3,Babatunde Akinsola,Cercle Brugge,0.066,0.067,15.08,titular 86%; anota en el partido 18%
+2026-12-19,11:15,Fútbol,Primera División de Bélgica,Cercle Brugge vs Waregem,Recibe tarjeta amarilla,1,Anosike Ementa,Waregem,0.169,,5.92,jugó 5 de los últimos 5 de liga
+2026-12-19,11:15,Fútbol,Primera División de Bélgica,Cercle Brugge vs Waregem,Recibe tarjeta amarilla,2,Enrique Lofolomo,Waregem,0.169,,5.92,jugó 5 de los últimos 5 de liga
+2026-12-19,11:15,Fútbol,Primera División de Bélgica,Cercle Brugge vs Waregem,Recibe tarjeta amarilla,3,Hannes Van Der Bruggen,Cercle Brugge,0.155,,6.46,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Superliga de Grecia,Asteras Tripolis vs PAOK,Primer gol,1,Cherif Ndiaye,PAOK,0.152,0.153,6.58,titular 86%; anota en el partido 36%
+2026-12-19,11:30,Fútbol,Superliga de Grecia,Asteras Tripolis vs PAOK,Primer gol,2,Simon Banza,PAOK,0.123,0.122,8.15,titular 71%; anota en el partido 30%
+2026-12-19,11:30,Fútbol,Superliga de Grecia,Asteras Tripolis vs PAOK,Primer gol,3,Andrija Zivkovic,PAOK,0.119,0.119,8.38,titular 86%; anota en el partido 29%
+2026-12-19,11:30,Fútbol,Superliga de Grecia,Asteras Tripolis vs PAOK,Recibe tarjeta amarilla,1,Christos Zafeiris,PAOK,0.166,,6.01,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Superliga de Grecia,Asteras Tripolis vs PAOK,Recibe tarjeta amarilla,2,Dimitris Giannoulis,PAOK,0.164,,6.11,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Superliga de Grecia,Asteras Tripolis vs PAOK,Recibe tarjeta amarilla,3,Franco Orozco,Asteras Tripolis,0.164,,6.11,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Segunda División,Burgos vs Girona,Primer gol,1,Viktor Tsygankov,Girona,0.054,0.054,18.52,titular 68%; anota en el partido 14%
+2026-12-19,11:30,Fútbol,Segunda División,Burgos vs Girona,Primer gol,2,Azzedine Ounahi,Girona,0.049,0.049,20.35,titular 68%; anota en el partido 13%
+2026-12-19,11:30,Fútbol,Segunda División,Burgos vs Girona,Primer gol,3,Joel Roca,Girona,0.049,0.049,20.4,titular 57%; anota en el partido 12%
+2026-12-19,11:30,Fútbol,Premier League,Liverpool vs Tottenham,Primer gol,1,Alexander Isak,Liverpool,0.157,0.158,6.36,titular 86%; anota en el partido 39%
+2026-12-19,11:30,Fútbol,Premier League,Liverpool vs Tottenham,Primer gol,2,Víctor Muñoz,Liverpool,0.089,0.088,11.19,titular 56%; anota en el partido 24%
+2026-12-19,11:30,Fútbol,Premier League,Liverpool vs Tottenham,Primer gol,3,Florian Wirtz,Liverpool,0.086,0.087,11.58,titular 86%; anota en el partido 24%
+2026-12-19,11:30,Fútbol,Premier League,Liverpool vs Tottenham,Recibe tarjeta amarilla,1,Milos Kerkez,Liverpool,0.15,,6.66,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Premier League,Liverpool vs Tottenham,Recibe tarjeta amarilla,2,Archie Gray,Tottenham,0.143,,7.0,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Premier League,Liverpool vs Tottenham,Recibe tarjeta amarilla,3,Alexis Mac Allister,Liverpool,0.138,,7.24,jugó 4 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,LaLiga,Osasuna vs Villarreal,Primer gol,1,Ante Budimir,Osasuna,0.172,0.171,5.82,titular 86%; anota en el partido 40%
+2026-12-19,11:30,Fútbol,LaLiga,Osasuna vs Villarreal,Primer gol,2,Georges Mikautadze,Villarreal,0.136,0.136,7.37,titular 71%; anota en el partido 34%
+2026-12-19,11:30,Fútbol,LaLiga,Osasuna vs Villarreal,Primer gol,3,Alberto Moleiro,Villarreal,0.061,0.062,16.35,titular 71%; anota en el partido 17%
+2026-12-19,11:30,Fútbol,LaLiga,Osasuna vs Villarreal,Recibe tarjeta amarilla,1,Jon Moncayola,Osasuna,0.164,,6.09,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,LaLiga,Osasuna vs Villarreal,Recibe tarjeta amarilla,2,Santiago Mouriño,Villarreal,0.16,,6.26,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,LaLiga,Osasuna vs Villarreal,Recibe tarjeta amarilla,3,Pape Gueye,Villarreal,0.153,,6.54,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Bundesliga,RB Leipzig vs Borussia Dortmund,Primer gol,1,Serhou Guirassy,Borussia Dortmund,0.138,0.138,7.23,titular 71%; anota en el partido 41%
+2026-12-19,11:30,Fútbol,Bundesliga,RB Leipzig vs Borussia Dortmund,Primer gol,2,Antonio Nusa,RB Leipzig,0.088,0.088,11.31,titular 71%; anota en el partido 28%
+2026-12-19,11:30,Fútbol,Bundesliga,RB Leipzig vs Borussia Dortmund,Primer gol,3,Rômulo,RB Leipzig,0.086,0.085,11.67,titular 86%; anota en el partido 28%
+2026-12-19,11:30,Fútbol,Bundesliga,RB Leipzig vs Borussia Dortmund,Recibe tarjeta amarilla,1,Felix Nmecha,Borussia Dortmund,0.166,,6.03,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Bundesliga,RB Leipzig vs Borussia Dortmund,Recibe tarjeta amarilla,2,Neil El Aynaoui,RB Leipzig,0.144,,6.96,jugó 5 de los últimos 5 de liga
+2026-12-19,11:30,Fútbol,Bundesliga,RB Leipzig vs Borussia Dortmund,Recibe tarjeta amarilla,3,Brajan Gruda,RB Leipzig,0.136,,7.36,jugó 5 de los últimos 5 de liga
+2026-12-19,11:45,Fútbol,Eredivisie,For Sittard vs Sparta Rotterdam,Primer gol,1,Anthony Descotte,For Sittard,0.145,0.146,6.88,titular 86%; anota en el partido 37%
+2026-12-19,11:45,Fútbol,Eredivisie,For Sittard vs Sparta Rotterdam,Primer gol,2,Milan Zonneveld,Sparta Rotterdam,0.119,0.121,8.39,titular 68%; anota en el partido 32%
+2026-12-19,11:45,Fútbol,Eredivisie,For Sittard vs Sparta Rotterdam,Primer gol,3,Mohamed Ihattaren,For Sittard,0.106,0.105,9.4,titular 71%; anota en el partido 29%
+2026-12-19,11:45,Fútbol,Eredivisie,For Sittard vs Sparta Rotterdam,Recibe tarjeta amarilla,1,Lushendry Martes,Sparta Rotterdam,0.141,,7.1,jugó 4 de los últimos 5 de liga; sin historial de For Sittard
+2026-12-19,11:45,Fútbol,Eredivisie,For Sittard vs Sparta Rotterdam,Recibe tarjeta amarilla,2,Bas Kuipers,Sparta Rotterdam,0.136,,7.34,jugó 5 de los últimos 5 de liga; sin historial de For Sittard
+2026-12-19,11:45,Fútbol,Eredivisie,For Sittard vs Sparta Rotterdam,Recibe tarjeta amarilla,3,Cedric Hatenboer,Sparta Rotterdam,0.132,,7.59,jugó 5 de los últimos 5 de liga; sin historial de For Sittard
+2026-12-19,12:00,Fútbol,Primeira Liga,Alverca vs Gil Vicente,Primer gol,1,Dawda Camara,Alverca,0.141,0.14,7.08,titular 86%; anota en el partido 32%
+2026-12-19,12:00,Fútbol,Primeira Liga,Alverca vs Gil Vicente,Primer gol,2,Murilo,Gil Vicente,0.116,0.118,8.6,titular 86%; anota en el partido 27%
+2026-12-19,12:00,Fútbol,Primeira Liga,Alverca vs Gil Vicente,Primer gol,3,Lucas Figueiredo,Alverca,0.092,0.092,10.86,titular 86%; anota en el partido 22%
+2026-12-19,12:00,Fútbol,Primeira Liga,Alverca vs Gil Vicente,Recibe tarjeta amarilla,1,Ricardo Esgaio,Gil Vicente,0.163,,6.15,jugó 5 de los últimos 5 de liga
+2026-12-19,12:00,Fútbol,Primeira Liga,Alverca vs Gil Vicente,Recibe tarjeta amarilla,2,Chiquinho,Alverca,0.158,,6.32,jugó 4 de los últimos 5 de liga
+2026-12-19,12:00,Fútbol,Primeira Liga,Alverca vs Gil Vicente,Recibe tarjeta amarilla,3,Davy Gui,Alverca,0.158,,6.32,jugó 5 de los últimos 5 de liga
+2026-12-19,13:00,Fútbol,Eerste Divisie,Almere City vs Vitesse,Primer gol,1,Charles-Andreas Brym,Almere City,0.115,0.115,8.68,titular 68%; anota en el partido 33%
+2026-12-19,13:00,Fútbol,Eerste Divisie,Almere City vs Vitesse,Primer gol,2,Kornelius Hansen,Almere City,0.099,0.099,10.1,titular 44%; anota en el partido 30%
+2026-12-19,13:00,Fútbol,Eerste Divisie,Almere City vs Vitesse,Primer gol,3,Ali Jasim,Almere City,0.098,0.099,10.17,titular 44%; anota en el partido 29%
+2026-12-19,13:30,Fútbol,2. Bundesliga,Bochum vs Magdeburg,Primer gol,1,Georgios Masouras,Bochum,0.111,0.111,9.03,titular 57%; anota en el partido 30%
+2026-12-19,13:30,Fútbol,2. Bundesliga,Bochum vs Magdeburg,Primer gol,2,Myron Boadu,Bochum,0.105,0.105,9.56,titular 44%; anota en el partido 28%
+2026-12-19,13:30,Fútbol,2. Bundesliga,Bochum vs Magdeburg,Primer gol,3,Matús Bero,Bochum,0.044,0.044,22.75,titular 68%; anota en el partido 13%
+2026-12-19,13:30,Fútbol,2. Bundesliga,Bochum vs Magdeburg,Recibe tarjeta amarilla,1,Philipp Hofmann,Bochum,0.173,,5.78,jugó 5 de los últimos 5 de liga
+2026-12-19,13:30,Fútbol,2. Bundesliga,Bochum vs Magdeburg,Recibe tarjeta amarilla,2,Tom Meyer,Bochum,0.173,,5.79,jugó 4 de los últimos 5 de liga
+2026-12-19,13:30,Fútbol,2. Bundesliga,Bochum vs Magdeburg,Recibe tarjeta amarilla,3,Sean Klaiber,Bochum,0.16,,6.26,jugó 5 de los últimos 5 de liga
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Charleroi vs Genk,Primer gol,1,Rafiu Durosinmi,Genk,0.12,0.12,8.33,titular 86%; anota en el partido 31%
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Charleroi vs Genk,Primer gol,2,Aurelien Scheidler,Charleroi,0.114,0.115,8.74,titular 86%; anota en el partido 30%
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Charleroi vs Genk,Primer gol,3,Daan Heymans,Genk,0.091,0.091,10.94,titular 71%; anota en el partido 24%
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Charleroi vs Genk,Recibe tarjeta amarilla,1,Aiham Ousou,Charleroi,0.164,,6.1,jugó 4 de los últimos 5 de liga; sin historial de Genk
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Charleroi vs Genk,Recibe tarjeta amarilla,2,Aurelien Scheidler,Charleroi,0.124,,8.06,jugó 5 de los últimos 5 de liga; sin historial de Genk
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Charleroi vs Genk,Recibe tarjeta amarilla,3,Amine Boukamir,Charleroi,0.121,,8.26,jugó 4 de los últimos 5 de liga; sin historial de Genk
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Lommel SK vs RAAL La Louviere,Primer gol,1,Don-Angelo Konadu,Lommel SK,0.16,0.16,6.24,titular 86%; anota en el partido 38%
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Lommel SK vs RAAL La Louviere,Primer gol,2,Mustapha Ubandoma,RAAL La Louviere,0.123,0.122,8.11,titular 86%; anota en el partido 30%
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Lommel SK vs RAAL La Louviere,Primer gol,3,Tom Reyners,Lommel SK,0.092,0.093,10.82,titular 56%; anota en el partido 24%
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Lommel SK vs RAAL La Louviere,Recibe tarjeta amarilla,1,Mame Ndiaga Wade,RAAL La Louviere,0.177,,5.64,jugó 5 de los últimos 5 de liga
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Lommel SK vs RAAL La Louviere,Recibe tarjeta amarilla,2,Marius Courcoul,RAAL La Louviere,0.151,,6.64,jugó 5 de los últimos 5 de liga
+2026-12-19,13:45,Fútbol,Primera División de Bélgica,Lommel SK vs RAAL La Louviere,Recibe tarjeta amarilla,3,Jason Van Duiven,Lommel SK,0.142,,7.06,jugó 5 de los últimos 5 de liga
+2026-12-19,13:45,Fútbol,Serie A,Roma vs Juventus,Primer gol,1,Donyell Malen,Roma,0.165,0.166,6.04,titular 71%; anota en el partido 40%
+2026-12-19,13:45,Fútbol,Serie A,Roma vs Juventus,Primer gol,2,Kerim Alajbegovic,Juventus,0.093,0.094,10.76,titular 56%; anota en el partido 25%
+2026-12-19,13:45,Fútbol,Serie A,Roma vs Juventus,Primer gol,3,Nick Woltemade,Juventus,0.089,0.089,11.2,titular 71%; anota en el partido 24%
+2026-12-19,13:45,Fútbol,Serie A,Roma vs Juventus,Recibe tarjeta amarilla,1,Kerim Alajbegovic,Juventus,0.124,,8.06,jugó 5 de los últimos 5 de liga; sin historial de Roma
+2026-12-19,13:45,Fútbol,Serie A,Roma vs Juventus,Recibe tarjeta amarilla,2,Zeki Çelik,Juventus,0.119,,8.42,jugó 5 de los últimos 5 de liga; sin historial de Roma
+2026-12-19,13:45,Fútbol,Serie A,Roma vs Juventus,Recibe tarjeta amarilla,3,Bremer,Juventus,0.114,,8.78,jugó 5 de los últimos 5 de liga; sin historial de Roma
+2026-12-19,14:00,Fútbol,Segunda División,Almeria vs Valladolid,Primer gol,1,Léo Baptistão,Almeria,0.088,0.088,11.35,titular 68%; anota en el partido 24%
+2026-12-19,14:00,Fútbol,Segunda División,Almeria vs Valladolid,Primer gol,2,Juan Latasa,Valladolid,0.08,0.079,12.43,titular 57%; anota en el partido 22%
+2026-12-19,14:00,Fútbol,Segunda División,Almeria vs Valladolid,Primer gol,3,Adri Embarba,Almeria,0.052,0.053,19.14,titular 68%; anota en el partido 15%
+2026-12-19,14:00,Fútbol,LaLiga,Barcelona vs Real Sociedad,Primer gol,1,Raphinha,Barcelona,0.21,0.211,4.75,titular 71%; anota en el partido 61%
+2026-12-19,14:00,Fútbol,LaLiga,Barcelona vs Real Sociedad,Primer gol,2,Fermín López,Barcelona,0.12,0.12,8.34,titular 71%; anota en el partido 42%
+2026-12-19,14:00,Fútbol,LaLiga,Barcelona vs Real Sociedad,Primer gol,3,Anthony Gordon,Barcelona,0.117,0.116,8.56,titular 86%; anota en el partido 41%
+2026-12-19,14:00,Fútbol,LaLiga,Barcelona vs Real Sociedad,Recibe tarjeta amarilla,1,Jon Aramburu,Real Sociedad,0.171,,5.86,jugó 4 de los últimos 5 de liga
+2026-12-19,14:00,Fútbol,LaLiga,Barcelona vs Real Sociedad,Recibe tarjeta amarilla,2,Jon Martín,Real Sociedad,0.139,,7.18,jugó 4 de los últimos 5 de liga
+2026-12-19,14:00,Fútbol,LaLiga,Barcelona vs Real Sociedad,Recibe tarjeta amarilla,3,João Cancelo,Barcelona,0.133,,7.5,jugó 5 de los últimos 5 de liga
+2026-12-19,14:00,Fútbol,Eredivisie,Utrecht vs Heerenveen,Primer gol,1,Artem Stepanov,Utrecht,0.106,0.106,9.39,titular 56%; anota en el partido 31%
+2026-12-19,14:00,Fútbol,Eredivisie,Utrecht vs Heerenveen,Primer gol,2,Dylan Vente,Heerenveen,0.105,0.104,9.55,titular 86%; anota en el partido 30%
+2026-12-19,14:00,Fútbol,Eredivisie,Utrecht vs Heerenveen,Primer gol,3,Jacob Trenskow,Heerenveen,0.092,0.092,10.84,titular 86%; anota en el partido 27%
+2026-12-19,14:00,Fútbol,Eredivisie,Utrecht vs Heerenveen,Recibe tarjeta amarilla,1,Dani de Wit,Utrecht,0.145,,6.91,jugó 4 de los últimos 5 de liga
+2026-12-19,14:00,Fútbol,Eredivisie,Utrecht vs Heerenveen,Recibe tarjeta amarilla,2,Vasilios Zagaritis,Heerenveen,0.145,,6.91,jugó 5 de los últimos 5 de liga
+2026-12-19,14:00,Fútbol,Eredivisie,Utrecht vs Heerenveen,Recibe tarjeta amarilla,3,Marcus Linday,Heerenveen,0.145,,6.92,jugó 5 de los últimos 5 de liga
+2026-12-19,14:30,Fútbol,Primeira Liga,Arouca vs Casa Pia,Primer gol,1,Alfonso Trezza,Arouca,0.07,0.069,14.38,titular 86%; anota en el partido 18%
+2026-12-19,14:30,Fútbol,Primeira Liga,Arouca vs Casa Pia,Primer gol,2,Silvi Clua,Casa Pia,0.048,0.048,20.93,titular 71%; anota en el partido 13%
+2026-12-19,14:30,Fútbol,Primeira Liga,Arouca vs Casa Pia,Primer gol,3,Näis Djouahra,Arouca,0.045,0.045,22.2,titular 86%; anota en el partido 12%
+2026-12-19,14:30,Fútbol,Primeira Liga,Arouca vs Casa Pia,Recibe tarjeta amarilla,1,Pedro Rosas,Casa Pia,0.173,,5.77,jugó 5 de los últimos 5 de liga
+2026-12-19,14:30,Fútbol,Primeira Liga,Arouca vs Casa Pia,Recibe tarjeta amarilla,2,David Sousa,Casa Pia,0.17,,5.89,jugó 4 de los últimos 5 de liga
+2026-12-19,14:30,Fútbol,Primeira Liga,Arouca vs Casa Pia,Recibe tarjeta amarilla,3,Espen Van Ee,Arouca,0.161,,6.23,jugó 5 de los últimos 5 de liga
+2026-12-20,04:30,Fútbol,Superliga de Turquía,Genclerbirligi vs Corum,Primer gol,1,Jesús Ramírez,Corum,0.159,0.158,6.31,titular 68%; anota en el partido 37%
+2026-12-20,04:30,Fútbol,Superliga de Turquía,Genclerbirligi vs Corum,Primer gol,2,Alexandros Kyziridis,Corum,0.08,0.08,12.54,titular 68%; anota en el partido 21%
+2026-12-20,04:30,Fútbol,Superliga de Turquía,Genclerbirligi vs Corum,Primer gol,3,Franco Tongya,Genclerbirligi,0.071,0.072,14.1,titular 71%; anota en el partido 19%
+2026-12-20,04:30,Fútbol,Superliga de Turquía,Genclerbirligi vs Corum,Recibe tarjeta amarilla,1,Ylber Ramadani,Corum,0.161,,6.22,jugó 5 de los últimos 5 de liga
+2026-12-20,04:30,Fútbol,Superliga de Turquía,Genclerbirligi vs Corum,Recibe tarjeta amarilla,2,Çaglar Söyüncü,Corum,0.156,,6.43,jugó 5 de los últimos 5 de liga
+2026-12-20,04:30,Fútbol,Superliga de Turquía,Genclerbirligi vs Corum,Recibe tarjeta amarilla,3,Cheikh Niasse,Genclerbirligi,0.153,,6.55,jugó 5 de los últimos 5 de liga
+2026-12-20,05:15,Fútbol,Eredivisie,Nijmegen vs Den Haag,Primer gol,1,Bryan Linssen,Nijmegen,0.13,0.13,7.69,titular 86%; anota en el partido 38%
+2026-12-20,05:15,Fútbol,Eredivisie,Nijmegen vs Den Haag,Primer gol,2,Clement Bischoff,Nijmegen,0.093,0.093,10.76,titular 71%; anota en el partido 29%
+2026-12-20,05:15,Fútbol,Eredivisie,Nijmegen vs Den Haag,Primer gol,3,Dusan Tadic,Nijmegen,0.072,0.071,13.95,titular 86%; anota en el partido 23%
+2026-12-20,05:15,Fútbol,Eredivisie,Nijmegen vs Den Haag,Recibe tarjeta amarilla,1,Pascal Mulder,Den Haag,0.184,,5.45,jugó 5 de los últimos 5 de liga
+2026-12-20,05:15,Fútbol,Eredivisie,Nijmegen vs Den Haag,Recibe tarjeta amarilla,2,Yannick Eduardo,Den Haag,0.156,,6.41,jugó 4 de los últimos 5 de liga
+2026-12-20,05:15,Fútbol,Eredivisie,Nijmegen vs Den Haag,Recibe tarjeta amarilla,3,Ahmetcan Kaplan,Nijmegen,0.152,,6.57,jugó 5 de los últimos 5 de liga
+2026-12-20,05:30,Fútbol,Serie A,Fiorentina vs Bologna,Primer gol,1,Mateo Pellegrino,Fiorentina,0.121,0.12,8.25,titular 86%; anota en el partido 29%
+2026-12-20,05:30,Fútbol,Serie A,Fiorentina vs Bologna,Primer gol,2,Federico Bernardeschi,Bologna,0.096,0.096,10.39,titular 71%; anota en el partido 24%
+2026-12-20,05:30,Fútbol,Serie A,Fiorentina vs Bologna,Primer gol,3,Jens Odgaard,Bologna,0.066,0.065,15.13,titular 86%; anota en el partido 17%
+2026-12-20,05:30,Fútbol,Serie A,Fiorentina vs Bologna,Recibe tarjeta amarilla,1,Tommaso Pobega,Bologna,0.188,,5.31,jugó 5 de los últimos 5 de liga
+2026-12-20,05:30,Fútbol,Serie A,Fiorentina vs Bologna,Recibe tarjeta amarilla,2,Jens Odgaard,Bologna,0.176,,5.67,jugó 5 de los últimos 5 de liga
+2026-12-20,05:30,Fútbol,Serie A,Fiorentina vs Bologna,Recibe tarjeta amarilla,3,Radu Dragusin,Fiorentina,0.154,,6.51,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Darmstadt vs Greuther Furth,Primer gol,1,Oscar Wilhelmsson,Darmstadt,0.144,0.145,6.93,titular 68%; anota en el partido 35%
+2026-12-20,06:30,Fútbol,2. Bundesliga,Darmstadt vs Greuther Furth,Primer gol,2,Tim Skarke,Darmstadt,0.085,0.085,11.75,titular 68%; anota en el partido 22%
+2026-12-20,06:30,Fútbol,2. Bundesliga,Darmstadt vs Greuther Furth,Primer gol,3,Julian Justvan,Darmstadt,0.064,0.065,15.57,titular 44%; anota en el partido 17%
+2026-12-20,06:30,Fútbol,2. Bundesliga,Darmstadt vs Greuther Furth,Recibe tarjeta amarilla,1,Milan Smit,Darmstadt,0.164,,6.1,jugó 4 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Darmstadt vs Greuther Furth,Recibe tarjeta amarilla,2,Kai Klefisch,Darmstadt,0.15,,6.65,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Darmstadt vs Greuther Furth,Recibe tarjeta amarilla,3,Aleksandar Vukotic,Darmstadt,0.148,,6.75,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Hannover vs Kaiserslautern,Recibe tarjeta amarilla,1,Franz Roggow,Hannover,0.166,,6.04,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Hannover vs Kaiserslautern,Recibe tarjeta amarilla,2,Jean Hugonet,Hannover,0.155,,6.45,jugó 4 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Hannover vs Kaiserslautern,Recibe tarjeta amarilla,3,Thierry Fidjeu-Tazemeta,Kaiserslautern,0.155,,6.45,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Heidenheim vs Braunschweig,Primer gol,1,Budu Zivzivadze,Heidenheim,0.119,0.118,8.38,titular 57%; anota en el partido 34%
+2026-12-20,06:30,Fútbol,2. Bundesliga,Heidenheim vs Braunschweig,Primer gol,2,Arijon Ibrahimovic,Heidenheim,0.073,0.073,13.68,titular 44%; anota en el partido 23%
+2026-12-20,06:30,Fútbol,2. Bundesliga,Heidenheim vs Braunschweig,Primer gol,3,Eren Dinkci,Heidenheim,0.064,0.064,15.7,titular 68%; anota en el partido 20%
+2026-12-20,06:30,Fútbol,2. Bundesliga,Heidenheim vs Braunschweig,Recibe tarjeta amarilla,1,Florian Flick,Braunschweig,0.171,,5.85,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Heidenheim vs Braunschweig,Recibe tarjeta amarilla,2,Max Marie,Braunschweig,0.149,,6.71,jugó 4 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,2. Bundesliga,Heidenheim vs Braunschweig,Recibe tarjeta amarilla,3,Jan Urbich,Braunschweig,0.131,,7.62,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,Primera División de Bélgica,Standard vs Anderlecht,Primer gol,1,Mihajlo Cvetkovic,Anderlecht,0.114,0.113,8.74,titular 86%; anota en el partido 30%
+2026-12-20,06:30,Fútbol,Primera División de Bélgica,Standard vs Anderlecht,Primer gol,2,Salieu Drammeh,Standard,0.089,0.09,11.26,titular 86%; anota en el partido 24%
+2026-12-20,06:30,Fútbol,Primera División de Bélgica,Standard vs Anderlecht,Primer gol,3,Thelo Aasgaard,Anderlecht,0.067,0.067,15.03,titular 71%; anota en el partido 19%
+2026-12-20,06:30,Fútbol,Primera División de Bélgica,Standard vs Anderlecht,Recibe tarjeta amarilla,1,Giulian Biancone,Anderlecht,0.173,,5.77,jugó 4 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,Primera División de Bélgica,Standard vs Anderlecht,Recibe tarjeta amarilla,2,Jayden Onia-Seke,Anderlecht,0.161,,6.22,jugó 5 de los últimos 5 de liga
+2026-12-20,06:30,Fútbol,Primera División de Bélgica,Standard vs Anderlecht,Recibe tarjeta amarilla,3,Mario Stroeykens,Anderlecht,0.157,,6.36,jugó 5 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,Segunda División,Albacete vs Mallorca,Primer gol,1,Vedat Muriqi,Mallorca,0.141,0.142,7.07,titular 68%; anota en el partido 32%
+2026-12-20,07:00,Fútbol,Segunda División,Albacete vs Mallorca,Primer gol,2,Samú Costa,Mallorca,0.061,0.062,16.38,titular 68%; anota en el partido 15%
+2026-12-20,07:00,Fútbol,Segunda División,Albacete vs Mallorca,Primer gol,3,Pablo Torre,Mallorca,0.049,0.049,20.38,titular 68%; anota en el partido 12%
+2026-12-20,07:00,Fútbol,League Two,Colchester vs Fleetwood Town,Primer gol,1,Ronan Coughlan,Fleetwood Town,0.101,0.101,9.88,titular 71%; anota en el partido 23%
+2026-12-20,07:00,Fútbol,League Two,Colchester vs Fleetwood Town,Primer gol,2,Jack Payne,Colchester,0.09,0.089,11.1,titular 71%; anota en el partido 21%
+2026-12-20,07:00,Fútbol,League Two,Colchester vs Fleetwood Town,Primer gol,3,Harry Anderson,Colchester,0.077,0.077,12.92,titular 71%; anota en el partido 18%
+2026-12-20,07:00,Fútbol,League Two,Colchester vs Fleetwood Town,Recibe tarjeta amarilla,1,Rhys Bennett,Fleetwood Town,0.177,,5.64,jugó 5 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,League Two,Colchester vs Fleetwood Town,Recibe tarjeta amarilla,2,Ched Evans,Fleetwood Town,0.176,,5.69,jugó 4 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,League Two,Colchester vs Fleetwood Town,Recibe tarjeta amarilla,3,Lewis Mccann,Fleetwood Town,0.156,,6.42,jugó 4 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,LaLiga,Rayo Vallecano vs Málaga,Primer gol,1,Sergio Camello,Rayo Vallecano,0.177,0.176,5.65,titular 86%; anota en el partido 42%
+2026-12-20,07:00,Fútbol,LaLiga,Rayo Vallecano vs Málaga,Primer gol,2,Jorge de Frutos,Rayo Vallecano,0.129,0.129,7.77,titular 86%; anota en el partido 33%
+2026-12-20,07:00,Fútbol,LaLiga,Rayo Vallecano vs Málaga,Primer gol,3,Adrián Niño,Málaga,0.105,0.105,9.54,titular 86%; anota en el partido 28%
+2026-12-20,07:00,Fútbol,LaLiga,Rayo Vallecano vs Málaga,Recibe tarjeta amarilla,1,Pathé Ciss,Rayo Vallecano,0.166,,6.03,jugó 5 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,LaLiga,Rayo Vallecano vs Málaga,Recibe tarjeta amarilla,2,Sergio Camello,Rayo Vallecano,0.162,,6.19,jugó 4 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,LaLiga,Rayo Vallecano vs Málaga,Recibe tarjeta amarilla,3,Carlos Puga,Málaga,0.153,,6.53,jugó 4 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,Superliga de Turquía,Samsunspor vs Gaziantep,Primer gol,1,Mohamed Bayo,Samsunspor,0.172,0.172,5.82,titular 86%; anota en el partido 40%
+2026-12-20,07:00,Fútbol,Superliga de Turquía,Samsunspor vs Gaziantep,Primer gol,2,Tanguy Coulibaly,Samsunspor,0.089,0.09,11.19,titular 86%; anota en el partido 23%
+2026-12-20,07:00,Fútbol,Superliga de Turquía,Samsunspor vs Gaziantep,Primer gol,3,Antoine Sekongo,Samsunspor,0.075,0.076,13.28,titular 86%; anota en el partido 20%
+2026-12-20,07:00,Fútbol,Superliga de Turquía,Samsunspor vs Gaziantep,Recibe tarjeta amarilla,1,Myenty Abena,Gaziantep,0.177,,5.66,jugó 5 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,Superliga de Turquía,Samsunspor vs Gaziantep,Recibe tarjeta amarilla,2,Elliot Watt,Samsunspor,0.159,,6.29,jugó 5 de los últimos 5 de liga
+2026-12-20,07:00,Fútbol,Superliga de Turquía,Samsunspor vs Gaziantep,Recibe tarjeta amarilla,3,Tanguy Coulibaly,Samsunspor,0.158,,6.32,jugó 5 de los últimos 5 de liga
+2026-12-20,07:30,Fútbol,Eredivisie,Cambuur vs Groningen,Primer gol,1,Brynjólfur Willumsson,Groningen,0.133,0.132,7.53,titular 86%; anota en el partido 38%
+2026-12-20,07:30,Fútbol,Eredivisie,Cambuur vs Groningen,Primer gol,2,Thom Van Bergen,Groningen,0.118,0.118,8.5,titular 86%; anota en el partido 34%
+2026-12-20,07:30,Fútbol,Eredivisie,Cambuur vs Groningen,Primer gol,3,Rafik El Arguioui,Cambuur,0.107,0.107,9.33,titular 86%; anota en el partido 32%
+2026-12-20,07:30,Fútbol,Eredivisie,Cambuur vs Groningen,Recibe tarjeta amarilla,1,Mathieu Maertens,Cambuur,0.16,,6.25,jugó 5 de los últimos 5 de liga
+2026-12-20,07:30,Fútbol,Eredivisie,Cambuur vs Groningen,Recibe tarjeta amarilla,2,Devid Eugene Bouah,Cambuur,0.143,,6.98,jugó 5 de los últimos 5 de liga
+2026-12-20,07:30,Fútbol,Eredivisie,Cambuur vs Groningen,Recibe tarjeta amarilla,3,Wouter Prins,Groningen,0.138,,7.23,jugó 5 de los últimos 5 de liga
+2026-12-20,07:30,Fútbol,Eredivisie,Feyenoord vs Twente,Primer gol,1,Nacho Ferri,Feyenoord,0.104,0.104,9.57,titular 86%; anota en el partido 31%
+2026-12-20,07:30,Fútbol,Eredivisie,Feyenoord vs Twente,Primer gol,2,Anis Hadj Moussa,Feyenoord,0.101,0.101,9.87,titular 71%; anota en el partido 31%
+2026-12-20,07:30,Fútbol,Eredivisie,Feyenoord vs Twente,Primer gol,3,Gjivai Zechiël,Feyenoord,0.065,0.065,15.4,titular 71%; anota en el partido 21%
+2026-12-20,07:30,Fútbol,Eredivisie,Feyenoord vs Twente,Recibe tarjeta amarilla,1,Wout Weghorst,Twente,0.144,,6.95,jugó 5 de los últimos 5 de liga
+2026-12-20,07:30,Fútbol,Eredivisie,Feyenoord vs Twente,Recibe tarjeta amarilla,2,Robin Pröpper,Twente,0.142,,7.02,jugó 5 de los últimos 5 de liga
+2026-12-20,07:30,Fútbol,Eredivisie,Feyenoord vs Twente,Recibe tarjeta amarilla,3,Ramiz Zerrouki,Twente,0.138,,7.26,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Brighton vs Ipswich,Primer gol,1,Charalambos Kostoulas,Brighton,0.141,0.141,7.1,titular 56%; anota en el partido 38%
+2026-12-20,08:00,Fútbol,Premier League,Brighton vs Ipswich,Primer gol,2,Georginio Rutter,Brighton,0.099,0.099,10.1,titular 56%; anota en el partido 28%
+2026-12-20,08:00,Fútbol,Premier League,Brighton vs Ipswich,Primer gol,3,Jack Hinshelwood,Brighton,0.097,0.096,10.31,titular 56%; anota en el partido 28%
+2026-12-20,08:00,Fútbol,Premier League,Brighton vs Ipswich,Recibe tarjeta amarilla,1,Fatawu Issahaku,Ipswich,0.165,,6.04,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Brighton vs Ipswich,Recibe tarjeta amarilla,2,Chema Andrés,Brighton,0.158,,6.32,jugó 4 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Brighton vs Ipswich,Recibe tarjeta amarilla,3,Luka Vuskovic,Brighton,0.143,,7.01,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Nottingham Forest vs Everton,Primer gol,1,Morgan Gibbs-White,Nottingham Forest,0.125,0.125,7.99,titular 86%; anota en el partido 29%
+2026-12-20,08:00,Fútbol,Premier League,Nottingham Forest vs Everton,Primer gol,2,Thierno Barry,Everton,0.109,0.108,9.21,titular 86%; anota en el partido 26%
+2026-12-20,08:00,Fútbol,Premier League,Nottingham Forest vs Everton,Primer gol,3,Liam Delap,Nottingham Forest,0.102,0.102,9.84,titular 86%; anota en el partido 24%
+2026-12-20,08:00,Fútbol,Premier League,Nottingham Forest vs Everton,Recibe tarjeta amarilla,1,Jack Grealish,Everton,0.151,,6.64,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Nottingham Forest vs Everton,Recibe tarjeta amarilla,2,Liam Delap,Nottingham Forest,0.143,,6.99,jugó 4 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Nottingham Forest vs Everton,Recibe tarjeta amarilla,3,Murillo,Nottingham Forest,0.143,,6.99,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Sunderland vs Crystal Palace,Primer gol,1,Jean-Philippe Mateta,Crystal Palace,0.151,0.153,6.61,titular 56%; anota en el partido 35%
+2026-12-20,08:00,Fútbol,Premier League,Sunderland vs Crystal Palace,Primer gol,2,Wilson Isidor,Sunderland,0.123,0.122,8.16,titular 71%; anota en el partido 29%
+2026-12-20,08:00,Fútbol,Premier League,Sunderland vs Crystal Palace,Primer gol,3,Yéremy Pino,Crystal Palace,0.065,0.065,15.33,titular 71%; anota en el partido 17%
+2026-12-20,08:00,Fútbol,Premier League,Sunderland vs Crystal Palace,Recibe tarjeta amarilla,1,Yéremy Pino,Crystal Palace,0.165,,6.05,jugó 4 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Sunderland vs Crystal Palace,Recibe tarjeta amarilla,2,Jefferson Lerma,Crystal Palace,0.153,,6.53,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Premier League,Sunderland vs Crystal Palace,Recibe tarjeta amarilla,3,Trai Hume,Sunderland,0.151,,6.64,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Serie A,Torino vs Cagliari,Primer gol,1,Ché Adams,Torino,0.103,0.103,9.7,titular 86%; anota en el partido 24%
+2026-12-20,08:00,Fútbol,Serie A,Torino vs Cagliari,Primer gol,2,Giovanni Simeone,Torino,0.096,0.095,10.4,titular 86%; anota en el partido 23%
+2026-12-20,08:00,Fútbol,Serie A,Torino vs Cagliari,Primer gol,3,Daniel Maldini,Cagliari,0.076,0.076,13.21,titular 86%; anota en el partido 19%
+2026-12-20,08:00,Fútbol,Serie A,Torino vs Cagliari,Recibe tarjeta amarilla,1,Nicola Grandu,Cagliari,0.143,,7.0,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Serie A,Torino vs Cagliari,Recibe tarjeta amarilla,2,Jacopo Fazzini,Cagliari,0.143,,7.02,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Serie A,Torino vs Cagliari,Recibe tarjeta amarilla,3,Juan Rodríguez,Cagliari,0.141,,7.08,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Serie A,Venezia vs Monza,Primer gol,1,Gustavo Varela,Monza,0.163,0.164,6.12,titular 86%; anota en el partido 38%
+2026-12-20,08:00,Fútbol,Serie A,Venezia vs Monza,Primer gol,2,Akor Adams,Venezia,0.115,0.115,8.72,titular 86%; anota en el partido 29%
+2026-12-20,08:00,Fútbol,Serie A,Venezia vs Monza,Primer gol,3,Jay Robinson,Monza,0.082,0.083,12.18,titular 86%; anota en el partido 21%
+2026-12-20,08:00,Fútbol,Serie A,Venezia vs Monza,Recibe tarjeta amarilla,1,Leonardo Colombo,Monza,0.166,,6.02,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Serie A,Venezia vs Monza,Recibe tarjeta amarilla,2,Enrique Perez,Venezia,0.165,,6.06,jugó 5 de los últimos 5 de liga
+2026-12-20,08:00,Fútbol,Serie A,Venezia vs Monza,Recibe tarjeta amarilla,3,Juan Jesus,Venezia,0.163,,6.12,jugó 5 de los últimos 5 de liga
+2026-12-20,08:30,Fútbol,Bundesliga,Freiburg vs Stuttgart,Primer gol,1,Igor Matanovic,Freiburg,0.139,0.139,7.18,titular 86%; anota en el partido 38%
+2026-12-20,08:30,Fútbol,Bundesliga,Freiburg vs Stuttgart,Primer gol,2,Ermedin Demirovic,Stuttgart,0.106,0.104,9.46,titular 71%; anota en el partido 31%
+2026-12-20,08:30,Fútbol,Bundesliga,Freiburg vs Stuttgart,Primer gol,3,Vincenzo Grifo,Freiburg,0.077,0.079,12.9,titular 56%; anota en el partido 24%
+2026-12-20,08:30,Fútbol,Bundesliga,Freiburg vs Stuttgart,Recibe tarjeta amarilla,1,Atakan Karazor,Stuttgart,0.152,,6.58,jugó 4 de los últimos 5 de liga
+2026-12-20,08:30,Fútbol,Bundesliga,Freiburg vs Stuttgart,Recibe tarjeta amarilla,2,Igor Matanovic,Freiburg,0.149,,6.73,jugó 5 de los últimos 5 de liga
+2026-12-20,08:30,Fútbol,Bundesliga,Freiburg vs Stuttgart,Recibe tarjeta amarilla,3,Yannick Engelhardt,Freiburg,0.142,,7.06,jugó 5 de los últimos 5 de liga
+2026-12-20,09:00,Fútbol,Superliga de Grecia,Olympiacos vs Panetolikos,Primer gol,1,Jota Silva,Olympiacos,0.178,0.179,5.61,titular 86%; anota en el partido 47%
+2026-12-20,09:00,Fútbol,Superliga de Grecia,Olympiacos vs Panetolikos,Primer gol,2,Kostas Fortounis,Olympiacos,0.111,0.111,8.98,titular 71%; anota en el partido 33%
+2026-12-20,09:00,Fútbol,Superliga de Grecia,Olympiacos vs Panetolikos,Primer gol,3,Gustavo Sá,Olympiacos,0.054,0.055,18.38,titular 56%; anota en el partido 18%
+2026-12-20,09:00,Fútbol,Superliga de Grecia,Olympiacos vs Panetolikos,Recibe tarjeta amarilla,1,Nikola Stajic,Panetolikos,0.17,,5.89,jugó 5 de los últimos 5 de liga
+2026-12-20,09:00,Fútbol,Superliga de Grecia,Olympiacos vs Panetolikos,Recibe tarjeta amarilla,2,Christian Manrique,Panetolikos,0.167,,6.0,jugó 5 de los últimos 5 de liga
+2026-12-20,09:00,Fútbol,Superliga de Grecia,Olympiacos vs Panetolikos,Recibe tarjeta amarilla,3,Lazar Kojic,Panetolikos,0.155,,6.45,jugó 4 de los últimos 5 de liga
+2026-12-20,09:00,Fútbol,Primera División de Bélgica,St Truiden vs Kortrijk,Primer gol,1,Samed Bazdar,St Truiden,0.194,0.192,5.17,titular 71%; anota en el partido 49%
+2026-12-20,09:00,Fútbol,Primera División de Bélgica,St Truiden vs Kortrijk,Primer gol,2,Shion Shinkawa,St Truiden,0.091,0.091,10.98,titular 71%; anota en el partido 27%
+2026-12-20,09:00,Fútbol,Primera División de Bélgica,St Truiden vs Kortrijk,Primer gol,3,Ilias Sebaoui,St Truiden,0.089,0.089,11.2,titular 86%; anota en el partido 27%
+2026-12-20,09:00,Fútbol,Primera División de Bélgica,St Truiden vs Kortrijk,Recibe tarjeta amarilla,1,Matthew Anderson,Kortrijk,0.182,,5.49,jugó 5 de los últimos 5 de liga
+2026-12-20,09:00,Fútbol,Primera División de Bélgica,St Truiden vs Kortrijk,Recibe tarjeta amarilla,2,Brecht Dejaegere,Kortrijk,0.18,,5.57,jugó 5 de los últimos 5 de liga
+2026-12-20,09:00,Fútbol,Primera División de Bélgica,St Truiden vs Kortrijk,Recibe tarjeta amarilla,3,Axel Drouhin,Kortrijk,0.169,,5.9,jugó 5 de los últimos 5 de liga
+2026-12-20,09:15,Fútbol,LaLiga,Celta de Vigo vs Atlético de Madrid,Primer gol,1,Pablo Durán,Celta de Vigo,0.094,0.094,10.69,titular 86%; anota en el partido 23%
+2026-12-20,09:15,Fútbol,LaLiga,Celta de Vigo vs Atlético de Madrid,Primer gol,2,Giuliano Simeone,Atlético de Madrid,0.043,0.043,23.11,titular 86%; anota en el partido 11%
+2026-12-20,09:15,Fútbol,LaLiga,Celta de Vigo vs Atlético de Madrid,Primer gol,3,Hugo Álvarez,Celta de Vigo,0.042,0.042,23.59,titular 56%; anota en el partido 11%
+2026-12-20,09:15,Fútbol,LaLiga,Celta de Vigo vs Atlético de Madrid,Recibe tarjeta amarilla,1,Johnny Cardoso,Atlético de Madrid,0.159,,6.3,jugó 5 de los últimos 5 de liga; sin historial de Celta de Vigo
+2026-12-20,09:15,Fútbol,LaLiga,Celta de Vigo vs Atlético de Madrid,Recibe tarjeta amarilla,2,Marcos Llorente,Atlético de Madrid,0.142,,7.05,jugó 5 de los últimos 5 de liga; sin historial de Celta de Vigo
+2026-12-20,09:15,Fútbol,LaLiga,Celta de Vigo vs Atlético de Madrid,Recibe tarjeta amarilla,3,Lee Kang-In,Atlético de Madrid,0.139,,7.2,jugó 5 de los últimos 5 de liga; sin historial de Celta de Vigo
+2026-12-20,09:15,Fútbol,Segunda División,Tenerife vs Oviedo,Primer gol,1,Ilyas Chaira,Oviedo,0.121,0.122,8.24,titular 68%; anota en el partido 27%
+2026-12-20,09:15,Fútbol,Segunda División,Tenerife vs Oviedo,Primer gol,2,Alberto Reina,Oviedo,0.052,0.053,19.06,titular 68%; anota en el partido 13%
+2026-12-20,09:15,Fútbol,Segunda División,Tenerife vs Oviedo,Primer gol,3,Santiago Colombatto,Oviedo,0.014,0.014,72.9,titular 57%; anota en el partido 4%
+2026-12-20,09:30,Fútbol,Primeira Liga,Nacional vs Moreirense,Primer gol,1,Leonardo Vonic,Moreirense,0.103,0.103,9.68,titular 86%; anota en el partido 24%
+2026-12-20,09:30,Fútbol,Primeira Liga,Nacional vs Moreirense,Primer gol,2,Njoya Kader,Nacional,0.082,0.083,12.13,titular 86%; anota en el partido 20%
+2026-12-20,09:30,Fútbol,Primeira Liga,Nacional vs Moreirense,Primer gol,3,Nile John,Moreirense,0.058,0.059,17.25,titular 86%; anota en el partido 14%
+2026-12-20,09:30,Fútbol,Primeira Liga,Nacional vs Moreirense,Recibe tarjeta amarilla,1,Guilherme Liberato,Moreirense,0.172,,5.8,jugó 5 de los últimos 5 de liga; sin historial de Nacional
+2026-12-20,09:30,Fútbol,Primeira Liga,Nacional vs Moreirense,Recibe tarjeta amarilla,2,Kevyn,Moreirense,0.163,,6.14,jugó 5 de los últimos 5 de liga; sin historial de Nacional
+2026-12-20,09:30,Fútbol,Primeira Liga,Nacional vs Moreirense,Recibe tarjeta amarilla,3,Dinis Pinto,Moreirense,0.155,,6.44,jugó 5 de los últimos 5 de liga; sin historial de Nacional
+2026-12-20,09:30,Fútbol,Superliga de Grecia,Panathinaikos vs Iraklis,Primer gol,1,Cyriel Dessers,Panathinaikos,0.198,0.197,5.06,titular 71%; anota en el partido 49%
+2026-12-20,09:30,Fútbol,Superliga de Grecia,Panathinaikos vs Iraklis,Primer gol,2,Andrews Tetteh,Panathinaikos,0.147,0.147,6.79,titular 71%; anota en el partido 40%
+2026-12-20,09:30,Fútbol,Superliga de Grecia,Panathinaikos vs Iraklis,Primer gol,3,Vicente Taborda,Panathinaikos,0.12,0.119,8.36,titular 71%; anota en el partido 34%
+2026-12-20,09:30,Fútbol,Superliga de Grecia,Panathinaikos vs Iraklis,Recibe tarjeta amarilla,1,Praxitelis Vouros,Iraklis,0.187,,5.34,jugó 5 de los últimos 5 de liga
+2026-12-20,09:30,Fútbol,Superliga de Grecia,Panathinaikos vs Iraklis,Recibe tarjeta amarilla,2,Ivi,Iraklis,0.166,,6.02,jugó 5 de los últimos 5 de liga
+2026-12-20,09:30,Fútbol,Superliga de Grecia,Panathinaikos vs Iraklis,Recibe tarjeta amarilla,3,Adam Žulevič,Iraklis,0.164,,6.09,jugó 5 de los últimos 5 de liga
+2026-12-20,09:45,Fútbol,Eredivisie,Go Ahead Eagles vs Ajax,Primer gol,1,Tolu Arokodare,Ajax,0.157,0.158,6.36,titular 86%; anota en el partido 44%
+2026-12-20,09:45,Fútbol,Eredivisie,Go Ahead Eagles vs Ajax,Primer gol,2,Sören Tengstedt,Go Ahead Eagles,0.097,0.096,10.32,titular 86%; anota en el partido 30%
+2026-12-20,09:45,Fútbol,Eredivisie,Go Ahead Eagles vs Ajax,Primer gol,3,Julian Brandt,Ajax,0.076,0.076,13.19,titular 71%; anota en el partido 24%
+2026-12-20,09:45,Fútbol,Eredivisie,Go Ahead Eagles vs Ajax,Recibe tarjeta amarilla,1,Lucas Rosa,Ajax,0.17,,5.87,jugó 5 de los últimos 5 de liga
+2026-12-20,09:45,Fútbol,Eredivisie,Go Ahead Eagles vs Ajax,Recibe tarjeta amarilla,2,Yves Bissouma,Ajax,0.134,,7.47,jugó 5 de los últimos 5 de liga
+2026-12-20,09:45,Fútbol,Eredivisie,Go Ahead Eagles vs Ajax,Recibe tarjeta amarilla,3,Thibo Baeten,Go Ahead Eagles,0.123,,8.14,jugó 5 de los últimos 5 de liga
+2026-12-20,10:00,Fútbol,Superliga de Turquía,Besiktas vs Rizespor,Primer gol,1,Dusan Vlahovic,Besiktas,0.216,0.215,4.63,titular 71%; anota en el partido 55%
+2026-12-20,10:00,Fútbol,Superliga de Turquía,Besiktas vs Rizespor,Primer gol,2,Orkun Kökçü,Besiktas,0.079,0.078,12.64,titular 71%; anota en el partido 25%
+2026-12-20,10:00,Fútbol,Superliga de Turquía,Besiktas vs Rizespor,Primer gol,3,Ali Sowe,Rizespor,0.075,0.074,13.34,titular 71%; anota en el partido 24%
+2026-12-20,10:00,Fútbol,Superliga de Turquía,Besiktas vs Rizespor,Recibe tarjeta amarilla,1,Zakaria Ariss,Rizespor,0.172,,5.81,jugó 5 de los últimos 5 de liga
+2026-12-20,10:00,Fútbol,Superliga de Turquía,Besiktas vs Rizespor,Recibe tarjeta amarilla,2,Orkun Kökçü,Besiktas,0.16,,6.26,jugó 4 de los últimos 5 de liga
+2026-12-20,10:00,Fútbol,Superliga de Turquía,Besiktas vs Rizespor,Recibe tarjeta amarilla,3,Salih Özcan,Besiktas,0.156,,6.43,jugó 5 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Premier League,Arsenal vs Manchester United,Primer gol,1,Kai Havertz,Arsenal,0.124,0.125,8.09,titular 71%; anota en el partido 35%
+2026-12-20,10:30,Fútbol,Premier League,Arsenal vs Manchester United,Primer gol,2,Christos Tzolis,Arsenal,0.095,0.095,10.52,titular 71%; anota en el partido 28%
+2026-12-20,10:30,Fútbol,Premier League,Arsenal vs Manchester United,Primer gol,3,Martin Ødegaard,Arsenal,0.082,0.082,12.16,titular 86%; anota en el partido 25%
+2026-12-20,10:30,Fútbol,Premier League,Arsenal vs Manchester United,Recibe tarjeta amarilla,1,Bruno Fernandes,Manchester United,0.154,,6.49,jugó 5 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Premier League,Arsenal vs Manchester United,Recibe tarjeta amarilla,2,Patrick Dorgu,Manchester United,0.15,,6.67,jugó 5 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Premier League,Arsenal vs Manchester United,Recibe tarjeta amarilla,3,Harry Maguire,Manchester United,0.15,,6.68,jugó 4 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Superliga de Grecia,OFI Crete vs Kalamata,Primer gol,1,Taxiarchis Fountas,OFI Crete,0.164,0.164,6.1,titular 86%; anota en el partido 38%
+2026-12-20,10:30,Fútbol,Superliga de Grecia,OFI Crete vs Kalamata,Primer gol,2,Dawid Kurminowski,Kalamata,0.118,0.119,8.45,titular 71%; anota en el partido 30%
+2026-12-20,10:30,Fútbol,Superliga de Grecia,OFI Crete vs Kalamata,Primer gol,3,Thiago Thomas Nuss,OFI Crete,0.071,0.071,14.08,titular 86%; anota en el partido 19%
+2026-12-20,10:30,Fútbol,Superliga de Grecia,OFI Crete vs Kalamata,Recibe tarjeta amarilla,1,Jovanny Bolívar,Kalamata,0.18,,5.56,jugó 5 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Superliga de Grecia,OFI Crete vs Kalamata,Recibe tarjeta amarilla,2,Julio Alonso,Kalamata,0.175,,5.72,jugó 5 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Superliga de Grecia,OFI Crete vs Kalamata,Recibe tarjeta amarilla,3,Gonzalo Piñeiro,Kalamata,0.171,,5.85,jugó 4 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Bundesliga,Union Berlin vs Hoffenheim,Primer gol,1,Adam Hlozek,Hoffenheim,0.125,0.126,8.01,titular 56%; anota en el partido 35%
+2026-12-20,10:30,Fútbol,Bundesliga,Union Berlin vs Hoffenheim,Primer gol,2,Andrej Ilic,Union Berlin,0.119,0.119,8.4,titular 56%; anota en el partido 34%
+2026-12-20,10:30,Fútbol,Bundesliga,Union Berlin vs Hoffenheim,Primer gol,3,Fisnik Asllani,Hoffenheim,0.11,0.11,9.06,titular 86%; anota en el partido 32%
+2026-12-20,10:30,Fútbol,Bundesliga,Union Berlin vs Hoffenheim,Recibe tarjeta amarilla,1,Zeno Van Den Bosch,Union Berlin,0.155,,6.44,jugó 4 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Bundesliga,Union Berlin vs Hoffenheim,Recibe tarjeta amarilla,2,Wouter Burger,Hoffenheim,0.132,,7.59,jugó 3 de los últimos 5 de liga
+2026-12-20,10:30,Fútbol,Bundesliga,Union Berlin vs Hoffenheim,Recibe tarjeta amarilla,3,Tim Lemperle,Hoffenheim,0.132,,7.6,jugó 5 de los últimos 5 de liga
+2026-12-20,11:00,Fútbol,Serie A,Genoa vs Udinese,Primer gol,1,Milutin Osmajic,Genoa,0.138,0.138,7.24,titular 86%; anota en el partido 30%
+2026-12-20,11:00,Fútbol,Serie A,Genoa vs Udinese,Primer gol,2,Nicolò Zaniolo,Udinese,0.08,0.079,12.54,titular 68%; anota en el partido 19%
+2026-12-20,11:00,Fútbol,Serie A,Genoa vs Udinese,Primer gol,3,Junior Messias,Genoa,0.074,0.074,13.58,titular 86%; anota en el partido 17%
+2026-12-20,11:00,Fútbol,Serie A,Genoa vs Udinese,Recibe tarjeta amarilla,1,Nicolò Zaniolo,Udinese,0.179,,5.6,jugó 5 de los últimos 5 de liga
+2026-12-20,11:00,Fútbol,Serie A,Genoa vs Udinese,Recibe tarjeta amarilla,2,Jesper Karlström,Udinese,0.167,,5.98,jugó 5 de los últimos 5 de liga
+2026-12-20,11:00,Fútbol,Serie A,Genoa vs Udinese,Recibe tarjeta amarilla,3,James Abankwah,Udinese,0.149,,6.7,jugó 5 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,LaLiga,Alavés vs Elche,Primer gol,1,Toni Martínez,Alavés,0.161,0.16,6.2,titular 71%; anota en el partido 37%
+2026-12-20,11:30,Fútbol,LaLiga,Alavés vs Elche,Primer gol,2,Fer Niño,Elche,0.081,0.081,12.34,titular 68%; anota en el partido 21%
+2026-12-20,11:30,Fútbol,LaLiga,Alavés vs Elche,Primer gol,3,Ángel Pérez,Alavés,0.053,0.053,18.81,titular 86%; anota en el partido 14%
+2026-12-20,11:30,Fútbol,LaLiga,Alavés vs Elche,Recibe tarjeta amarilla,1,Federico Redondo,Elche,0.172,,5.8,jugó 5 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,LaLiga,Alavés vs Elche,Recibe tarjeta amarilla,2,Antonio Blanco,Alavés,0.16,,6.27,jugó 5 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,LaLiga,Alavés vs Elche,Recibe tarjeta amarilla,3,Javier Morcillo,Elche,0.149,,6.72,jugó 5 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,Segunda División,Andorra vs Cadiz,Primer gol,1,Roger Martí,Cadiz,0.051,0.052,19.49,titular 44%; anota en el partido 14%
+2026-12-20,11:30,Fútbol,Segunda División,Andorra vs Cadiz,Primer gol,2,Robert Navarro,Cadiz,0.045,0.045,22.1,titular 68%; anota en el partido 12%
+2026-12-20,11:30,Fútbol,Segunda División,Andorra vs Cadiz,Primer gol,3,Rubén Alcaraz,Cadiz,0.034,0.034,29.34,titular 68%; anota en el partido 10%
+2026-12-20,11:30,Fútbol,LaLiga,Getafe vs Levante,Primer gol,1,Martín Satriano,Getafe,0.095,0.095,10.54,titular 86%; anota en el partido 22%
+2026-12-20,11:30,Fútbol,LaLiga,Getafe vs Levante,Primer gol,2,Enes Ünal,Getafe,0.088,0.088,11.41,titular 71%; anota en el partido 21%
+2026-12-20,11:30,Fútbol,LaLiga,Getafe vs Levante,Primer gol,3,Ivan Azón,Getafe,0.086,0.086,11.69,titular 56%; anota en el partido 20%
+2026-12-20,11:30,Fútbol,LaLiga,Getafe vs Levante,Recibe tarjeta amarilla,1,Nemanja Gudelj,Getafe,0.171,,5.84,jugó 4 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,LaLiga,Getafe vs Levante,Recibe tarjeta amarilla,2,Ramón Terrats,Getafe,0.171,,5.84,jugó 5 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,LaLiga,Getafe vs Levante,Recibe tarjeta amarilla,3,Dani Requena,Levante,0.169,,5.93,jugó 5 de los últimos 5 de liga
+2026-12-20,11:30,Fútbol,Segunda División,Sp Gijon vs Leganes,Primer gol,1,Dani Raba,Leganes,0.067,0.067,14.99,titular 68%; anota en el partido 17%
+2026-12-20,11:30,Fútbol,Segunda División,Sp Gijon vs Leganes,Primer gol,2,Munir El Haddadi,Leganes,0.045,0.045,22.21,titular 44%; anota en el partido 12%
+2026-12-20,11:30,Fútbol,Segunda División,Sp Gijon vs Leganes,Primer gol,3,Yan Diomande,Leganes,0.041,0.042,24.21,titular 57%; anota en el partido 11%
+2026-12-20,11:30,Fútbol,Primera División de Bélgica,St. Gilloise vs Brujas,Primer gol,1,Nicolo Tresoldi,Brujas,0.108,0.108,9.22,titular 86%; anota en el partido 30%
+2026-12-20,11:30,Fútbol,Primera División de Bélgica,St. Gilloise vs Brujas,Primer gol,2,Raul Florucz,St. Gilloise,0.086,0.087,11.61,titular 71%; anota en el partido 25%
+2026-12-20,11:30,Fútbol,Primera División de Bélgica,St. Gilloise vs Brujas,Primer gol,3,Relebohile Mofokeng,St. Gilloise,0.076,0.075,13.16,titular 71%; anota en el partido 22%
+2026-12-20,11:30,Fútbol,Primera División de Bélgica,St. Gilloise vs Brujas,Recibe tarjeta amarilla,1,Louis Patris,St. Gilloise,0.153,,6.54,jugó 5 de los últimos 5 de liga; sin historial de Brujas
+2026-12-20,11:30,Fútbol,Primera División de Bélgica,St. Gilloise vs Brujas,Recibe tarjeta amarilla,2,Nohim Chibani,St. Gilloise,0.146,,6.84,jugó 5 de los últimos 5 de liga; sin historial de Brujas
+2026-12-20,11:30,Fútbol,Primera División de Bélgica,St. Gilloise vs Brujas,Recibe tarjeta amarilla,3,Kamiel Van De Perre,St. Gilloise,0.14,,7.12,jugó 5 de los últimos 5 de liga; sin historial de Brujas
+2026-12-20,12:00,Fútbol,Primeira Liga,Estrela vs Marítimo,Primer gol,1,Leandro Antonetti,Estrela,0.115,0.113,8.68,titular 86%; anota en el partido 28%
+2026-12-20,12:00,Fútbol,Primeira Liga,Estrela vs Marítimo,Primer gol,2,Ianis Stoica,Estrela,0.07,0.071,14.34,titular 86%; anota en el partido 18%
+2026-12-20,12:00,Fútbol,Primeira Liga,Estrela vs Marítimo,Primer gol,3,Lovro Zvonarek,Estrela,0.057,0.057,17.57,titular 86%; anota en el partido 15%
+2026-12-20,12:00,Fútbol,Primeira Liga,Estrela vs Marítimo,Recibe tarjeta amarilla,1,Igor Julião,Marítimo,0.179,,5.6,jugó 4 de los últimos 5 de liga
+2026-12-20,12:00,Fútbol,Primeira Liga,Estrela vs Marítimo,Recibe tarjeta amarilla,2,Rodrigo Andrade,Marítimo,0.179,,5.6,jugó 5 de los últimos 5 de liga
+2026-12-20,12:00,Fútbol,Primeira Liga,Estrela vs Marítimo,Recibe tarjeta amarilla,3,Gábor Szalai,Marítimo,0.175,,5.7,jugó 5 de los últimos 5 de liga
+2026-12-20,12:15,Fútbol,Primera División de Bélgica,Westerlo vs Gent,Primer gol,1,Norman Bassette,Westerlo,0.157,0.156,6.35,titular 86%; anota en el partido 38%
+2026-12-20,12:15,Fútbol,Primera División de Bélgica,Westerlo vs Gent,Primer gol,2,Josué Yamir Vergara Ortega,Gent,0.1,0.1,9.98,titular 71%; anota en el partido 27%
+2026-12-20,12:15,Fútbol,Primera División de Bélgica,Westerlo vs Gent,Primer gol,3,Shunsuke Saito,Westerlo,0.057,0.058,17.53,titular 86%; anota en el partido 16%
+2026-12-20,12:15,Fútbol,Primera División de Bélgica,Westerlo vs Gent,Recibe tarjeta amarilla,1,Siebe van der Heyden,Gent,0.167,,5.99,jugó 5 de los últimos 5 de liga
+2026-12-20,12:15,Fútbol,Primera División de Bélgica,Westerlo vs Gent,Recibe tarjeta amarilla,2,Leo Da Silva Lopes,Gent,0.16,,6.24,jugó 5 de los últimos 5 de liga
+2026-12-20,12:15,Fútbol,Primera División de Bélgica,Westerlo vs Gent,Recibe tarjeta amarilla,3,Tiago Araújo,Gent,0.137,,7.28,jugó 5 de los últimos 5 de liga
+2026-12-20,12:30,Fútbol,Bundesliga,Schalke 04 vs Borussia Mönchengladbach,Primer gol,1,Wael Mohya,Borussia Mönchengladbach,0.097,0.097,10.26,titular 86%; anota en el partido 27%
+2026-12-20,12:30,Fútbol,Bundesliga,Schalke 04 vs Borussia Mönchengladbach,Primer gol,2,Kenan Karaman,Schalke 04,0.091,0.092,10.95,titular 68%; anota en el partido 26%
+2026-12-20,12:30,Fútbol,Bundesliga,Schalke 04 vs Borussia Mönchengladbach,Primer gol,3,Shuto Machino,Borussia Mönchengladbach,0.063,0.064,15.8,titular 86%; anota en el partido 19%
+2026-12-20,12:30,Fútbol,Bundesliga,Schalke 04 vs Borussia Mönchengladbach,Recibe tarjeta amarilla,1,Jens Castrop,Borussia Mönchengladbach,0.163,,6.14,jugó 5 de los últimos 5 de liga
+2026-12-20,12:30,Fútbol,Bundesliga,Schalke 04 vs Borussia Mönchengladbach,Recibe tarjeta amarilla,2,Zento Uno,Borussia Mönchengladbach,0.163,,6.14,jugó 5 de los últimos 5 de liga
+2026-12-20,12:30,Fútbol,Bundesliga,Schalke 04 vs Borussia Mönchengladbach,Recibe tarjeta amarilla,3,Philipp Sander,Borussia Mönchengladbach,0.16,,6.27,jugó 5 de los últimos 5 de liga
+2026-12-20,13:00,Fútbol,Eredivisie,PSV vs Zwolle,Primer gol,1,Ruben Van Bommel,PSV,0.11,0.11,9.08,titular 86%; anota en el partido 38%
+2026-12-20,13:00,Fútbol,Eredivisie,PSV vs Zwolle,Primer gol,2,Guus Til,PSV,0.106,0.106,9.45,titular 86%; anota en el partido 37%
+2026-12-20,13:00,Fútbol,Eredivisie,PSV vs Zwolle,Primer gol,3,Sydney van Hooijdonk,Zwolle,0.052,0.052,19.33,titular 86%; anota en el partido 20%
+2026-12-20,13:00,Fútbol,Eredivisie,PSV vs Zwolle,Recibe tarjeta amarilla,1,Younes Namli,Zwolle,0.126,,7.91,jugó 5 de los últimos 5 de liga; sin historial de PSV
+2026-12-20,13:00,Fútbol,Eredivisie,PSV vs Zwolle,Recibe tarjeta amarilla,2,Sydney van Hooijdonk,Zwolle,0.12,,8.33,jugó 5 de los últimos 5 de liga; sin historial de PSV
+2026-12-20,13:00,Fútbol,Eredivisie,PSV vs Zwolle,Recibe tarjeta amarilla,3,Gilles Van Der Wal,Zwolle,0.118,,8.45,jugó 4 de los últimos 5 de liga; sin historial de PSV
+2026-12-20,13:45,Fútbol,Serie A,Atalanta vs Napoli,Primer gol,1,Nikola Krstovic,Atalanta,0.145,0.146,6.87,titular 71%; anota en el partido 39%
+2026-12-20,13:45,Fútbol,Serie A,Atalanta vs Napoli,Primer gol,2,Scott McTominay,Napoli,0.121,0.118,8.3,titular 86%; anota en el partido 34%
+2026-12-20,13:45,Fútbol,Serie A,Atalanta vs Napoli,Primer gol,3,Rasmus Højlund,Napoli,0.098,0.099,10.22,titular 86%; anota en el partido 29%
+2026-12-20,13:45,Fútbol,Serie A,Atalanta vs Napoli,Recibe tarjeta amarilla,1,Éderson,Atalanta,0.139,,7.18,jugó 5 de los últimos 5 de liga
+2026-12-20,13:45,Fútbol,Serie A,Atalanta vs Napoli,Recibe tarjeta amarilla,2,Franck Kessié,Atalanta,0.13,,7.67,jugó 5 de los últimos 5 de liga
+2026-12-20,13:45,Fútbol,Serie A,Atalanta vs Napoli,Recibe tarjeta amarilla,3,Giorgio Scalvini,Atalanta,0.126,,7.96,jugó 5 de los últimos 5 de liga
+2026-12-20,14:00,Fútbol,Segunda División,Castellon vs Granada,Primer gol,1,Lucas Boyé,Granada,0.091,0.091,11.03,titular 68%; anota en el partido 24%
+2026-12-20,14:00,Fútbol,Segunda División,Castellon vs Granada,Primer gol,2,Facundo Pellistri,Granada,0.016,0.016,63.89,titular 68%; anota en el partido 5%
+2026-12-20,14:00,Fútbol,Segunda División,Castellon vs Granada,Primer gol,3,Gerard Gumbau,Granada,0.014,0.015,69.64,titular 68%; anota en el partido 4%
+2026-12-20,14:00,Fútbol,LaLiga,Deportivo La Coruña vs Real Madrid,Primer gol,1,Kylian Mbappé,Real Madrid,0.257,0.259,3.89,titular 86%; anota en el partido 61%
+2026-12-20,14:00,Fútbol,LaLiga,Deportivo La Coruña vs Real Madrid,Primer gol,2,Vinícius Júnior,Real Madrid,0.11,0.111,9.07,titular 71%; anota en el partido 33%
+2026-12-20,14:00,Fútbol,LaLiga,Deportivo La Coruña vs Real Madrid,Primer gol,3,Pierre-Emerick Aubameyang,Deportivo La Coruña,0.101,0.101,9.9,titular 56%; anota en el partido 31%
+2026-12-20,14:00,Fútbol,LaLiga,Deportivo La Coruña vs Real Madrid,Recibe tarjeta amarilla,1,Luismi Cruz,Deportivo La Coruña,0.149,,6.72,jugó 5 de los últimos 5 de liga
+2026-12-20,14:00,Fútbol,LaLiga,Deportivo La Coruña vs Real Madrid,Recibe tarjeta amarilla,2,José María Giménez,Deportivo La Coruña,0.147,,6.8,jugó 5 de los últimos 5 de liga
+2026-12-20,14:00,Fútbol,LaLiga,Deportivo La Coruña vs Real Madrid,Recibe tarjeta amarilla,3,Vinícius Júnior,Real Madrid,0.137,,7.32,jugó 5 de los últimos 5 de liga
+2026-12-20,14:30,Fútbol,Primeira Liga,Santa Clara vs Vitória de Guimarães,Primer gol,1,Gonçalo Paciência,Santa Clara,0.125,0.124,7.99,titular 56%; anota en el partido 29%
+2026-12-20,14:30,Fútbol,Primeira Liga,Santa Clara vs Vitória de Guimarães,Primer gol,2,Arnel Jakupovic,Vitória de Guimarães,0.071,0.07,14.05,titular 71%; anota en el partido 18%
+2026-12-20,14:30,Fútbol,Primeira Liga,Santa Clara vs Vitória de Guimarães,Primer gol,3,Gustavo da Silva,Vitória de Guimarães,0.07,0.069,14.23,titular 71%; anota en el partido 17%
+2026-12-20,14:30,Fútbol,Primeira Liga,Santa Clara vs Vitória de Guimarães,Recibe tarjeta amarilla,1,Vinícius Lopes,Santa Clara,0.182,,5.49,jugó 5 de los últimos 5 de liga
+2026-12-20,14:30,Fútbol,Primeira Liga,Santa Clara vs Vitória de Guimarães,Recibe tarjeta amarilla,2,Daniel Borges,Santa Clara,0.182,,5.49,jugó 5 de los últimos 5 de liga
+2026-12-20,14:30,Fútbol,Primeira Liga,Santa Clara vs Vitória de Guimarães,Recibe tarjeta amarilla,3,Djé,Santa Clara,0.182,,5.49,jugó 5 de los últimos 5 de liga
+2026-12-21,11:00,Fútbol,Superliga de Turquía,Trabzonspor vs Kocaelispor,Primer gol,1,Mohamed Salah,Trabzonspor,0.15,0.15,6.66,titular 86%; anota en el partido 38%
+2026-12-21,11:00,Fútbol,Superliga de Turquía,Trabzonspor vs Kocaelispor,Primer gol,2,Paul Onuachu,Trabzonspor,0.149,0.148,6.7,titular 86%; anota en el partido 38%
+2026-12-21,11:00,Fútbol,Superliga de Turquía,Trabzonspor vs Kocaelispor,Primer gol,3,Ernest Muçi,Trabzonspor,0.095,0.096,10.48,titular 86%; anota en el partido 26%
+2026-12-21,11:00,Fútbol,Superliga de Turquía,Trabzonspor vs Kocaelispor,Recibe tarjeta amarilla,1,Rigoberto Rivas,Kocaelispor,0.174,,5.76,jugó 5 de los últimos 5 de liga
+2026-12-21,11:00,Fútbol,Superliga de Turquía,Trabzonspor vs Kocaelispor,Recibe tarjeta amarilla,2,Mahamadou Susoho,Kocaelispor,0.163,,6.12,jugó 4 de los últimos 5 de liga
+2026-12-21,11:00,Fútbol,Superliga de Turquía,Trabzonspor vs Kocaelispor,Recibe tarjeta amarilla,3,Tayfur Bingöl,Kocaelispor,0.161,,6.22,jugó 4 de los últimos 5 de liga
+2026-12-21,12:45,Fútbol,Primeira Liga,Rio Ave vs Benfica,Primer gol,1,Vangelis Pavlidis,Benfica,0.209,0.209,4.78,titular 86%; anota en el partido 55%
+2026-12-21,12:45,Fútbol,Primeira Liga,Rio Ave vs Benfica,Primer gol,2,Gianluca Prestianni,Benfica,0.087,0.086,11.55,titular 71%; anota en el partido 28%
+2026-12-21,12:45,Fútbol,Primeira Liga,Rio Ave vs Benfica,Primer gol,3,Andreas Schjelderup,Benfica,0.082,0.082,12.16,titular 71%; anota en el partido 27%
+2026-12-21,12:45,Fútbol,Primeira Liga,Rio Ave vs Benfica,Recibe tarjeta amarilla,1,João Palhinha,Benfica,0.157,,6.36,jugó 5 de los últimos 5 de liga
+2026-12-21,12:45,Fútbol,Primeira Liga,Rio Ave vs Benfica,Recibe tarjeta amarilla,2,Georgios Liavas,Rio Ave,0.152,,6.6,jugó 4 de los últimos 5 de liga
+2026-12-21,12:45,Fútbol,Primeira Liga,Rio Ave vs Benfica,Recibe tarjeta amarilla,3,Ryan Guilherme,Rio Ave,0.143,,6.99,jugó 5 de los últimos 5 de liga
+2026-12-21,14:00,Fútbol,LaLiga,Athletic Club vs Betis,Primer gol,1,Cucho Hernández,Betis,0.096,0.095,10.38,titular 44%; anota en el partido 26%
+2026-12-21,14:00,Fútbol,LaLiga,Athletic Club vs Betis,Primer gol,2,Nico Williams,Athletic Club,0.087,0.088,11.45,titular 86%; anota en el partido 24%
+2026-12-21,14:00,Fútbol,LaLiga,Athletic Club vs Betis,Primer gol,3,Álex Berenguer,Athletic Club,0.086,0.085,11.63,titular 86%; anota en el partido 23%
+2026-12-21,14:00,Fútbol,LaLiga,Athletic Club vs Betis,Recibe tarjeta amarilla,1,Beñat Gerenabarrena,Athletic Club,0.159,,6.28,jugó 4 de los últimos 5 de liga
+2026-12-21,14:00,Fútbol,LaLiga,Athletic Club vs Betis,Recibe tarjeta amarilla,2,Marc Roca,Betis,0.157,,6.38,jugó 5 de los últimos 5 de liga
+2026-12-21,14:00,Fútbol,LaLiga,Athletic Club vs Betis,Recibe tarjeta amarilla,3,Iñigo Ruiz de Galarreta,Athletic Club,0.155,,6.45,jugó 4 de los últimos 5 de liga
+2026-12-21,14:00,Fútbol,Premier League,Chelsea vs Aston Villa,Primer gol,1,Cole Palmer,Chelsea,0.097,0.097,10.28,titular 68%; anota en el partido 28%
+2026-12-21,14:00,Fútbol,Premier League,Chelsea vs Aston Villa,Primer gol,2,Nicolas Jackson,Aston Villa,0.097,0.097,10.28,titular 86%; anota en el partido 28%
+2026-12-21,14:00,Fútbol,Premier League,Chelsea vs Aston Villa,Primer gol,3,Morgan Rogers,Chelsea,0.087,0.087,11.5,titular 68%; anota en el partido 25%
+2026-12-21,14:00,Fútbol,Premier League,Chelsea vs Aston Villa,Recibe tarjeta amarilla,1,Matty Cash,Aston Villa,0.179,,5.59,jugó 4 de los últimos 5 de liga
+2026-12-21,14:00,Fútbol,Premier League,Chelsea vs Aston Villa,Recibe tarjeta amarilla,2,Moisés Caicedo,Chelsea,0.17,,5.88,jugó 5 de los últimos 5 de liga
+2026-12-21,14:00,Fútbol,Premier League,Chelsea vs Aston Villa,Recibe tarjeta amarilla,3,Ian Maatsen,Aston Villa,0.164,,6.11,jugó 5 de los últimos 5 de liga
+2026-12-21,14:45,Fútbol,Primeira Liga,Famalicão vs Porto,Primer gol,1,Samu Aghehowa,Porto,0.137,0.137,7.32,titular 71%; anota en el partido 33%
+2026-12-21,14:45,Fútbol,Primeira Liga,Famalicão vs Porto,Primer gol,2,Georgios Koutsias,Famalicão,0.106,0.106,9.42,titular 86%; anota en el partido 27%
+2026-12-21,14:45,Fútbol,Primeira Liga,Famalicão vs Porto,Primer gol,3,Gabri Veiga,Porto,0.088,0.087,11.41,titular 86%; anota en el partido 23%
+2026-12-21,14:45,Fútbol,Primeira Liga,Famalicão vs Porto,Recibe tarjeta amarilla,1,Víctor Rofino,Famalicão,0.163,,6.14,jugó 5 de los últimos 5 de liga
+2026-12-21,14:45,Fútbol,Primeira Liga,Famalicão vs Porto,Recibe tarjeta amarilla,2,Jan Bednarek,Porto,0.163,,6.15,jugó 5 de los últimos 5 de liga
+2026-12-21,14:45,Fútbol,Primeira Liga,Famalicão vs Porto,Recibe tarjeta amarilla,3,Pedro Santos,Famalicão,0.15,,6.67,jugó 5 de los últimos 5 de liga
