@@ -53013,163 +53013,223 @@ ARG,2026-11-29 00:00:00,Boca Juniors,Gimnasia L.P.,htft:X/2,Descanso/final,0.053
 ARG,2026-11-29 00:00:00,Boca Juniors,Gimnasia L.P.,htft:2/1,Descanso/final,0.03866,0.01709,0,0
 ARG,2026-11-29 00:00:00,Boca Juniors,Gimnasia L.P.,htft:1/X,Descanso/final,0.02177,0.05356,0,0
 ARG,2026-11-29 00:00:00,Boca Juniors,Gimnasia L.P.,htft:1/2,Descanso/final,0.00323,0.01368,0,0
-ARG,2026-12-06,River Plate,Independiente,goles_mas:1.5,Goles,0.63215,0.62139,1,0
-ARG,2026-12-06,River Plate,Independiente,goles_menos:1.5,Goles,0.36785,0.37861,0,0
-ARG,2026-12-06,River Plate,Independiente,goles_mas:2.5,Goles,0.35407,0.34465,1,0
-ARG,2026-12-06,River Plate,Independiente,goles_menos:2.5,Goles,0.64593,0.65535,0,0
-ARG,2026-12-06,River Plate,Independiente,goles_mas:3.5,Goles,0.16296,0.15558,1,0
-ARG,2026-12-06,River Plate,Independiente,goles_menos:3.5,Goles,0.83704,0.84442,0,0
-ARG,2026-12-06,River Plate,Independiente,btts_si,Ambos marcan,0.41968,0.42084,1,0
-ARG,2026-12-06,River Plate,Independiente,btts_no,Ambos marcan,0.58032,0.57916,0,0
-ARG,2026-12-06,River Plate,Independiente,1t_mas:0.5,1er tiempo,0.6221,0.61342,1,0
-ARG,2026-12-06,River Plate,Independiente,1t_menos:0.5,1er tiempo,0.3779,0.38658,0,0
-ARG,2026-12-06,River Plate,Independiente,1t_mas:1.5,1er tiempo,0.24335,0.2274,1,0
-ARG,2026-12-06,River Plate,Independiente,1t_menos:1.5,1er tiempo,0.75665,0.7726,0,0
-ARG,2026-12-06,River Plate,Independiente,tap_mas:7.5,Tiros a puerta,0.5338,0.51574,1,0
-ARG,2026-12-06,River Plate,Independiente,tap_menos:7.5,Tiros a puerta,0.4662,0.48426,0,0
-ARG,2026-12-06,River Plate,Independiente,tap_mas:8.5,Tiros a puerta,0.39557,0.37836,1,0
-ARG,2026-12-06,River Plate,Independiente,tap_menos:8.5,Tiros a puerta,0.60443,0.62164,0,0
-ARG,2026-12-06,River Plate,Independiente,tap_mas:9.5,Tiros a puerta,0.27838,0.26674,1,0
-ARG,2026-12-06,River Plate,Independiente,tap_menos:9.5,Tiros a puerta,0.72162,0.73326,0,0
-ARG,2026-12-06,River Plate,Independiente,cor_mas:8.5,Córners,0.55138,0.55352,0,0
-ARG,2026-12-06,River Plate,Independiente,cor_menos:8.5,Córners,0.44862,0.44648,1,0
-ARG,2026-12-06,River Plate,Independiente,cor_mas:9.5,Córners,0.42934,0.42645,0,0
-ARG,2026-12-06,River Plate,Independiente,cor_menos:9.5,Córners,0.57066,0.57355,1,0
-ARG,2026-12-06,River Plate,Independiente,cor_mas:10.5,Córners,0.3198,0.31368,0,0
-ARG,2026-12-06,River Plate,Independiente,cor_menos:10.5,Córners,0.6802,0.68632,1,0
-ARG,2026-12-06,River Plate,Independiente,ama_mas:4.5,Amarillas,0.58806,0.58206,0,0
-ARG,2026-12-06,River Plate,Independiente,ama_menos:4.5,Amarillas,0.41194,0.41794,1,0
-ARG,2026-12-06,River Plate,Independiente,ama_mas:5.5,Amarillas,0.40441,0.39239,0,0
-ARG,2026-12-06,River Plate,Independiente,ama_menos:5.5,Amarillas,0.59559,0.60761,1,0
-ARG,2026-12-06,River Plate,Independiente,ama_mas:6.5,Amarillas,0.25028,0.2368,0,0
-ARG,2026-12-06,River Plate,Independiente,ama_menos:6.5,Amarillas,0.74972,0.7632,1,0
-ARG,2026-12-06,River Plate,Independiente,hc_l:-1.5,Hándicap,0.25075,0.1776,1,0
-ARG,2026-12-06,River Plate,Independiente,hc_v:+1.5,Hándicap,0.74925,0.8224,0,0
-ARG,2026-12-06,River Plate,Independiente,hc_l:+1.5,Hándicap,0.93679,0.90454,1,0
-ARG,2026-12-06,River Plate,Independiente,hc_v:-1.5,Hándicap,0.06321,0.09546,0,0
-ARG,2026-12-06,River Plate,Independiente,hc_l:-2.5,Hándicap,0.09519,0.05553,1,0
-ARG,2026-12-06,River Plate,Independiente,hc_v:+2.5,Hándicap,0.90481,0.94447,0,0
-ARG,2026-12-06,River Plate,Independiente,hc_l:+2.5,Hándicap,0.98569,0.97614,1,0
-ARG,2026-12-06,River Plate,Independiente,hc_v:-2.5,Hándicap,0.01431,0.02386,0,0
-ARG,2026-12-06,River Plate,Independiente,dnb_1,Empate no válido,0.71717,0.62618,1,0
-ARG,2026-12-06,River Plate,Independiente,dnb_2,Empate no válido,0.28283,0.37382,0,0
-ARG,2026-12-06,River Plate,Independiente,gl_mas:0.5,Goles por equipo,0.75058,0.69757,1,0
-ARG,2026-12-06,River Plate,Independiente,gl_menos:0.5,Goles por equipo,0.24942,0.30243,0,0
-ARG,2026-12-06,River Plate,Independiente,gl_mas:1.5,Goles por equipo,0.4036,0.33272,1,0
-ARG,2026-12-06,River Plate,Independiente,gl_menos:1.5,Goles por equipo,0.5964,0.66728,0,0
-ARG,2026-12-06,River Plate,Independiente,gl_mas:2.5,Goles por equipo,0.16304,0.11335,1,0
-ARG,2026-12-06,River Plate,Independiente,gl_menos:2.5,Goles por equipo,0.83696,0.88665,0,0
-ARG,2026-12-06,River Plate,Independiente,gv_mas:0.5,Goles por equipo,0.54119,0.58238,1,0
-ARG,2026-12-06,River Plate,Independiente,gv_menos:0.5,Goles por equipo,0.45881,0.41762,0,0
-ARG,2026-12-06,River Plate,Independiente,gv_mas:1.5,Goles por equipo,0.18345,0.22166,0,0
-ARG,2026-12-06,River Plate,Independiente,gv_menos:1.5,Goles por equipo,0.81655,0.77834,1,0
-ARG,2026-12-06,River Plate,Independiente,gv_mas:2.5,Goles por equipo,0.04442,0.06287,0,0
-ARG,2026-12-06,River Plate,Independiente,gv_menos:2.5,Goles por equipo,0.95558,0.93713,1,0
-ARG,2026-12-06,River Plate,Independiente,gana_cero_1,Goles por equipo,0.33245,0.27673,0,0
-ARG,2026-12-06,River Plate,Independiente,gana_cero_2,Goles por equipo,0.12306,0.16154,0,0
-ARG,2026-12-06,River Plate,Independiente,par,Goles,0.5301,0.52868,0,0
-ARG,2026-12-06,River Plate,Independiente,impar,Goles,0.4699,0.47132,1,0
-ARG,2026-12-06,River Plate,Independiente,ms:1-0,Marcador exacto,0.14785,0.14777,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:1-1,Marcador exacto,0.1359,0.14043,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:0-0,Marcador exacto,0.12637,0.14089,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:2-0,Marcador exacto,0.11005,0.08536,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:2-1,Marcador exacto,0.08614,0.08536,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:0-1,Marcador exacto,0.07735,0.08995,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:3-0,Marcador exacto,0.05075,0.03167,0,0
-ARG,2026-12-06,River Plate,Independiente,ms:1-2,Marcador exacto,0.04786,0.05737,0,0
-ARG,2026-12-06,River Plate,Independiente,1t_1,1er tiempo,0.3491,0.31893,1,0
-ARG,2026-12-06,River Plate,Independiente,1t_X,1er tiempo,0.45805,0.48664,0,0
-ARG,2026-12-06,River Plate,Independiente,1t_2,1er tiempo,0.19285,0.19443,0,0
-ARG,2026-12-06,River Plate,Independiente,2t_mas:0.5,2º tiempo,0.68435,0.68334,1,0
-ARG,2026-12-06,River Plate,Independiente,2t_menos:0.5,2º tiempo,0.31565,0.31666,0,0
-ARG,2026-12-06,River Plate,Independiente,2t_mas:1.5,2º tiempo,0.32293,0.32348,1,0
-ARG,2026-12-06,River Plate,Independiente,2t_menos:1.5,2º tiempo,0.67707,0.67652,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:1/1,Descanso/final,0.30214,0.25185,1,0
-ARG,2026-12-06,River Plate,Independiente,htft:X/X,Descanso/final,0.19065,0.22285,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:X/1,Descanso/final,0.18734,0.16259,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:2/2,Descanso/final,0.12378,0.14042,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:X/2,Descanso/final,0.08006,0.10119,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:2/X,Descanso/final,0.04723,0.03695,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:1/X,Descanso/final,0.03878,0.05344,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:2/1,Descanso/final,0.02183,0.01706,0,0
-ARG,2026-12-06,River Plate,Independiente,htft:1/2,Descanso/final,0.00819,0.01364,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,goles_mas:1.5,Goles,0.61618,0.62139,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,goles_menos:1.5,Goles,0.38382,0.37861,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,goles_mas:2.5,Goles,0.33699,0.34465,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,goles_menos:2.5,Goles,0.66301,0.65535,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,goles_mas:3.5,Goles,0.15108,0.15558,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,goles_menos:3.5,Goles,0.84892,0.84442,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,btts_si,Ambos marcan,0.4178,0.42084,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,btts_no,Ambos marcan,0.5822,0.57916,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_mas:0.5,1er tiempo,0.61766,0.61342,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_menos:0.5,1er tiempo,0.38234,0.38658,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_mas:1.5,1er tiempo,0.23893,0.2274,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_menos:1.5,1er tiempo,0.76107,0.7726,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,tap_mas:7.5,Tiros a puerta,0.51583,0.51574,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,tap_menos:7.5,Tiros a puerta,0.48417,0.48426,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,tap_mas:8.5,Tiros a puerta,0.37774,0.37836,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,tap_menos:8.5,Tiros a puerta,0.62226,0.62164,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,tap_mas:9.5,Tiros a puerta,0.26265,0.26674,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,tap_menos:9.5,Tiros a puerta,0.73735,0.73326,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,cor_mas:8.5,Córners,0.55555,0.55352,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,cor_menos:8.5,Córners,0.44445,0.44648,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,cor_mas:9.5,Córners,0.43353,0.42645,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,cor_menos:9.5,Córners,0.56647,0.57355,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,cor_mas:10.5,Córners,0.3237,0.31368,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,cor_menos:10.5,Córners,0.6763,0.68632,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ama_mas:4.5,Amarillas,0.60081,0.58206,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ama_menos:4.5,Amarillas,0.39919,0.41794,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ama_mas:5.5,Amarillas,0.41796,0.39239,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ama_menos:5.5,Amarillas,0.58204,0.60761,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ama_mas:6.5,Amarillas,0.26229,0.2368,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ama_menos:6.5,Amarillas,0.73771,0.7632,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_l:-1.5,Hándicap,0.14594,0.1776,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_v:+1.5,Hándicap,0.85406,0.8224,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_l:+1.5,Hándicap,0.88383,0.90454,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_v:-1.5,Hándicap,0.11617,0.09546,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_l:-2.5,Hándicap,0.04302,0.05553,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_v:+2.5,Hándicap,0.95698,0.94447,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_l:+2.5,Hándicap,0.96773,0.97614,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,hc_v:-2.5,Hándicap,0.03227,0.02386,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,dnb_1,Empate no válido,0.54398,0.62618,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,dnb_2,Empate no válido,0.45602,0.37382,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gl_mas:0.5,Goles por equipo,0.65327,0.69757,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gl_menos:0.5,Goles por equipo,0.34673,0.30243,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gl_mas:1.5,Goles por equipo,0.28466,0.33272,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gl_menos:1.5,Goles por equipo,0.71534,0.66728,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gl_mas:2.5,Goles por equipo,0.08985,0.11335,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gl_menos:2.5,Goles por equipo,0.91015,0.88665,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gv_mas:0.5,Goles por equipo,0.61319,0.58238,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gv_menos:0.5,Goles por equipo,0.38681,0.41762,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gv_mas:1.5,Goles por equipo,0.24632,0.22166,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gv_menos:1.5,Goles por equipo,0.75368,0.77834,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gv_mas:2.5,Goles por equipo,0.07233,0.06287,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gv_menos:2.5,Goles por equipo,0.92767,0.93713,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gana_cero_1,Goles por equipo,0.23979,0.27673,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,gana_cero_2,Goles por equipo,0.19971,0.16154,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,par,Goles,0.53445,0.52868,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,impar,Goles,0.46555,0.47132,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:1-1,Marcador exacto,0.14796,0.14043,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:0-0,Marcador exacto,0.14702,0.14089,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:1-0,Marcador exacto,0.13117,0.14777,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:0-1,Marcador exacto,0.1134,0.08995,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:2-0,Marcador exacto,0.07453,0.08536,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:2-1,Marcador exacto,0.07239,0.08536,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:1-2,Marcador exacto,0.06299,0.05737,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,ms:0-2,Marcador exacto,0.06076,0.05094,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_1,1er tiempo,0.29374,0.31893,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_X,1er tiempo,0.47068,0.48664,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,1t_2,1er tiempo,0.23558,0.19443,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,2t_mas:0.5,2º tiempo,0.66718,0.68334,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,2t_menos:0.5,2º tiempo,0.33282,0.31666,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,2t_mas:1.5,2º tiempo,0.30417,0.32348,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,2t_menos:1.5,2º tiempo,0.69583,0.67652,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:1/1,Descanso/final,0.22753,0.25185,1,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:X/X,Descanso/final,0.21565,0.22285,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:2/2,Descanso/final,0.18336,0.14042,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:X/2,Descanso/final,0.13071,0.10119,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:X/1,Descanso/final,0.12432,0.16259,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:1/X,Descanso/final,0.05115,0.05344,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:2/X,Descanso/final,0.04073,0.03695,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:1/2,Descanso/final,0.01506,0.01364,0,0
-ARG,2026-12-07,Rosario Central,Boca Juniors,htft:2/1,Descanso/final,0.01149,0.01706,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,goles_mas:1.5,Goles,0.63215,0.62139,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,goles_menos:1.5,Goles,0.36785,0.37861,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,goles_mas:2.5,Goles,0.35407,0.34465,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,goles_menos:2.5,Goles,0.64593,0.65535,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,goles_mas:3.5,Goles,0.16296,0.15558,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,goles_menos:3.5,Goles,0.83704,0.84442,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,btts_si,Ambos marcan,0.41968,0.42084,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,btts_no,Ambos marcan,0.58032,0.57916,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_mas:0.5,1er tiempo,0.6221,0.61342,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_menos:0.5,1er tiempo,0.3779,0.38658,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_mas:1.5,1er tiempo,0.24335,0.2274,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_menos:1.5,1er tiempo,0.75665,0.7726,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,tap_mas:7.5,Tiros a puerta,0.5338,0.51574,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,tap_menos:7.5,Tiros a puerta,0.4662,0.48426,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,tap_mas:8.5,Tiros a puerta,0.39557,0.37836,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,tap_menos:8.5,Tiros a puerta,0.60443,0.62164,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,tap_mas:9.5,Tiros a puerta,0.27838,0.26674,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,tap_menos:9.5,Tiros a puerta,0.72162,0.73326,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,cor_mas:8.5,Córners,0.55138,0.55352,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,cor_menos:8.5,Córners,0.44862,0.44648,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,cor_mas:9.5,Córners,0.42934,0.42645,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,cor_menos:9.5,Córners,0.57066,0.57355,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,cor_mas:10.5,Córners,0.3198,0.31368,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,cor_menos:10.5,Córners,0.6802,0.68632,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ama_mas:4.5,Amarillas,0.58806,0.58206,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ama_menos:4.5,Amarillas,0.41194,0.41794,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ama_mas:5.5,Amarillas,0.40441,0.39239,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ama_menos:5.5,Amarillas,0.59559,0.60761,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ama_mas:6.5,Amarillas,0.25028,0.2368,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ama_menos:6.5,Amarillas,0.74972,0.7632,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_l:-1.5,Hándicap,0.25075,0.1776,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_v:+1.5,Hándicap,0.74925,0.8224,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_l:+1.5,Hándicap,0.93679,0.90454,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_v:-1.5,Hándicap,0.06321,0.09546,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_l:-2.5,Hándicap,0.09519,0.05553,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_v:+2.5,Hándicap,0.90481,0.94447,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_l:+2.5,Hándicap,0.98569,0.97614,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,hc_v:-2.5,Hándicap,0.01431,0.02386,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,dnb_1,Empate no válido,0.71717,0.62618,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,dnb_2,Empate no válido,0.28283,0.37382,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gl_mas:0.5,Goles por equipo,0.75058,0.69757,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gl_menos:0.5,Goles por equipo,0.24942,0.30243,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gl_mas:1.5,Goles por equipo,0.4036,0.33272,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gl_menos:1.5,Goles por equipo,0.5964,0.66728,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gl_mas:2.5,Goles por equipo,0.16304,0.11335,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gl_menos:2.5,Goles por equipo,0.83696,0.88665,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gv_mas:0.5,Goles por equipo,0.54119,0.58238,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gv_menos:0.5,Goles por equipo,0.45881,0.41762,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gv_mas:1.5,Goles por equipo,0.18345,0.22166,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gv_menos:1.5,Goles por equipo,0.81655,0.77834,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gv_mas:2.5,Goles por equipo,0.04442,0.06287,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gv_menos:2.5,Goles por equipo,0.95558,0.93713,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gana_cero_1,Goles por equipo,0.33245,0.27673,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,gana_cero_2,Goles por equipo,0.12306,0.16154,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,par,Goles,0.5301,0.52868,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,impar,Goles,0.4699,0.47132,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:1-0,Marcador exacto,0.14785,0.14777,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:1-1,Marcador exacto,0.1359,0.14043,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:0-0,Marcador exacto,0.12637,0.14089,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:2-0,Marcador exacto,0.11005,0.08536,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:2-1,Marcador exacto,0.08614,0.08536,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:0-1,Marcador exacto,0.07735,0.08995,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:3-0,Marcador exacto,0.05075,0.03167,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,ms:1-2,Marcador exacto,0.04786,0.05737,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_1,1er tiempo,0.3491,0.31893,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_X,1er tiempo,0.45805,0.48664,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,1t_2,1er tiempo,0.19285,0.19443,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,2t_mas:0.5,2º tiempo,0.68435,0.68334,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,2t_menos:0.5,2º tiempo,0.31565,0.31666,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,2t_mas:1.5,2º tiempo,0.32293,0.32348,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,2t_menos:1.5,2º tiempo,0.67707,0.67652,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:1/1,Descanso/final,0.30214,0.25185,1,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:X/X,Descanso/final,0.19065,0.22285,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:X/1,Descanso/final,0.18734,0.16259,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:2/2,Descanso/final,0.12378,0.14042,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:X/2,Descanso/final,0.08006,0.10119,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:2/X,Descanso/final,0.04723,0.03695,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:1/X,Descanso/final,0.03878,0.05344,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:2/1,Descanso/final,0.02183,0.01706,0,0
+ARG,2026-12-06 00:00:00,River Plate,Independiente,htft:1/2,Descanso/final,0.00819,0.01364,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,goles_mas:1.5,Goles,0.61618,0.62139,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,goles_menos:1.5,Goles,0.38382,0.37861,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,goles_mas:2.5,Goles,0.33699,0.34465,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,goles_menos:2.5,Goles,0.66301,0.65535,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,goles_mas:3.5,Goles,0.15108,0.15558,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,goles_menos:3.5,Goles,0.84892,0.84442,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,btts_si,Ambos marcan,0.4178,0.42084,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,btts_no,Ambos marcan,0.5822,0.57916,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_mas:0.5,1er tiempo,0.61766,0.61342,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_menos:0.5,1er tiempo,0.38234,0.38658,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_mas:1.5,1er tiempo,0.23893,0.2274,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_menos:1.5,1er tiempo,0.76107,0.7726,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,tap_mas:7.5,Tiros a puerta,0.51583,0.51574,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,tap_menos:7.5,Tiros a puerta,0.48417,0.48426,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,tap_mas:8.5,Tiros a puerta,0.37774,0.37836,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,tap_menos:8.5,Tiros a puerta,0.62226,0.62164,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,tap_mas:9.5,Tiros a puerta,0.26265,0.26674,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,tap_menos:9.5,Tiros a puerta,0.73735,0.73326,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,cor_mas:8.5,Córners,0.55555,0.55352,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,cor_menos:8.5,Córners,0.44445,0.44648,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,cor_mas:9.5,Córners,0.43353,0.42645,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,cor_menos:9.5,Córners,0.56647,0.57355,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,cor_mas:10.5,Córners,0.3237,0.31368,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,cor_menos:10.5,Córners,0.6763,0.68632,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ama_mas:4.5,Amarillas,0.60081,0.58206,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ama_menos:4.5,Amarillas,0.39919,0.41794,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ama_mas:5.5,Amarillas,0.41796,0.39239,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ama_menos:5.5,Amarillas,0.58204,0.60761,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ama_mas:6.5,Amarillas,0.26229,0.2368,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ama_menos:6.5,Amarillas,0.73771,0.7632,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_l:-1.5,Hándicap,0.14594,0.1776,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_v:+1.5,Hándicap,0.85406,0.8224,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_l:+1.5,Hándicap,0.88383,0.90454,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_v:-1.5,Hándicap,0.11617,0.09546,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_l:-2.5,Hándicap,0.04302,0.05553,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_v:+2.5,Hándicap,0.95698,0.94447,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_l:+2.5,Hándicap,0.96773,0.97614,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,hc_v:-2.5,Hándicap,0.03227,0.02386,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,dnb_1,Empate no válido,0.54398,0.62618,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,dnb_2,Empate no válido,0.45602,0.37382,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gl_mas:0.5,Goles por equipo,0.65327,0.69757,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gl_menos:0.5,Goles por equipo,0.34673,0.30243,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gl_mas:1.5,Goles por equipo,0.28466,0.33272,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gl_menos:1.5,Goles por equipo,0.71534,0.66728,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gl_mas:2.5,Goles por equipo,0.08985,0.11335,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gl_menos:2.5,Goles por equipo,0.91015,0.88665,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gv_mas:0.5,Goles por equipo,0.61319,0.58238,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gv_menos:0.5,Goles por equipo,0.38681,0.41762,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gv_mas:1.5,Goles por equipo,0.24632,0.22166,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gv_menos:1.5,Goles por equipo,0.75368,0.77834,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gv_mas:2.5,Goles por equipo,0.07233,0.06287,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gv_menos:2.5,Goles por equipo,0.92767,0.93713,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gana_cero_1,Goles por equipo,0.23979,0.27673,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,gana_cero_2,Goles por equipo,0.19971,0.16154,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,par,Goles,0.53445,0.52868,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,impar,Goles,0.46555,0.47132,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:1-1,Marcador exacto,0.14796,0.14043,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:0-0,Marcador exacto,0.14702,0.14089,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:1-0,Marcador exacto,0.13117,0.14777,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:0-1,Marcador exacto,0.1134,0.08995,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:2-0,Marcador exacto,0.07453,0.08536,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:2-1,Marcador exacto,0.07239,0.08536,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:1-2,Marcador exacto,0.06299,0.05737,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,ms:0-2,Marcador exacto,0.06076,0.05094,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_1,1er tiempo,0.29374,0.31893,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_X,1er tiempo,0.47068,0.48664,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,1t_2,1er tiempo,0.23558,0.19443,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,2t_mas:0.5,2º tiempo,0.66718,0.68334,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,2t_menos:0.5,2º tiempo,0.33282,0.31666,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,2t_mas:1.5,2º tiempo,0.30417,0.32348,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,2t_menos:1.5,2º tiempo,0.69583,0.67652,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:1/1,Descanso/final,0.22753,0.25185,1,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:X/X,Descanso/final,0.21565,0.22285,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:2/2,Descanso/final,0.18336,0.14042,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:X/2,Descanso/final,0.13071,0.10119,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:X/1,Descanso/final,0.12432,0.16259,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:1/X,Descanso/final,0.05115,0.05344,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:2/X,Descanso/final,0.04073,0.03695,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:1/2,Descanso/final,0.01506,0.01364,0,0
+ARG,2026-12-07 00:00:00,Rosario Central,Boca Juniors,htft:2/1,Descanso/final,0.01149,0.01706,0,0
+ARG,2026-12-12,Rosario Central,River Plate,goles_mas:1.5,Goles,0.64286,0.62173,0,0
+ARG,2026-12-12,Rosario Central,River Plate,goles_menos:1.5,Goles,0.35714,0.37827,1,0
+ARG,2026-12-12,Rosario Central,River Plate,goles_mas:2.5,Goles,0.36551,0.3448,0,0
+ARG,2026-12-12,Rosario Central,River Plate,goles_menos:2.5,Goles,0.63449,0.6552,1,0
+ARG,2026-12-12,Rosario Central,River Plate,goles_mas:3.5,Goles,0.17155,0.15589,0,0
+ARG,2026-12-12,Rosario Central,River Plate,goles_menos:3.5,Goles,0.82845,0.84411,1,0
+ARG,2026-12-12,Rosario Central,River Plate,btts_si,Ambos marcan,0.44166,0.42091,0,0
+ARG,2026-12-12,Rosario Central,River Plate,btts_no,Ambos marcan,0.55834,0.57909,1,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_mas:0.5,1er tiempo,0.64068,0.61386,0,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_menos:0.5,1er tiempo,0.35932,0.38614,1,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_mas:1.5,1er tiempo,0.26319,0.22771,0,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_menos:1.5,1er tiempo,0.73681,0.77229,1,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_l:-1.5,Hándicap,0.1616,0.17836,0,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_v:+1.5,Hándicap,0.8384,0.82164,1,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_l:+1.5,Hándicap,0.87117,0.90463,1,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_v:-1.5,Hándicap,0.12883,0.09537,0,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_l:-2.5,Hándicap,0.0513,0.05594,0,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_v:+2.5,Hándicap,0.9487,0.94406,1,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_l:+2.5,Hándicap,0.95968,0.97616,1,0
+ARG,2026-12-12,Rosario Central,River Plate,hc_v:-2.5,Hándicap,0.04032,0.02384,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gl_mas:0.5,Goles por equipo,0.70052,0.69785,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gl_menos:0.5,Goles por equipo,0.29948,0.30215,1,0
+ARG,2026-12-12,Rosario Central,River Plate,gl_mas:1.5,Goles por equipo,0.33625,0.33333,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gl_menos:1.5,Goles por equipo,0.66375,0.66667,1,0
+ARG,2026-12-12,Rosario Central,River Plate,gl_mas:2.5,Goles por equipo,0.11707,0.11371,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gl_menos:2.5,Goles por equipo,0.88293,0.88629,1,0
+ARG,2026-12-12,Rosario Central,River Plate,gv_mas:0.5,Goles por equipo,0.65646,0.5823,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gv_menos:0.5,Goles por equipo,0.34354,0.4177,1,0
+ARG,2026-12-12,Rosario Central,River Plate,gv_mas:1.5,Goles por equipo,0.28967,0.22146,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gv_menos:1.5,Goles por equipo,0.71033,0.77854,1,0
+ARG,2026-12-12,Rosario Central,River Plate,gv_mas:2.5,Goles por equipo,0.0956,0.06282,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gv_menos:2.5,Goles por equipo,0.9044,0.93718,1,0
+ARG,2026-12-12,Rosario Central,River Plate,gana_cero_1,Goles por equipo,0.22651,0.27694,0,0
+ARG,2026-12-12,Rosario Central,River Plate,gana_cero_2,Goles por equipo,0.18245,0.16139,0,0
+ARG,2026-12-12,Rosario Central,River Plate,par,Goles,0.53295,0.52866,1,0
+ARG,2026-12-12,Rosario Central,River Plate,impar,Goles,0.46705,0.47134,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:1-1,Marcador exacto,0.14753,0.1403,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:0-0,Marcador exacto,0.11702,0.14076,1,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:1-0,Marcador exacto,0.11506,0.14764,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:0-1,Marcador exacto,0.09365,0.08987,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:2-1,Marcador exacto,0.08255,0.08528,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:2-0,Marcador exacto,0.07324,0.08574,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:1-2,Marcador exacto,0.06731,0.05731,0,0
+ARG,2026-12-12,Rosario Central,River Plate,ms:0-2,Marcador exacto,0.05878,0.05089,0,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_1,1er tiempo,0.29978,0.3197,0,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_X,1er tiempo,0.43176,0.48609,1,0
+ARG,2026-12-12,Rosario Central,River Plate,1t_2,1er tiempo,0.26845,0.19421,0,0
+ARG,2026-12-12,Rosario Central,River Plate,2t_mas:0.5,2º tiempo,0.681,0.6837,0,0
+ARG,2026-12-12,Rosario Central,River Plate,2t_menos:0.5,2º tiempo,0.319,0.3163,1,0
+ARG,2026-12-12,Rosario Central,River Plate,2t_mas:1.5,2º tiempo,0.31898,0.32368,0,0
+ARG,2026-12-12,Rosario Central,River Plate,2t_menos:1.5,2º tiempo,0.68102,0.67632,1,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:1/1,Descanso/final,0.22985,0.2527,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:2/2,Descanso/final,0.20908,0.14026,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:X/X,Descanso/final,0.18765,0.2226,1,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:X/2,Descanso/final,0.12631,0.10108,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:X/1,Descanso/final,0.11781,0.16241,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:1/X,Descanso/final,0.05269,0.05338,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:2/X,Descanso/final,0.0454,0.03691,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:1/2,Descanso/final,0.01724,0.01363,0,0
+ARG,2026-12-12,Rosario Central,River Plate,htft:2/1,Descanso/final,0.01397,0.01704,0,0

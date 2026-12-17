@@ -16171,797 +16171,1591 @@ I1,2026-11-30 00:00:00,Cagliari,Milan,htft:1/X,Descanso/final,0.05092,0.05242,0,
 I1,2026-11-30 00:00:00,Cagliari,Milan,htft:2/X,Descanso/final,0.0462,0.05878,0,1
 I1,2026-11-30 00:00:00,Cagliari,Milan,htft:1/2,Descanso/final,0.03139,0.02303,0,1
 I1,2026-11-30 00:00:00,Cagliari,Milan,htft:2/1,Descanso/final,0.01612,0.02542,0,1
-I1,2026-12-04,Bologna,Roma,goles_mas:1.5,Goles,0.75209,0.73937,0,1
-I1,2026-12-04,Bologna,Roma,goles_menos:1.5,Goles,0.24791,0.26063,1,1
-I1,2026-12-04,Bologna,Roma,goles_mas:2.5,Goles,0.50518,0.48976,0,1
-I1,2026-12-04,Bologna,Roma,goles_menos:2.5,Goles,0.49482,0.51024,1,1
-I1,2026-12-04,Bologna,Roma,goles_mas:3.5,Goles,0.28483,0.25512,0,1
-I1,2026-12-04,Bologna,Roma,goles_menos:3.5,Goles,0.71517,0.74488,1,1
-I1,2026-12-04,Bologna,Roma,btts_si,Ambos marcan,0.54825,0.50157,0,1
-I1,2026-12-04,Bologna,Roma,btts_no,Ambos marcan,0.45175,0.49843,1,1
-I1,2026-12-04,Bologna,Roma,1t_mas:0.5,1er tiempo,0.65744,0.68031,1,1
-I1,2026-12-04,Bologna,Roma,1t_menos:0.5,1er tiempo,0.34256,0.31969,0,1
-I1,2026-12-04,Bologna,Roma,1t_mas:1.5,1er tiempo,0.29112,0.31496,0,1
-I1,2026-12-04,Bologna,Roma,1t_menos:1.5,1er tiempo,0.70888,0.68504,1,1
-I1,2026-12-04,Bologna,Roma,tap_mas:7.5,Tiros a puerta,0.59301,0.59685,1,1
-I1,2026-12-04,Bologna,Roma,tap_menos:7.5,Tiros a puerta,0.40699,0.40315,0,1
-I1,2026-12-04,Bologna,Roma,tap_mas:8.5,Tiros a puerta,0.4548,0.45906,1,1
-I1,2026-12-04,Bologna,Roma,tap_menos:8.5,Tiros a puerta,0.5452,0.54094,0,1
-I1,2026-12-04,Bologna,Roma,tap_mas:9.5,Tiros a puerta,0.32519,0.32835,1,1
-I1,2026-12-04,Bologna,Roma,tap_menos:9.5,Tiros a puerta,0.67481,0.67165,0,1
-I1,2026-12-04,Bologna,Roma,cor_mas:8.5,Córners,0.53988,0.56693,1,1
-I1,2026-12-04,Bologna,Roma,cor_menos:8.5,Córners,0.46012,0.43307,0,1
-I1,2026-12-04,Bologna,Roma,cor_mas:9.5,Córners,0.43093,0.45827,1,1
-I1,2026-12-04,Bologna,Roma,cor_menos:9.5,Córners,0.56907,0.54173,0,1
-I1,2026-12-04,Bologna,Roma,cor_mas:10.5,Córners,0.32695,0.34961,1,1
-I1,2026-12-04,Bologna,Roma,cor_menos:10.5,Córners,0.67305,0.65039,0,1
-I1,2026-12-04,Bologna,Roma,ama_mas:3.5,Amarillas,0.55612,0.55276,1,1
-I1,2026-12-04,Bologna,Roma,ama_menos:3.5,Amarillas,0.44388,0.44724,0,1
-I1,2026-12-04,Bologna,Roma,ama_mas:4.5,Amarillas,0.35892,0.35433,1,1
-I1,2026-12-04,Bologna,Roma,ama_menos:4.5,Amarillas,0.64108,0.64567,0,1
-I1,2026-12-04,Bologna,Roma,ama_mas:5.5,Amarillas,0.19904,0.19134,1,1
-I1,2026-12-04,Bologna,Roma,ama_menos:5.5,Amarillas,0.80096,0.80866,0,1
-I1,2026-12-04,Bologna,Roma,hc_l:-1.5,Hándicap,0.12069,0.1874,0,1
-I1,2026-12-04,Bologna,Roma,hc_v:+1.5,Hándicap,0.87931,0.8126,1,1
-I1,2026-12-04,Bologna,Roma,hc_l:+1.5,Hándicap,0.78434,0.85748,1,1
-I1,2026-12-04,Bologna,Roma,hc_v:-1.5,Hándicap,0.21566,0.14252,0,1
-I1,2026-12-04,Bologna,Roma,hc_l:-2.5,Hándicap,0.04122,0.08425,0,1
-I1,2026-12-04,Bologna,Roma,hc_v:+2.5,Hándicap,0.95878,0.91575,1,1
-I1,2026-12-04,Bologna,Roma,hc_l:+2.5,Hándicap,0.91955,0.94252,1,1
-I1,2026-12-04,Bologna,Roma,hc_v:-2.5,Hándicap,0.08045,0.05748,0,1
-I1,2026-12-04,Bologna,Roma,dnb_1,Empate no válido,0.37758,0.56034,1,1
-I1,2026-12-04,Bologna,Roma,dnb_2,Empate no válido,0.62242,0.43966,0,1
-I1,2026-12-04,Bologna,Roma,gl_mas:0.5,Goles por equipo,0.69147,0.73858,1,1
-I1,2026-12-04,Bologna,Roma,gl_menos:0.5,Goles por equipo,0.30853,0.26142,0,1
-I1,2026-12-04,Bologna,Roma,gl_mas:1.5,Goles por equipo,0.32762,0.40945,0,1
-I1,2026-12-04,Bologna,Roma,gl_menos:1.5,Goles por equipo,0.67238,0.59055,1,1
-I1,2026-12-04,Bologna,Roma,gl_mas:2.5,Goles por equipo,0.11752,0.15906,0,1
-I1,2026-12-04,Bologna,Roma,gl_menos:2.5,Goles por equipo,0.88248,0.84094,1,1
-I1,2026-12-04,Bologna,Roma,gv_mas:0.5,Goles por equipo,0.78707,0.68583,0,1
-I1,2026-12-04,Bologna,Roma,gv_menos:0.5,Goles por equipo,0.21293,0.31417,1,1
-I1,2026-12-04,Bologna,Roma,gv_mas:1.5,Goles por equipo,0.45016,0.34961,0,1
-I1,2026-12-04,Bologna,Roma,gv_menos:1.5,Goles por equipo,0.54984,0.65039,1,1
-I1,2026-12-04,Bologna,Roma,gv_mas:2.5,Goles por equipo,0.19046,0.12205,0,1
-I1,2026-12-04,Bologna,Roma,gv_menos:2.5,Goles por equipo,0.80954,0.87795,1,1
-I1,2026-12-04,Bologna,Roma,gana_cero_1,Goles por equipo,0.14192,0.23701,1,1
-I1,2026-12-04,Bologna,Roma,gana_cero_2,Goles por equipo,0.23752,0.18425,0,1
-I1,2026-12-04,Bologna,Roma,par,Goles,0.51128,0.49764,0,1
-I1,2026-12-04,Bologna,Roma,impar,Goles,0.48872,0.50236,1,1
-I1,2026-12-04,Bologna,Roma,ms:1-1,Marcador exacto,0.12727,0.11969,0,1
-I1,2026-12-04,Bologna,Roma,ms:0-1,Marcador exacto,0.10685,0.07953,0,1
-I1,2026-12-04,Bologna,Roma,ms:1-2,Marcador exacto,0.09846,0.07323,0,1
-I1,2026-12-04,Bologna,Roma,ms:0-2,Marcador exacto,0.07689,0.06063,0,1
-I1,2026-12-04,Bologna,Roma,ms:0-0,Marcador exacto,0.07101,0.07717,0,1
-I1,2026-12-04,Bologna,Roma,ms:1-0,Marcador exacto,0.06926,0.10394,1,1
-I1,2026-12-04,Bologna,Roma,ms:2-1,Marcador exacto,0.06394,0.09055,0,1
-I1,2026-12-04,Bologna,Roma,ms:2-2,Marcador exacto,0.05687,0.06063,0,1
-I1,2026-12-04,Bologna,Roma,1t_1,1er tiempo,0.20108,0.30787,1,1
-I1,2026-12-04,Bologna,Roma,1t_X,1er tiempo,0.4682,0.42362,0,1
-I1,2026-12-04,Bologna,Roma,1t_2,1er tiempo,0.33072,0.2685,0,1
-I1,2026-12-04,Bologna,Roma,2t_mas:0.5,2º tiempo,0.79698,0.7811,0,1
-I1,2026-12-04,Bologna,Roma,2t_menos:0.5,2º tiempo,0.20302,0.2189,1,1
-I1,2026-12-04,Bologna,Roma,2t_mas:1.5,2º tiempo,0.46398,0.4315,0,1
-I1,2026-12-04,Bologna,Roma,2t_menos:1.5,2º tiempo,0.53602,0.5685,1,1
-I1,2026-12-04,Bologna,Roma,htft:2/2,Descanso/final,0.2365,0.18504,0,1
-I1,2026-12-04,Bologna,Roma,htft:X/1,Descanso/final,0.16244,0.15118,0,1
-I1,2026-12-04,Bologna,Roma,htft:X/X,Descanso/final,0.15824,0.15906,0,1
-I1,2026-12-04,Bologna,Roma,htft:X/2,Descanso/final,0.14751,0.11339,0,1
-I1,2026-12-04,Bologna,Roma,htft:1/1,Descanso/final,0.14562,0.23307,1,1
-I1,2026-12-04,Bologna,Roma,htft:2/X,Descanso/final,0.06209,0.05827,0,1
-I1,2026-12-04,Bologna,Roma,htft:1/X,Descanso/final,0.03745,0.05197,0,1
-I1,2026-12-04,Bologna,Roma,htft:2/1,Descanso/final,0.03214,0.0252,0,1
-I1,2026-12-04,Bologna,Roma,htft:1/2,Descanso/final,0.01802,0.02283,0,1
-I1,2026-12-05,Monza,Como,goles_mas:1.5,Goles,0.81725,0.73937,1,1
-I1,2026-12-05,Monza,Como,goles_menos:1.5,Goles,0.18275,0.26063,0,1
-I1,2026-12-05,Monza,Como,goles_mas:2.5,Goles,0.5999,0.48976,0,1
-I1,2026-12-05,Monza,Como,goles_menos:2.5,Goles,0.4001,0.51024,1,1
-I1,2026-12-05,Monza,Como,goles_mas:3.5,Goles,0.37625,0.25512,0,1
-I1,2026-12-05,Monza,Como,goles_menos:3.5,Goles,0.62375,0.74488,1,1
-I1,2026-12-05,Monza,Como,btts_si,Ambos marcan,0.55808,0.50157,0,1
-I1,2026-12-05,Monza,Como,btts_no,Ambos marcan,0.44192,0.49843,1,1
-I1,2026-12-05,Monza,Como,1t_mas:0.5,1er tiempo,0.718,0.68031,1,1
-I1,2026-12-05,Monza,Como,1t_menos:0.5,1er tiempo,0.282,0.31969,0,1
-I1,2026-12-05,Monza,Como,1t_mas:1.5,1er tiempo,0.36445,0.31496,0,1
-I1,2026-12-05,Monza,Como,1t_menos:1.5,1er tiempo,0.63555,0.68504,1,1
-I1,2026-12-05,Monza,Como,tap_mas:7.5,Tiros a puerta,0.62722,0.59685,0,1
-I1,2026-12-05,Monza,Como,tap_menos:7.5,Tiros a puerta,0.37278,0.40315,1,1
-I1,2026-12-05,Monza,Como,tap_mas:8.5,Tiros a puerta,0.49168,0.45906,0,1
-I1,2026-12-05,Monza,Como,tap_menos:8.5,Tiros a puerta,0.50832,0.54094,1,1
-I1,2026-12-05,Monza,Como,tap_mas:9.5,Tiros a puerta,0.36055,0.32835,0,1
-I1,2026-12-05,Monza,Como,tap_menos:9.5,Tiros a puerta,0.63945,0.67165,1,1
-I1,2026-12-05,Monza,Como,cor_mas:8.5,Córners,0.53053,0.56693,0,1
-I1,2026-12-05,Monza,Como,cor_menos:8.5,Córners,0.46947,0.43307,1,1
-I1,2026-12-05,Monza,Como,cor_mas:9.5,Córners,0.42195,0.45827,0,1
-I1,2026-12-05,Monza,Como,cor_menos:9.5,Córners,0.57805,0.54173,1,1
-I1,2026-12-05,Monza,Como,cor_mas:10.5,Córners,0.31891,0.34961,0,1
-I1,2026-12-05,Monza,Como,cor_menos:10.5,Córners,0.68109,0.65039,1,1
-I1,2026-12-05,Monza,Como,ama_mas:3.5,Amarillas,0.54915,0.55276,0,1
-I1,2026-12-05,Monza,Como,ama_menos:3.5,Amarillas,0.45085,0.44724,1,1
-I1,2026-12-05,Monza,Como,ama_mas:4.5,Amarillas,0.35208,0.35433,0,1
-I1,2026-12-05,Monza,Como,ama_menos:4.5,Amarillas,0.64792,0.64567,1,1
-I1,2026-12-05,Monza,Como,ama_mas:5.5,Amarillas,0.19367,0.19134,0,1
-I1,2026-12-05,Monza,Como,ama_menos:5.5,Amarillas,0.80633,0.80866,1,1
-I1,2026-12-05,Monza,Como,hc_l:-1.5,Hándicap,0.04956,0.1874,1,1
-I1,2026-12-05,Monza,Como,hc_v:+1.5,Hándicap,0.95044,0.8126,0,1
-I1,2026-12-05,Monza,Como,hc_l:+1.5,Hándicap,0.5888,0.85748,1,1
-I1,2026-12-05,Monza,Como,hc_v:-1.5,Hándicap,0.4112,0.14252,0,1
-I1,2026-12-05,Monza,Como,hc_l:-2.5,Hándicap,0.0134,0.08425,0,1
-I1,2026-12-05,Monza,Como,hc_v:+2.5,Hándicap,0.9866,0.91575,1,1
-I1,2026-12-05,Monza,Como,hc_l:+2.5,Hándicap,0.78884,0.94252,1,1
-I1,2026-12-05,Monza,Como,hc_v:-2.5,Hándicap,0.21116,0.05748,0,1
-I1,2026-12-05,Monza,Como,dnb_1,Empate no válido,0.17754,0.56034,1,1
-I1,2026-12-05,Monza,Como,dnb_2,Empate no válido,0.82246,0.43966,0,1
-I1,2026-12-05,Monza,Como,gl_mas:0.5,Goles por equipo,0.61794,0.73858,1,1
-I1,2026-12-05,Monza,Como,gl_menos:0.5,Goles por equipo,0.38206,0.26142,0,1
-I1,2026-12-05,Monza,Como,gl_mas:1.5,Goles por equipo,0.24746,0.40945,1,1
-I1,2026-12-05,Monza,Como,gl_menos:1.5,Goles por equipo,0.75254,0.59055,0,1
-I1,2026-12-05,Monza,Como,gl_mas:2.5,Goles por equipo,0.07207,0.15906,0,1
-I1,2026-12-05,Monza,Como,gl_menos:2.5,Goles por equipo,0.92793,0.84094,1,1
-I1,2026-12-05,Monza,Como,gv_mas:0.5,Goles por equipo,0.89174,0.68583,0,1
-I1,2026-12-05,Monza,Como,gv_menos:0.5,Goles por equipo,0.10826,0.31417,1,1
-I1,2026-12-05,Monza,Como,gv_mas:1.5,Goles por equipo,0.64361,0.34961,0,1
-I1,2026-12-05,Monza,Como,gv_menos:1.5,Goles por equipo,0.35639,0.65039,1,1
-I1,2026-12-05,Monza,Como,gv_mas:2.5,Goles por equipo,0.36757,0.12205,0,1
-I1,2026-12-05,Monza,Como,gv_menos:2.5,Goles por equipo,0.63243,0.87795,1,1
-I1,2026-12-05,Monza,Como,gana_cero_1,Goles por equipo,0.06353,0.23701,1,1
-I1,2026-12-05,Monza,Como,gana_cero_2,Goles por equipo,0.33733,0.18425,0,1
-I1,2026-12-05,Monza,Como,par,Goles,0.50375,0.49764,1,1
-I1,2026-12-05,Monza,Como,impar,Goles,0.49625,0.50236,0,1
-I1,2026-12-05,Monza,Como,ms:1-2,Marcador exacto,0.10498,0.07323,0,1
-I1,2026-12-05,Monza,Como,ms:0-2,Marcador exacto,0.10425,0.06063,0,1
-I1,2026-12-05,Monza,Como,ms:0-1,Marcador exacto,0.09805,0.07953,0,1
-I1,2026-12-05,Monza,Como,ms:1-1,Marcador exacto,0.09312,0.11969,0,1
-I1,2026-12-05,Monza,Como,ms:1-3,Marcador exacto,0.07341,0.02047,0,1
-I1,2026-12-05,Monza,Como,ms:0-3,Marcador exacto,0.0729,0.03071,0,1
-I1,2026-12-05,Monza,Como,ms:2-2,Marcador exacto,0.04854,0.06063,0,1
-I1,2026-12-05,Monza,Como,ms:0-0,Marcador exacto,0.04473,0.07717,0,1
-I1,2026-12-05,Monza,Como,1t_1,1er tiempo,0.18448,0.30787,1,1
-I1,2026-12-05,Monza,Como,1t_X,1er tiempo,0.35226,0.42362,0,1
-I1,2026-12-05,Monza,Como,1t_2,1er tiempo,0.46326,0.2685,0,1
-I1,2026-12-05,Monza,Como,2t_mas:0.5,2º tiempo,0.78913,0.7811,1,1
-I1,2026-12-05,Monza,Como,2t_menos:0.5,2º tiempo,0.21087,0.2189,0,1
-I1,2026-12-05,Monza,Como,2t_mas:1.5,2º tiempo,0.4509,0.4315,0,1
-I1,2026-12-05,Monza,Como,2t_menos:1.5,2º tiempo,0.5491,0.5685,1,1
-I1,2026-12-05,Monza,Como,htft:2/2,Descanso/final,0.4116,0.18504,0,1
-I1,2026-12-05,Monza,Como,htft:X/2,Descanso/final,0.17872,0.11339,0,1
-I1,2026-12-05,Monza,Como,htft:X/X,Descanso/final,0.11502,0.15906,0,1
-I1,2026-12-05,Monza,Como,htft:1/1,Descanso/final,0.1034,0.23307,1,1
-I1,2026-12-05,Monza,Como,htft:X/1,Descanso/final,0.05852,0.15118,0,1
-I1,2026-12-05,Monza,Como,htft:1/X,Descanso/final,0.04707,0.05197,0,1
-I1,2026-12-05,Monza,Como,htft:2/X,Descanso/final,0.04089,0.05827,0,1
-I1,2026-12-05,Monza,Como,htft:1/2,Descanso/final,0.034,0.02283,0,1
-I1,2026-12-05,Monza,Como,htft:2/1,Descanso/final,0.01077,0.0252,0,1
-I1,2026-12-05,Frosinone,Inter,goles_mas:1.5,Goles,0.89488,0.73937,1,1
-I1,2026-12-05,Frosinone,Inter,goles_menos:1.5,Goles,0.10512,0.26063,0,1
-I1,2026-12-05,Frosinone,Inter,goles_mas:2.5,Goles,0.73345,0.48976,1,1
-I1,2026-12-05,Frosinone,Inter,goles_menos:2.5,Goles,0.26655,0.51024,0,1
-I1,2026-12-05,Frosinone,Inter,goles_mas:3.5,Goles,0.52949,0.25512,1,1
-I1,2026-12-05,Frosinone,Inter,goles_menos:3.5,Goles,0.47051,0.74488,0,1
-I1,2026-12-05,Frosinone,Inter,btts_si,Ambos marcan,0.70025,0.50157,1,1
-I1,2026-12-05,Frosinone,Inter,btts_no,Ambos marcan,0.29975,0.49843,0,1
-I1,2026-12-05,Frosinone,Inter,1t_mas:0.5,1er tiempo,0.75486,0.68031,1,1
-I1,2026-12-05,Frosinone,Inter,1t_menos:0.5,1er tiempo,0.24514,0.31969,0,1
-I1,2026-12-05,Frosinone,Inter,1t_mas:1.5,1er tiempo,0.4282,0.31496,1,1
-I1,2026-12-05,Frosinone,Inter,1t_menos:1.5,1er tiempo,0.5718,0.68504,0,1
-I1,2026-12-05,Frosinone,Inter,tap_mas:7.5,Tiros a puerta,0.6797,0.59685,1,1
-I1,2026-12-05,Frosinone,Inter,tap_menos:7.5,Tiros a puerta,0.3203,0.40315,0,1
-I1,2026-12-05,Frosinone,Inter,tap_mas:8.5,Tiros a puerta,0.55457,0.45906,1,1
-I1,2026-12-05,Frosinone,Inter,tap_menos:8.5,Tiros a puerta,0.44543,0.54094,0,1
-I1,2026-12-05,Frosinone,Inter,tap_mas:9.5,Tiros a puerta,0.42765,0.32835,1,1
-I1,2026-12-05,Frosinone,Inter,tap_menos:9.5,Tiros a puerta,0.57235,0.67165,0,1
-I1,2026-12-05,Frosinone,Inter,cor_mas:8.5,Córners,0.61295,0.56693,1,1
-I1,2026-12-05,Frosinone,Inter,cor_menos:8.5,Córners,0.38705,0.43307,0,1
-I1,2026-12-05,Frosinone,Inter,cor_mas:9.5,Córners,0.50649,0.45827,1,1
-I1,2026-12-05,Frosinone,Inter,cor_menos:9.5,Córners,0.49351,0.54173,0,1
-I1,2026-12-05,Frosinone,Inter,cor_mas:10.5,Córners,0.39965,0.34961,1,1
-I1,2026-12-05,Frosinone,Inter,cor_menos:10.5,Córners,0.60035,0.65039,0,1
-I1,2026-12-05,Frosinone,Inter,ama_mas:3.5,Amarillas,0.51865,0.55276,0,1
-I1,2026-12-05,Frosinone,Inter,ama_menos:3.5,Amarillas,0.48135,0.44724,1,1
-I1,2026-12-05,Frosinone,Inter,ama_mas:4.5,Amarillas,0.32387,0.35433,0,1
-I1,2026-12-05,Frosinone,Inter,ama_menos:4.5,Amarillas,0.67613,0.64567,1,1
-I1,2026-12-05,Frosinone,Inter,ama_mas:5.5,Amarillas,0.17278,0.19134,0,1
-I1,2026-12-05,Frosinone,Inter,ama_menos:5.5,Amarillas,0.82722,0.80866,1,1
-I1,2026-12-05,Frosinone,Inter,hc_l:-1.5,Hándicap,0.08981,0.1874,0,1
-I1,2026-12-05,Frosinone,Inter,hc_v:+1.5,Hándicap,0.91019,0.8126,1,1
-I1,2026-12-05,Frosinone,Inter,hc_l:+1.5,Hándicap,0.62689,0.85748,1,1
-I1,2026-12-05,Frosinone,Inter,hc_v:-1.5,Hándicap,0.37311,0.14252,0,1
-I1,2026-12-05,Frosinone,Inter,hc_l:-2.5,Hándicap,0.03265,0.08425,0,1
-I1,2026-12-05,Frosinone,Inter,hc_v:+2.5,Hándicap,0.96735,0.91575,1,1
-I1,2026-12-05,Frosinone,Inter,hc_l:+2.5,Hándicap,0.80231,0.94252,1,1
-I1,2026-12-05,Frosinone,Inter,hc_v:-2.5,Hándicap,0.19769,0.05748,0,1
-I1,2026-12-05,Frosinone,Inter,gl_mas:0.5,Goles por equipo,0.7627,0.73858,1,1
-I1,2026-12-05,Frosinone,Inter,gl_menos:0.5,Goles por equipo,0.2373,0.26142,0,1
-I1,2026-12-05,Frosinone,Inter,gl_mas:1.5,Goles por equipo,0.41646,0.40945,1,1
-I1,2026-12-05,Frosinone,Inter,gl_menos:1.5,Goles por equipo,0.58354,0.59055,0,1
-I1,2026-12-05,Frosinone,Inter,gl_mas:2.5,Goles por equipo,0.17114,0.15906,1,1
-I1,2026-12-05,Frosinone,Inter,gl_menos:2.5,Goles por equipo,0.82886,0.84094,0,1
-I1,2026-12-05,Frosinone,Inter,gv_mas:0.5,Goles por equipo,0.9135,0.68583,1,1
-I1,2026-12-05,Frosinone,Inter,gv_menos:0.5,Goles por equipo,0.0865,0.31417,0,1
-I1,2026-12-05,Frosinone,Inter,gv_mas:1.5,Goles por equipo,0.69653,0.34961,1,1
-I1,2026-12-05,Frosinone,Inter,gv_menos:1.5,Goles por equipo,0.30347,0.65039,0,1
-I1,2026-12-05,Frosinone,Inter,gv_mas:2.5,Goles por equipo,0.42933,0.12205,1,1
-I1,2026-12-05,Frosinone,Inter,gv_menos:2.5,Goles por equipo,0.57067,0.87795,0,1
-I1,2026-12-05,Frosinone,Inter,gana_cero_1,Goles por equipo,0.06257,0.23701,0,1
-I1,2026-12-05,Frosinone,Inter,gana_cero_2,Goles por equipo,0.21336,0.18425,0,1
-I1,2026-12-05,Frosinone,Inter,par,Goles,0.50995,0.49764,1,1
-I1,2026-12-05,Frosinone,Inter,impar,Goles,0.49005,0.50236,0,1
-I1,2026-12-05,Frosinone,Inter,ms:1-2,Marcador exacto,0.09386,0.07323,0,1
-I1,2026-12-05,Frosinone,Inter,ms:1-1,Marcador exacto,0.08036,0.11969,0,1
-I1,2026-12-05,Frosinone,Inter,ms:1-3,Marcador exacto,0.07264,0.02047,0,1
-I1,2026-12-05,Frosinone,Inter,ms:2-2,Marcador exacto,0.06872,0.06063,0,1
-I1,2026-12-05,Frosinone,Inter,ms:0-2,Marcador exacto,0.06287,0.06063,0,1
-I1,2026-12-05,Frosinone,Inter,ms:2-3,Marcador exacto,0.05422,0.02441,0,1
-I1,2026-12-05,Frosinone,Inter,ms:0-1,Marcador exacto,0.05308,0.07953,0,1
-I1,2026-12-05,Frosinone,Inter,ms:0-3,Marcador exacto,0.04866,0.03071,0,1
-I1,2026-12-05,Frosinone,Inter,1t_1,1er tiempo,0.24927,0.30787,1,1
-I1,2026-12-05,Frosinone,Inter,1t_X,1er tiempo,0.29904,0.42362,0,1
-I1,2026-12-05,Frosinone,Inter,1t_2,1er tiempo,0.45169,0.2685,0,1
-I1,2026-12-05,Frosinone,Inter,2t_mas:0.5,2º tiempo,0.80251,0.7811,1,1
-I1,2026-12-05,Frosinone,Inter,2t_menos:0.5,2º tiempo,0.19749,0.2189,0,1
-I1,2026-12-05,Frosinone,Inter,2t_mas:1.5,2º tiempo,0.47371,0.4315,1,1
-I1,2026-12-05,Frosinone,Inter,2t_menos:1.5,2º tiempo,0.52629,0.5685,0,1
-I1,2026-12-05,Frosinone,Inter,htft:2/2,Descanso/final,0.3867,0.18504,0,1
-I1,2026-12-05,Frosinone,Inter,htft:1/1,Descanso/final,0.15813,0.23307,0,1
-I1,2026-12-05,Frosinone,Inter,htft:X/2,Descanso/final,0.13752,0.11339,0,1
-I1,2026-12-05,Frosinone,Inter,htft:X/X,Descanso/final,0.09492,0.15906,0,1
-I1,2026-12-05,Frosinone,Inter,htft:X/1,Descanso/final,0.06659,0.15118,0,1
-I1,2026-12-05,Frosinone,Inter,htft:1/X,Descanso/final,0.0539,0.05197,1,1
-I1,2026-12-05,Frosinone,Inter,htft:2/X,Descanso/final,0.04772,0.05827,0,1
-I1,2026-12-05,Frosinone,Inter,htft:1/2,Descanso/final,0.03724,0.02283,0,1
-I1,2026-12-05,Frosinone,Inter,htft:2/1,Descanso/final,0.01726,0.0252,0,1
-I1,2026-12-05,Napoli,Lecce,goles_mas:1.5,Goles,0.82256,0.73937,0,1
-I1,2026-12-05,Napoli,Lecce,goles_menos:1.5,Goles,0.17744,0.26063,1,1
-I1,2026-12-05,Napoli,Lecce,goles_mas:2.5,Goles,0.60841,0.48976,0,1
-I1,2026-12-05,Napoli,Lecce,goles_menos:2.5,Goles,0.39159,0.51024,1,1
-I1,2026-12-05,Napoli,Lecce,goles_mas:3.5,Goles,0.38512,0.25512,0,1
-I1,2026-12-05,Napoli,Lecce,goles_menos:3.5,Goles,0.61488,0.74488,1,1
-I1,2026-12-05,Napoli,Lecce,btts_si,Ambos marcan,0.5197,0.50157,0,1
-I1,2026-12-05,Napoli,Lecce,btts_no,Ambos marcan,0.4803,0.49843,1,1
-I1,2026-12-05,Napoli,Lecce,1t_mas:0.5,1er tiempo,0.71907,0.68031,1,1
-I1,2026-12-05,Napoli,Lecce,1t_menos:0.5,1er tiempo,0.28093,0.31969,0,1
-I1,2026-12-05,Napoli,Lecce,1t_mas:1.5,1er tiempo,0.36605,0.31496,0,1
-I1,2026-12-05,Napoli,Lecce,1t_menos:1.5,1er tiempo,0.63395,0.68504,1,1
-I1,2026-12-05,Napoli,Lecce,tap_mas:7.5,Tiros a puerta,0.59915,0.59685,0,1
-I1,2026-12-05,Napoli,Lecce,tap_menos:7.5,Tiros a puerta,0.40085,0.40315,1,1
-I1,2026-12-05,Napoli,Lecce,tap_mas:8.5,Tiros a puerta,0.4612,0.45906,0,1
-I1,2026-12-05,Napoli,Lecce,tap_menos:8.5,Tiros a puerta,0.5388,0.54094,1,1
-I1,2026-12-05,Napoli,Lecce,tap_mas:9.5,Tiros a puerta,0.33113,0.32835,0,1
-I1,2026-12-05,Napoli,Lecce,tap_menos:9.5,Tiros a puerta,0.66887,0.67165,1,1
-I1,2026-12-05,Napoli,Lecce,cor_mas:8.5,Córners,0.58041,0.56693,1,1
-I1,2026-12-05,Napoli,Lecce,cor_menos:8.5,Córners,0.41959,0.43307,0,1
-I1,2026-12-05,Napoli,Lecce,cor_mas:9.5,Córners,0.47162,0.45827,1,1
-I1,2026-12-05,Napoli,Lecce,cor_menos:9.5,Córners,0.52838,0.54173,0,1
-I1,2026-12-05,Napoli,Lecce,cor_mas:10.5,Córners,0.36494,0.34961,1,1
-I1,2026-12-05,Napoli,Lecce,cor_menos:10.5,Córners,0.63506,0.65039,0,1
-I1,2026-12-05,Napoli,Lecce,ama_mas:3.5,Amarillas,0.50685,0.55276,0,1
-I1,2026-12-05,Napoli,Lecce,ama_menos:3.5,Amarillas,0.49315,0.44724,1,1
-I1,2026-12-05,Napoli,Lecce,ama_mas:4.5,Amarillas,0.31368,0.35433,0,1
-I1,2026-12-05,Napoli,Lecce,ama_menos:4.5,Amarillas,0.68632,0.64567,1,1
-I1,2026-12-05,Napoli,Lecce,ama_mas:5.5,Amarillas,0.16574,0.19134,0,1
-I1,2026-12-05,Napoli,Lecce,ama_menos:5.5,Amarillas,0.83426,0.80866,1,1
-I1,2026-12-05,Napoli,Lecce,hc_l:-1.5,Hándicap,0.44482,0.1874,0,1
-I1,2026-12-05,Napoli,Lecce,hc_v:+1.5,Hándicap,0.55518,0.8126,1,1
-I1,2026-12-05,Napoli,Lecce,hc_l:+1.5,Hándicap,0.96293,0.85748,1,1
-I1,2026-12-05,Napoli,Lecce,hc_v:-1.5,Hándicap,0.03707,0.14252,0,1
-I1,2026-12-05,Napoli,Lecce,hc_l:-2.5,Hándicap,0.24565,0.08425,0,1
-I1,2026-12-05,Napoli,Lecce,hc_v:+2.5,Hándicap,0.75435,0.91575,1,1
-I1,2026-12-05,Napoli,Lecce,hc_l:+2.5,Hándicap,0.99127,0.94252,1,1
-I1,2026-12-05,Napoli,Lecce,hc_v:-2.5,Hándicap,0.00873,0.05748,0,1
-I1,2026-12-05,Napoli,Lecce,dnb_1,Empate no válido,0.84715,0.56034,0,1
-I1,2026-12-05,Napoli,Lecce,dnb_2,Empate no válido,0.15285,0.43966,1,1
-I1,2026-12-05,Napoli,Lecce,gl_mas:0.5,Goles por equipo,0.89299,0.73858,0,1
-I1,2026-12-05,Napoli,Lecce,gl_menos:0.5,Goles por equipo,0.10701,0.26142,1,1
-I1,2026-12-05,Napoli,Lecce,gl_mas:1.5,Goles por equipo,0.6516,0.40945,0,1
-I1,2026-12-05,Napoli,Lecce,gl_menos:1.5,Goles por equipo,0.3484,0.59055,1,1
-I1,2026-12-05,Napoli,Lecce,gl_mas:2.5,Goles por equipo,0.38716,0.15906,0,1
-I1,2026-12-05,Napoli,Lecce,gl_menos:2.5,Goles por equipo,0.61284,0.84094,1,1
-I1,2026-12-05,Napoli,Lecce,gv_mas:0.5,Goles por equipo,0.58389,0.68583,1,1
-I1,2026-12-05,Napoli,Lecce,gv_menos:0.5,Goles por equipo,0.41611,0.31417,0,1
-I1,2026-12-05,Napoli,Lecce,gv_mas:1.5,Goles por equipo,0.216,0.34961,0,1
-I1,2026-12-05,Napoli,Lecce,gv_menos:1.5,Goles por equipo,0.784,0.65039,1,1
-I1,2026-12-05,Napoli,Lecce,gv_mas:2.5,Goles por equipo,0.05664,0.12205,0,1
-I1,2026-12-05,Napoli,Lecce,gv_menos:2.5,Goles por equipo,0.94336,0.87795,1,1
-I1,2026-12-05,Napoli,Lecce,gana_cero_1,Goles por equipo,0.36474,0.23701,0,1
-I1,2026-12-05,Napoli,Lecce,gana_cero_2,Goles por equipo,0.05564,0.18425,1,1
-I1,2026-12-05,Napoli,Lecce,par,Goles,0.52111,0.49764,0,1
-I1,2026-12-05,Napoli,Lecce,impar,Goles,0.47889,0.50236,1,1
-I1,2026-12-05,Napoli,Lecce,ms:2-0,Marcador exacto,0.10826,0.06929,0,1
-I1,2026-12-05,Napoli,Lecce,ms:1-1,Marcador exacto,0.09978,0.11969,0,1
-I1,2026-12-05,Napoli,Lecce,ms:1-0,Marcador exacto,0.09374,0.10394,0,1
-I1,2026-12-05,Napoli,Lecce,ms:2-1,Marcador exacto,0.09326,0.09055,0,1
-I1,2026-12-05,Napoli,Lecce,ms:3-0,Marcador exacto,0.08239,0.04016,0,1
-I1,2026-12-05,Napoli,Lecce,ms:3-1,Marcador exacto,0.07098,0.02756,0,1
-I1,2026-12-05,Napoli,Lecce,ms:0-0,Marcador exacto,0.05138,0.07717,0,1
-I1,2026-12-05,Napoli,Lecce,ms:2-2,Marcador exacto,0.04841,0.06063,0,1
-I1,2026-12-05,Napoli,Lecce,1t_1,1er tiempo,0.52692,0.30787,0,1
-I1,2026-12-05,Napoli,Lecce,1t_X,1er tiempo,0.33441,0.42362,0,1
-I1,2026-12-05,Napoli,Lecce,1t_2,1er tiempo,0.13867,0.2685,1,1
-I1,2026-12-05,Napoli,Lecce,2t_mas:0.5,2º tiempo,0.79131,0.7811,0,1
-I1,2026-12-05,Napoli,Lecce,2t_menos:0.5,2º tiempo,0.20869,0.2189,1,1
-I1,2026-12-05,Napoli,Lecce,2t_mas:1.5,2º tiempo,0.45445,0.4315,0,1
-I1,2026-12-05,Napoli,Lecce,2t_menos:1.5,2º tiempo,0.54555,0.5685,1,1
-I1,2026-12-05,Napoli,Lecce,htft:1/1,Descanso/final,0.48037,0.23307,0,1
-I1,2026-12-05,Napoli,Lecce,htft:X/1,Descanso/final,0.18329,0.15118,0,1
-I1,2026-12-05,Napoli,Lecce,htft:X/X,Descanso/final,0.10436,0.15906,0,1
-I1,2026-12-05,Napoli,Lecce,htft:2/2,Descanso/final,0.07067,0.18504,1,1
-I1,2026-12-05,Napoli,Lecce,htft:X/2,Descanso/final,0.04676,0.11339,0,1
-I1,2026-12-05,Napoli,Lecce,htft:1/X,Descanso/final,0.03776,0.05197,0,1
-I1,2026-12-05,Napoli,Lecce,htft:2/X,Descanso/final,0.03768,0.05827,0,1
-I1,2026-12-05,Napoli,Lecce,htft:2/1,Descanso/final,0.03033,0.0252,0,1
-I1,2026-12-05,Napoli,Lecce,htft:1/2,Descanso/final,0.00879,0.02283,0,1
-I1,2026-12-06,Juventus,Udinese,goles_mas:1.5,Goles,0.72172,0.73937,1,1
-I1,2026-12-06,Juventus,Udinese,goles_menos:1.5,Goles,0.27828,0.26063,0,1
-I1,2026-12-06,Juventus,Udinese,goles_mas:2.5,Goles,0.46571,0.48976,1,1
-I1,2026-12-06,Juventus,Udinese,goles_menos:2.5,Goles,0.53429,0.51024,0,1
-I1,2026-12-06,Juventus,Udinese,goles_mas:3.5,Goles,0.25042,0.25512,1,1
-I1,2026-12-06,Juventus,Udinese,goles_menos:3.5,Goles,0.74958,0.74488,0,1
-I1,2026-12-06,Juventus,Udinese,btts_si,Ambos marcan,0.45105,0.50157,0,1
-I1,2026-12-06,Juventus,Udinese,btts_no,Ambos marcan,0.54895,0.49843,1,1
-I1,2026-12-06,Juventus,Udinese,1t_mas:0.5,1er tiempo,0.66455,0.68031,1,1
-I1,2026-12-06,Juventus,Udinese,1t_menos:0.5,1er tiempo,0.33545,0.31969,0,1
-I1,2026-12-06,Juventus,Udinese,1t_mas:1.5,1er tiempo,0.29823,0.31496,0,1
-I1,2026-12-06,Juventus,Udinese,1t_menos:1.5,1er tiempo,0.70177,0.68504,1,1
-I1,2026-12-06,Juventus,Udinese,tap_mas:7.5,Tiros a puerta,0.61077,0.59685,0,1
-I1,2026-12-06,Juventus,Udinese,tap_menos:7.5,Tiros a puerta,0.38923,0.40315,1,1
-I1,2026-12-06,Juventus,Udinese,tap_mas:8.5,Tiros a puerta,0.47358,0.45906,0,1
-I1,2026-12-06,Juventus,Udinese,tap_menos:8.5,Tiros a puerta,0.52642,0.54094,1,1
-I1,2026-12-06,Juventus,Udinese,tap_mas:9.5,Tiros a puerta,0.34285,0.32835,0,1
-I1,2026-12-06,Juventus,Udinese,tap_menos:9.5,Tiros a puerta,0.65715,0.67165,1,1
-I1,2026-12-06,Juventus,Udinese,cor_mas:8.5,Córners,0.59582,0.56693,1,1
-I1,2026-12-06,Juventus,Udinese,cor_menos:8.5,Córners,0.40418,0.43307,0,1
-I1,2026-12-06,Juventus,Udinese,cor_mas:9.5,Córners,0.48787,0.45827,1,1
-I1,2026-12-06,Juventus,Udinese,cor_menos:9.5,Córners,0.51213,0.54173,0,1
-I1,2026-12-06,Juventus,Udinese,cor_mas:10.5,Córners,0.38086,0.34961,0,1
-I1,2026-12-06,Juventus,Udinese,cor_menos:10.5,Córners,0.61914,0.65039,1,1
-I1,2026-12-06,Juventus,Udinese,ama_mas:3.5,Amarillas,0.51302,0.55276,0,1
-I1,2026-12-06,Juventus,Udinese,ama_menos:3.5,Amarillas,0.48698,0.44724,1,1
-I1,2026-12-06,Juventus,Udinese,ama_mas:4.5,Amarillas,0.31896,0.35433,0,1
-I1,2026-12-06,Juventus,Udinese,ama_menos:4.5,Amarillas,0.68104,0.64567,1,1
-I1,2026-12-06,Juventus,Udinese,ama_mas:5.5,Amarillas,0.16935,0.19134,0,1
-I1,2026-12-06,Juventus,Udinese,ama_menos:5.5,Amarillas,0.83065,0.80866,1,1
-I1,2026-12-06,Juventus,Udinese,hc_l:-1.5,Hándicap,0.35655,0.1874,1,1
-I1,2026-12-06,Juventus,Udinese,hc_v:+1.5,Hándicap,0.64345,0.8126,0,1
-I1,2026-12-06,Juventus,Udinese,hc_l:+1.5,Hándicap,0.95503,0.85748,1,1
-I1,2026-12-06,Juventus,Udinese,hc_v:-1.5,Hándicap,0.04497,0.14252,0,1
-I1,2026-12-06,Juventus,Udinese,hc_l:-2.5,Hándicap,0.16317,0.08425,1,1
-I1,2026-12-06,Juventus,Udinese,hc_v:+2.5,Hándicap,0.83683,0.91575,0,1
-I1,2026-12-06,Juventus,Udinese,hc_l:+2.5,Hándicap,0.98997,0.94252,1,1
-I1,2026-12-06,Juventus,Udinese,hc_v:-2.5,Hándicap,0.01003,0.05748,0,1
-I1,2026-12-06,Juventus,Udinese,dnb_1,Empate no válido,0.80449,0.56034,1,1
-I1,2026-12-06,Juventus,Udinese,dnb_2,Empate no válido,0.19551,0.43966,0,1
-I1,2026-12-06,Juventus,Udinese,gl_mas:0.5,Goles por equipo,0.8357,0.73858,1,1
-I1,2026-12-06,Juventus,Udinese,gl_menos:0.5,Goles por equipo,0.1643,0.26142,0,1
-I1,2026-12-06,Juventus,Udinese,gl_mas:1.5,Goles por equipo,0.53497,0.40945,1,1
-I1,2026-12-06,Juventus,Udinese,gl_menos:1.5,Goles por equipo,0.46503,0.59055,0,1
-I1,2026-12-06,Juventus,Udinese,gl_mas:2.5,Goles por equipo,0.26405,0.15906,1,1
-I1,2026-12-06,Juventus,Udinese,gl_menos:2.5,Goles por equipo,0.73595,0.84094,0,1
-I1,2026-12-06,Juventus,Udinese,gv_mas:0.5,Goles por equipo,0.53464,0.68583,0,1
-I1,2026-12-06,Juventus,Udinese,gv_menos:0.5,Goles por equipo,0.46536,0.31417,1,1
-I1,2026-12-06,Juventus,Udinese,gv_mas:1.5,Goles por equipo,0.17842,0.34961,0,1
-I1,2026-12-06,Juventus,Udinese,gv_menos:1.5,Goles por equipo,0.82158,0.65039,1,1
-I1,2026-12-06,Juventus,Udinese,gv_mas:2.5,Goles por equipo,0.0427,0.12205,0,1
-I1,2026-12-06,Juventus,Udinese,gv_menos:2.5,Goles por equipo,0.9573,0.87795,1,1
-I1,2026-12-06,Juventus,Udinese,gana_cero_1,Goles por equipo,0.3872,0.23701,1,1
-I1,2026-12-06,Juventus,Udinese,gana_cero_2,Goles por equipo,0.08615,0.18425,0,1
-I1,2026-12-06,Juventus,Udinese,par,Goles,0.50347,0.49764,1,1
-I1,2026-12-06,Juventus,Udinese,impar,Goles,0.49653,0.50236,0,1
-I1,2026-12-06,Juventus,Udinese,ms:1-0,Marcador exacto,0.14137,0.10394,0,1
-I1,2026-12-06,Juventus,Udinese,ms:2-0,Marcador exacto,0.12516,0.06929,0,1
-I1,2026-12-06,Juventus,Udinese,ms:1-1,Marcador exacto,0.10698,0.11969,0,1
-I1,2026-12-06,Juventus,Udinese,ms:2-1,Marcador exacto,0.09826,0.09055,0,1
-I1,2026-12-06,Juventus,Udinese,ms:0-0,Marcador exacto,0.07815,0.07717,0,1
-I1,2026-12-06,Juventus,Udinese,ms:3-0,Marcador exacto,0.07311,0.04016,0,1
-I1,2026-12-06,Juventus,Udinese,ms:3-1,Marcador exacto,0.05739,0.02756,0,1
-I1,2026-12-06,Juventus,Udinese,ms:0-1,Marcador exacto,0.05625,0.07953,0,1
-I1,2026-12-06,Juventus,Udinese,1t_1,1er tiempo,0.37576,0.30787,1,1
-I1,2026-12-06,Juventus,Udinese,1t_X,1er tiempo,0.45026,0.42362,0,1
-I1,2026-12-06,Juventus,Udinese,1t_2,1er tiempo,0.17398,0.2685,0,1
-I1,2026-12-06,Juventus,Udinese,2t_mas:0.5,2º tiempo,0.78057,0.7811,1,1
-I1,2026-12-06,Juventus,Udinese,2t_menos:0.5,2º tiempo,0.21943,0.2189,0,1
-I1,2026-12-06,Juventus,Udinese,2t_mas:1.5,2º tiempo,0.43752,0.4315,1,1
-I1,2026-12-06,Juventus,Udinese,2t_menos:1.5,2º tiempo,0.56248,0.5685,0,1
-I1,2026-12-06,Juventus,Udinese,htft:1/1,Descanso/final,0.33495,0.23307,1,1
-I1,2026-12-06,Juventus,Udinese,htft:X/1,Descanso/final,0.23508,0.15118,0,1
-I1,2026-12-06,Juventus,Udinese,htft:X/X,Descanso/final,0.15057,0.15906,0,1
-I1,2026-12-06,Juventus,Udinese,htft:2/2,Descanso/final,0.09219,0.18504,0,1
-I1,2026-12-06,Juventus,Udinese,htft:X/2,Descanso/final,0.06461,0.11339,0,1
-I1,2026-12-06,Juventus,Udinese,htft:2/X,Descanso/final,0.04757,0.05827,0,1
-I1,2026-12-06,Juventus,Udinese,htft:2/1,Descanso/final,0.03422,0.0252,0,1
-I1,2026-12-06,Juventus,Udinese,htft:1/X,Descanso/final,0.03337,0.05197,0,1
-I1,2026-12-06,Juventus,Udinese,htft:1/2,Descanso/final,0.00744,0.02283,0,1
-I1,2026-12-06,Genoa,Torino,goles_mas:1.5,Goles,0.67295,0.73937,1,1
-I1,2026-12-06,Genoa,Torino,goles_menos:1.5,Goles,0.32705,0.26063,0,1
-I1,2026-12-06,Genoa,Torino,goles_mas:2.5,Goles,0.40632,0.48976,1,1
-I1,2026-12-06,Genoa,Torino,goles_menos:2.5,Goles,0.59368,0.51024,0,1
-I1,2026-12-06,Genoa,Torino,goles_mas:3.5,Goles,0.20246,0.25512,1,1
-I1,2026-12-06,Genoa,Torino,goles_menos:3.5,Goles,0.79754,0.74488,0,1
-I1,2026-12-06,Genoa,Torino,btts_si,Ambos marcan,0.46807,0.50157,1,1
-I1,2026-12-06,Genoa,Torino,btts_no,Ambos marcan,0.53193,0.49843,0,1
-I1,2026-12-06,Genoa,Torino,1t_mas:0.5,1er tiempo,0.66394,0.68031,1,1
-I1,2026-12-06,Genoa,Torino,1t_menos:0.5,1er tiempo,0.33606,0.31969,0,1
-I1,2026-12-06,Genoa,Torino,1t_mas:1.5,1er tiempo,0.29761,0.31496,1,1
-I1,2026-12-06,Genoa,Torino,1t_menos:1.5,1er tiempo,0.70239,0.68504,0,1
-I1,2026-12-06,Genoa,Torino,tap_mas:7.5,Tiros a puerta,0.57424,0.59685,0,1
-I1,2026-12-06,Genoa,Torino,tap_menos:7.5,Tiros a puerta,0.42576,0.40315,1,1
-I1,2026-12-06,Genoa,Torino,tap_mas:8.5,Tiros a puerta,0.43574,0.45906,0,1
-I1,2026-12-06,Genoa,Torino,tap_menos:8.5,Tiros a puerta,0.56426,0.54094,1,1
-I1,2026-12-06,Genoa,Torino,tap_mas:9.5,Tiros a puerta,0.30799,0.32835,0,1
-I1,2026-12-06,Genoa,Torino,tap_menos:9.5,Tiros a puerta,0.69201,0.67165,1,1
-I1,2026-12-06,Genoa,Torino,cor_mas:8.5,Córners,0.5413,0.56693,0,1
-I1,2026-12-06,Genoa,Torino,cor_menos:8.5,Córners,0.4587,0.43307,1,1
-I1,2026-12-06,Genoa,Torino,cor_mas:9.5,Córners,0.43231,0.45827,0,1
-I1,2026-12-06,Genoa,Torino,cor_menos:9.5,Córners,0.56769,0.54173,1,1
-I1,2026-12-06,Genoa,Torino,cor_mas:10.5,Córners,0.32819,0.34961,0,1
-I1,2026-12-06,Genoa,Torino,cor_menos:10.5,Córners,0.67181,0.65039,1,1
-I1,2026-12-06,Genoa,Torino,ama_mas:3.5,Amarillas,0.52506,0.55276,1,1
-I1,2026-12-06,Genoa,Torino,ama_menos:3.5,Amarillas,0.47494,0.44724,0,1
-I1,2026-12-06,Genoa,Torino,ama_mas:4.5,Amarillas,0.32957,0.35433,0,1
-I1,2026-12-06,Genoa,Torino,ama_menos:4.5,Amarillas,0.67043,0.64567,1,1
-I1,2026-12-06,Genoa,Torino,ama_mas:5.5,Amarillas,0.17683,0.19134,0,1
-I1,2026-12-06,Genoa,Torino,ama_menos:5.5,Amarillas,0.82317,0.80866,1,1
-I1,2026-12-06,Genoa,Torino,hc_l:-1.5,Hándicap,0.17897,0.1874,0,1
-I1,2026-12-06,Genoa,Torino,hc_v:+1.5,Hándicap,0.82103,0.8126,1,1
-I1,2026-12-06,Genoa,Torino,hc_l:+1.5,Hándicap,0.88345,0.85748,1,1
-I1,2026-12-06,Genoa,Torino,hc_v:-1.5,Hándicap,0.11655,0.14252,0,1
-I1,2026-12-06,Genoa,Torino,hc_l:-2.5,Hándicap,0.06113,0.08425,0,1
-I1,2026-12-06,Genoa,Torino,hc_v:+2.5,Hándicap,0.93887,0.91575,1,1
-I1,2026-12-06,Genoa,Torino,hc_l:+2.5,Hándicap,0.96545,0.94252,1,1
-I1,2026-12-06,Genoa,Torino,hc_v:-2.5,Hándicap,0.03455,0.05748,0,1
-I1,2026-12-06,Genoa,Torino,gl_mas:0.5,Goles por equipo,0.71602,0.73858,1,1
-I1,2026-12-06,Genoa,Torino,gl_menos:0.5,Goles por equipo,0.28398,0.26142,0,1
-I1,2026-12-06,Genoa,Torino,gl_mas:1.5,Goles por equipo,0.35612,0.40945,1,1
-I1,2026-12-06,Genoa,Torino,gl_menos:1.5,Goles por equipo,0.64388,0.59055,0,1
-I1,2026-12-06,Genoa,Torino,gl_mas:2.5,Goles por equipo,0.13128,0.15906,0,1
-I1,2026-12-06,Genoa,Torino,gl_menos:2.5,Goles por equipo,0.86872,0.84094,1,1
-I1,2026-12-06,Genoa,Torino,gv_mas:0.5,Goles por equipo,0.64969,0.68583,1,1
-I1,2026-12-06,Genoa,Torino,gv_menos:0.5,Goles por equipo,0.35031,0.31417,0,1
-I1,2026-12-06,Genoa,Torino,gv_mas:1.5,Goles por equipo,0.2811,0.34961,1,1
-I1,2026-12-06,Genoa,Torino,gv_menos:1.5,Goles por equipo,0.7189,0.65039,0,1
-I1,2026-12-06,Genoa,Torino,gv_mas:2.5,Goles por equipo,0.08926,0.12205,0,1
-I1,2026-12-06,Genoa,Torino,gv_menos:2.5,Goles por equipo,0.91074,0.87795,1,1
-I1,2026-12-06,Genoa,Torino,gana_cero_1,Goles por equipo,0.24537,0.23701,0,1
-I1,2026-12-06,Genoa,Torino,gana_cero_2,Goles por equipo,0.17904,0.18425,0,1
-I1,2026-12-06,Genoa,Torino,par,Goles,0.51607,0.49764,1,1
-I1,2026-12-06,Genoa,Torino,impar,Goles,0.48393,0.50236,0,1
-I1,2026-12-06,Genoa,Torino,ms:1-1,Marcador exacto,0.1384,0.11969,0,1
-I1,2026-12-06,Genoa,Torino,ms:1-0,Marcador exacto,0.12265,0.10394,0,1
-I1,2026-12-06,Genoa,Torino,ms:0-0,Marcador exacto,0.10493,0.07717,0,1
-I1,2026-12-06,Genoa,Torino,ms:0-1,Marcador exacto,0.09964,0.07953,0,1
-I1,2026-12-06,Genoa,Torino,ms:2-1,Marcador exacto,0.0824,0.09055,0,1
-I1,2026-12-06,Genoa,Torino,ms:2-0,Marcador exacto,0.07745,0.06929,0,1
-I1,2026-12-06,Genoa,Torino,ms:1-2,Marcador exacto,0.06711,0.07323,0,1
-I1,2026-12-06,Genoa,Torino,ms:0-2,Marcador exacto,0.0539,0.06063,0,1
-I1,2026-12-06,Genoa,Torino,1t_1,1er tiempo,0.31064,0.30787,0,1
-I1,2026-12-06,Genoa,Torino,1t_X,1er tiempo,0.45919,0.42362,1,1
-I1,2026-12-06,Genoa,Torino,1t_2,1er tiempo,0.23016,0.2685,0,1
-I1,2026-12-06,Genoa,Torino,2t_mas:0.5,2º tiempo,0.75844,0.7811,1,1
-I1,2026-12-06,Genoa,Torino,2t_menos:0.5,2º tiempo,0.24156,0.2189,0,1
-I1,2026-12-06,Genoa,Torino,2t_mas:1.5,2º tiempo,0.4066,0.4315,1,1
-I1,2026-12-06,Genoa,Torino,2t_menos:1.5,2º tiempo,0.5934,0.5685,0,1
-I1,2026-12-06,Genoa,Torino,htft:1/1,Descanso/final,0.24052,0.23307,0,1
-I1,2026-12-06,Genoa,Torino,htft:X/X,Descanso/final,0.18466,0.15906,1,1
-I1,2026-12-06,Genoa,Torino,htft:2/2,Descanso/final,0.16801,0.18504,0,1
-I1,2026-12-06,Genoa,Torino,htft:X/1,Descanso/final,0.14594,0.15118,0,1
-I1,2026-12-06,Genoa,Torino,htft:X/2,Descanso/final,0.12859,0.11339,0,1
-I1,2026-12-06,Genoa,Torino,htft:1/X,Descanso/final,0.05213,0.05197,0,1
-I1,2026-12-06,Genoa,Torino,htft:2/X,Descanso/final,0.04475,0.05827,0,1
-I1,2026-12-06,Genoa,Torino,htft:1/2,Descanso/final,0.01799,0.02283,0,1
-I1,2026-12-06,Genoa,Torino,htft:2/1,Descanso/final,0.01741,0.0252,0,1
-I1,2026-12-06,Lazio,Atalanta,goles_mas:1.5,Goles,0.84756,0.73937,1,1
-I1,2026-12-06,Lazio,Atalanta,goles_menos:1.5,Goles,0.15244,0.26063,0,1
-I1,2026-12-06,Lazio,Atalanta,goles_mas:2.5,Goles,0.64862,0.48976,1,1
-I1,2026-12-06,Lazio,Atalanta,goles_menos:2.5,Goles,0.35138,0.51024,0,1
-I1,2026-12-06,Lazio,Atalanta,goles_mas:3.5,Goles,0.42856,0.25512,1,1
-I1,2026-12-06,Lazio,Atalanta,goles_menos:3.5,Goles,0.57144,0.74488,0,1
-I1,2026-12-06,Lazio,Atalanta,btts_si,Ambos marcan,0.65799,0.50157,1,1
-I1,2026-12-06,Lazio,Atalanta,btts_no,Ambos marcan,0.34201,0.49843,0,1
-I1,2026-12-06,Lazio,Atalanta,1t_mas:0.5,1er tiempo,0.72571,0.68031,1,1
-I1,2026-12-06,Lazio,Atalanta,1t_menos:0.5,1er tiempo,0.27429,0.31969,0,1
-I1,2026-12-06,Lazio,Atalanta,1t_mas:1.5,1er tiempo,0.37627,0.31496,1,1
-I1,2026-12-06,Lazio,Atalanta,1t_menos:1.5,1er tiempo,0.62373,0.68504,0,1
-I1,2026-12-06,Lazio,Atalanta,tap_mas:7.5,Tiros a puerta,0.63119,0.59685,1,1
-I1,2026-12-06,Lazio,Atalanta,tap_menos:7.5,Tiros a puerta,0.36881,0.40315,0,1
-I1,2026-12-06,Lazio,Atalanta,tap_mas:8.5,Tiros a puerta,0.49615,0.45906,1,1
-I1,2026-12-06,Lazio,Atalanta,tap_menos:8.5,Tiros a puerta,0.50385,0.54094,0,1
-I1,2026-12-06,Lazio,Atalanta,tap_mas:9.5,Tiros a puerta,0.36503,0.32835,1,1
-I1,2026-12-06,Lazio,Atalanta,tap_menos:9.5,Tiros a puerta,0.63497,0.67165,0,1
-I1,2026-12-06,Lazio,Atalanta,cor_mas:8.5,Córners,0.56048,0.56693,1,1
-I1,2026-12-06,Lazio,Atalanta,cor_menos:8.5,Córners,0.43952,0.43307,0,1
-I1,2026-12-06,Lazio,Atalanta,cor_mas:9.5,Córners,0.45124,0.45827,1,1
-I1,2026-12-06,Lazio,Atalanta,cor_menos:9.5,Córners,0.54876,0.54173,0,1
-I1,2026-12-06,Lazio,Atalanta,cor_mas:10.5,Córners,0.34559,0.34961,1,1
-I1,2026-12-06,Lazio,Atalanta,cor_menos:10.5,Córners,0.65441,0.65039,0,1
-I1,2026-12-06,Lazio,Atalanta,ama_mas:3.5,Amarillas,0.53773,0.55276,1,1
-I1,2026-12-06,Lazio,Atalanta,ama_menos:3.5,Amarillas,0.46227,0.44724,0,1
-I1,2026-12-06,Lazio,Atalanta,ama_mas:4.5,Amarillas,0.34119,0.35433,1,1
-I1,2026-12-06,Lazio,Atalanta,ama_menos:4.5,Amarillas,0.65881,0.64567,0,1
-I1,2026-12-06,Lazio,Atalanta,ama_mas:5.5,Amarillas,0.18536,0.19134,0,1
-I1,2026-12-06,Lazio,Atalanta,ama_menos:5.5,Amarillas,0.81464,0.80866,1,1
-I1,2026-12-06,Lazio,Atalanta,hc_l:-1.5,Hándicap,0.24698,0.1874,0,1
-I1,2026-12-06,Lazio,Atalanta,hc_v:+1.5,Hándicap,0.75302,0.8126,1,1
-I1,2026-12-06,Lazio,Atalanta,hc_l:+1.5,Hándicap,0.86522,0.85748,1,1
-I1,2026-12-06,Lazio,Atalanta,hc_v:-1.5,Hándicap,0.13478,0.14252,0,1
-I1,2026-12-06,Lazio,Atalanta,hc_l:-2.5,Hándicap,0.10777,0.08425,0,1
-I1,2026-12-06,Lazio,Atalanta,hc_v:+2.5,Hándicap,0.89223,0.91575,1,1
-I1,2026-12-06,Lazio,Atalanta,hc_l:+2.5,Hándicap,0.9476,0.94252,1,1
-I1,2026-12-06,Lazio,Atalanta,hc_v:-2.5,Hándicap,0.0524,0.05748,0,1
-I1,2026-12-06,Lazio,Atalanta,gl_mas:0.5,Goles por equipo,0.84987,0.73858,1,1
-I1,2026-12-06,Lazio,Atalanta,gl_menos:0.5,Goles por equipo,0.15013,0.26142,0,1
-I1,2026-12-06,Lazio,Atalanta,gl_mas:1.5,Goles por equipo,0.55726,0.40945,1,1
-I1,2026-12-06,Lazio,Atalanta,gl_menos:1.5,Goles por equipo,0.44274,0.59055,0,1
-I1,2026-12-06,Lazio,Atalanta,gl_mas:2.5,Goles por equipo,0.28107,0.15906,0,1
-I1,2026-12-06,Lazio,Atalanta,gl_menos:2.5,Goles por equipo,0.71893,0.84094,1,1
-I1,2026-12-06,Lazio,Atalanta,gv_mas:0.5,Goles por equipo,0.77293,0.68583,1,1
-I1,2026-12-06,Lazio,Atalanta,gv_menos:0.5,Goles por equipo,0.22707,0.31417,0,1
-I1,2026-12-06,Lazio,Atalanta,gv_mas:1.5,Goles por equipo,0.42983,0.34961,1,1
-I1,2026-12-06,Lazio,Atalanta,gv_menos:1.5,Goles por equipo,0.57017,0.65039,0,1
-I1,2026-12-06,Lazio,Atalanta,gv_mas:2.5,Goles por equipo,0.18179,0.12205,0,1
-I1,2026-12-06,Lazio,Atalanta,gv_menos:2.5,Goles por equipo,0.81821,0.87795,1,1
-I1,2026-12-06,Lazio,Atalanta,gana_cero_1,Goles por equipo,0.18581,0.23701,0,1
-I1,2026-12-06,Lazio,Atalanta,gana_cero_2,Goles por equipo,0.10888,0.18425,0,1
-I1,2026-12-06,Lazio,Atalanta,par,Goles,0.5226,0.49764,1,1
-I1,2026-12-06,Lazio,Atalanta,impar,Goles,0.4774,0.50236,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:1-1,Marcador exacto,0.11194,0.11969,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:2-1,Marcador exacto,0.09379,0.09055,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:2-2,Marcador exacto,0.0767,0.06063,1,1
-I1,2026-12-06,Lazio,Atalanta,ms:1-0,Marcador exacto,0.06614,0.10394,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:1-2,Marcador exacto,0.06341,0.07323,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:2-0,Marcador exacto,0.06016,0.06929,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:3-1,Marcador exacto,0.05569,0.02756,0,1
-I1,2026-12-06,Lazio,Atalanta,ms:0-1,Marcador exacto,0.04458,0.07953,0,1
-I1,2026-12-06,Lazio,Atalanta,1t_1,1er tiempo,0.35028,0.30787,0,1
-I1,2026-12-06,Lazio,Atalanta,1t_X,1er tiempo,0.35552,0.42362,0,1
-I1,2026-12-06,Lazio,Atalanta,1t_2,1er tiempo,0.2942,0.2685,1,1
-I1,2026-12-06,Lazio,Atalanta,2t_mas:0.5,2º tiempo,0.79995,0.7811,1,1
-I1,2026-12-06,Lazio,Atalanta,2t_menos:0.5,2º tiempo,0.20005,0.2189,0,1
-I1,2026-12-06,Lazio,Atalanta,2t_mas:1.5,2º tiempo,0.46914,0.4315,0,1
-I1,2026-12-06,Lazio,Atalanta,2t_menos:1.5,2º tiempo,0.53086,0.5685,1,1
-I1,2026-12-06,Lazio,Atalanta,htft:1/1,Descanso/final,0.27149,0.23307,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:2/2,Descanso/final,0.20863,0.18504,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:X/1,Descanso/final,0.1309,0.15118,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:X/X,Descanso/final,0.11813,0.15906,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:X/2,Descanso/final,0.10649,0.11339,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:2/X,Descanso/final,0.05514,0.05827,1,1
-I1,2026-12-06,Lazio,Atalanta,htft:1/X,Descanso/final,0.05402,0.05197,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:2/1,Descanso/final,0.03043,0.0252,0,1
-I1,2026-12-06,Lazio,Atalanta,htft:1/2,Descanso/final,0.02477,0.02283,0,1
-I1,2026-12-06,Milan,Parma,goles_mas:1.5,Goles,0.79746,0.73937,0,1
-I1,2026-12-06,Milan,Parma,goles_menos:1.5,Goles,0.20254,0.26063,1,1
-I1,2026-12-06,Milan,Parma,goles_mas:2.5,Goles,0.5698,0.48976,0,1
-I1,2026-12-06,Milan,Parma,goles_menos:2.5,Goles,0.4302,0.51024,1,1
-I1,2026-12-06,Milan,Parma,goles_mas:3.5,Goles,0.34579,0.25512,0,1
-I1,2026-12-06,Milan,Parma,goles_menos:3.5,Goles,0.65421,0.74488,1,1
-I1,2026-12-06,Milan,Parma,btts_si,Ambos marcan,0.53017,0.50157,0,1
-I1,2026-12-06,Milan,Parma,btts_no,Ambos marcan,0.46983,0.49843,1,1
-I1,2026-12-06,Milan,Parma,1t_mas:0.5,1er tiempo,0.66075,0.68031,0,1
-I1,2026-12-06,Milan,Parma,1t_menos:0.5,1er tiempo,0.33925,0.31969,1,1
-I1,2026-12-06,Milan,Parma,1t_mas:1.5,1er tiempo,0.29439,0.31496,0,1
-I1,2026-12-06,Milan,Parma,1t_menos:1.5,1er tiempo,0.70561,0.68504,1,1
-I1,2026-12-06,Milan,Parma,tap_mas:7.5,Tiros a puerta,0.60189,0.59685,0,1
-I1,2026-12-06,Milan,Parma,tap_menos:7.5,Tiros a puerta,0.39811,0.40315,1,1
-I1,2026-12-06,Milan,Parma,tap_mas:8.5,Tiros a puerta,0.46409,0.45906,0,1
-I1,2026-12-06,Milan,Parma,tap_menos:8.5,Tiros a puerta,0.53591,0.54094,1,1
-I1,2026-12-06,Milan,Parma,tap_mas:9.5,Tiros a puerta,0.33384,0.32835,0,1
-I1,2026-12-06,Milan,Parma,tap_menos:9.5,Tiros a puerta,0.66616,0.67165,1,1
-I1,2026-12-06,Milan,Parma,cor_mas:8.5,Córners,0.55361,0.56693,1,1
-I1,2026-12-06,Milan,Parma,cor_menos:8.5,Córners,0.44639,0.43307,0,1
-I1,2026-12-06,Milan,Parma,cor_mas:9.5,Córners,0.44439,0.45827,1,1
-I1,2026-12-06,Milan,Parma,cor_menos:9.5,Córners,0.55561,0.54173,0,1
-I1,2026-12-06,Milan,Parma,cor_mas:10.5,Córners,0.33922,0.34961,1,1
-I1,2026-12-06,Milan,Parma,cor_menos:10.5,Córners,0.66078,0.65039,0,1
-I1,2026-12-06,Milan,Parma,ama_mas:3.5,Amarillas,0.51984,0.55276,0,1
-I1,2026-12-06,Milan,Parma,ama_menos:3.5,Amarillas,0.48016,0.44724,1,1
-I1,2026-12-06,Milan,Parma,ama_mas:4.5,Amarillas,0.32492,0.35433,0,1
-I1,2026-12-06,Milan,Parma,ama_menos:4.5,Amarillas,0.67508,0.64567,1,1
-I1,2026-12-06,Milan,Parma,ama_mas:5.5,Amarillas,0.17352,0.19134,0,1
-I1,2026-12-06,Milan,Parma,ama_menos:5.5,Amarillas,0.82648,0.80866,1,1
-I1,2026-12-06,Milan,Parma,hc_l:-1.5,Hándicap,0.40175,0.1874,0,1
-I1,2026-12-06,Milan,Parma,hc_v:+1.5,Hándicap,0.59825,0.8126,1,1
-I1,2026-12-06,Milan,Parma,hc_l:+1.5,Hándicap,0.95395,0.85748,1,1
-I1,2026-12-06,Milan,Parma,hc_v:-1.5,Hándicap,0.04605,0.14252,0,1
-I1,2026-12-06,Milan,Parma,hc_l:-2.5,Hándicap,0.20266,0.08425,0,1
-I1,2026-12-06,Milan,Parma,hc_v:+2.5,Hándicap,0.79734,0.91575,1,1
-I1,2026-12-06,Milan,Parma,hc_l:+2.5,Hándicap,0.98821,0.94252,1,1
-I1,2026-12-06,Milan,Parma,hc_v:-2.5,Hándicap,0.01179,0.05748,0,1
-I1,2026-12-06,Milan,Parma,dnb_1,Empate no válido,0.82485,0.56034,1,1
-I1,2026-12-06,Milan,Parma,dnb_2,Empate no válido,0.17515,0.43966,0,1
-I1,2026-12-06,Milan,Parma,gl_mas:0.5,Goles por equipo,0.88111,0.73858,1,1
-I1,2026-12-06,Milan,Parma,gl_menos:0.5,Goles por equipo,0.11889,0.26142,0,1
-I1,2026-12-06,Milan,Parma,gl_mas:1.5,Goles por equipo,0.62018,0.40945,0,1
-I1,2026-12-06,Milan,Parma,gl_menos:1.5,Goles por equipo,0.37982,0.59055,1,1
-I1,2026-12-06,Milan,Parma,gl_mas:2.5,Goles por equipo,0.34398,0.15906,0,1
-I1,2026-12-06,Milan,Parma,gl_menos:2.5,Goles por equipo,0.65602,0.84094,1,1
-I1,2026-12-06,Milan,Parma,gv_mas:0.5,Goles por equipo,0.59472,0.68583,0,1
-I1,2026-12-06,Milan,Parma,gv_menos:0.5,Goles por equipo,0.40528,0.31417,1,1
-I1,2026-12-06,Milan,Parma,gv_mas:1.5,Goles por equipo,0.22556,0.34961,0,1
-I1,2026-12-06,Milan,Parma,gv_menos:1.5,Goles por equipo,0.77444,0.65039,1,1
-I1,2026-12-06,Milan,Parma,gv_mas:2.5,Goles por equipo,0.06176,0.12205,0,1
-I1,2026-12-06,Milan,Parma,gv_menos:2.5,Goles por equipo,0.93824,0.87795,1,1
-I1,2026-12-06,Milan,Parma,gana_cero_1,Goles por equipo,0.35228,0.23701,1,1
-I1,2026-12-06,Milan,Parma,gana_cero_2,Goles por equipo,0.06589,0.18425,0,1
-I1,2026-12-06,Milan,Parma,par,Goles,0.50842,0.49764,0,1
-I1,2026-12-06,Milan,Parma,impar,Goles,0.49158,0.50236,1,1
-I1,2026-12-06,Milan,Parma,ms:2-0,Marcador exacto,0.11016,0.06929,0,1
-I1,2026-12-06,Milan,Parma,ms:1-0,Marcador exacto,0.10715,0.10394,1,1
-I1,2026-12-06,Milan,Parma,ms:2-1,Marcador exacto,0.10339,0.09055,0,1
-I1,2026-12-06,Milan,Parma,ms:1-1,Marcador exacto,0.0998,0.11969,0,1
-I1,2026-12-06,Milan,Parma,ms:3-0,Marcador exacto,0.07456,0.04016,0,1
-I1,2026-12-06,Milan,Parma,ms:3-1,Marcador exacto,0.06997,0.02756,0,1
-I1,2026-12-06,Milan,Parma,ms:0-0,Marcador exacto,0.053,0.07717,0,1
-I1,2026-12-06,Milan,Parma,ms:2-2,Marcador exacto,0.04692,0.06063,0,1
-I1,2026-12-06,Milan,Parma,1t_1,1er tiempo,0.40983,0.30787,0,1
-I1,2026-12-06,Milan,Parma,1t_X,1er tiempo,0.44948,0.42362,1,1
-I1,2026-12-06,Milan,Parma,1t_2,1er tiempo,0.14069,0.2685,0,1
-I1,2026-12-06,Milan,Parma,2t_mas:0.5,2º tiempo,0.81293,0.7811,1,1
-I1,2026-12-06,Milan,Parma,2t_menos:0.5,2º tiempo,0.18707,0.2189,0,1
-I1,2026-12-06,Milan,Parma,2t_mas:1.5,2º tiempo,0.49331,0.4315,0,1
-I1,2026-12-06,Milan,Parma,2t_menos:1.5,2º tiempo,0.50669,0.5685,1,1
-I1,2026-12-06,Milan,Parma,htft:1/1,Descanso/final,0.35366,0.23307,0,1
-I1,2026-12-06,Milan,Parma,htft:X/1,Descanso/final,0.24011,0.15118,1,1
-I1,2026-12-06,Milan,Parma,htft:X/X,Descanso/final,0.12855,0.15906,0,1
-I1,2026-12-06,Milan,Parma,htft:X/2,Descanso/final,0.08082,0.11339,0,1
-I1,2026-12-06,Milan,Parma,htft:2/2,Descanso/final,0.07117,0.18504,0,1
-I1,2026-12-06,Milan,Parma,htft:1/X,Descanso/final,0.04196,0.05197,0,1
-I1,2026-12-06,Milan,Parma,htft:2/X,Descanso/final,0.03649,0.05827,0,1
-I1,2026-12-06,Milan,Parma,htft:2/1,Descanso/final,0.03303,0.0252,0,1
-I1,2026-12-06,Milan,Parma,htft:1/2,Descanso/final,0.01422,0.02283,0,1
-I1,2026-12-07,Venezia,Sassuolo,goles_mas:1.5,Goles,0.75607,0.73937,1,1
-I1,2026-12-07,Venezia,Sassuolo,goles_menos:1.5,Goles,0.24393,0.26063,0,1
-I1,2026-12-07,Venezia,Sassuolo,goles_mas:2.5,Goles,0.51058,0.48976,1,1
-I1,2026-12-07,Venezia,Sassuolo,goles_menos:2.5,Goles,0.48942,0.51024,0,1
-I1,2026-12-07,Venezia,Sassuolo,goles_mas:3.5,Goles,0.28971,0.25512,0,1
-I1,2026-12-07,Venezia,Sassuolo,goles_menos:3.5,Goles,0.71029,0.74488,1,1
-I1,2026-12-07,Venezia,Sassuolo,btts_si,Ambos marcan,0.55365,0.50157,1,1
-I1,2026-12-07,Venezia,Sassuolo,btts_no,Ambos marcan,0.44635,0.49843,0,1
-I1,2026-12-07,Venezia,Sassuolo,1t_mas:0.5,1er tiempo,0.6651,0.68031,1,1
-I1,2026-12-07,Venezia,Sassuolo,1t_menos:0.5,1er tiempo,0.3349,0.31969,0,1
-I1,2026-12-07,Venezia,Sassuolo,1t_mas:1.5,1er tiempo,0.2988,0.31496,0,1
-I1,2026-12-07,Venezia,Sassuolo,1t_menos:1.5,1er tiempo,0.7012,0.68504,1,1
-I1,2026-12-07,Venezia,Sassuolo,tap_mas:7.5,Tiros a puerta,0.63488,0.59685,1,1
-I1,2026-12-07,Venezia,Sassuolo,tap_menos:7.5,Tiros a puerta,0.36512,0.40315,0,1
-I1,2026-12-07,Venezia,Sassuolo,tap_mas:8.5,Tiros a puerta,0.50035,0.45906,1,1
-I1,2026-12-07,Venezia,Sassuolo,tap_menos:8.5,Tiros a puerta,0.49965,0.54094,0,1
-I1,2026-12-07,Venezia,Sassuolo,tap_mas:9.5,Tiros a puerta,0.36928,0.32835,1,1
-I1,2026-12-07,Venezia,Sassuolo,tap_menos:9.5,Tiros a puerta,0.63072,0.67165,0,1
-I1,2026-12-07,Venezia,Sassuolo,cor_mas:8.5,Córners,0.5562,0.56693,1,1
-I1,2026-12-07,Venezia,Sassuolo,cor_menos:8.5,Córners,0.4438,0.43307,0,1
-I1,2026-12-07,Venezia,Sassuolo,cor_mas:9.5,Córners,0.44696,0.45827,1,1
-I1,2026-12-07,Venezia,Sassuolo,cor_menos:9.5,Córners,0.55304,0.54173,0,1
-I1,2026-12-07,Venezia,Sassuolo,cor_mas:10.5,Córners,0.3416,0.34961,1,1
-I1,2026-12-07,Venezia,Sassuolo,cor_menos:10.5,Córners,0.6584,0.65039,0,1
-I1,2026-12-07,Venezia,Sassuolo,ama_mas:3.5,Amarillas,0.5238,0.55276,1,1
-I1,2026-12-07,Venezia,Sassuolo,ama_menos:3.5,Amarillas,0.4762,0.44724,0,1
-I1,2026-12-07,Venezia,Sassuolo,ama_mas:4.5,Amarillas,0.32844,0.35433,1,1
-I1,2026-12-07,Venezia,Sassuolo,ama_menos:4.5,Amarillas,0.67156,0.64567,0,1
-I1,2026-12-07,Venezia,Sassuolo,ama_mas:5.5,Amarillas,0.17602,0.19134,1,1
-I1,2026-12-07,Venezia,Sassuolo,ama_menos:5.5,Amarillas,0.82398,0.80866,0,1
-I1,2026-12-07,Venezia,Sassuolo,hc_l:-1.5,Hándicap,0.16282,0.1874,0,1
-I1,2026-12-07,Venezia,Sassuolo,hc_v:+1.5,Hándicap,0.83718,0.8126,1,1
-I1,2026-12-07,Venezia,Sassuolo,hc_l:+1.5,Hándicap,0.83213,0.85748,1,1
-I1,2026-12-07,Venezia,Sassuolo,hc_v:-1.5,Hándicap,0.16787,0.14252,0,1
-I1,2026-12-07,Venezia,Sassuolo,hc_l:-2.5,Hándicap,0.05855,0.08425,0,1
-I1,2026-12-07,Venezia,Sassuolo,hc_v:+2.5,Hándicap,0.94145,0.91575,1,1
-I1,2026-12-07,Venezia,Sassuolo,hc_l:+2.5,Hándicap,0.93971,0.94252,1,1
-I1,2026-12-07,Venezia,Sassuolo,hc_v:-2.5,Hándicap,0.06029,0.05748,0,1
-I1,2026-12-07,Venezia,Sassuolo,dnb_1,Empate no válido,0.49207,0.56034,1,1
-I1,2026-12-07,Venezia,Sassuolo,dnb_2,Empate no válido,0.50793,0.43966,0,1
-I1,2026-12-07,Venezia,Sassuolo,gl_mas:0.5,Goles por equipo,0.74,0.73858,1,1
-I1,2026-12-07,Venezia,Sassuolo,gl_menos:0.5,Goles por equipo,0.26,0.26142,0,1
-I1,2026-12-07,Venezia,Sassuolo,gl_mas:1.5,Goles por equipo,0.38736,0.40945,1,1
-I1,2026-12-07,Venezia,Sassuolo,gl_menos:1.5,Goles por equipo,0.61264,0.59055,0,1
-I1,2026-12-07,Venezia,Sassuolo,gl_mas:2.5,Goles por equipo,0.15229,0.15906,0,1
-I1,2026-12-07,Venezia,Sassuolo,gl_menos:2.5,Goles por equipo,0.84771,0.84094,1,1
-I1,2026-12-07,Venezia,Sassuolo,gv_mas:0.5,Goles por equipo,0.74584,0.68583,1,1
-I1,2026-12-07,Venezia,Sassuolo,gv_menos:0.5,Goles por equipo,0.25416,0.31417,0,1
-I1,2026-12-07,Venezia,Sassuolo,gv_mas:1.5,Goles por equipo,0.39466,0.34961,0,1
-I1,2026-12-07,Venezia,Sassuolo,gv_menos:1.5,Goles por equipo,0.60534,0.65039,1,1
-I1,2026-12-07,Venezia,Sassuolo,gv_mas:2.5,Goles por equipo,0.15624,0.12205,0,1
-I1,2026-12-07,Venezia,Sassuolo,gv_menos:2.5,Goles por equipo,0.84376,0.87795,1,1
-I1,2026-12-07,Venezia,Sassuolo,gana_cero_1,Goles por equipo,0.1823,0.23701,0,1
-I1,2026-12-07,Venezia,Sassuolo,gana_cero_2,Goles por equipo,0.18813,0.18425,0,1
-I1,2026-12-07,Venezia,Sassuolo,par,Goles,0.5162,0.49764,0,1
-I1,2026-12-07,Venezia,Sassuolo,impar,Goles,0.4838,0.50236,1,1
-I1,2026-12-07,Venezia,Sassuolo,ms:1-1,Marcador exacto,0.13119,0.11969,0,1
-I1,2026-12-07,Venezia,Sassuolo,ms:0-1,Marcador exacto,0.08761,0.07953,0,1
-I1,2026-12-07,Venezia,Sassuolo,ms:1-0,Marcador exacto,0.08479,0.10394,0,1
-I1,2026-12-07,Venezia,Sassuolo,ms:1-2,Marcador exacto,0.08235,0.07323,0,1
-I1,2026-12-07,Venezia,Sassuolo,ms:2-1,Marcador exacto,0.0797,0.09055,1,1
-I1,2026-12-07,Venezia,Sassuolo,ms:0-0,Marcador exacto,0.07187,0.07717,0,1
-I1,2026-12-07,Venezia,Sassuolo,ms:0-2,Marcador exacto,0.06057,0.06063,0,1
-I1,2026-12-07,Venezia,Sassuolo,ms:2-2,Marcador exacto,0.05974,0.06063,0,1
-I1,2026-12-07,Venezia,Sassuolo,1t_1,1er tiempo,0.2702,0.30787,0,1
-I1,2026-12-07,Venezia,Sassuolo,1t_X,1er tiempo,0.45865,0.42362,0,1
-I1,2026-12-07,Venezia,Sassuolo,1t_2,1er tiempo,0.27115,0.2685,1,1
-I1,2026-12-07,Venezia,Sassuolo,2t_mas:0.5,2º tiempo,0.79479,0.7811,1,1
-I1,2026-12-07,Venezia,Sassuolo,2t_menos:0.5,2º tiempo,0.20521,0.2189,0,1
-I1,2026-12-07,Venezia,Sassuolo,2t_mas:1.5,2º tiempo,0.46025,0.4315,1,1
-I1,2026-12-07,Venezia,Sassuolo,2t_menos:1.5,2º tiempo,0.53975,0.5685,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:2/2,Descanso/final,0.19601,0.18504,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:1/1,Descanso/final,0.19574,0.23307,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:X/X,Descanso/final,0.15679,0.15906,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:X/1,Descanso/final,0.15137,0.15118,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:X/2,Descanso/final,0.1505,0.11339,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:2/X,Descanso/final,0.05041,0.05827,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:1/X,Descanso/final,0.05004,0.05197,0,1
-I1,2026-12-07,Venezia,Sassuolo,htft:2/1,Descanso/final,0.02473,0.0252,1,1
-I1,2026-12-07,Venezia,Sassuolo,htft:1/2,Descanso/final,0.02442,0.02283,0,1
-I1,2026-12-07,Fiorentina,Cagliari,goles_mas:1.5,Goles,0.74962,0.73937,1,1
-I1,2026-12-07,Fiorentina,Cagliari,goles_menos:1.5,Goles,0.25038,0.26063,0,1
-I1,2026-12-07,Fiorentina,Cagliari,goles_mas:2.5,Goles,0.50191,0.48976,1,1
-I1,2026-12-07,Fiorentina,Cagliari,goles_menos:2.5,Goles,0.49809,0.51024,0,1
-I1,2026-12-07,Fiorentina,Cagliari,goles_mas:3.5,Goles,0.28191,0.25512,1,1
-I1,2026-12-07,Fiorentina,Cagliari,goles_menos:3.5,Goles,0.71809,0.74488,0,1
-I1,2026-12-07,Fiorentina,Cagliari,btts_si,Ambos marcan,0.53377,0.50157,1,1
-I1,2026-12-07,Fiorentina,Cagliari,btts_no,Ambos marcan,0.46623,0.49843,0,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_mas:0.5,1er tiempo,0.67997,0.68031,1,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_menos:0.5,1er tiempo,0.32003,0.31969,0,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_mas:1.5,1er tiempo,0.31488,0.31496,1,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_menos:1.5,1er tiempo,0.68512,0.68504,0,1
-I1,2026-12-07,Fiorentina,Cagliari,tap_mas:7.5,Tiros a puerta,0.60156,0.59685,1,1
-I1,2026-12-07,Fiorentina,Cagliari,tap_menos:7.5,Tiros a puerta,0.39844,0.40315,0,1
-I1,2026-12-07,Fiorentina,Cagliari,tap_mas:8.5,Tiros a puerta,0.46375,0.45906,1,1
-I1,2026-12-07,Fiorentina,Cagliari,tap_menos:8.5,Tiros a puerta,0.53625,0.54094,0,1
-I1,2026-12-07,Fiorentina,Cagliari,tap_mas:9.5,Tiros a puerta,0.33352,0.32835,1,1
-I1,2026-12-07,Fiorentina,Cagliari,tap_menos:9.5,Tiros a puerta,0.66648,0.67165,0,1
-I1,2026-12-07,Fiorentina,Cagliari,cor_mas:8.5,Córners,0.55832,0.56693,1,1
-I1,2026-12-07,Fiorentina,Cagliari,cor_menos:8.5,Córners,0.44168,0.43307,0,1
-I1,2026-12-07,Fiorentina,Cagliari,cor_mas:9.5,Córners,0.44908,0.45827,1,1
-I1,2026-12-07,Fiorentina,Cagliari,cor_menos:9.5,Córners,0.55092,0.54173,0,1
-I1,2026-12-07,Fiorentina,Cagliari,cor_mas:10.5,Córners,0.34357,0.34961,1,1
-I1,2026-12-07,Fiorentina,Cagliari,cor_menos:10.5,Córners,0.65643,0.65039,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ama_mas:3.5,Amarillas,0.54084,0.55276,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ama_menos:3.5,Amarillas,0.45916,0.44724,1,1
-I1,2026-12-07,Fiorentina,Cagliari,ama_mas:4.5,Amarillas,0.34412,0.35433,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ama_menos:4.5,Amarillas,0.65588,0.64567,1,1
-I1,2026-12-07,Fiorentina,Cagliari,ama_mas:5.5,Amarillas,0.18756,0.19134,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ama_menos:5.5,Amarillas,0.81244,0.80866,1,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_l:-1.5,Hándicap,0.22701,0.1874,1,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_v:+1.5,Hándicap,0.77299,0.8126,0,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_l:+1.5,Hándicap,0.89111,0.85748,1,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_v:-1.5,Hándicap,0.10889,0.14252,0,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_l:-2.5,Hándicap,0.09269,0.08425,0,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_v:+2.5,Hándicap,0.90731,0.91575,1,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_l:+2.5,Hándicap,0.96699,0.94252,1,1
-I1,2026-12-07,Fiorentina,Cagliari,hc_v:-2.5,Hándicap,0.03301,0.05748,0,1
-I1,2026-12-07,Fiorentina,Cagliari,dnb_1,Empate no válido,0.61369,0.56034,1,1
-I1,2026-12-07,Fiorentina,Cagliari,dnb_2,Empate no válido,0.38631,0.43966,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gl_mas:0.5,Goles por equipo,0.77971,0.73858,1,1
-I1,2026-12-07,Fiorentina,Cagliari,gl_menos:0.5,Goles por equipo,0.22029,0.26142,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gl_mas:1.5,Goles por equipo,0.44468,0.40945,1,1
-I1,2026-12-07,Fiorentina,Cagliari,gl_menos:1.5,Goles por equipo,0.55532,0.59055,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gl_mas:2.5,Goles por equipo,0.19512,0.15906,1,1
-I1,2026-12-07,Fiorentina,Cagliari,gl_menos:2.5,Goles por equipo,0.80488,0.84094,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gv_mas:0.5,Goles por equipo,0.68401,0.68583,1,1
-I1,2026-12-07,Fiorentina,Cagliari,gv_menos:0.5,Goles por equipo,0.31599,0.31417,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gv_mas:1.5,Goles por equipo,0.31603,0.34961,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gv_menos:1.5,Goles por equipo,0.68397,0.65039,1,1
-I1,2026-12-07,Fiorentina,Cagliari,gv_mas:2.5,Goles por equipo,0.10634,0.12205,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gv_menos:2.5,Goles por equipo,0.89366,0.87795,1,1
-I1,2026-12-07,Fiorentina,Cagliari,gana_cero_1,Goles por equipo,0.23888,0.23701,0,1
-I1,2026-12-07,Fiorentina,Cagliari,gana_cero_2,Goles por equipo,0.14317,0.18425,0,1
-I1,2026-12-07,Fiorentina,Cagliari,par,Goles,0.52161,0.49764,1,1
-I1,2026-12-07,Fiorentina,Cagliari,impar,Goles,0.47839,0.50236,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:1-1,Marcador exacto,0.13351,0.11969,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:1-0,Marcador exacto,0.09803,0.10394,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:2-1,Marcador exacto,0.087,0.09055,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:2-0,Marcador exacto,0.07781,0.06929,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:0-0,Marcador exacto,0.07712,0.07717,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:0-1,Marcador exacto,0.077,0.07953,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:1-2,Marcador exacto,0.06875,0.07323,0,1
-I1,2026-12-07,Fiorentina,Cagliari,ms:2-2,Marcador exacto,0.05759,0.06063,0,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_1,1er tiempo,0.34047,0.30787,1,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_X,1er tiempo,0.4302,0.42362,0,1
-I1,2026-12-07,Fiorentina,Cagliari,1t_2,1er tiempo,0.22934,0.2685,0,1
-I1,2026-12-07,Fiorentina,Cagliari,2t_mas:0.5,2º tiempo,0.78326,0.7811,1,1
-I1,2026-12-07,Fiorentina,Cagliari,2t_menos:0.5,2º tiempo,0.21674,0.2189,0,1
-I1,2026-12-07,Fiorentina,Cagliari,2t_mas:1.5,2º tiempo,0.44163,0.4315,0,1
-I1,2026-12-07,Fiorentina,Cagliari,2t_menos:1.5,2º tiempo,0.55837,0.5685,1,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:1/1,Descanso/final,0.27581,0.23307,1,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:X/1,Descanso/final,0.17258,0.15118,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:X/X,Descanso/final,0.15304,0.15906,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:2/2,Descanso/final,0.15062,0.18504,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:X/2,Descanso/final,0.10458,0.11339,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:2/X,Descanso/final,0.05078,0.05827,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:1/X,Descanso/final,0.04792,0.05197,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:2/1,Descanso/final,0.02793,0.0252,0,1
-I1,2026-12-07,Fiorentina,Cagliari,htft:1/2,Descanso/final,0.01674,0.02283,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,goles_mas:1.5,Goles,0.75209,0.73937,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,goles_menos:1.5,Goles,0.24791,0.26063,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,goles_mas:2.5,Goles,0.50518,0.48976,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,goles_menos:2.5,Goles,0.49482,0.51024,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,goles_mas:3.5,Goles,0.28483,0.25512,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,goles_menos:3.5,Goles,0.71517,0.74488,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,btts_si,Ambos marcan,0.54825,0.50157,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,btts_no,Ambos marcan,0.45175,0.49843,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_mas:0.5,1er tiempo,0.65744,0.68031,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_menos:0.5,1er tiempo,0.34256,0.31969,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_mas:1.5,1er tiempo,0.29112,0.31496,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_menos:1.5,1er tiempo,0.70888,0.68504,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,tap_mas:7.5,Tiros a puerta,0.59301,0.59685,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,tap_menos:7.5,Tiros a puerta,0.40699,0.40315,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,tap_mas:8.5,Tiros a puerta,0.4548,0.45906,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,tap_menos:8.5,Tiros a puerta,0.5452,0.54094,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,tap_mas:9.5,Tiros a puerta,0.32519,0.32835,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,tap_menos:9.5,Tiros a puerta,0.67481,0.67165,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,cor_mas:8.5,Córners,0.53988,0.56693,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,cor_menos:8.5,Córners,0.46012,0.43307,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,cor_mas:9.5,Córners,0.43093,0.45827,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,cor_menos:9.5,Córners,0.56907,0.54173,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,cor_mas:10.5,Córners,0.32695,0.34961,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,cor_menos:10.5,Córners,0.67305,0.65039,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ama_mas:3.5,Amarillas,0.55612,0.55276,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ama_menos:3.5,Amarillas,0.44388,0.44724,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ama_mas:4.5,Amarillas,0.35892,0.35433,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ama_menos:4.5,Amarillas,0.64108,0.64567,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ama_mas:5.5,Amarillas,0.19904,0.19134,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ama_menos:5.5,Amarillas,0.80096,0.80866,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_l:-1.5,Hándicap,0.12069,0.1874,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_v:+1.5,Hándicap,0.87931,0.8126,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_l:+1.5,Hándicap,0.78434,0.85748,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_v:-1.5,Hándicap,0.21566,0.14252,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_l:-2.5,Hándicap,0.04122,0.08425,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_v:+2.5,Hándicap,0.95878,0.91575,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_l:+2.5,Hándicap,0.91955,0.94252,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,hc_v:-2.5,Hándicap,0.08045,0.05748,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,dnb_1,Empate no válido,0.37758,0.56034,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,dnb_2,Empate no válido,0.62242,0.43966,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gl_mas:0.5,Goles por equipo,0.69147,0.73858,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gl_menos:0.5,Goles por equipo,0.30853,0.26142,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gl_mas:1.5,Goles por equipo,0.32762,0.40945,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gl_menos:1.5,Goles por equipo,0.67238,0.59055,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gl_mas:2.5,Goles por equipo,0.11752,0.15906,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gl_menos:2.5,Goles por equipo,0.88248,0.84094,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gv_mas:0.5,Goles por equipo,0.78707,0.68583,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gv_menos:0.5,Goles por equipo,0.21293,0.31417,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gv_mas:1.5,Goles por equipo,0.45016,0.34961,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gv_menos:1.5,Goles por equipo,0.54984,0.65039,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gv_mas:2.5,Goles por equipo,0.19046,0.12205,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gv_menos:2.5,Goles por equipo,0.80954,0.87795,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gana_cero_1,Goles por equipo,0.14192,0.23701,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,gana_cero_2,Goles por equipo,0.23752,0.18425,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,par,Goles,0.51128,0.49764,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,impar,Goles,0.48872,0.50236,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:1-1,Marcador exacto,0.12727,0.11969,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:0-1,Marcador exacto,0.10685,0.07953,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:1-2,Marcador exacto,0.09846,0.07323,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:0-2,Marcador exacto,0.07689,0.06063,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:0-0,Marcador exacto,0.07101,0.07717,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:1-0,Marcador exacto,0.06926,0.10394,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:2-1,Marcador exacto,0.06394,0.09055,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,ms:2-2,Marcador exacto,0.05687,0.06063,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_1,1er tiempo,0.20108,0.30787,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_X,1er tiempo,0.4682,0.42362,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,1t_2,1er tiempo,0.33072,0.2685,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,2t_mas:0.5,2º tiempo,0.79698,0.7811,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,2t_menos:0.5,2º tiempo,0.20302,0.2189,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,2t_mas:1.5,2º tiempo,0.46398,0.4315,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,2t_menos:1.5,2º tiempo,0.53602,0.5685,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:2/2,Descanso/final,0.2365,0.18504,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:X/1,Descanso/final,0.16244,0.15118,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:X/X,Descanso/final,0.15824,0.15906,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:X/2,Descanso/final,0.14751,0.11339,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:1/1,Descanso/final,0.14562,0.23307,1,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:2/X,Descanso/final,0.06209,0.05827,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:1/X,Descanso/final,0.03745,0.05197,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:2/1,Descanso/final,0.03214,0.0252,0,1
+I1,2026-12-04 00:00:00,Bologna,Roma,htft:1/2,Descanso/final,0.01802,0.02283,0,1
+I1,2026-12-05 00:00:00,Monza,Como,goles_mas:1.5,Goles,0.81725,0.73937,1,1
+I1,2026-12-05 00:00:00,Monza,Como,goles_menos:1.5,Goles,0.18275,0.26063,0,1
+I1,2026-12-05 00:00:00,Monza,Como,goles_mas:2.5,Goles,0.5999,0.48976,0,1
+I1,2026-12-05 00:00:00,Monza,Como,goles_menos:2.5,Goles,0.4001,0.51024,1,1
+I1,2026-12-05 00:00:00,Monza,Como,goles_mas:3.5,Goles,0.37625,0.25512,0,1
+I1,2026-12-05 00:00:00,Monza,Como,goles_menos:3.5,Goles,0.62375,0.74488,1,1
+I1,2026-12-05 00:00:00,Monza,Como,btts_si,Ambos marcan,0.55808,0.50157,0,1
+I1,2026-12-05 00:00:00,Monza,Como,btts_no,Ambos marcan,0.44192,0.49843,1,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_mas:0.5,1er tiempo,0.718,0.68031,1,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_menos:0.5,1er tiempo,0.282,0.31969,0,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_mas:1.5,1er tiempo,0.36445,0.31496,0,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_menos:1.5,1er tiempo,0.63555,0.68504,1,1
+I1,2026-12-05 00:00:00,Monza,Como,tap_mas:7.5,Tiros a puerta,0.62722,0.59685,0,1
+I1,2026-12-05 00:00:00,Monza,Como,tap_menos:7.5,Tiros a puerta,0.37278,0.40315,1,1
+I1,2026-12-05 00:00:00,Monza,Como,tap_mas:8.5,Tiros a puerta,0.49168,0.45906,0,1
+I1,2026-12-05 00:00:00,Monza,Como,tap_menos:8.5,Tiros a puerta,0.50832,0.54094,1,1
+I1,2026-12-05 00:00:00,Monza,Como,tap_mas:9.5,Tiros a puerta,0.36055,0.32835,0,1
+I1,2026-12-05 00:00:00,Monza,Como,tap_menos:9.5,Tiros a puerta,0.63945,0.67165,1,1
+I1,2026-12-05 00:00:00,Monza,Como,cor_mas:8.5,Córners,0.53053,0.56693,0,1
+I1,2026-12-05 00:00:00,Monza,Como,cor_menos:8.5,Córners,0.46947,0.43307,1,1
+I1,2026-12-05 00:00:00,Monza,Como,cor_mas:9.5,Córners,0.42195,0.45827,0,1
+I1,2026-12-05 00:00:00,Monza,Como,cor_menos:9.5,Córners,0.57805,0.54173,1,1
+I1,2026-12-05 00:00:00,Monza,Como,cor_mas:10.5,Córners,0.31891,0.34961,0,1
+I1,2026-12-05 00:00:00,Monza,Como,cor_menos:10.5,Córners,0.68109,0.65039,1,1
+I1,2026-12-05 00:00:00,Monza,Como,ama_mas:3.5,Amarillas,0.54915,0.55276,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ama_menos:3.5,Amarillas,0.45085,0.44724,1,1
+I1,2026-12-05 00:00:00,Monza,Como,ama_mas:4.5,Amarillas,0.35208,0.35433,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ama_menos:4.5,Amarillas,0.64792,0.64567,1,1
+I1,2026-12-05 00:00:00,Monza,Como,ama_mas:5.5,Amarillas,0.19367,0.19134,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ama_menos:5.5,Amarillas,0.80633,0.80866,1,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_l:-1.5,Hándicap,0.04956,0.1874,1,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_v:+1.5,Hándicap,0.95044,0.8126,0,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_l:+1.5,Hándicap,0.5888,0.85748,1,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_v:-1.5,Hándicap,0.4112,0.14252,0,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_l:-2.5,Hándicap,0.0134,0.08425,0,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_v:+2.5,Hándicap,0.9866,0.91575,1,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_l:+2.5,Hándicap,0.78884,0.94252,1,1
+I1,2026-12-05 00:00:00,Monza,Como,hc_v:-2.5,Hándicap,0.21116,0.05748,0,1
+I1,2026-12-05 00:00:00,Monza,Como,dnb_1,Empate no válido,0.17754,0.56034,1,1
+I1,2026-12-05 00:00:00,Monza,Como,dnb_2,Empate no válido,0.82246,0.43966,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gl_mas:0.5,Goles por equipo,0.61794,0.73858,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gl_menos:0.5,Goles por equipo,0.38206,0.26142,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gl_mas:1.5,Goles por equipo,0.24746,0.40945,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gl_menos:1.5,Goles por equipo,0.75254,0.59055,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gl_mas:2.5,Goles por equipo,0.07207,0.15906,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gl_menos:2.5,Goles por equipo,0.92793,0.84094,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gv_mas:0.5,Goles por equipo,0.89174,0.68583,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gv_menos:0.5,Goles por equipo,0.10826,0.31417,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gv_mas:1.5,Goles por equipo,0.64361,0.34961,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gv_menos:1.5,Goles por equipo,0.35639,0.65039,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gv_mas:2.5,Goles por equipo,0.36757,0.12205,0,1
+I1,2026-12-05 00:00:00,Monza,Como,gv_menos:2.5,Goles por equipo,0.63243,0.87795,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gana_cero_1,Goles por equipo,0.06353,0.23701,1,1
+I1,2026-12-05 00:00:00,Monza,Como,gana_cero_2,Goles por equipo,0.33733,0.18425,0,1
+I1,2026-12-05 00:00:00,Monza,Como,par,Goles,0.50375,0.49764,1,1
+I1,2026-12-05 00:00:00,Monza,Como,impar,Goles,0.49625,0.50236,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:1-2,Marcador exacto,0.10498,0.07323,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:0-2,Marcador exacto,0.10425,0.06063,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:0-1,Marcador exacto,0.09805,0.07953,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:1-1,Marcador exacto,0.09312,0.11969,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:1-3,Marcador exacto,0.07341,0.02047,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:0-3,Marcador exacto,0.0729,0.03071,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:2-2,Marcador exacto,0.04854,0.06063,0,1
+I1,2026-12-05 00:00:00,Monza,Como,ms:0-0,Marcador exacto,0.04473,0.07717,0,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_1,1er tiempo,0.18448,0.30787,1,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_X,1er tiempo,0.35226,0.42362,0,1
+I1,2026-12-05 00:00:00,Monza,Como,1t_2,1er tiempo,0.46326,0.2685,0,1
+I1,2026-12-05 00:00:00,Monza,Como,2t_mas:0.5,2º tiempo,0.78913,0.7811,1,1
+I1,2026-12-05 00:00:00,Monza,Como,2t_menos:0.5,2º tiempo,0.21087,0.2189,0,1
+I1,2026-12-05 00:00:00,Monza,Como,2t_mas:1.5,2º tiempo,0.4509,0.4315,0,1
+I1,2026-12-05 00:00:00,Monza,Como,2t_menos:1.5,2º tiempo,0.5491,0.5685,1,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:2/2,Descanso/final,0.4116,0.18504,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:X/2,Descanso/final,0.17872,0.11339,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:X/X,Descanso/final,0.11502,0.15906,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:1/1,Descanso/final,0.1034,0.23307,1,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:X/1,Descanso/final,0.05852,0.15118,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:1/X,Descanso/final,0.04707,0.05197,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:2/X,Descanso/final,0.04089,0.05827,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:1/2,Descanso/final,0.034,0.02283,0,1
+I1,2026-12-05 00:00:00,Monza,Como,htft:2/1,Descanso/final,0.01077,0.0252,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,goles_mas:1.5,Goles,0.89488,0.73937,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,goles_menos:1.5,Goles,0.10512,0.26063,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,goles_mas:2.5,Goles,0.73345,0.48976,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,goles_menos:2.5,Goles,0.26655,0.51024,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,goles_mas:3.5,Goles,0.52949,0.25512,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,goles_menos:3.5,Goles,0.47051,0.74488,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,btts_si,Ambos marcan,0.70025,0.50157,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,btts_no,Ambos marcan,0.29975,0.49843,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_mas:0.5,1er tiempo,0.75486,0.68031,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_menos:0.5,1er tiempo,0.24514,0.31969,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_mas:1.5,1er tiempo,0.4282,0.31496,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_menos:1.5,1er tiempo,0.5718,0.68504,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,tap_mas:7.5,Tiros a puerta,0.6797,0.59685,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,tap_menos:7.5,Tiros a puerta,0.3203,0.40315,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,tap_mas:8.5,Tiros a puerta,0.55457,0.45906,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,tap_menos:8.5,Tiros a puerta,0.44543,0.54094,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,tap_mas:9.5,Tiros a puerta,0.42765,0.32835,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,tap_menos:9.5,Tiros a puerta,0.57235,0.67165,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,cor_mas:8.5,Córners,0.61295,0.56693,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,cor_menos:8.5,Córners,0.38705,0.43307,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,cor_mas:9.5,Córners,0.50649,0.45827,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,cor_menos:9.5,Córners,0.49351,0.54173,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,cor_mas:10.5,Córners,0.39965,0.34961,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,cor_menos:10.5,Córners,0.60035,0.65039,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ama_mas:3.5,Amarillas,0.51865,0.55276,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ama_menos:3.5,Amarillas,0.48135,0.44724,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ama_mas:4.5,Amarillas,0.32387,0.35433,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ama_menos:4.5,Amarillas,0.67613,0.64567,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ama_mas:5.5,Amarillas,0.17278,0.19134,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ama_menos:5.5,Amarillas,0.82722,0.80866,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_l:-1.5,Hándicap,0.08981,0.1874,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_v:+1.5,Hándicap,0.91019,0.8126,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_l:+1.5,Hándicap,0.62689,0.85748,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_v:-1.5,Hándicap,0.37311,0.14252,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_l:-2.5,Hándicap,0.03265,0.08425,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_v:+2.5,Hándicap,0.96735,0.91575,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_l:+2.5,Hándicap,0.80231,0.94252,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,hc_v:-2.5,Hándicap,0.19769,0.05748,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gl_mas:0.5,Goles por equipo,0.7627,0.73858,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gl_menos:0.5,Goles por equipo,0.2373,0.26142,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gl_mas:1.5,Goles por equipo,0.41646,0.40945,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gl_menos:1.5,Goles por equipo,0.58354,0.59055,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gl_mas:2.5,Goles por equipo,0.17114,0.15906,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gl_menos:2.5,Goles por equipo,0.82886,0.84094,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gv_mas:0.5,Goles por equipo,0.9135,0.68583,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gv_menos:0.5,Goles por equipo,0.0865,0.31417,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gv_mas:1.5,Goles por equipo,0.69653,0.34961,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gv_menos:1.5,Goles por equipo,0.30347,0.65039,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gv_mas:2.5,Goles por equipo,0.42933,0.12205,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gv_menos:2.5,Goles por equipo,0.57067,0.87795,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gana_cero_1,Goles por equipo,0.06257,0.23701,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,gana_cero_2,Goles por equipo,0.21336,0.18425,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,par,Goles,0.50995,0.49764,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,impar,Goles,0.49005,0.50236,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:1-2,Marcador exacto,0.09386,0.07323,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:1-1,Marcador exacto,0.08036,0.11969,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:1-3,Marcador exacto,0.07264,0.02047,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:2-2,Marcador exacto,0.06872,0.06063,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:0-2,Marcador exacto,0.06287,0.06063,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:2-3,Marcador exacto,0.05422,0.02441,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:0-1,Marcador exacto,0.05308,0.07953,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,ms:0-3,Marcador exacto,0.04866,0.03071,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_1,1er tiempo,0.24927,0.30787,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_X,1er tiempo,0.29904,0.42362,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,1t_2,1er tiempo,0.45169,0.2685,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,2t_mas:0.5,2º tiempo,0.80251,0.7811,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,2t_menos:0.5,2º tiempo,0.19749,0.2189,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,2t_mas:1.5,2º tiempo,0.47371,0.4315,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,2t_menos:1.5,2º tiempo,0.52629,0.5685,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:2/2,Descanso/final,0.3867,0.18504,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:1/1,Descanso/final,0.15813,0.23307,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:X/2,Descanso/final,0.13752,0.11339,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:X/X,Descanso/final,0.09492,0.15906,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:X/1,Descanso/final,0.06659,0.15118,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:1/X,Descanso/final,0.0539,0.05197,1,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:2/X,Descanso/final,0.04772,0.05827,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:1/2,Descanso/final,0.03724,0.02283,0,1
+I1,2026-12-05 00:00:00,Frosinone,Inter,htft:2/1,Descanso/final,0.01726,0.0252,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,goles_mas:1.5,Goles,0.82256,0.73937,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,goles_menos:1.5,Goles,0.17744,0.26063,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,goles_mas:2.5,Goles,0.60841,0.48976,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,goles_menos:2.5,Goles,0.39159,0.51024,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,goles_mas:3.5,Goles,0.38512,0.25512,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,goles_menos:3.5,Goles,0.61488,0.74488,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,btts_si,Ambos marcan,0.5197,0.50157,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,btts_no,Ambos marcan,0.4803,0.49843,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_mas:0.5,1er tiempo,0.71907,0.68031,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_menos:0.5,1er tiempo,0.28093,0.31969,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_mas:1.5,1er tiempo,0.36605,0.31496,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_menos:1.5,1er tiempo,0.63395,0.68504,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,tap_mas:7.5,Tiros a puerta,0.59915,0.59685,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,tap_menos:7.5,Tiros a puerta,0.40085,0.40315,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,tap_mas:8.5,Tiros a puerta,0.4612,0.45906,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,tap_menos:8.5,Tiros a puerta,0.5388,0.54094,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,tap_mas:9.5,Tiros a puerta,0.33113,0.32835,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,tap_menos:9.5,Tiros a puerta,0.66887,0.67165,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,cor_mas:8.5,Córners,0.58041,0.56693,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,cor_menos:8.5,Córners,0.41959,0.43307,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,cor_mas:9.5,Córners,0.47162,0.45827,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,cor_menos:9.5,Córners,0.52838,0.54173,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,cor_mas:10.5,Córners,0.36494,0.34961,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,cor_menos:10.5,Córners,0.63506,0.65039,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ama_mas:3.5,Amarillas,0.50685,0.55276,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ama_menos:3.5,Amarillas,0.49315,0.44724,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ama_mas:4.5,Amarillas,0.31368,0.35433,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ama_menos:4.5,Amarillas,0.68632,0.64567,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ama_mas:5.5,Amarillas,0.16574,0.19134,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ama_menos:5.5,Amarillas,0.83426,0.80866,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_l:-1.5,Hándicap,0.44482,0.1874,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_v:+1.5,Hándicap,0.55518,0.8126,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_l:+1.5,Hándicap,0.96293,0.85748,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_v:-1.5,Hándicap,0.03707,0.14252,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_l:-2.5,Hándicap,0.24565,0.08425,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_v:+2.5,Hándicap,0.75435,0.91575,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_l:+2.5,Hándicap,0.99127,0.94252,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,hc_v:-2.5,Hándicap,0.00873,0.05748,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,dnb_1,Empate no válido,0.84715,0.56034,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,dnb_2,Empate no válido,0.15285,0.43966,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gl_mas:0.5,Goles por equipo,0.89299,0.73858,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gl_menos:0.5,Goles por equipo,0.10701,0.26142,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gl_mas:1.5,Goles por equipo,0.6516,0.40945,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gl_menos:1.5,Goles por equipo,0.3484,0.59055,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gl_mas:2.5,Goles por equipo,0.38716,0.15906,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gl_menos:2.5,Goles por equipo,0.61284,0.84094,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gv_mas:0.5,Goles por equipo,0.58389,0.68583,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gv_menos:0.5,Goles por equipo,0.41611,0.31417,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gv_mas:1.5,Goles por equipo,0.216,0.34961,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gv_menos:1.5,Goles por equipo,0.784,0.65039,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gv_mas:2.5,Goles por equipo,0.05664,0.12205,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gv_menos:2.5,Goles por equipo,0.94336,0.87795,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gana_cero_1,Goles por equipo,0.36474,0.23701,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,gana_cero_2,Goles por equipo,0.05564,0.18425,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,par,Goles,0.52111,0.49764,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,impar,Goles,0.47889,0.50236,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:2-0,Marcador exacto,0.10826,0.06929,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:1-1,Marcador exacto,0.09978,0.11969,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:1-0,Marcador exacto,0.09374,0.10394,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:2-1,Marcador exacto,0.09326,0.09055,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:3-0,Marcador exacto,0.08239,0.04016,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:3-1,Marcador exacto,0.07098,0.02756,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:0-0,Marcador exacto,0.05138,0.07717,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,ms:2-2,Marcador exacto,0.04841,0.06063,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_1,1er tiempo,0.52692,0.30787,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_X,1er tiempo,0.33441,0.42362,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,1t_2,1er tiempo,0.13867,0.2685,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,2t_mas:0.5,2º tiempo,0.79131,0.7811,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,2t_menos:0.5,2º tiempo,0.20869,0.2189,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,2t_mas:1.5,2º tiempo,0.45445,0.4315,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,2t_menos:1.5,2º tiempo,0.54555,0.5685,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:1/1,Descanso/final,0.48037,0.23307,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:X/1,Descanso/final,0.18329,0.15118,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:X/X,Descanso/final,0.10436,0.15906,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:2/2,Descanso/final,0.07067,0.18504,1,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:X/2,Descanso/final,0.04676,0.11339,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:1/X,Descanso/final,0.03776,0.05197,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:2/X,Descanso/final,0.03768,0.05827,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:2/1,Descanso/final,0.03033,0.0252,0,1
+I1,2026-12-05 00:00:00,Napoli,Lecce,htft:1/2,Descanso/final,0.00879,0.02283,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,goles_mas:1.5,Goles,0.72172,0.73937,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,goles_menos:1.5,Goles,0.27828,0.26063,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,goles_mas:2.5,Goles,0.46571,0.48976,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,goles_menos:2.5,Goles,0.53429,0.51024,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,goles_mas:3.5,Goles,0.25042,0.25512,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,goles_menos:3.5,Goles,0.74958,0.74488,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,btts_si,Ambos marcan,0.45105,0.50157,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,btts_no,Ambos marcan,0.54895,0.49843,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_mas:0.5,1er tiempo,0.66455,0.68031,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_menos:0.5,1er tiempo,0.33545,0.31969,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_mas:1.5,1er tiempo,0.29823,0.31496,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_menos:1.5,1er tiempo,0.70177,0.68504,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,tap_mas:7.5,Tiros a puerta,0.61077,0.59685,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,tap_menos:7.5,Tiros a puerta,0.38923,0.40315,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,tap_mas:8.5,Tiros a puerta,0.47358,0.45906,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,tap_menos:8.5,Tiros a puerta,0.52642,0.54094,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,tap_mas:9.5,Tiros a puerta,0.34285,0.32835,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,tap_menos:9.5,Tiros a puerta,0.65715,0.67165,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,cor_mas:8.5,Córners,0.59582,0.56693,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,cor_menos:8.5,Córners,0.40418,0.43307,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,cor_mas:9.5,Córners,0.48787,0.45827,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,cor_menos:9.5,Córners,0.51213,0.54173,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,cor_mas:10.5,Córners,0.38086,0.34961,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,cor_menos:10.5,Córners,0.61914,0.65039,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ama_mas:3.5,Amarillas,0.51302,0.55276,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ama_menos:3.5,Amarillas,0.48698,0.44724,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ama_mas:4.5,Amarillas,0.31896,0.35433,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ama_menos:4.5,Amarillas,0.68104,0.64567,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ama_mas:5.5,Amarillas,0.16935,0.19134,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ama_menos:5.5,Amarillas,0.83065,0.80866,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_l:-1.5,Hándicap,0.35655,0.1874,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_v:+1.5,Hándicap,0.64345,0.8126,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_l:+1.5,Hándicap,0.95503,0.85748,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_v:-1.5,Hándicap,0.04497,0.14252,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_l:-2.5,Hándicap,0.16317,0.08425,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_v:+2.5,Hándicap,0.83683,0.91575,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_l:+2.5,Hándicap,0.98997,0.94252,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,hc_v:-2.5,Hándicap,0.01003,0.05748,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,dnb_1,Empate no válido,0.80449,0.56034,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,dnb_2,Empate no válido,0.19551,0.43966,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gl_mas:0.5,Goles por equipo,0.8357,0.73858,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gl_menos:0.5,Goles por equipo,0.1643,0.26142,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gl_mas:1.5,Goles por equipo,0.53497,0.40945,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gl_menos:1.5,Goles por equipo,0.46503,0.59055,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gl_mas:2.5,Goles por equipo,0.26405,0.15906,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gl_menos:2.5,Goles por equipo,0.73595,0.84094,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gv_mas:0.5,Goles por equipo,0.53464,0.68583,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gv_menos:0.5,Goles por equipo,0.46536,0.31417,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gv_mas:1.5,Goles por equipo,0.17842,0.34961,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gv_menos:1.5,Goles por equipo,0.82158,0.65039,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gv_mas:2.5,Goles por equipo,0.0427,0.12205,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gv_menos:2.5,Goles por equipo,0.9573,0.87795,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gana_cero_1,Goles por equipo,0.3872,0.23701,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,gana_cero_2,Goles por equipo,0.08615,0.18425,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,par,Goles,0.50347,0.49764,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,impar,Goles,0.49653,0.50236,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:1-0,Marcador exacto,0.14137,0.10394,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:2-0,Marcador exacto,0.12516,0.06929,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:1-1,Marcador exacto,0.10698,0.11969,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:2-1,Marcador exacto,0.09826,0.09055,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:0-0,Marcador exacto,0.07815,0.07717,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:3-0,Marcador exacto,0.07311,0.04016,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:3-1,Marcador exacto,0.05739,0.02756,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,ms:0-1,Marcador exacto,0.05625,0.07953,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_1,1er tiempo,0.37576,0.30787,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_X,1er tiempo,0.45026,0.42362,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,1t_2,1er tiempo,0.17398,0.2685,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,2t_mas:0.5,2º tiempo,0.78057,0.7811,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,2t_menos:0.5,2º tiempo,0.21943,0.2189,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,2t_mas:1.5,2º tiempo,0.43752,0.4315,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,2t_menos:1.5,2º tiempo,0.56248,0.5685,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:1/1,Descanso/final,0.33495,0.23307,1,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:X/1,Descanso/final,0.23508,0.15118,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:X/X,Descanso/final,0.15057,0.15906,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:2/2,Descanso/final,0.09219,0.18504,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:X/2,Descanso/final,0.06461,0.11339,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:2/X,Descanso/final,0.04757,0.05827,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:2/1,Descanso/final,0.03422,0.0252,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:1/X,Descanso/final,0.03337,0.05197,0,1
+I1,2026-12-06 00:00:00,Juventus,Udinese,htft:1/2,Descanso/final,0.00744,0.02283,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,goles_mas:1.5,Goles,0.67295,0.73937,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,goles_menos:1.5,Goles,0.32705,0.26063,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,goles_mas:2.5,Goles,0.40632,0.48976,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,goles_menos:2.5,Goles,0.59368,0.51024,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,goles_mas:3.5,Goles,0.20246,0.25512,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,goles_menos:3.5,Goles,0.79754,0.74488,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,btts_si,Ambos marcan,0.46807,0.50157,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,btts_no,Ambos marcan,0.53193,0.49843,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_mas:0.5,1er tiempo,0.66394,0.68031,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_menos:0.5,1er tiempo,0.33606,0.31969,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_mas:1.5,1er tiempo,0.29761,0.31496,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_menos:1.5,1er tiempo,0.70239,0.68504,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,tap_mas:7.5,Tiros a puerta,0.57424,0.59685,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,tap_menos:7.5,Tiros a puerta,0.42576,0.40315,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,tap_mas:8.5,Tiros a puerta,0.43574,0.45906,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,tap_menos:8.5,Tiros a puerta,0.56426,0.54094,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,tap_mas:9.5,Tiros a puerta,0.30799,0.32835,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,tap_menos:9.5,Tiros a puerta,0.69201,0.67165,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,cor_mas:8.5,Córners,0.5413,0.56693,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,cor_menos:8.5,Córners,0.4587,0.43307,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,cor_mas:9.5,Córners,0.43231,0.45827,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,cor_menos:9.5,Córners,0.56769,0.54173,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,cor_mas:10.5,Córners,0.32819,0.34961,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,cor_menos:10.5,Córners,0.67181,0.65039,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ama_mas:3.5,Amarillas,0.52506,0.55276,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ama_menos:3.5,Amarillas,0.47494,0.44724,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ama_mas:4.5,Amarillas,0.32957,0.35433,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ama_menos:4.5,Amarillas,0.67043,0.64567,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ama_mas:5.5,Amarillas,0.17683,0.19134,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ama_menos:5.5,Amarillas,0.82317,0.80866,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_l:-1.5,Hándicap,0.17897,0.1874,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_v:+1.5,Hándicap,0.82103,0.8126,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_l:+1.5,Hándicap,0.88345,0.85748,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_v:-1.5,Hándicap,0.11655,0.14252,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_l:-2.5,Hándicap,0.06113,0.08425,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_v:+2.5,Hándicap,0.93887,0.91575,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_l:+2.5,Hándicap,0.96545,0.94252,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,hc_v:-2.5,Hándicap,0.03455,0.05748,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gl_mas:0.5,Goles por equipo,0.71602,0.73858,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gl_menos:0.5,Goles por equipo,0.28398,0.26142,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gl_mas:1.5,Goles por equipo,0.35612,0.40945,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gl_menos:1.5,Goles por equipo,0.64388,0.59055,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gl_mas:2.5,Goles por equipo,0.13128,0.15906,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gl_menos:2.5,Goles por equipo,0.86872,0.84094,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gv_mas:0.5,Goles por equipo,0.64969,0.68583,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gv_menos:0.5,Goles por equipo,0.35031,0.31417,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gv_mas:1.5,Goles por equipo,0.2811,0.34961,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gv_menos:1.5,Goles por equipo,0.7189,0.65039,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gv_mas:2.5,Goles por equipo,0.08926,0.12205,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gv_menos:2.5,Goles por equipo,0.91074,0.87795,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gana_cero_1,Goles por equipo,0.24537,0.23701,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,gana_cero_2,Goles por equipo,0.17904,0.18425,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,par,Goles,0.51607,0.49764,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,impar,Goles,0.48393,0.50236,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:1-1,Marcador exacto,0.1384,0.11969,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:1-0,Marcador exacto,0.12265,0.10394,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:0-0,Marcador exacto,0.10493,0.07717,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:0-1,Marcador exacto,0.09964,0.07953,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:2-1,Marcador exacto,0.0824,0.09055,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:2-0,Marcador exacto,0.07745,0.06929,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:1-2,Marcador exacto,0.06711,0.07323,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,ms:0-2,Marcador exacto,0.0539,0.06063,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_1,1er tiempo,0.31064,0.30787,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_X,1er tiempo,0.45919,0.42362,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,1t_2,1er tiempo,0.23016,0.2685,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,2t_mas:0.5,2º tiempo,0.75844,0.7811,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,2t_menos:0.5,2º tiempo,0.24156,0.2189,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,2t_mas:1.5,2º tiempo,0.4066,0.4315,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,2t_menos:1.5,2º tiempo,0.5934,0.5685,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:1/1,Descanso/final,0.24052,0.23307,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:X/X,Descanso/final,0.18466,0.15906,1,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:2/2,Descanso/final,0.16801,0.18504,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:X/1,Descanso/final,0.14594,0.15118,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:X/2,Descanso/final,0.12859,0.11339,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:1/X,Descanso/final,0.05213,0.05197,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:2/X,Descanso/final,0.04475,0.05827,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:1/2,Descanso/final,0.01799,0.02283,0,1
+I1,2026-12-06 00:00:00,Genoa,Torino,htft:2/1,Descanso/final,0.01741,0.0252,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,goles_mas:1.5,Goles,0.84756,0.73937,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,goles_menos:1.5,Goles,0.15244,0.26063,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,goles_mas:2.5,Goles,0.64862,0.48976,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,goles_menos:2.5,Goles,0.35138,0.51024,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,goles_mas:3.5,Goles,0.42856,0.25512,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,goles_menos:3.5,Goles,0.57144,0.74488,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,btts_si,Ambos marcan,0.65799,0.50157,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,btts_no,Ambos marcan,0.34201,0.49843,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_mas:0.5,1er tiempo,0.72571,0.68031,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_menos:0.5,1er tiempo,0.27429,0.31969,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_mas:1.5,1er tiempo,0.37627,0.31496,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_menos:1.5,1er tiempo,0.62373,0.68504,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,tap_mas:7.5,Tiros a puerta,0.63119,0.59685,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,tap_menos:7.5,Tiros a puerta,0.36881,0.40315,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,tap_mas:8.5,Tiros a puerta,0.49615,0.45906,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,tap_menos:8.5,Tiros a puerta,0.50385,0.54094,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,tap_mas:9.5,Tiros a puerta,0.36503,0.32835,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,tap_menos:9.5,Tiros a puerta,0.63497,0.67165,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,cor_mas:8.5,Córners,0.56048,0.56693,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,cor_menos:8.5,Córners,0.43952,0.43307,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,cor_mas:9.5,Córners,0.45124,0.45827,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,cor_menos:9.5,Córners,0.54876,0.54173,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,cor_mas:10.5,Córners,0.34559,0.34961,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,cor_menos:10.5,Córners,0.65441,0.65039,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ama_mas:3.5,Amarillas,0.53773,0.55276,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ama_menos:3.5,Amarillas,0.46227,0.44724,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ama_mas:4.5,Amarillas,0.34119,0.35433,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ama_menos:4.5,Amarillas,0.65881,0.64567,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ama_mas:5.5,Amarillas,0.18536,0.19134,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ama_menos:5.5,Amarillas,0.81464,0.80866,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_l:-1.5,Hándicap,0.24698,0.1874,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_v:+1.5,Hándicap,0.75302,0.8126,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_l:+1.5,Hándicap,0.86522,0.85748,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_v:-1.5,Hándicap,0.13478,0.14252,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_l:-2.5,Hándicap,0.10777,0.08425,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_v:+2.5,Hándicap,0.89223,0.91575,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_l:+2.5,Hándicap,0.9476,0.94252,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,hc_v:-2.5,Hándicap,0.0524,0.05748,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gl_mas:0.5,Goles por equipo,0.84987,0.73858,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gl_menos:0.5,Goles por equipo,0.15013,0.26142,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gl_mas:1.5,Goles por equipo,0.55726,0.40945,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gl_menos:1.5,Goles por equipo,0.44274,0.59055,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gl_mas:2.5,Goles por equipo,0.28107,0.15906,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gl_menos:2.5,Goles por equipo,0.71893,0.84094,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gv_mas:0.5,Goles por equipo,0.77293,0.68583,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gv_menos:0.5,Goles por equipo,0.22707,0.31417,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gv_mas:1.5,Goles por equipo,0.42983,0.34961,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gv_menos:1.5,Goles por equipo,0.57017,0.65039,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gv_mas:2.5,Goles por equipo,0.18179,0.12205,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gv_menos:2.5,Goles por equipo,0.81821,0.87795,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gana_cero_1,Goles por equipo,0.18581,0.23701,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,gana_cero_2,Goles por equipo,0.10888,0.18425,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,par,Goles,0.5226,0.49764,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,impar,Goles,0.4774,0.50236,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:1-1,Marcador exacto,0.11194,0.11969,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:2-1,Marcador exacto,0.09379,0.09055,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:2-2,Marcador exacto,0.0767,0.06063,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:1-0,Marcador exacto,0.06614,0.10394,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:1-2,Marcador exacto,0.06341,0.07323,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:2-0,Marcador exacto,0.06016,0.06929,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:3-1,Marcador exacto,0.05569,0.02756,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,ms:0-1,Marcador exacto,0.04458,0.07953,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_1,1er tiempo,0.35028,0.30787,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_X,1er tiempo,0.35552,0.42362,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,1t_2,1er tiempo,0.2942,0.2685,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,2t_mas:0.5,2º tiempo,0.79995,0.7811,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,2t_menos:0.5,2º tiempo,0.20005,0.2189,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,2t_mas:1.5,2º tiempo,0.46914,0.4315,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,2t_menos:1.5,2º tiempo,0.53086,0.5685,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:1/1,Descanso/final,0.27149,0.23307,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:2/2,Descanso/final,0.20863,0.18504,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:X/1,Descanso/final,0.1309,0.15118,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:X/X,Descanso/final,0.11813,0.15906,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:X/2,Descanso/final,0.10649,0.11339,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:2/X,Descanso/final,0.05514,0.05827,1,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:1/X,Descanso/final,0.05402,0.05197,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:2/1,Descanso/final,0.03043,0.0252,0,1
+I1,2026-12-06 00:00:00,Lazio,Atalanta,htft:1/2,Descanso/final,0.02477,0.02283,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,goles_mas:1.5,Goles,0.79746,0.73937,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,goles_menos:1.5,Goles,0.20254,0.26063,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,goles_mas:2.5,Goles,0.5698,0.48976,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,goles_menos:2.5,Goles,0.4302,0.51024,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,goles_mas:3.5,Goles,0.34579,0.25512,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,goles_menos:3.5,Goles,0.65421,0.74488,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,btts_si,Ambos marcan,0.53017,0.50157,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,btts_no,Ambos marcan,0.46983,0.49843,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_mas:0.5,1er tiempo,0.66075,0.68031,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_menos:0.5,1er tiempo,0.33925,0.31969,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_mas:1.5,1er tiempo,0.29439,0.31496,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_menos:1.5,1er tiempo,0.70561,0.68504,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,tap_mas:7.5,Tiros a puerta,0.60189,0.59685,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,tap_menos:7.5,Tiros a puerta,0.39811,0.40315,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,tap_mas:8.5,Tiros a puerta,0.46409,0.45906,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,tap_menos:8.5,Tiros a puerta,0.53591,0.54094,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,tap_mas:9.5,Tiros a puerta,0.33384,0.32835,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,tap_menos:9.5,Tiros a puerta,0.66616,0.67165,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,cor_mas:8.5,Córners,0.55361,0.56693,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,cor_menos:8.5,Córners,0.44639,0.43307,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,cor_mas:9.5,Córners,0.44439,0.45827,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,cor_menos:9.5,Córners,0.55561,0.54173,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,cor_mas:10.5,Córners,0.33922,0.34961,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,cor_menos:10.5,Córners,0.66078,0.65039,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ama_mas:3.5,Amarillas,0.51984,0.55276,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ama_menos:3.5,Amarillas,0.48016,0.44724,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,ama_mas:4.5,Amarillas,0.32492,0.35433,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ama_menos:4.5,Amarillas,0.67508,0.64567,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,ama_mas:5.5,Amarillas,0.17352,0.19134,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ama_menos:5.5,Amarillas,0.82648,0.80866,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_l:-1.5,Hándicap,0.40175,0.1874,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_v:+1.5,Hándicap,0.59825,0.8126,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_l:+1.5,Hándicap,0.95395,0.85748,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_v:-1.5,Hándicap,0.04605,0.14252,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_l:-2.5,Hándicap,0.20266,0.08425,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_v:+2.5,Hándicap,0.79734,0.91575,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_l:+2.5,Hándicap,0.98821,0.94252,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,hc_v:-2.5,Hándicap,0.01179,0.05748,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,dnb_1,Empate no válido,0.82485,0.56034,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,dnb_2,Empate no válido,0.17515,0.43966,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gl_mas:0.5,Goles por equipo,0.88111,0.73858,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gl_menos:0.5,Goles por equipo,0.11889,0.26142,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gl_mas:1.5,Goles por equipo,0.62018,0.40945,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gl_menos:1.5,Goles por equipo,0.37982,0.59055,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gl_mas:2.5,Goles por equipo,0.34398,0.15906,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gl_menos:2.5,Goles por equipo,0.65602,0.84094,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gv_mas:0.5,Goles por equipo,0.59472,0.68583,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gv_menos:0.5,Goles por equipo,0.40528,0.31417,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gv_mas:1.5,Goles por equipo,0.22556,0.34961,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gv_menos:1.5,Goles por equipo,0.77444,0.65039,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gv_mas:2.5,Goles por equipo,0.06176,0.12205,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,gv_menos:2.5,Goles por equipo,0.93824,0.87795,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gana_cero_1,Goles por equipo,0.35228,0.23701,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,gana_cero_2,Goles por equipo,0.06589,0.18425,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,par,Goles,0.50842,0.49764,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,impar,Goles,0.49158,0.50236,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:2-0,Marcador exacto,0.11016,0.06929,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:1-0,Marcador exacto,0.10715,0.10394,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:2-1,Marcador exacto,0.10339,0.09055,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:1-1,Marcador exacto,0.0998,0.11969,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:3-0,Marcador exacto,0.07456,0.04016,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:3-1,Marcador exacto,0.06997,0.02756,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:0-0,Marcador exacto,0.053,0.07717,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,ms:2-2,Marcador exacto,0.04692,0.06063,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_1,1er tiempo,0.40983,0.30787,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_X,1er tiempo,0.44948,0.42362,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,1t_2,1er tiempo,0.14069,0.2685,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,2t_mas:0.5,2º tiempo,0.81293,0.7811,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,2t_menos:0.5,2º tiempo,0.18707,0.2189,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,2t_mas:1.5,2º tiempo,0.49331,0.4315,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,2t_menos:1.5,2º tiempo,0.50669,0.5685,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:1/1,Descanso/final,0.35366,0.23307,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:X/1,Descanso/final,0.24011,0.15118,1,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:X/X,Descanso/final,0.12855,0.15906,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:X/2,Descanso/final,0.08082,0.11339,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:2/2,Descanso/final,0.07117,0.18504,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:1/X,Descanso/final,0.04196,0.05197,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:2/X,Descanso/final,0.03649,0.05827,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:2/1,Descanso/final,0.03303,0.0252,0,1
+I1,2026-12-06 00:00:00,Milan,Parma,htft:1/2,Descanso/final,0.01422,0.02283,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,goles_mas:1.5,Goles,0.75607,0.73937,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,goles_menos:1.5,Goles,0.24393,0.26063,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,goles_mas:2.5,Goles,0.51058,0.48976,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,goles_menos:2.5,Goles,0.48942,0.51024,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,goles_mas:3.5,Goles,0.28971,0.25512,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,goles_menos:3.5,Goles,0.71029,0.74488,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,btts_si,Ambos marcan,0.55365,0.50157,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,btts_no,Ambos marcan,0.44635,0.49843,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_mas:0.5,1er tiempo,0.6651,0.68031,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_menos:0.5,1er tiempo,0.3349,0.31969,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_mas:1.5,1er tiempo,0.2988,0.31496,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_menos:1.5,1er tiempo,0.7012,0.68504,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,tap_mas:7.5,Tiros a puerta,0.63488,0.59685,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,tap_menos:7.5,Tiros a puerta,0.36512,0.40315,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,tap_mas:8.5,Tiros a puerta,0.50035,0.45906,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,tap_menos:8.5,Tiros a puerta,0.49965,0.54094,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,tap_mas:9.5,Tiros a puerta,0.36928,0.32835,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,tap_menos:9.5,Tiros a puerta,0.63072,0.67165,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,cor_mas:8.5,Córners,0.5562,0.56693,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,cor_menos:8.5,Córners,0.4438,0.43307,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,cor_mas:9.5,Córners,0.44696,0.45827,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,cor_menos:9.5,Córners,0.55304,0.54173,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,cor_mas:10.5,Córners,0.3416,0.34961,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,cor_menos:10.5,Córners,0.6584,0.65039,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ama_mas:3.5,Amarillas,0.5238,0.55276,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ama_menos:3.5,Amarillas,0.4762,0.44724,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ama_mas:4.5,Amarillas,0.32844,0.35433,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ama_menos:4.5,Amarillas,0.67156,0.64567,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ama_mas:5.5,Amarillas,0.17602,0.19134,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ama_menos:5.5,Amarillas,0.82398,0.80866,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_l:-1.5,Hándicap,0.16282,0.1874,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_v:+1.5,Hándicap,0.83718,0.8126,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_l:+1.5,Hándicap,0.83213,0.85748,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_v:-1.5,Hándicap,0.16787,0.14252,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_l:-2.5,Hándicap,0.05855,0.08425,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_v:+2.5,Hándicap,0.94145,0.91575,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_l:+2.5,Hándicap,0.93971,0.94252,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,hc_v:-2.5,Hándicap,0.06029,0.05748,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,dnb_1,Empate no válido,0.49207,0.56034,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,dnb_2,Empate no válido,0.50793,0.43966,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gl_mas:0.5,Goles por equipo,0.74,0.73858,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gl_menos:0.5,Goles por equipo,0.26,0.26142,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gl_mas:1.5,Goles por equipo,0.38736,0.40945,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gl_menos:1.5,Goles por equipo,0.61264,0.59055,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gl_mas:2.5,Goles por equipo,0.15229,0.15906,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gl_menos:2.5,Goles por equipo,0.84771,0.84094,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gv_mas:0.5,Goles por equipo,0.74584,0.68583,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gv_menos:0.5,Goles por equipo,0.25416,0.31417,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gv_mas:1.5,Goles por equipo,0.39466,0.34961,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gv_menos:1.5,Goles por equipo,0.60534,0.65039,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gv_mas:2.5,Goles por equipo,0.15624,0.12205,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gv_menos:2.5,Goles por equipo,0.84376,0.87795,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gana_cero_1,Goles por equipo,0.1823,0.23701,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,gana_cero_2,Goles por equipo,0.18813,0.18425,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,par,Goles,0.5162,0.49764,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,impar,Goles,0.4838,0.50236,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:1-1,Marcador exacto,0.13119,0.11969,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:0-1,Marcador exacto,0.08761,0.07953,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:1-0,Marcador exacto,0.08479,0.10394,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:1-2,Marcador exacto,0.08235,0.07323,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:2-1,Marcador exacto,0.0797,0.09055,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:0-0,Marcador exacto,0.07187,0.07717,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:0-2,Marcador exacto,0.06057,0.06063,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,ms:2-2,Marcador exacto,0.05974,0.06063,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_1,1er tiempo,0.2702,0.30787,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_X,1er tiempo,0.45865,0.42362,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,1t_2,1er tiempo,0.27115,0.2685,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,2t_mas:0.5,2º tiempo,0.79479,0.7811,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,2t_menos:0.5,2º tiempo,0.20521,0.2189,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,2t_mas:1.5,2º tiempo,0.46025,0.4315,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,2t_menos:1.5,2º tiempo,0.53975,0.5685,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:2/2,Descanso/final,0.19601,0.18504,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:1/1,Descanso/final,0.19574,0.23307,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:X/X,Descanso/final,0.15679,0.15906,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:X/1,Descanso/final,0.15137,0.15118,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:X/2,Descanso/final,0.1505,0.11339,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:2/X,Descanso/final,0.05041,0.05827,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:1/X,Descanso/final,0.05004,0.05197,0,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:2/1,Descanso/final,0.02473,0.0252,1,1
+I1,2026-12-07 00:00:00,Venezia,Sassuolo,htft:1/2,Descanso/final,0.02442,0.02283,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,goles_mas:1.5,Goles,0.74962,0.73937,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,goles_menos:1.5,Goles,0.25038,0.26063,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,goles_mas:2.5,Goles,0.50191,0.48976,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,goles_menos:2.5,Goles,0.49809,0.51024,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,goles_mas:3.5,Goles,0.28191,0.25512,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,goles_menos:3.5,Goles,0.71809,0.74488,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,btts_si,Ambos marcan,0.53377,0.50157,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,btts_no,Ambos marcan,0.46623,0.49843,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_mas:0.5,1er tiempo,0.67997,0.68031,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_menos:0.5,1er tiempo,0.32003,0.31969,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_mas:1.5,1er tiempo,0.31488,0.31496,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_menos:1.5,1er tiempo,0.68512,0.68504,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,tap_mas:7.5,Tiros a puerta,0.60156,0.59685,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,tap_menos:7.5,Tiros a puerta,0.39844,0.40315,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,tap_mas:8.5,Tiros a puerta,0.46375,0.45906,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,tap_menos:8.5,Tiros a puerta,0.53625,0.54094,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,tap_mas:9.5,Tiros a puerta,0.33352,0.32835,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,tap_menos:9.5,Tiros a puerta,0.66648,0.67165,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,cor_mas:8.5,Córners,0.55832,0.56693,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,cor_menos:8.5,Córners,0.44168,0.43307,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,cor_mas:9.5,Córners,0.44908,0.45827,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,cor_menos:9.5,Córners,0.55092,0.54173,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,cor_mas:10.5,Córners,0.34357,0.34961,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,cor_menos:10.5,Córners,0.65643,0.65039,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ama_mas:3.5,Amarillas,0.54084,0.55276,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ama_menos:3.5,Amarillas,0.45916,0.44724,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ama_mas:4.5,Amarillas,0.34412,0.35433,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ama_menos:4.5,Amarillas,0.65588,0.64567,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ama_mas:5.5,Amarillas,0.18756,0.19134,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ama_menos:5.5,Amarillas,0.81244,0.80866,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_l:-1.5,Hándicap,0.22701,0.1874,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_v:+1.5,Hándicap,0.77299,0.8126,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_l:+1.5,Hándicap,0.89111,0.85748,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_v:-1.5,Hándicap,0.10889,0.14252,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_l:-2.5,Hándicap,0.09269,0.08425,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_v:+2.5,Hándicap,0.90731,0.91575,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_l:+2.5,Hándicap,0.96699,0.94252,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,hc_v:-2.5,Hándicap,0.03301,0.05748,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,dnb_1,Empate no válido,0.61369,0.56034,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,dnb_2,Empate no válido,0.38631,0.43966,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gl_mas:0.5,Goles por equipo,0.77971,0.73858,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gl_menos:0.5,Goles por equipo,0.22029,0.26142,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gl_mas:1.5,Goles por equipo,0.44468,0.40945,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gl_menos:1.5,Goles por equipo,0.55532,0.59055,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gl_mas:2.5,Goles por equipo,0.19512,0.15906,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gl_menos:2.5,Goles por equipo,0.80488,0.84094,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gv_mas:0.5,Goles por equipo,0.68401,0.68583,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gv_menos:0.5,Goles por equipo,0.31599,0.31417,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gv_mas:1.5,Goles por equipo,0.31603,0.34961,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gv_menos:1.5,Goles por equipo,0.68397,0.65039,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gv_mas:2.5,Goles por equipo,0.10634,0.12205,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gv_menos:2.5,Goles por equipo,0.89366,0.87795,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gana_cero_1,Goles por equipo,0.23888,0.23701,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,gana_cero_2,Goles por equipo,0.14317,0.18425,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,par,Goles,0.52161,0.49764,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,impar,Goles,0.47839,0.50236,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:1-1,Marcador exacto,0.13351,0.11969,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:1-0,Marcador exacto,0.09803,0.10394,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:2-1,Marcador exacto,0.087,0.09055,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:2-0,Marcador exacto,0.07781,0.06929,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:0-0,Marcador exacto,0.07712,0.07717,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:0-1,Marcador exacto,0.077,0.07953,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:1-2,Marcador exacto,0.06875,0.07323,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,ms:2-2,Marcador exacto,0.05759,0.06063,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_1,1er tiempo,0.34047,0.30787,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_X,1er tiempo,0.4302,0.42362,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,1t_2,1er tiempo,0.22934,0.2685,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,2t_mas:0.5,2º tiempo,0.78326,0.7811,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,2t_menos:0.5,2º tiempo,0.21674,0.2189,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,2t_mas:1.5,2º tiempo,0.44163,0.4315,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,2t_menos:1.5,2º tiempo,0.55837,0.5685,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:1/1,Descanso/final,0.27581,0.23307,1,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:X/1,Descanso/final,0.17258,0.15118,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:X/X,Descanso/final,0.15304,0.15906,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:2/2,Descanso/final,0.15062,0.18504,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:X/2,Descanso/final,0.10458,0.11339,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:2/X,Descanso/final,0.05078,0.05827,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:1/X,Descanso/final,0.04792,0.05197,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:2/1,Descanso/final,0.02793,0.0252,0,1
+I1,2026-12-07 00:00:00,Fiorentina,Cagliari,htft:1/2,Descanso/final,0.01674,0.02283,0,1
+I1,2026-12-11,Udinese,Frosinone,goles_mas:1.5,Goles,0.80917,0.73906,1,1
+I1,2026-12-11,Udinese,Frosinone,goles_menos:1.5,Goles,0.19083,0.26094,0,1
+I1,2026-12-11,Udinese,Frosinone,goles_mas:2.5,Goles,0.59013,0.49062,1,1
+I1,2026-12-11,Udinese,Frosinone,goles_menos:2.5,Goles,0.40987,0.50938,0,1
+I1,2026-12-11,Udinese,Frosinone,goles_mas:3.5,Goles,0.36622,0.25703,1,1
+I1,2026-12-11,Udinese,Frosinone,goles_menos:3.5,Goles,0.63378,0.74297,0,1
+I1,2026-12-11,Udinese,Frosinone,btts_si,Ambos marcan,0.61083,0.50156,1,1
+I1,2026-12-11,Udinese,Frosinone,btts_no,Ambos marcan,0.38917,0.49844,0,1
+I1,2026-12-11,Udinese,Frosinone,1t_mas:0.5,1er tiempo,0.7273,0.68203,1,1
+I1,2026-12-11,Udinese,Frosinone,1t_menos:0.5,1er tiempo,0.2727,0.31797,0,1
+I1,2026-12-11,Udinese,Frosinone,1t_mas:1.5,1er tiempo,0.37756,0.31562,1,1
+I1,2026-12-11,Udinese,Frosinone,1t_menos:1.5,1er tiempo,0.62244,0.68437,0,1
+I1,2026-12-11,Udinese,Frosinone,tap_mas:7.5,Tiros a puerta,0.67429,0.59609,1,1
+I1,2026-12-11,Udinese,Frosinone,tap_menos:7.5,Tiros a puerta,0.32571,0.40391,0,1
+I1,2026-12-11,Udinese,Frosinone,tap_mas:8.5,Tiros a puerta,0.54844,0.45937,1,1
+I1,2026-12-11,Udinese,Frosinone,tap_menos:8.5,Tiros a puerta,0.45156,0.54063,0,1
+I1,2026-12-11,Udinese,Frosinone,tap_mas:9.5,Tiros a puerta,0.42128,0.32969,1,1
+I1,2026-12-11,Udinese,Frosinone,tap_menos:9.5,Tiros a puerta,0.57872,0.67031,0,1
+I1,2026-12-11,Udinese,Frosinone,cor_mas:8.5,Córners,0.63026,0.56875,1,1
+I1,2026-12-11,Udinese,Frosinone,cor_menos:8.5,Córners,0.36974,0.43125,0,1
+I1,2026-12-11,Udinese,Frosinone,cor_mas:9.5,Córners,0.52629,0.46094,1,1
+I1,2026-12-11,Udinese,Frosinone,cor_menos:9.5,Córners,0.47371,0.53906,0,1
+I1,2026-12-11,Udinese,Frosinone,cor_mas:10.5,Córners,0.42022,0.35234,1,1
+I1,2026-12-11,Udinese,Frosinone,cor_menos:10.5,Córners,0.57978,0.64766,0,1
+I1,2026-12-11,Udinese,Frosinone,ama_mas:3.5,Amarillas,0.52987,0.55156,1,1
+I1,2026-12-11,Udinese,Frosinone,ama_menos:3.5,Amarillas,0.47013,0.44844,0,1
+I1,2026-12-11,Udinese,Frosinone,ama_mas:4.5,Amarillas,0.33432,0.35391,1,1
+I1,2026-12-11,Udinese,Frosinone,ama_menos:4.5,Amarillas,0.66568,0.64609,0,1
+I1,2026-12-11,Udinese,Frosinone,ama_mas:5.5,Amarillas,0.1805,0.19141,1,1
+I1,2026-12-11,Udinese,Frosinone,ama_menos:5.5,Amarillas,0.8195,0.80859,0,1
+I1,2026-12-11,Udinese,Frosinone,hc_l:-1.5,Hándicap,0.13916,0.18828,0,1
+I1,2026-12-11,Udinese,Frosinone,hc_v:+1.5,Hándicap,0.86084,0.81172,1,1
+I1,2026-12-11,Udinese,Frosinone,hc_l:+1.5,Hándicap,0.76975,0.85859,1,1
+I1,2026-12-11,Udinese,Frosinone,hc_v:-1.5,Hándicap,0.23025,0.14141,0,1
+I1,2026-12-11,Udinese,Frosinone,hc_l:-2.5,Hándicap,0.0509,0.08438,0,1
+I1,2026-12-11,Udinese,Frosinone,hc_v:+2.5,Hándicap,0.9491,0.91563,1,1
+I1,2026-12-11,Udinese,Frosinone,hc_l:+2.5,Hándicap,0.90473,0.94297,1,1
+I1,2026-12-11,Udinese,Frosinone,hc_v:-2.5,Hándicap,0.09527,0.05703,0,1
+I1,2026-12-11,Udinese,Frosinone,dnb_1,Empate no válido,0.40374,0.56257,0,1
+I1,2026-12-11,Udinese,Frosinone,dnb_2,Empate no válido,0.59626,0.43743,1,1
+I1,2026-12-11,Udinese,Frosinone,gl_mas:0.5,Goles por equipo,0.74735,0.73984,1,1
+I1,2026-12-11,Udinese,Frosinone,gl_menos:0.5,Goles por equipo,0.25265,0.26016,0,1
+I1,2026-12-11,Udinese,Frosinone,gl_mas:1.5,Goles por equipo,0.39827,0.41172,1,1
+I1,2026-12-11,Udinese,Frosinone,gl_menos:1.5,Goles por equipo,0.60173,0.58828,0,1
+I1,2026-12-11,Udinese,Frosinone,gl_mas:2.5,Goles por equipo,0.16055,0.16016,0,1
+I1,2026-12-11,Udinese,Frosinone,gl_menos:2.5,Goles por equipo,0.83945,0.83984,1,1
+I1,2026-12-11,Udinese,Frosinone,gv_mas:0.5,Goles por equipo,0.8172,0.68516,1,1
+I1,2026-12-11,Udinese,Frosinone,gv_menos:0.5,Goles por equipo,0.1828,0.31484,0,1
+I1,2026-12-11,Udinese,Frosinone,gv_mas:1.5,Goles por equipo,0.5031,0.34922,1,1
+I1,2026-12-11,Udinese,Frosinone,gv_menos:1.5,Goles por equipo,0.4969,0.65078,0,1
+I1,2026-12-11,Udinese,Frosinone,gv_mas:2.5,Goles por equipo,0.23648,0.12187,1,1
+I1,2026-12-11,Udinese,Frosinone,gv_menos:2.5,Goles por equipo,0.76352,0.87813,0,1
+I1,2026-12-11,Udinese,Frosinone,gana_cero_1,Goles por equipo,0.13495,0.23828,0,1
+I1,2026-12-11,Udinese,Frosinone,gana_cero_2,Goles por equipo,0.20479,0.18359,0,1
+I1,2026-12-11,Udinese,Frosinone,par,Goles,0.5057,0.49844,0,1
+I1,2026-12-11,Udinese,Frosinone,impar,Goles,0.4943,0.50156,1,1
+I1,2026-12-11,Udinese,Frosinone,ms:1-1,Marcador exacto,0.11213,0.11875,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:1-2,Marcador exacto,0.09404,0.07266,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:0-1,Marcador exacto,0.08125,0.07969,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:2-1,Marcador exacto,0.07082,0.09062,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:0-2,Marcador exacto,0.06612,0.06016,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:2-2,Marcador exacto,0.06559,0.06172,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:1-0,Marcador exacto,0.06124,0.10469,0,1
+I1,2026-12-11,Udinese,Frosinone,ms:1-3,Marcador exacto,0.05134,0.02031,0,1
+I1,2026-12-11,Udinese,Frosinone,1t_1,1er tiempo,0.27181,0.30938,0,1
+I1,2026-12-11,Udinese,Frosinone,1t_X,1er tiempo,0.353,0.42188,0,1
+I1,2026-12-11,Udinese,Frosinone,1t_2,1er tiempo,0.37519,0.26875,1,1
+I1,2026-12-11,Udinese,Frosinone,2t_mas:0.5,2º tiempo,0.77718,0.78125,1,1
+I1,2026-12-11,Udinese,Frosinone,2t_menos:0.5,2º tiempo,0.22282,0.21875,0,1
+I1,2026-12-11,Udinese,Frosinone,2t_mas:1.5,2º tiempo,0.43217,0.43125,1,1
+I1,2026-12-11,Udinese,Frosinone,2t_menos:1.5,2º tiempo,0.56783,0.56875,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:2/2,Descanso/final,0.29192,0.18438,1,1
+I1,2026-12-11,Udinese,Frosinone,htft:1/1,Descanso/final,0.20244,0.23438,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:X/X,Descanso/final,0.13103,0.15859,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:X/2,Descanso/final,0.11465,0.1125,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:X/1,Descanso/final,0.10732,0.15078,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:2/X,Descanso/final,0.05932,0.05859,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:1/X,Descanso/final,0.04844,0.05234,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:2/1,Descanso/final,0.02396,0.02578,0,1
+I1,2026-12-11,Udinese,Frosinone,htft:1/2,Descanso/final,0.02093,0.02266,0,1
+I1,2026-12-12,Cagliari,Venezia,goles_mas:1.5,Goles,0.71568,0.73906,0,1
+I1,2026-12-12,Cagliari,Venezia,goles_menos:1.5,Goles,0.28432,0.26094,1,1
+I1,2026-12-12,Cagliari,Venezia,goles_mas:2.5,Goles,0.46062,0.49062,0,1
+I1,2026-12-12,Cagliari,Venezia,goles_menos:2.5,Goles,0.53938,0.50938,1,1
+I1,2026-12-12,Cagliari,Venezia,goles_mas:3.5,Goles,0.24613,0.25703,0,1
+I1,2026-12-12,Cagliari,Venezia,goles_menos:3.5,Goles,0.75387,0.74297,1,1
+I1,2026-12-12,Cagliari,Venezia,btts_si,Ambos marcan,0.50657,0.50156,0,1
+I1,2026-12-12,Cagliari,Venezia,btts_no,Ambos marcan,0.49343,0.49844,1,1
+I1,2026-12-12,Cagliari,Venezia,1t_mas:0.5,1er tiempo,0.6471,0.68203,0,1
+I1,2026-12-12,Cagliari,Venezia,1t_menos:0.5,1er tiempo,0.3529,0.31797,1,1
+I1,2026-12-12,Cagliari,Venezia,1t_mas:1.5,1er tiempo,0.28084,0.31562,0,1
+I1,2026-12-12,Cagliari,Venezia,1t_menos:1.5,1er tiempo,0.71916,0.68437,1,1
+I1,2026-12-12,Cagliari,Venezia,tap_mas:7.5,Tiros a puerta,0.60768,0.59609,0,1
+I1,2026-12-12,Cagliari,Venezia,tap_menos:7.5,Tiros a puerta,0.39232,0.40391,1,1
+I1,2026-12-12,Cagliari,Venezia,tap_mas:8.5,Tiros a puerta,0.47094,0.45937,0,1
+I1,2026-12-12,Cagliari,Venezia,tap_menos:8.5,Tiros a puerta,0.52906,0.54063,1,1
+I1,2026-12-12,Cagliari,Venezia,tap_mas:9.5,Tiros a puerta,0.34095,0.32969,0,1
+I1,2026-12-12,Cagliari,Venezia,tap_menos:9.5,Tiros a puerta,0.65905,0.67031,1,1
+I1,2026-12-12,Cagliari,Venezia,cor_mas:8.5,Córners,0.5648,0.56875,1,1
+I1,2026-12-12,Cagliari,Venezia,cor_menos:8.5,Córners,0.4352,0.43125,0,1
+I1,2026-12-12,Cagliari,Venezia,cor_mas:9.5,Córners,0.45609,0.46094,1,1
+I1,2026-12-12,Cagliari,Venezia,cor_menos:9.5,Córners,0.54391,0.53906,0,1
+I1,2026-12-12,Cagliari,Venezia,cor_mas:10.5,Córners,0.35026,0.35234,1,1
+I1,2026-12-12,Cagliari,Venezia,cor_menos:10.5,Córners,0.64974,0.64766,0,1
+I1,2026-12-12,Cagliari,Venezia,ama_mas:3.5,Amarillas,0.50821,0.55156,0,1
+I1,2026-12-12,Cagliari,Venezia,ama_menos:3.5,Amarillas,0.49179,0.44844,1,1
+I1,2026-12-12,Cagliari,Venezia,ama_mas:4.5,Amarillas,0.3152,0.35391,0,1
+I1,2026-12-12,Cagliari,Venezia,ama_menos:4.5,Amarillas,0.6848,0.64609,1,1
+I1,2026-12-12,Cagliari,Venezia,ama_mas:5.5,Amarillas,0.16698,0.19141,0,1
+I1,2026-12-12,Cagliari,Venezia,ama_menos:5.5,Amarillas,0.83302,0.80859,1,1
+I1,2026-12-12,Cagliari,Venezia,hc_l:-1.5,Hándicap,0.20903,0.18828,0,1
+I1,2026-12-12,Cagliari,Venezia,hc_v:+1.5,Hándicap,0.79097,0.81172,1,1
+I1,2026-12-12,Cagliari,Venezia,hc_l:+1.5,Hándicap,0.88906,0.85859,1,1
+I1,2026-12-12,Cagliari,Venezia,hc_v:-1.5,Hándicap,0.11094,0.14141,0,1
+I1,2026-12-12,Cagliari,Venezia,hc_l:-2.5,Hándicap,0.07809,0.08438,0,1
+I1,2026-12-12,Cagliari,Venezia,hc_v:+2.5,Hándicap,0.92191,0.91563,1,1
+I1,2026-12-12,Cagliari,Venezia,hc_l:+2.5,Hándicap,0.96599,0.94297,1,1
+I1,2026-12-12,Cagliari,Venezia,hc_v:-2.5,Hándicap,0.03401,0.05703,0,1
+I1,2026-12-12,Cagliari,Venezia,gl_mas:0.5,Goles por equipo,0.76025,0.73984,0,1
+I1,2026-12-12,Cagliari,Venezia,gl_menos:0.5,Goles por equipo,0.23975,0.26016,1,1
+I1,2026-12-12,Cagliari,Venezia,gl_mas:1.5,Goles por equipo,0.41372,0.41172,0,1
+I1,2026-12-12,Cagliari,Venezia,gl_menos:1.5,Goles por equipo,0.58628,0.58828,1,1
+I1,2026-12-12,Cagliari,Venezia,gl_mas:2.5,Goles por equipo,0.1687,0.16016,0,1
+I1,2026-12-12,Cagliari,Venezia,gl_menos:2.5,Goles por equipo,0.8313,0.83984,1,1
+I1,2026-12-12,Cagliari,Venezia,gv_mas:0.5,Goles por equipo,0.66538,0.68516,0,1
+I1,2026-12-12,Cagliari,Venezia,gv_menos:0.5,Goles por equipo,0.33462,0.31484,1,1
+I1,2026-12-12,Cagliari,Venezia,gv_mas:1.5,Goles por equipo,0.29722,0.34922,0,1
+I1,2026-12-12,Cagliari,Venezia,gv_menos:1.5,Goles por equipo,0.70278,0.65078,1,1
+I1,2026-12-12,Cagliari,Venezia,gv_mas:2.5,Goles por equipo,0.09792,0.12187,0,1
+I1,2026-12-12,Cagliari,Venezia,gv_menos:2.5,Goles por equipo,0.90208,0.87813,1,1
+I1,2026-12-12,Cagliari,Venezia,gana_cero_1,Goles por equipo,0.2503,0.23828,0,1
+I1,2026-12-12,Cagliari,Venezia,gana_cero_2,Goles por equipo,0.15543,0.18359,0,1
+I1,2026-12-12,Cagliari,Venezia,par,Goles,0.51218,0.49844,1,1
+I1,2026-12-12,Cagliari,Venezia,impar,Goles,0.48782,0.50156,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:1-1,Marcador exacto,0.1323,0.11875,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:1-0,Marcador exacto,0.11518,0.10469,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:2-1,Marcador exacto,0.08969,0.09062,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:0-1,Marcador exacto,0.08455,0.07969,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:0-0,Marcador exacto,0.08433,0.07656,1,1
+I1,2026-12-12,Cagliari,Venezia,ms:2-0,Marcador exacto,0.08008,0.06953,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:1-2,Marcador exacto,0.06575,0.07266,0,1
+I1,2026-12-12,Cagliari,Venezia,ms:2-2,Marcador exacto,0.05199,0.06172,0,1
+I1,2026-12-12,Cagliari,Venezia,1t_1,1er tiempo,0.30896,0.30938,0,1
+I1,2026-12-12,Cagliari,Venezia,1t_X,1er tiempo,0.48957,0.42188,1,1
+I1,2026-12-12,Cagliari,Venezia,1t_2,1er tiempo,0.20147,0.26875,0,1
+I1,2026-12-12,Cagliari,Venezia,2t_mas:0.5,2º tiempo,0.78913,0.78125,0,1
+I1,2026-12-12,Cagliari,Venezia,2t_menos:0.5,2º tiempo,0.21087,0.21875,1,1
+I1,2026-12-12,Cagliari,Venezia,2t_mas:1.5,2º tiempo,0.45061,0.43125,0,1
+I1,2026-12-12,Cagliari,Venezia,2t_menos:1.5,2º tiempo,0.54939,0.56875,1,1
+I1,2026-12-12,Cagliari,Venezia,htft:1/1,Descanso/final,0.23491,0.23438,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:X/1,Descanso/final,0.17611,0.15078,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:X/X,Descanso/final,0.17155,0.15859,1,1
+I1,2026-12-12,Cagliari,Venezia,htft:X/2,Descanso/final,0.14192,0.1125,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:2/2,Descanso/final,0.13747,0.18438,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:1/X,Descanso/final,0.05206,0.05234,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:2/X,Descanso/final,0.0422,0.05859,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:1/2,Descanso/final,0.02199,0.02266,0,1
+I1,2026-12-12,Cagliari,Venezia,htft:2/1,Descanso/final,0.0218,0.02578,0,1
+I1,2026-12-12,Lecce,Sassuolo,goles_mas:1.5,Goles,0.75058,0.73906,0,1
+I1,2026-12-12,Lecce,Sassuolo,goles_menos:1.5,Goles,0.24942,0.26094,1,1
+I1,2026-12-12,Lecce,Sassuolo,goles_mas:2.5,Goles,0.50608,0.49062,0,1
+I1,2026-12-12,Lecce,Sassuolo,goles_menos:2.5,Goles,0.49392,0.50938,1,1
+I1,2026-12-12,Lecce,Sassuolo,goles_mas:3.5,Goles,0.28564,0.25703,0,1
+I1,2026-12-12,Lecce,Sassuolo,goles_menos:3.5,Goles,0.71436,0.74297,1,1
+I1,2026-12-12,Lecce,Sassuolo,btts_si,Ambos marcan,0.54701,0.50156,0,1
+I1,2026-12-12,Lecce,Sassuolo,btts_no,Ambos marcan,0.45299,0.49844,1,1
+I1,2026-12-12,Lecce,Sassuolo,1t_mas:0.5,1er tiempo,0.70595,0.68203,1,1
+I1,2026-12-12,Lecce,Sassuolo,1t_menos:0.5,1er tiempo,0.29405,0.31797,0,1
+I1,2026-12-12,Lecce,Sassuolo,1t_mas:1.5,1er tiempo,0.34626,0.31562,0,1
+I1,2026-12-12,Lecce,Sassuolo,1t_menos:1.5,1er tiempo,0.65374,0.68437,1,1
+I1,2026-12-12,Lecce,Sassuolo,tap_mas:7.5,Tiros a puerta,0.6107,0.59609,0,1
+I1,2026-12-12,Lecce,Sassuolo,tap_menos:7.5,Tiros a puerta,0.3893,0.40391,1,1
+I1,2026-12-12,Lecce,Sassuolo,tap_mas:8.5,Tiros a puerta,0.47419,0.45937,0,1
+I1,2026-12-12,Lecce,Sassuolo,tap_menos:8.5,Tiros a puerta,0.52581,0.54063,1,1
+I1,2026-12-12,Lecce,Sassuolo,tap_mas:9.5,Tiros a puerta,0.34406,0.32969,0,1
+I1,2026-12-12,Lecce,Sassuolo,tap_menos:9.5,Tiros a puerta,0.65594,0.67031,1,1
+I1,2026-12-12,Lecce,Sassuolo,cor_mas:8.5,Córners,0.57381,0.56875,1,1
+I1,2026-12-12,Lecce,Sassuolo,cor_menos:8.5,Córners,0.42619,0.43125,0,1
+I1,2026-12-12,Lecce,Sassuolo,cor_mas:9.5,Córners,0.46526,0.46094,0,1
+I1,2026-12-12,Lecce,Sassuolo,cor_menos:9.5,Córners,0.53474,0.53906,1,1
+I1,2026-12-12,Lecce,Sassuolo,cor_mas:10.5,Córners,0.35894,0.35234,0,1
+I1,2026-12-12,Lecce,Sassuolo,cor_menos:10.5,Córners,0.64106,0.64766,1,1
+I1,2026-12-12,Lecce,Sassuolo,ama_mas:3.5,Amarillas,0.53025,0.55156,1,1
+I1,2026-12-12,Lecce,Sassuolo,ama_menos:3.5,Amarillas,0.46975,0.44844,0,1
+I1,2026-12-12,Lecce,Sassuolo,ama_mas:4.5,Amarillas,0.33467,0.35391,1,1
+I1,2026-12-12,Lecce,Sassuolo,ama_menos:4.5,Amarillas,0.66533,0.64609,0,1
+I1,2026-12-12,Lecce,Sassuolo,ama_mas:5.5,Amarillas,0.18076,0.19141,1,1
+I1,2026-12-12,Lecce,Sassuolo,ama_menos:5.5,Amarillas,0.81924,0.80859,0,1
+I1,2026-12-12,Lecce,Sassuolo,hc_l:-1.5,Hándicap,0.18634,0.18828,0,1
+I1,2026-12-12,Lecce,Sassuolo,hc_v:+1.5,Hándicap,0.81366,0.81172,1,1
+I1,2026-12-12,Lecce,Sassuolo,hc_l:+1.5,Hándicap,0.859,0.85859,1,1
+I1,2026-12-12,Lecce,Sassuolo,hc_v:-1.5,Hándicap,0.141,0.14141,0,1
+I1,2026-12-12,Lecce,Sassuolo,hc_l:-2.5,Hándicap,0.06928,0.08438,0,1
+I1,2026-12-12,Lecce,Sassuolo,hc_v:+2.5,Hándicap,0.93072,0.91563,1,1
+I1,2026-12-12,Lecce,Sassuolo,hc_l:+2.5,Hándicap,0.95157,0.94297,1,1
+I1,2026-12-12,Lecce,Sassuolo,hc_v:-2.5,Hándicap,0.04843,0.05703,0,1
+I1,2026-12-12,Lecce,Sassuolo,dnb_1,Empate no válido,0.55122,0.56257,0,1
+I1,2026-12-12,Lecce,Sassuolo,dnb_2,Empate no válido,0.44878,0.43743,1,1
+I1,2026-12-12,Lecce,Sassuolo,gl_mas:0.5,Goles por equipo,0.76044,0.73984,0,1
+I1,2026-12-12,Lecce,Sassuolo,gl_menos:0.5,Goles por equipo,0.23956,0.26016,1,1
+I1,2026-12-12,Lecce,Sassuolo,gl_mas:1.5,Goles por equipo,0.41346,0.41172,0,1
+I1,2026-12-12,Lecce,Sassuolo,gl_menos:1.5,Goles por equipo,0.58654,0.58828,1,1
+I1,2026-12-12,Lecce,Sassuolo,gl_mas:2.5,Goles por equipo,0.16877,0.16016,0,1
+I1,2026-12-12,Lecce,Sassuolo,gl_menos:2.5,Goles por equipo,0.83123,0.83984,1,1
+I1,2026-12-12,Lecce,Sassuolo,gv_mas:0.5,Goles por equipo,0.71974,0.68516,1,1
+I1,2026-12-12,Lecce,Sassuolo,gv_menos:0.5,Goles por equipo,0.28026,0.31484,0,1
+I1,2026-12-12,Lecce,Sassuolo,gv_mas:1.5,Goles por equipo,0.35977,0.34922,0,1
+I1,2026-12-12,Lecce,Sassuolo,gv_menos:1.5,Goles por equipo,0.64023,0.65078,1,1
+I1,2026-12-12,Lecce,Sassuolo,gv_mas:2.5,Goles por equipo,0.13417,0.12187,0,1
+I1,2026-12-12,Lecce,Sassuolo,gv_menos:2.5,Goles por equipo,0.86583,0.87813,1,1
+I1,2026-12-12,Lecce,Sassuolo,gana_cero_1,Goles por equipo,0.20754,0.23828,0,1
+I1,2026-12-12,Lecce,Sassuolo,gana_cero_2,Goles por equipo,0.16684,0.18359,1,1
+I1,2026-12-12,Lecce,Sassuolo,par,Goles,0.51676,0.49844,0,1
+I1,2026-12-12,Lecce,Sassuolo,impar,Goles,0.48324,0.50156,1,1
+I1,2026-12-12,Lecce,Sassuolo,ms:1-1,Marcador exacto,0.13263,0.11875,0,1
+I1,2026-12-12,Lecce,Sassuolo,ms:1-0,Marcador exacto,0.09483,0.10469,0,1
+I1,2026-12-12,Lecce,Sassuolo,ms:2-1,Marcador exacto,0.08568,0.09062,0,1
+I1,2026-12-12,Lecce,Sassuolo,ms:0-1,Marcador exacto,0.08205,0.07969,1,1
+I1,2026-12-12,Lecce,Sassuolo,ms:1-2,Marcador exacto,0.07409,0.07266,0,1
+I1,2026-12-12,Lecce,Sassuolo,ms:0-0,Marcador exacto,0.07272,0.07656,0,1
+I1,2026-12-12,Lecce,Sassuolo,ms:2-0,Marcador exacto,0.06646,0.06953,0,1
+I1,2026-12-12,Lecce,Sassuolo,ms:2-2,Marcador exacto,0.06052,0.06172,0,1
+I1,2026-12-12,Lecce,Sassuolo,1t_1,1er tiempo,0.33962,0.30938,0,1
+I1,2026-12-12,Lecce,Sassuolo,1t_X,1er tiempo,0.38977,0.42188,0,1
+I1,2026-12-12,Lecce,Sassuolo,1t_2,1er tiempo,0.27061,0.26875,1,1
+I1,2026-12-12,Lecce,Sassuolo,2t_mas:0.5,2º tiempo,0.7645,0.78125,0,1
+I1,2026-12-12,Lecce,Sassuolo,2t_menos:0.5,2º tiempo,0.2355,0.21875,1,1
+I1,2026-12-12,Lecce,Sassuolo,2t_mas:1.5,2º tiempo,0.41432,0.43125,0,1
+I1,2026-12-12,Lecce,Sassuolo,2t_menos:1.5,2º tiempo,0.58568,0.56875,1,1
+I1,2026-12-12,Lecce,Sassuolo,htft:1/1,Descanso/final,0.26127,0.23438,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:2/2,Descanso/final,0.20436,0.18438,1,1
+I1,2026-12-12,Lecce,Sassuolo,htft:X/X,Descanso/final,0.15296,0.15859,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:X/1,Descanso/final,0.11926,0.15078,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:X/2,Descanso/final,0.11755,0.1125,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:1/X,Descanso/final,0.05688,0.05234,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:2/X,Descanso/final,0.04786,0.05859,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:1/2,Descanso/final,0.02146,0.02266,0,1
+I1,2026-12-12,Lecce,Sassuolo,htft:2/1,Descanso/final,0.01839,0.02578,0,1
+I1,2026-12-12,Como,Bologna,goles_mas:1.5,Goles,0.75728,0.73906,1,1
+I1,2026-12-12,Como,Bologna,goles_menos:1.5,Goles,0.24272,0.26094,0,1
+I1,2026-12-12,Como,Bologna,goles_mas:2.5,Goles,0.51514,0.49062,1,1
+I1,2026-12-12,Como,Bologna,goles_menos:2.5,Goles,0.48486,0.50938,0,1
+I1,2026-12-12,Como,Bologna,goles_mas:3.5,Goles,0.29385,0.25703,0,1
+I1,2026-12-12,Como,Bologna,goles_menos:3.5,Goles,0.70615,0.74297,1,1
+I1,2026-12-12,Como,Bologna,btts_si,Ambos marcan,0.53273,0.50156,1,1
+I1,2026-12-12,Como,Bologna,btts_no,Ambos marcan,0.46727,0.49844,0,1
+I1,2026-12-12,Como,Bologna,1t_mas:0.5,1er tiempo,0.68467,0.68203,1,1
+I1,2026-12-12,Como,Bologna,1t_menos:0.5,1er tiempo,0.31533,0.31797,0,1
+I1,2026-12-12,Como,Bologna,1t_mas:1.5,1er tiempo,0.31951,0.31562,0,1
+I1,2026-12-12,Como,Bologna,1t_menos:1.5,1er tiempo,0.68049,0.68437,1,1
+I1,2026-12-12,Como,Bologna,tap_mas:7.5,Tiros a puerta,0.57803,0.59609,1,1
+I1,2026-12-12,Como,Bologna,tap_menos:7.5,Tiros a puerta,0.42197,0.40391,0,1
+I1,2026-12-12,Como,Bologna,tap_mas:8.5,Tiros a puerta,0.44017,0.45937,0,1
+I1,2026-12-12,Como,Bologna,tap_menos:8.5,Tiros a puerta,0.55983,0.54063,1,1
+I1,2026-12-12,Como,Bologna,tap_mas:9.5,Tiros a puerta,0.31256,0.32969,0,1
+I1,2026-12-12,Como,Bologna,tap_menos:9.5,Tiros a puerta,0.68744,0.67031,1,1
+I1,2026-12-12,Como,Bologna,cor_mas:8.5,Córners,0.53945,0.56875,1,1
+I1,2026-12-12,Como,Bologna,cor_menos:8.5,Córners,0.46055,0.43125,0,1
+I1,2026-12-12,Como,Bologna,cor_mas:9.5,Córners,0.43105,0.46094,1,1
+I1,2026-12-12,Como,Bologna,cor_menos:9.5,Córners,0.56895,0.53906,0,1
+I1,2026-12-12,Como,Bologna,cor_mas:10.5,Córners,0.32725,0.35234,0,1
+I1,2026-12-12,Como,Bologna,cor_menos:10.5,Córners,0.67275,0.64766,1,1
+I1,2026-12-12,Como,Bologna,ama_mas:3.5,Amarillas,0.55714,0.55156,1,1
+I1,2026-12-12,Como,Bologna,ama_menos:3.5,Amarillas,0.44286,0.44844,0,1
+I1,2026-12-12,Como,Bologna,ama_mas:4.5,Amarillas,0.3604,0.35391,0,1
+I1,2026-12-12,Como,Bologna,ama_menos:4.5,Amarillas,0.6396,0.64609,1,1
+I1,2026-12-12,Como,Bologna,ama_mas:5.5,Amarillas,0.20047,0.19141,0,1
+I1,2026-12-12,Como,Bologna,ama_menos:5.5,Amarillas,0.79953,0.80859,1,1
+I1,2026-12-12,Como,Bologna,hc_l:-1.5,Hándicap,0.26721,0.18828,0,1
+I1,2026-12-12,Como,Bologna,hc_v:+1.5,Hándicap,0.73279,0.81172,1,1
+I1,2026-12-12,Como,Bologna,hc_l:+1.5,Hándicap,0.91486,0.85859,1,1
+I1,2026-12-12,Como,Bologna,hc_v:-1.5,Hándicap,0.08514,0.14141,0,1
+I1,2026-12-12,Como,Bologna,hc_l:-2.5,Hándicap,0.11482,0.08438,0,1
+I1,2026-12-12,Como,Bologna,hc_v:+2.5,Hándicap,0.88518,0.91563,1,1
+I1,2026-12-12,Como,Bologna,hc_l:+2.5,Hándicap,0.97519,0.94297,1,1
+I1,2026-12-12,Como,Bologna,hc_v:-2.5,Hándicap,0.02481,0.05703,0,1
+I1,2026-12-12,Como,Bologna,dnb_1,Empate no válido,0.68679,0.56257,1,1
+I1,2026-12-12,Como,Bologna,dnb_2,Empate no válido,0.31321,0.43743,0,1
+I1,2026-12-12,Como,Bologna,gl_mas:0.5,Goles por equipo,0.81135,0.73984,1,1
+I1,2026-12-12,Como,Bologna,gl_menos:0.5,Goles por equipo,0.18865,0.26016,0,1
+I1,2026-12-12,Como,Bologna,gl_mas:1.5,Goles por equipo,0.49084,0.41172,1,1
+I1,2026-12-12,Como,Bologna,gl_menos:1.5,Goles por equipo,0.50916,0.58828,0,1
+I1,2026-12-12,Como,Bologna,gl_mas:2.5,Goles por equipo,0.22868,0.16016,0,1
+I1,2026-12-12,Como,Bologna,gl_menos:2.5,Goles por equipo,0.77132,0.83984,1,1
+I1,2026-12-12,Como,Bologna,gv_mas:0.5,Goles por equipo,0.65685,0.68516,1,1
+I1,2026-12-12,Como,Bologna,gv_menos:0.5,Goles por equipo,0.34315,0.31484,0,1
+I1,2026-12-12,Como,Bologna,gv_mas:1.5,Goles por equipo,0.28493,0.34922,0,1
+I1,2026-12-12,Como,Bologna,gv_menos:1.5,Goles por equipo,0.71507,0.65078,1,1
+I1,2026-12-12,Como,Bologna,gv_mas:2.5,Goles por equipo,0.08992,0.12187,0,1
+I1,2026-12-12,Como,Bologna,gv_menos:2.5,Goles por equipo,0.91008,0.87813,1,1
+I1,2026-12-12,Como,Bologna,gana_cero_1,Goles por equipo,0.27059,0.23828,0,1
+I1,2026-12-12,Como,Bologna,gana_cero_2,Goles por equipo,0.11609,0.18359,0,1
+I1,2026-12-12,Como,Bologna,par,Goles,0.52218,0.49844,0,1
+I1,2026-12-12,Como,Bologna,impar,Goles,0.47782,0.50156,1,1
+I1,2026-12-12,Como,Bologna,ms:1-1,Marcador exacto,0.12991,0.11875,0,1
+I1,2026-12-12,Como,Bologna,ms:1-0,Marcador exacto,0.10555,0.10469,0,1
+I1,2026-12-12,Como,Bologna,ms:2-1,Marcador exacto,0.09372,0.09062,1,1
+I1,2026-12-12,Como,Bologna,ms:2-0,Marcador exacto,0.08736,0.06953,0,1
+I1,2026-12-12,Como,Bologna,ms:0-0,Marcador exacto,0.07256,0.07656,0,1
+I1,2026-12-12,Como,Bologna,ms:0-1,Marcador exacto,0.06496,0.07969,0,1
+I1,2026-12-12,Como,Bologna,ms:2-2,Marcador exacto,0.0582,0.06172,0,1
+I1,2026-12-12,Como,Bologna,ms:1-2,Marcador exacto,0.05753,0.07266,0,1
+I1,2026-12-12,Como,Bologna,1t_1,1er tiempo,0.34972,0.30938,0,1
+I1,2026-12-12,Como,Bologna,1t_X,1er tiempo,0.42333,0.42188,0,1
+I1,2026-12-12,Como,Bologna,1t_2,1er tiempo,0.22696,0.26875,1,1
+I1,2026-12-12,Como,Bologna,2t_mas:0.5,2º tiempo,0.78546,0.78125,1,1
+I1,2026-12-12,Como,Bologna,2t_menos:0.5,2º tiempo,0.21454,0.21875,0,1
+I1,2026-12-12,Como,Bologna,2t_mas:1.5,2º tiempo,0.44477,0.43125,1,1
+I1,2026-12-12,Como,Bologna,2t_menos:1.5,2º tiempo,0.55523,0.56875,0,1
+I1,2026-12-12,Como,Bologna,htft:1/1,Descanso/final,0.29246,0.23438,0,1
+I1,2026-12-12,Como,Bologna,htft:X/1,Descanso/final,0.18653,0.15078,0,1
+I1,2026-12-12,Como,Bologna,htft:X/X,Descanso/final,0.1467,0.15859,0,1
+I1,2026-12-12,Como,Bologna,htft:2/2,Descanso/final,0.141,0.18438,0,1
+I1,2026-12-12,Como,Bologna,htft:X/2,Descanso/final,0.0901,0.1125,0,1
+I1,2026-12-12,Como,Bologna,htft:2/X,Descanso/final,0.05338,0.05859,0,1
+I1,2026-12-12,Como,Bologna,htft:1/X,Descanso/final,0.04348,0.05234,0,1
+I1,2026-12-12,Como,Bologna,htft:2/1,Descanso/final,0.03257,0.02578,1,1
+I1,2026-12-12,Como,Bologna,htft:1/2,Descanso/final,0.01378,0.02266,0,1
+I1,2026-12-13,Parma,Fiorentina,goles_mas:1.5,Goles,0.75285,0.73906,0,1
+I1,2026-12-13,Parma,Fiorentina,goles_menos:1.5,Goles,0.24715,0.26094,1,1
+I1,2026-12-13,Parma,Fiorentina,goles_mas:2.5,Goles,0.50914,0.49062,0,1
+I1,2026-12-13,Parma,Fiorentina,goles_menos:2.5,Goles,0.49086,0.50938,1,1
+I1,2026-12-13,Parma,Fiorentina,goles_mas:3.5,Goles,0.2884,0.25703,0,1
+I1,2026-12-13,Parma,Fiorentina,goles_menos:3.5,Goles,0.7116,0.74297,1,1
+I1,2026-12-13,Parma,Fiorentina,btts_si,Ambos marcan,0.54407,0.50156,0,1
+I1,2026-12-13,Parma,Fiorentina,btts_no,Ambos marcan,0.45593,0.49844,1,1
+I1,2026-12-13,Parma,Fiorentina,1t_mas:0.5,1er tiempo,0.65155,0.68203,1,1
+I1,2026-12-13,Parma,Fiorentina,1t_menos:0.5,1er tiempo,0.34845,0.31797,0,1
+I1,2026-12-13,Parma,Fiorentina,1t_mas:1.5,1er tiempo,0.28492,0.31562,0,1
+I1,2026-12-13,Parma,Fiorentina,1t_menos:1.5,1er tiempo,0.71508,0.68437,1,1
+I1,2026-12-13,Parma,Fiorentina,tap_mas:7.5,Tiros a puerta,0.59374,0.59609,0,1
+I1,2026-12-13,Parma,Fiorentina,tap_menos:7.5,Tiros a puerta,0.40626,0.40391,1,1
+I1,2026-12-13,Parma,Fiorentina,tap_mas:8.5,Tiros a puerta,0.45621,0.45937,0,1
+I1,2026-12-13,Parma,Fiorentina,tap_menos:8.5,Tiros a puerta,0.54379,0.54063,1,1
+I1,2026-12-13,Parma,Fiorentina,tap_mas:9.5,Tiros a puerta,0.32712,0.32969,0,1
+I1,2026-12-13,Parma,Fiorentina,tap_menos:9.5,Tiros a puerta,0.67288,0.67031,1,1
+I1,2026-12-13,Parma,Fiorentina,cor_mas:8.5,Córners,0.55584,0.56875,0,1
+I1,2026-12-13,Parma,Fiorentina,cor_menos:8.5,Córners,0.44416,0.43125,1,1
+I1,2026-12-13,Parma,Fiorentina,cor_mas:9.5,Córners,0.44712,0.46094,0,1
+I1,2026-12-13,Parma,Fiorentina,cor_menos:9.5,Córners,0.55288,0.53906,1,1
+I1,2026-12-13,Parma,Fiorentina,cor_mas:10.5,Córners,0.3419,0.35234,0,1
+I1,2026-12-13,Parma,Fiorentina,cor_menos:10.5,Córners,0.6581,0.64766,1,1
+I1,2026-12-13,Parma,Fiorentina,ama_mas:3.5,Amarillas,0.53772,0.55156,1,1
+I1,2026-12-13,Parma,Fiorentina,ama_menos:3.5,Amarillas,0.46228,0.44844,0,1
+I1,2026-12-13,Parma,Fiorentina,ama_mas:4.5,Amarillas,0.3416,0.35391,1,1
+I1,2026-12-13,Parma,Fiorentina,ama_menos:4.5,Amarillas,0.6584,0.64609,0,1
+I1,2026-12-13,Parma,Fiorentina,ama_mas:5.5,Amarillas,0.1859,0.19141,1,1
+I1,2026-12-13,Parma,Fiorentina,ama_menos:5.5,Amarillas,0.8141,0.80859,0,1
+I1,2026-12-13,Parma,Fiorentina,hc_l:-1.5,Hándicap,0.12266,0.18828,0,1
+I1,2026-12-13,Parma,Fiorentina,hc_v:+1.5,Hándicap,0.87734,0.81172,1,1
+I1,2026-12-13,Parma,Fiorentina,hc_l:+1.5,Hándicap,0.79346,0.85859,1,1
+I1,2026-12-13,Parma,Fiorentina,hc_v:-1.5,Hándicap,0.20654,0.14141,0,1
+I1,2026-12-13,Parma,Fiorentina,hc_l:-2.5,Hándicap,0.0395,0.08438,0,1
+I1,2026-12-13,Parma,Fiorentina,hc_v:+2.5,Hándicap,0.9605,0.91563,1,1
+I1,2026-12-13,Parma,Fiorentina,hc_l:+2.5,Hándicap,0.91836,0.94297,1,1
+I1,2026-12-13,Parma,Fiorentina,hc_v:-2.5,Hándicap,0.08164,0.05703,0,1
+I1,2026-12-13,Parma,Fiorentina,dnb_1,Empate no válido,0.4178,0.56257,1,1
+I1,2026-12-13,Parma,Fiorentina,dnb_2,Empate no válido,0.5822,0.43743,0,1
+I1,2026-12-13,Parma,Fiorentina,gl_mas:0.5,Goles por equipo,0.70555,0.73984,1,1
+I1,2026-12-13,Parma,Fiorentina,gl_menos:0.5,Goles por equipo,0.29445,0.26016,0,1
+I1,2026-12-13,Parma,Fiorentina,gl_mas:1.5,Goles por equipo,0.34013,0.41172,0,1
+I1,2026-12-13,Parma,Fiorentina,gl_menos:1.5,Goles por equipo,0.65987,0.58828,1,1
+I1,2026-12-13,Parma,Fiorentina,gl_mas:2.5,Goles por equipo,0.12043,0.16016,0,1
+I1,2026-12-13,Parma,Fiorentina,gl_menos:2.5,Goles por equipo,0.87957,0.83984,1,1
+I1,2026-12-13,Parma,Fiorentina,gv_mas:0.5,Goles por equipo,0.77279,0.68516,0,1
+I1,2026-12-13,Parma,Fiorentina,gv_menos:0.5,Goles por equipo,0.22721,0.31484,1,1
+I1,2026-12-13,Parma,Fiorentina,gv_mas:1.5,Goles por equipo,0.43189,0.34922,0,1
+I1,2026-12-13,Parma,Fiorentina,gv_menos:1.5,Goles por equipo,0.56811,0.65078,1,1
+I1,2026-12-13,Parma,Fiorentina,gv_mas:2.5,Goles por equipo,0.18411,0.12187,0,1
+I1,2026-12-13,Parma,Fiorentina,gv_menos:2.5,Goles por equipo,0.81589,0.87813,1,1
+I1,2026-12-13,Parma,Fiorentina,gana_cero_1,Goles por equipo,0.15285,0.23828,1,1
+I1,2026-12-13,Parma,Fiorentina,gana_cero_2,Goles por equipo,0.22009,0.18359,0,1
+I1,2026-12-13,Parma,Fiorentina,par,Goles,0.52236,0.49844,0,1
+I1,2026-12-13,Parma,Fiorentina,impar,Goles,0.47764,0.50156,1,1
+I1,2026-12-13,Parma,Fiorentina,ms:1-1,Marcador exacto,0.13534,0.11875,0,1
+I1,2026-12-13,Parma,Fiorentina,ms:0-1,Marcador exacto,0.09442,0.07969,0,1
+I1,2026-12-13,Parma,Fiorentina,ms:1-2,Marcador exacto,0.08516,0.07266,0,1
+I1,2026-12-13,Parma,Fiorentina,ms:1-0,Marcador exacto,0.07933,0.10469,1,1
+I1,2026-12-13,Parma,Fiorentina,ms:0-0,Marcador exacto,0.07436,0.07656,0,1
+I1,2026-12-13,Parma,Fiorentina,ms:2-1,Marcador exacto,0.07145,0.09062,0,1
+I1,2026-12-13,Parma,Fiorentina,ms:0-2,Marcador exacto,0.07099,0.06016,0,1
+I1,2026-12-13,Parma,Fiorentina,ms:2-2,Marcador exacto,0.06163,0.06172,0,1
+I1,2026-12-13,Parma,Fiorentina,1t_1,1er tiempo,0.21265,0.30938,1,1
+I1,2026-12-13,Parma,Fiorentina,1t_X,1er tiempo,0.48235,0.42188,0,1
+I1,2026-12-13,Parma,Fiorentina,1t_2,1er tiempo,0.305,0.26875,0,1
+I1,2026-12-13,Parma,Fiorentina,2t_mas:0.5,2º tiempo,0.80132,0.78125,0,1
+I1,2026-12-13,Parma,Fiorentina,2t_menos:0.5,2º tiempo,0.19868,0.21875,1,1
+I1,2026-12-13,Parma,Fiorentina,2t_mas:1.5,2º tiempo,0.47127,0.43125,0,1
+I1,2026-12-13,Parma,Fiorentina,2t_menos:1.5,2º tiempo,0.52873,0.56875,1,1
+I1,2026-12-13,Parma,Fiorentina,htft:2/2,Descanso/final,0.23249,0.18438,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:X/2,Descanso/final,0.18529,0.1125,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:X/X,Descanso/final,0.15876,0.15859,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:1/1,Descanso/final,0.14065,0.23438,1,1
+I1,2026-12-13,Parma,Fiorentina,htft:X/1,Descanso/final,0.13829,0.15078,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:2/X,Descanso/final,0.04992,0.05859,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:1/X,Descanso/final,0.04525,0.05234,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:1/2,Descanso/final,0.02675,0.02266,0,1
+I1,2026-12-13,Parma,Fiorentina,htft:2/1,Descanso/final,0.02259,0.02578,0,1
+I1,2026-12-13,Lazio,Roma,goles_mas:1.5,Goles,0.80874,0.73906,1,1
+I1,2026-12-13,Lazio,Roma,goles_menos:1.5,Goles,0.19126,0.26094,0,1
+I1,2026-12-13,Lazio,Roma,goles_mas:2.5,Goles,0.58948,0.49062,1,1
+I1,2026-12-13,Lazio,Roma,goles_menos:2.5,Goles,0.41052,0.50938,0,1
+I1,2026-12-13,Lazio,Roma,goles_mas:3.5,Goles,0.36556,0.25703,0,1
+I1,2026-12-13,Lazio,Roma,goles_menos:3.5,Goles,0.63444,0.74297,1,1
+I1,2026-12-13,Lazio,Roma,btts_si,Ambos marcan,0.61205,0.50156,1,1
+I1,2026-12-13,Lazio,Roma,btts_no,Ambos marcan,0.38795,0.49844,0,1
+I1,2026-12-13,Lazio,Roma,1t_mas:0.5,1er tiempo,0.69285,0.68203,1,1
+I1,2026-12-13,Lazio,Roma,1t_menos:0.5,1er tiempo,0.30715,0.31797,0,1
+I1,2026-12-13,Lazio,Roma,1t_mas:1.5,1er tiempo,0.32932,0.31562,1,1
+I1,2026-12-13,Lazio,Roma,1t_menos:1.5,1er tiempo,0.67068,0.68437,0,1
+I1,2026-12-13,Lazio,Roma,tap_mas:7.5,Tiros a puerta,0.62244,0.59609,0,1
+I1,2026-12-13,Lazio,Roma,tap_menos:7.5,Tiros a puerta,0.37756,0.40391,1,1
+I1,2026-12-13,Lazio,Roma,tap_mas:8.5,Tiros a puerta,0.48704,0.45937,0,1
+I1,2026-12-13,Lazio,Roma,tap_menos:8.5,Tiros a puerta,0.51296,0.54063,1,1
+I1,2026-12-13,Lazio,Roma,tap_mas:9.5,Tiros a puerta,0.35657,0.32969,0,1
+I1,2026-12-13,Lazio,Roma,tap_menos:9.5,Tiros a puerta,0.64343,0.67031,1,1
+I1,2026-12-13,Lazio,Roma,cor_mas:8.5,Córners,0.54899,0.56875,1,1
+I1,2026-12-13,Lazio,Roma,cor_menos:8.5,Córners,0.45101,0.43125,0,1
+I1,2026-12-13,Lazio,Roma,cor_mas:9.5,Córners,0.44034,0.46094,1,1
+I1,2026-12-13,Lazio,Roma,cor_menos:9.5,Córners,0.55966,0.53906,0,1
+I1,2026-12-13,Lazio,Roma,cor_mas:10.5,Córners,0.33567,0.35234,1,1
+I1,2026-12-13,Lazio,Roma,cor_menos:10.5,Córners,0.66433,0.64766,0,1
+I1,2026-12-13,Lazio,Roma,ama_mas:3.5,Amarillas,0.58262,0.55156,1,1
+I1,2026-12-13,Lazio,Roma,ama_menos:3.5,Amarillas,0.41738,0.44844,0,1
+I1,2026-12-13,Lazio,Roma,ama_mas:4.5,Amarillas,0.38691,0.35391,1,1
+I1,2026-12-13,Lazio,Roma,ama_menos:4.5,Amarillas,0.61309,0.64609,0,1
+I1,2026-12-13,Lazio,Roma,ama_mas:5.5,Amarillas,0.22255,0.19141,1,1
+I1,2026-12-13,Lazio,Roma,ama_menos:5.5,Amarillas,0.77745,0.80859,0,1
+I1,2026-12-13,Lazio,Roma,hc_l:-1.5,Hándicap,0.15555,0.18828,0,1
+I1,2026-12-13,Lazio,Roma,hc_v:+1.5,Hándicap,0.84445,0.81172,1,1
+I1,2026-12-13,Lazio,Roma,hc_l:+1.5,Hándicap,0.8035,0.85859,1,1
+I1,2026-12-13,Lazio,Roma,hc_v:-1.5,Hándicap,0.1965,0.14141,0,1
+I1,2026-12-13,Lazio,Roma,hc_l:-2.5,Hándicap,0.0585,0.08438,0,1
+I1,2026-12-13,Lazio,Roma,hc_v:+2.5,Hándicap,0.9415,0.91563,1,1
+I1,2026-12-13,Lazio,Roma,hc_l:+2.5,Hándicap,0.9208,0.94297,1,1
+I1,2026-12-13,Lazio,Roma,hc_v:-2.5,Hándicap,0.0792,0.05703,0,1
+I1,2026-12-13,Lazio,Roma,dnb_1,Empate no válido,0.45763,0.56257,1,1
+I1,2026-12-13,Lazio,Roma,dnb_2,Empate no válido,0.54237,0.43743,0,1
+I1,2026-12-13,Lazio,Roma,gl_mas:0.5,Goles por equipo,0.76876,0.73984,1,1
+I1,2026-12-13,Lazio,Roma,gl_menos:0.5,Goles por equipo,0.23124,0.26016,0,1
+I1,2026-12-13,Lazio,Roma,gl_mas:1.5,Goles por equipo,0.42391,0.41172,1,1
+I1,2026-12-13,Lazio,Roma,gl_menos:1.5,Goles por equipo,0.57609,0.58828,0,1
+I1,2026-12-13,Lazio,Roma,gl_mas:2.5,Goles por equipo,0.17609,0.16016,0,1
+I1,2026-12-13,Lazio,Roma,gl_menos:2.5,Goles por equipo,0.82391,0.83984,1,1
+I1,2026-12-13,Lazio,Roma,gv_mas:0.5,Goles por equipo,0.79881,0.68516,1,1
+I1,2026-12-13,Lazio,Roma,gv_menos:0.5,Goles por equipo,0.20119,0.31484,0,1
+I1,2026-12-13,Lazio,Roma,gv_mas:1.5,Goles por equipo,0.46942,0.34922,0,1
+I1,2026-12-13,Lazio,Roma,gv_menos:1.5,Goles por equipo,0.53058,0.65078,1,1
+I1,2026-12-13,Lazio,Roma,gv_mas:2.5,Goles por equipo,0.20998,0.12187,0,1
+I1,2026-12-13,Lazio,Roma,gv_menos:2.5,Goles por equipo,0.79002,0.87813,1,1
+I1,2026-12-13,Lazio,Roma,gana_cero_1,Goles por equipo,0.14771,0.23828,0,1
+I1,2026-12-13,Lazio,Roma,gana_cero_2,Goles por equipo,0.17776,0.18359,0,1
+I1,2026-12-13,Lazio,Roma,par,Goles,0.52362,0.49844,0,1
+I1,2026-12-13,Lazio,Roma,impar,Goles,0.47638,0.50156,1,1
+I1,2026-12-13,Lazio,Roma,ms:1-1,Marcador exacto,0.1255,0.11875,0,1
+I1,2026-12-13,Lazio,Roma,ms:1-2,Marcador exacto,0.08428,0.07266,0,1
+I1,2026-12-13,Lazio,Roma,ms:2-1,Marcador exacto,0.07548,0.09062,1,1
+I1,2026-12-13,Lazio,Roma,ms:2-2,Marcador exacto,0.07351,0.06172,0,1
+I1,2026-12-13,Lazio,Roma,ms:0-1,Marcador exacto,0.07272,0.07969,0,1
+I1,2026-12-13,Lazio,Roma,ms:1-0,Marcador exacto,0.06516,0.10469,0,1
+I1,2026-12-13,Lazio,Roma,ms:0-2,Marcador exacto,0.05741,0.06016,0,1
+I1,2026-12-13,Lazio,Roma,ms:0-0,Marcador exacto,0.05348,0.07656,0,1
+I1,2026-12-13,Lazio,Roma,1t_1,1er tiempo,0.23956,0.30938,0,1
+I1,2026-12-13,Lazio,Roma,1t_X,1er tiempo,0.4101,0.42188,1,1
+I1,2026-12-13,Lazio,Roma,1t_2,1er tiempo,0.35033,0.26875,0,1
+I1,2026-12-13,Lazio,Roma,2t_mas:0.5,2º tiempo,0.8041,0.78125,1,1
+I1,2026-12-13,Lazio,Roma,2t_menos:0.5,2º tiempo,0.1959,0.21875,0,1
+I1,2026-12-13,Lazio,Roma,2t_mas:1.5,2º tiempo,0.47627,0.43125,0,1
+I1,2026-12-13,Lazio,Roma,2t_menos:1.5,2º tiempo,0.52373,0.56875,1,1
+I1,2026-12-13,Lazio,Roma,htft:2/2,Descanso/final,0.25259,0.18438,0,1
+I1,2026-12-13,Lazio,Roma,htft:1/1,Descanso/final,0.17485,0.23438,0,1
+I1,2026-12-13,Lazio,Roma,htft:X/1,Descanso/final,0.14434,0.15078,1,1
+I1,2026-12-13,Lazio,Roma,htft:X/X,Descanso/final,0.13378,0.15859,0,1
+I1,2026-12-13,Lazio,Roma,htft:X/2,Descanso/final,0.13198,0.1125,0,1
+I1,2026-12-13,Lazio,Roma,htft:2/X,Descanso/final,0.06328,0.05859,0,1
+I1,2026-12-13,Lazio,Roma,htft:1/X,Descanso/final,0.04288,0.05234,0,1
+I1,2026-12-13,Lazio,Roma,htft:2/1,Descanso/final,0.03447,0.02578,0,1
+I1,2026-12-13,Lazio,Roma,htft:1/2,Descanso/final,0.02184,0.02266,0,1
+I1,2026-12-13,Inter,Torino,goles_mas:1.5,Goles,0.83993,0.73906,1,1
+I1,2026-12-13,Inter,Torino,goles_menos:1.5,Goles,0.16007,0.26094,0,1
+I1,2026-12-13,Inter,Torino,goles_mas:2.5,Goles,0.63872,0.49062,1,1
+I1,2026-12-13,Inter,Torino,goles_menos:2.5,Goles,0.36128,0.50938,0,1
+I1,2026-12-13,Inter,Torino,goles_mas:3.5,Goles,0.41762,0.25703,1,1
+I1,2026-12-13,Inter,Torino,goles_menos:3.5,Goles,0.58238,0.74297,0,1
+I1,2026-12-13,Inter,Torino,btts_si,Ambos marcan,0.537,0.50156,1,1
+I1,2026-12-13,Inter,Torino,btts_no,Ambos marcan,0.463,0.49844,0,1
+I1,2026-12-13,Inter,Torino,1t_mas:0.5,1er tiempo,0.71164,0.68203,1,1
+I1,2026-12-13,Inter,Torino,1t_menos:0.5,1er tiempo,0.28836,0.31797,0,1
+I1,2026-12-13,Inter,Torino,1t_mas:1.5,1er tiempo,0.35414,0.31562,1,1
+I1,2026-12-13,Inter,Torino,1t_menos:1.5,1er tiempo,0.64586,0.68437,0,1
+I1,2026-12-13,Inter,Torino,tap_mas:7.5,Tiros a puerta,0.63183,0.59609,1,1
+I1,2026-12-13,Inter,Torino,tap_menos:7.5,Tiros a puerta,0.36817,0.40391,0,1
+I1,2026-12-13,Inter,Torino,tap_mas:8.5,Tiros a puerta,0.49759,0.45937,1,1
+I1,2026-12-13,Inter,Torino,tap_menos:8.5,Tiros a puerta,0.50241,0.54063,0,1
+I1,2026-12-13,Inter,Torino,tap_mas:9.5,Tiros a puerta,0.36709,0.32969,1,1
+I1,2026-12-13,Inter,Torino,tap_menos:9.5,Tiros a puerta,0.63291,0.67031,0,1
+I1,2026-12-13,Inter,Torino,cor_mas:8.5,Córners,0.56539,0.56875,1,1
+I1,2026-12-13,Inter,Torino,cor_menos:8.5,Córners,0.43461,0.43125,0,1
+I1,2026-12-13,Inter,Torino,cor_mas:9.5,Córners,0.45669,0.46094,1,1
+I1,2026-12-13,Inter,Torino,cor_menos:9.5,Córners,0.54331,0.53906,0,1
+I1,2026-12-13,Inter,Torino,cor_mas:10.5,Córners,0.35082,0.35234,1,1
+I1,2026-12-13,Inter,Torino,cor_menos:10.5,Córners,0.64918,0.64766,0,1
+I1,2026-12-13,Inter,Torino,ama_mas:3.5,Amarillas,0.49135,0.55156,0,1
+I1,2026-12-13,Inter,Torino,ama_menos:3.5,Amarillas,0.50865,0.44844,1,1
+I1,2026-12-13,Inter,Torino,ama_mas:4.5,Amarillas,0.30124,0.35391,0,1
+I1,2026-12-13,Inter,Torino,ama_menos:4.5,Amarillas,0.69876,0.64609,1,1
+I1,2026-12-13,Inter,Torino,ama_mas:5.5,Amarillas,0.15774,0.19141,0,1
+I1,2026-12-13,Inter,Torino,ama_menos:5.5,Amarillas,0.84226,0.80859,1,1
+I1,2026-12-13,Inter,Torino,hc_l:-1.5,Hándicap,0.49788,0.18828,0,1
+I1,2026-12-13,Inter,Torino,hc_v:+1.5,Hándicap,0.50212,0.81172,1,1
+I1,2026-12-13,Inter,Torino,hc_l:+1.5,Hándicap,0.96786,0.85859,1,1
+I1,2026-12-13,Inter,Torino,hc_v:-1.5,Hándicap,0.03214,0.14141,0,1
+I1,2026-12-13,Inter,Torino,hc_l:-2.5,Hándicap,0.28349,0.08438,0,1
+I1,2026-12-13,Inter,Torino,hc_v:+2.5,Hándicap,0.71651,0.91563,1,1
+I1,2026-12-13,Inter,Torino,hc_l:+2.5,Hándicap,0.99223,0.94297,1,1
+I1,2026-12-13,Inter,Torino,hc_v:-2.5,Hándicap,0.00777,0.05703,0,1
+I1,2026-12-13,Inter,Torino,gl_mas:0.5,Goles por equipo,0.91875,0.73984,1,1
+I1,2026-12-13,Inter,Torino,gl_menos:0.5,Goles por equipo,0.08125,0.26016,0,1
+I1,2026-12-13,Inter,Torino,gl_mas:1.5,Goles por equipo,0.70799,0.41172,1,1
+I1,2026-12-13,Inter,Torino,gl_menos:1.5,Goles por equipo,0.29201,0.58828,0,1
+I1,2026-12-13,Inter,Torino,gl_mas:2.5,Goles por equipo,0.44338,0.16016,1,1
+I1,2026-12-13,Inter,Torino,gl_menos:2.5,Goles por equipo,0.55662,0.83984,0,1
+I1,2026-12-13,Inter,Torino,gv_mas:0.5,Goles por equipo,0.57916,0.68516,1,1
+I1,2026-12-13,Inter,Torino,gv_menos:0.5,Goles por equipo,0.42084,0.31484,0,1
+I1,2026-12-13,Inter,Torino,gv_mas:1.5,Goles por equipo,0.21261,0.34922,1,1
+I1,2026-12-13,Inter,Torino,gv_menos:1.5,Goles por equipo,0.78739,0.65078,0,1
+I1,2026-12-13,Inter,Torino,gv_mas:2.5,Goles por equipo,0.05599,0.12187,1,1
+I1,2026-12-13,Inter,Torino,gv_menos:2.5,Goles por equipo,0.94401,0.87813,0,1
+I1,2026-12-13,Inter,Torino,gana_cero_1,Goles por equipo,0.38539,0.23828,0,1
+I1,2026-12-13,Inter,Torino,gana_cero_2,Goles por equipo,0.0458,0.18359,0,1
+I1,2026-12-13,Inter,Torino,par,Goles,0.49953,0.49844,1,1
+I1,2026-12-13,Inter,Torino,impar,Goles,0.50047,0.50156,0,1
+I1,2026-12-13,Inter,Torino,ms:2-0,Marcador exacto,0.11074,0.06953,0,1
+I1,2026-12-13,Inter,Torino,ms:2-1,Marcador exacto,0.09906,0.09062,0,1
+I1,2026-12-13,Inter,Torino,ms:1-0,Marcador exacto,0.09279,0.10469,0,1
+I1,2026-12-13,Inter,Torino,ms:3-0,Marcador exacto,0.08846,0.03984,0,1
+I1,2026-12-13,Inter,Torino,ms:3-1,Marcador exacto,0.07913,0.02813,0,1
+I1,2026-12-13,Inter,Torino,ms:1-1,Marcador exacto,0.07638,0.11875,0,1
+I1,2026-12-13,Inter,Torino,ms:4-0,Marcador exacto,0.053,0.01797,0,1
+I1,2026-12-13,Inter,Torino,ms:4-1,Marcador exacto,0.0474,0.01016,0,1
+I1,2026-12-13,Inter,Torino,1t_1,1er tiempo,0.49657,0.30938,0,1
+I1,2026-12-13,Inter,Torino,1t_X,1er tiempo,0.35472,0.42188,0,1
+I1,2026-12-13,Inter,Torino,1t_2,1er tiempo,0.1487,0.26875,1,1
+I1,2026-12-13,Inter,Torino,2t_mas:0.5,2º tiempo,0.80772,0.78125,1,1
+I1,2026-12-13,Inter,Torino,2t_menos:0.5,2º tiempo,0.19228,0.21875,0,1
+I1,2026-12-13,Inter,Torino,2t_mas:1.5,2º tiempo,0.48297,0.43125,1,1
+I1,2026-12-13,Inter,Torino,2t_menos:1.5,2º tiempo,0.51703,0.56875,0,1
+I1,2026-12-13,Inter,Torino,htft:1/1,Descanso/final,0.45454,0.23438,0,1
+I1,2026-12-13,Inter,Torino,htft:X/1,Descanso/final,0.21183,0.15078,0,1
+I1,2026-12-13,Inter,Torino,htft:X/X,Descanso/final,0.09742,0.15859,0,1
+I1,2026-12-13,Inter,Torino,htft:2/2,Descanso/final,0.06844,0.18438,0,1
+I1,2026-12-13,Inter,Torino,htft:X/2,Descanso/final,0.04548,0.1125,0,1
+I1,2026-12-13,Inter,Torino,htft:2/X,Descanso/final,0.04036,0.05859,1,1
+I1,2026-12-13,Inter,Torino,htft:2/1,Descanso/final,0.03991,0.02578,0,1
+I1,2026-12-13,Inter,Torino,htft:1/X,Descanso/final,0.03366,0.05234,0,1
+I1,2026-12-13,Inter,Torino,htft:1/2,Descanso/final,0.00837,0.02266,0,1
+I1,2026-12-13,Napoli,Milan,goles_mas:1.5,Goles,0.77593,0.73906,1,1
+I1,2026-12-13,Napoli,Milan,goles_menos:1.5,Goles,0.22407,0.26094,0,1
+I1,2026-12-13,Napoli,Milan,goles_mas:2.5,Goles,0.54115,0.49062,0,1
+I1,2026-12-13,Napoli,Milan,goles_menos:2.5,Goles,0.45885,0.50938,1,1
+I1,2026-12-13,Napoli,Milan,goles_mas:3.5,Goles,0.31804,0.25703,0,1
+I1,2026-12-13,Napoli,Milan,goles_menos:3.5,Goles,0.68196,0.74297,1,1
+I1,2026-12-13,Napoli,Milan,btts_si,Ambos marcan,0.5623,0.50156,1,1
+I1,2026-12-13,Napoli,Milan,btts_no,Ambos marcan,0.4377,0.49844,0,1
+I1,2026-12-13,Napoli,Milan,1t_mas:0.5,1er tiempo,0.68967,0.68203,0,1
+I1,2026-12-13,Napoli,Milan,1t_menos:0.5,1er tiempo,0.31033,0.31797,1,1
+I1,2026-12-13,Napoli,Milan,1t_mas:1.5,1er tiempo,0.32544,0.31562,0,1
+I1,2026-12-13,Napoli,Milan,1t_menos:1.5,1er tiempo,0.67456,0.68437,1,1
+I1,2026-12-13,Napoli,Milan,tap_mas:7.5,Tiros a puerta,0.59336,0.59609,1,1
+I1,2026-12-13,Napoli,Milan,tap_menos:7.5,Tiros a puerta,0.40664,0.40391,0,1
+I1,2026-12-13,Napoli,Milan,tap_mas:8.5,Tiros a puerta,0.45582,0.45937,1,1
+I1,2026-12-13,Napoli,Milan,tap_menos:8.5,Tiros a puerta,0.54418,0.54063,0,1
+I1,2026-12-13,Napoli,Milan,tap_mas:9.5,Tiros a puerta,0.32676,0.32969,1,1
+I1,2026-12-13,Napoli,Milan,tap_menos:9.5,Tiros a puerta,0.67324,0.67031,0,1
+I1,2026-12-13,Napoli,Milan,cor_mas:8.5,Córners,0.5527,0.56875,0,1
+I1,2026-12-13,Napoli,Milan,cor_menos:8.5,Córners,0.4473,0.43125,1,1
+I1,2026-12-13,Napoli,Milan,cor_mas:9.5,Córners,0.444,0.46094,0,1
+I1,2026-12-13,Napoli,Milan,cor_menos:9.5,Córners,0.556,0.53906,1,1
+I1,2026-12-13,Napoli,Milan,cor_mas:10.5,Córners,0.33902,0.35234,0,1
+I1,2026-12-13,Napoli,Milan,cor_menos:10.5,Córners,0.66098,0.64766,1,1
+I1,2026-12-13,Napoli,Milan,ama_mas:3.5,Amarillas,0.50791,0.55156,0,1
+I1,2026-12-13,Napoli,Milan,ama_menos:3.5,Amarillas,0.49209,0.44844,1,1
+I1,2026-12-13,Napoli,Milan,ama_mas:4.5,Amarillas,0.31494,0.35391,0,1
+I1,2026-12-13,Napoli,Milan,ama_menos:4.5,Amarillas,0.68506,0.64609,1,1
+I1,2026-12-13,Napoli,Milan,ama_mas:5.5,Amarillas,0.16681,0.19141,0,1
+I1,2026-12-13,Napoli,Milan,ama_menos:5.5,Amarillas,0.83319,0.80859,1,1
+I1,2026-12-13,Napoli,Milan,hc_l:-1.5,Hándicap,0.21299,0.18828,0,1
+I1,2026-12-13,Napoli,Milan,hc_v:+1.5,Hándicap,0.78701,0.81172,1,1
+I1,2026-12-13,Napoli,Milan,hc_l:+1.5,Hándicap,0.87347,0.85859,1,1
+I1,2026-12-13,Napoli,Milan,hc_v:-1.5,Hándicap,0.12653,0.14141,0,1
+I1,2026-12-13,Napoli,Milan,hc_l:-2.5,Hándicap,0.09035,0.08438,0,1
+I1,2026-12-13,Napoli,Milan,hc_v:+2.5,Hándicap,0.90965,0.91563,1,1
+I1,2026-12-13,Napoli,Milan,hc_l:+2.5,Hándicap,0.95986,0.94297,1,1
+I1,2026-12-13,Napoli,Milan,hc_v:-2.5,Hándicap,0.04014,0.05703,0,1
+I1,2026-12-13,Napoli,Milan,gl_mas:0.5,Goles por equipo,0.7806,0.73984,1,1
+I1,2026-12-13,Napoli,Milan,gl_menos:0.5,Goles por equipo,0.2194,0.26016,0,1
+I1,2026-12-13,Napoli,Milan,gl_mas:1.5,Goles por equipo,0.44634,0.41172,0,1
+I1,2026-12-13,Napoli,Milan,gl_menos:1.5,Goles por equipo,0.55366,0.58828,1,1
+I1,2026-12-13,Napoli,Milan,gl_mas:2.5,Goles por equipo,0.19938,0.16016,0,1
+I1,2026-12-13,Napoli,Milan,gl_menos:2.5,Goles por equipo,0.80062,0.83984,1,1
+I1,2026-12-13,Napoli,Milan,gv_mas:0.5,Goles por equipo,0.72643,0.68516,1,1
+I1,2026-12-13,Napoli,Milan,gv_menos:0.5,Goles por equipo,0.27357,0.31484,0,1
+I1,2026-12-13,Napoli,Milan,gv_mas:1.5,Goles por equipo,0.36477,0.34922,0,1
+I1,2026-12-13,Napoli,Milan,gv_menos:1.5,Goles por equipo,0.63523,0.65078,1,1
+I1,2026-12-13,Napoli,Milan,gv_mas:2.5,Goles por equipo,0.13282,0.12187,0,1
+I1,2026-12-13,Napoli,Milan,gv_menos:2.5,Goles por equipo,0.86718,0.87813,1,1
+I1,2026-12-13,Napoli,Milan,gana_cero_1,Goles por equipo,0.20631,0.23828,0,1
+I1,2026-12-13,Napoli,Milan,gana_cero_2,Goles por equipo,0.15214,0.18359,0,1
+I1,2026-12-13,Napoli,Milan,par,Goles,0.52403,0.49844,1,1
+I1,2026-12-13,Napoli,Milan,impar,Goles,0.47597,0.50156,0,1
+I1,2026-12-13,Napoli,Milan,ms:1-1,Marcador exacto,0.13301,0.11875,1,1
+I1,2026-12-13,Napoli,Milan,ms:1-0,Marcador exacto,0.08094,0.10469,0,1
+I1,2026-12-13,Napoli,Milan,ms:0-1,Marcador exacto,0.07943,0.07969,0,1
+I1,2026-12-13,Napoli,Milan,ms:2-1,Marcador exacto,0.07928,0.09062,0,1
+I1,2026-12-13,Napoli,Milan,ms:1-2,Marcador exacto,0.07764,0.07266,0,1
+I1,2026-12-13,Napoli,Milan,ms:0-0,Marcador exacto,0.06726,0.07656,0,1
+I1,2026-12-13,Napoli,Milan,ms:2-0,Marcador exacto,0.06661,0.06953,0,1
+I1,2026-12-13,Napoli,Milan,ms:2-2,Marcador exacto,0.06577,0.06172,0,1
+I1,2026-12-13,Napoli,Milan,1t_1,1er tiempo,0.37901,0.30938,0,1
+I1,2026-12-13,Napoli,Milan,1t_X,1er tiempo,0.41177,0.42188,1,1
+I1,2026-12-13,Napoli,Milan,1t_2,1er tiempo,0.20922,0.26875,0,1
+I1,2026-12-13,Napoli,Milan,2t_mas:0.5,2º tiempo,0.79093,0.78125,1,1
+I1,2026-12-13,Napoli,Milan,2t_menos:0.5,2º tiempo,0.20907,0.21875,0,1
+I1,2026-12-13,Napoli,Milan,2t_mas:1.5,2º tiempo,0.45353,0.43125,1,1
+I1,2026-12-13,Napoli,Milan,2t_menos:1.5,2º tiempo,0.54647,0.56875,0,1
+I1,2026-12-13,Napoli,Milan,htft:1/1,Descanso/final,0.30035,0.23438,0,1
+I1,2026-12-13,Napoli,Milan,htft:X/1,Descanso/final,0.15745,0.15078,0,1
+I1,2026-12-13,Napoli,Milan,htft:X/X,Descanso/final,0.14243,0.15859,1,1
+I1,2026-12-13,Napoli,Milan,htft:2/2,Descanso/final,0.14042,0.18438,0,1
+I1,2026-12-13,Napoli,Milan,htft:X/2,Descanso/final,0.1119,0.1125,0,1
+I1,2026-12-13,Napoli,Milan,htft:1/X,Descanso/final,0.05618,0.05234,0,1
+I1,2026-12-13,Napoli,Milan,htft:2/X,Descanso/final,0.0444,0.05859,0,1
+I1,2026-12-13,Napoli,Milan,htft:2/1,Descanso/final,0.02439,0.02578,0,1
+I1,2026-12-13,Napoli,Milan,htft:1/2,Descanso/final,0.02248,0.02266,0,1
+I1,2026-12-14,Atalanta,Genoa,goles_mas:1.5,Goles,0.79373,0.73906,1,1
+I1,2026-12-14,Atalanta,Genoa,goles_menos:1.5,Goles,0.20627,0.26094,0,1
+I1,2026-12-14,Atalanta,Genoa,goles_mas:2.5,Goles,0.56691,0.49062,1,1
+I1,2026-12-14,Atalanta,Genoa,goles_menos:2.5,Goles,0.43309,0.50938,0,1
+I1,2026-12-14,Atalanta,Genoa,goles_mas:3.5,Goles,0.34294,0.25703,0,1
+I1,2026-12-14,Atalanta,Genoa,goles_menos:3.5,Goles,0.65706,0.74297,1,1
+I1,2026-12-14,Atalanta,Genoa,btts_si,Ambos marcan,0.56409,0.50156,0,1
+I1,2026-12-14,Atalanta,Genoa,btts_no,Ambos marcan,0.43591,0.49844,1,1
+I1,2026-12-14,Atalanta,Genoa,1t_mas:0.5,1er tiempo,0.72665,0.68203,1,1
+I1,2026-12-14,Atalanta,Genoa,1t_menos:0.5,1er tiempo,0.27335,0.31797,0,1
+I1,2026-12-14,Atalanta,Genoa,1t_mas:1.5,1er tiempo,0.37652,0.31562,0,1
+I1,2026-12-14,Atalanta,Genoa,1t_menos:1.5,1er tiempo,0.62348,0.68437,1,1
+I1,2026-12-14,Atalanta,Genoa,tap_mas:7.5,Tiros a puerta,0.61345,0.59609,1,1
+I1,2026-12-14,Atalanta,Genoa,tap_menos:7.5,Tiros a puerta,0.38655,0.40391,0,1
+I1,2026-12-14,Atalanta,Genoa,tap_mas:8.5,Tiros a puerta,0.47717,0.45937,1,1
+I1,2026-12-14,Atalanta,Genoa,tap_menos:8.5,Tiros a puerta,0.52283,0.54063,0,1
+I1,2026-12-14,Atalanta,Genoa,tap_mas:9.5,Tiros a puerta,0.34693,0.32969,1,1
+I1,2026-12-14,Atalanta,Genoa,tap_menos:9.5,Tiros a puerta,0.65307,0.67031,0,1
+I1,2026-12-14,Atalanta,Genoa,cor_mas:8.5,Córners,0.56452,0.56875,0,1
+I1,2026-12-14,Atalanta,Genoa,cor_menos:8.5,Córners,0.43548,0.43125,1,1
+I1,2026-12-14,Atalanta,Genoa,cor_mas:9.5,Córners,0.4558,0.46094,0,1
+I1,2026-12-14,Atalanta,Genoa,cor_menos:9.5,Córners,0.5442,0.53906,1,1
+I1,2026-12-14,Atalanta,Genoa,cor_mas:10.5,Córners,0.34999,0.35234,0,1
+I1,2026-12-14,Atalanta,Genoa,cor_menos:10.5,Córners,0.65001,0.64766,1,1
+I1,2026-12-14,Atalanta,Genoa,ama_mas:3.5,Amarillas,0.5112,0.55156,0,1
+I1,2026-12-14,Atalanta,Genoa,ama_menos:3.5,Amarillas,0.4888,0.44844,1,1
+I1,2026-12-14,Atalanta,Genoa,ama_mas:4.5,Amarillas,0.31776,0.35391,0,1
+I1,2026-12-14,Atalanta,Genoa,ama_menos:4.5,Amarillas,0.68224,0.64609,1,1
+I1,2026-12-14,Atalanta,Genoa,ama_mas:5.5,Amarillas,0.16874,0.19141,0,1
+I1,2026-12-14,Atalanta,Genoa,ama_menos:5.5,Amarillas,0.83126,0.80859,1,1
+I1,2026-12-14,Atalanta,Genoa,hc_l:-1.5,Hándicap,0.29957,0.18828,1,1
+I1,2026-12-14,Atalanta,Genoa,hc_v:+1.5,Hándicap,0.70043,0.81172,0,1
+I1,2026-12-14,Atalanta,Genoa,hc_l:+1.5,Hándicap,0.91713,0.85859,1,1
+I1,2026-12-14,Atalanta,Genoa,hc_v:-1.5,Hándicap,0.08287,0.14141,0,1
+I1,2026-12-14,Atalanta,Genoa,hc_l:-2.5,Hándicap,0.13892,0.08438,1,1
+I1,2026-12-14,Atalanta,Genoa,hc_v:+2.5,Hándicap,0.86108,0.91563,0,1
+I1,2026-12-14,Atalanta,Genoa,hc_l:+2.5,Hándicap,0.97543,0.94297,1,1
+I1,2026-12-14,Atalanta,Genoa,hc_v:-2.5,Hándicap,0.02457,0.05703,0,1
+I1,2026-12-14,Atalanta,Genoa,dnb_1,Empate no válido,0.70539,0.56257,1,1
+I1,2026-12-14,Atalanta,Genoa,dnb_2,Empate no válido,0.29461,0.43743,0,1
+I1,2026-12-14,Atalanta,Genoa,gl_mas:0.5,Goles por equipo,0.83926,0.73984,1,1
+I1,2026-12-14,Atalanta,Genoa,gl_menos:0.5,Goles por equipo,0.16074,0.26016,0,1
+I1,2026-12-14,Atalanta,Genoa,gl_mas:1.5,Goles por equipo,0.54116,0.41172,1,1
+I1,2026-12-14,Atalanta,Genoa,gl_menos:1.5,Goles por equipo,0.45884,0.58828,0,1
+I1,2026-12-14,Atalanta,Genoa,gl_mas:2.5,Goles por equipo,0.27337,0.16016,1,1
+I1,2026-12-14,Atalanta,Genoa,gl_menos:2.5,Goles por equipo,0.72663,0.83984,0,1
+I1,2026-12-14,Atalanta,Genoa,gv_mas:0.5,Goles por equipo,0.6745,0.68516,0,1
+I1,2026-12-14,Atalanta,Genoa,gv_menos:0.5,Goles por equipo,0.3255,0.31484,1,1
+I1,2026-12-14,Atalanta,Genoa,gv_mas:1.5,Goles por equipo,0.30495,0.34922,0,1
+I1,2026-12-14,Atalanta,Genoa,gv_menos:1.5,Goles por equipo,0.69505,0.65078,1,1
+I1,2026-12-14,Atalanta,Genoa,gv_mas:2.5,Goles por equipo,0.10034,0.12187,0,1
+I1,2026-12-14,Atalanta,Genoa,gv_menos:2.5,Goles por equipo,0.89966,0.87813,1,1
+I1,2026-12-14,Atalanta,Genoa,gana_cero_1,Goles por equipo,0.26742,0.23828,1,1
+I1,2026-12-14,Atalanta,Genoa,gana_cero_2,Goles por equipo,0.10265,0.18359,0,1
+I1,2026-12-14,Atalanta,Genoa,par,Goles,0.51888,0.49844,0,1
+I1,2026-12-14,Atalanta,Genoa,impar,Goles,0.48112,0.50156,1,1
+I1,2026-12-14,Atalanta,Genoa,ms:1-1,Marcador exacto,0.11957,0.11875,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:2-1,Marcador exacto,0.09462,0.09062,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:1-0,Marcador exacto,0.09281,0.10469,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:2-0,Marcador exacto,0.08527,0.06953,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:2-2,Marcador exacto,0.06152,0.06172,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:3-1,Marcador exacto,0.05824,0.02813,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:0-0,Marcador exacto,0.05808,0.07656,0,1
+I1,2026-12-14,Atalanta,Genoa,ms:1-2,Marcador exacto,0.05714,0.07266,0,1
+I1,2026-12-14,Atalanta,Genoa,1t_1,1er tiempo,0.45104,0.30938,1,1
+I1,2026-12-14,Atalanta,Genoa,1t_X,1er tiempo,0.34356,0.42188,0,1
+I1,2026-12-14,Atalanta,Genoa,1t_2,1er tiempo,0.20541,0.26875,0,1
+I1,2026-12-14,Atalanta,Genoa,2t_mas:0.5,2º tiempo,0.76795,0.78125,1,1
+I1,2026-12-14,Atalanta,Genoa,2t_menos:0.5,2º tiempo,0.23205,0.21875,0,1
+I1,2026-12-14,Atalanta,Genoa,2t_mas:1.5,2º tiempo,0.41902,0.43125,1,1
+I1,2026-12-14,Atalanta,Genoa,2t_menos:1.5,2º tiempo,0.58098,0.56875,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:1/1,Descanso/final,0.38472,0.23438,1,1
+I1,2026-12-14,Atalanta,Genoa,htft:X/1,Descanso/final,0.1382,0.15078,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:2/2,Descanso/final,0.13678,0.18438,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:X/X,Descanso/final,0.13032,0.15859,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:X/2,Descanso/final,0.07504,0.1125,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:1/X,Descanso/final,0.05148,0.05234,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:2/X,Descanso/final,0.04557,0.05859,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:2/1,Descanso/final,0.02306,0.02578,0,1
+I1,2026-12-14,Atalanta,Genoa,htft:1/2,Descanso/final,0.01484,0.02266,0,1
+I1,2026-12-14,Juventus,Monza,goles_mas:1.5,Goles,0.79703,0.73906,1,1
+I1,2026-12-14,Juventus,Monza,goles_menos:1.5,Goles,0.20297,0.26094,0,1
+I1,2026-12-14,Juventus,Monza,goles_mas:2.5,Goles,0.57169,0.49062,1,1
+I1,2026-12-14,Juventus,Monza,goles_menos:2.5,Goles,0.42831,0.50938,0,1
+I1,2026-12-14,Juventus,Monza,goles_mas:3.5,Goles,0.34766,0.25703,0,1
+I1,2026-12-14,Juventus,Monza,goles_menos:3.5,Goles,0.65234,0.74297,1,1
+I1,2026-12-14,Juventus,Monza,btts_si,Ambos marcan,0.49153,0.50156,1,1
+I1,2026-12-14,Juventus,Monza,btts_no,Ambos marcan,0.50847,0.49844,0,1
+I1,2026-12-14,Juventus,Monza,1t_mas:0.5,1er tiempo,0.6917,0.68203,1,1
+I1,2026-12-14,Juventus,Monza,1t_menos:0.5,1er tiempo,0.3083,0.31797,0,1
+I1,2026-12-14,Juventus,Monza,1t_mas:1.5,1er tiempo,0.32791,0.31562,0,1
+I1,2026-12-14,Juventus,Monza,1t_menos:1.5,1er tiempo,0.67209,0.68437,1,1
+I1,2026-12-14,Juventus,Monza,tap_mas:7.5,Tiros a puerta,0.63495,0.59609,0,1
+I1,2026-12-14,Juventus,Monza,tap_menos:7.5,Tiros a puerta,0.36505,0.40391,1,1
+I1,2026-12-14,Juventus,Monza,tap_mas:8.5,Tiros a puerta,0.50114,0.45937,0,1
+I1,2026-12-14,Juventus,Monza,tap_menos:8.5,Tiros a puerta,0.49886,0.54063,1,1
+I1,2026-12-14,Juventus,Monza,tap_mas:9.5,Tiros a puerta,0.37069,0.32969,0,1
+I1,2026-12-14,Juventus,Monza,tap_menos:9.5,Tiros a puerta,0.62931,0.67031,1,1
+I1,2026-12-14,Juventus,Monza,cor_mas:8.5,Córners,0.57097,0.56875,0,1
+I1,2026-12-14,Juventus,Monza,cor_menos:8.5,Córners,0.42903,0.43125,1,1
+I1,2026-12-14,Juventus,Monza,cor_mas:9.5,Córners,0.46236,0.46094,0,1
+I1,2026-12-14,Juventus,Monza,cor_menos:9.5,Córners,0.53764,0.53906,1,1
+I1,2026-12-14,Juventus,Monza,cor_mas:10.5,Córners,0.35618,0.35234,0,1
+I1,2026-12-14,Juventus,Monza,cor_menos:10.5,Córners,0.64382,0.64766,1,1
+I1,2026-12-14,Juventus,Monza,ama_mas:3.5,Amarillas,0.52038,0.55156,0,1
+I1,2026-12-14,Juventus,Monza,ama_menos:3.5,Amarillas,0.47962,0.44844,1,1
+I1,2026-12-14,Juventus,Monza,ama_mas:4.5,Amarillas,0.32578,0.35391,0,1
+I1,2026-12-14,Juventus,Monza,ama_menos:4.5,Amarillas,0.67422,0.64609,1,1
+I1,2026-12-14,Juventus,Monza,ama_mas:5.5,Amarillas,0.17434,0.19141,0,1
+I1,2026-12-14,Juventus,Monza,ama_menos:5.5,Amarillas,0.82566,0.80859,1,1
+I1,2026-12-14,Juventus,Monza,hc_l:-1.5,Hándicap,0.44584,0.18828,0,1
+I1,2026-12-14,Juventus,Monza,hc_v:+1.5,Hándicap,0.55416,0.81172,1,1
+I1,2026-12-14,Juventus,Monza,hc_l:+1.5,Hándicap,0.9646,0.85859,1,1
+I1,2026-12-14,Juventus,Monza,hc_v:-1.5,Hándicap,0.0354,0.14141,0,1
+I1,2026-12-14,Juventus,Monza,hc_l:-2.5,Hándicap,0.23828,0.08438,0,1
+I1,2026-12-14,Juventus,Monza,hc_v:+2.5,Hándicap,0.76172,0.91563,1,1
+I1,2026-12-14,Juventus,Monza,hc_l:+2.5,Hándicap,0.99203,0.94297,1,1
+I1,2026-12-14,Juventus,Monza,hc_v:-2.5,Hándicap,0.00797,0.05703,0,1
+I1,2026-12-14,Juventus,Monza,dnb_1,Empate no válido,0.85044,0.56257,0,1
+I1,2026-12-14,Juventus,Monza,dnb_2,Empate no válido,0.14956,0.43743,1,1
+I1,2026-12-14,Juventus,Monza,gl_mas:0.5,Goles por equipo,0.88766,0.73984,1,1
+I1,2026-12-14,Juventus,Monza,gl_menos:0.5,Goles por equipo,0.11234,0.26016,0,1
+I1,2026-12-14,Juventus,Monza,gl_mas:1.5,Goles por equipo,0.63953,0.41172,0,1
+I1,2026-12-14,Juventus,Monza,gl_menos:1.5,Goles por equipo,0.36047,0.58828,1,1
+I1,2026-12-14,Juventus,Monza,gl_mas:2.5,Goles por equipo,0.36962,0.16016,0,1
+I1,2026-12-14,Juventus,Monza,gl_menos:2.5,Goles por equipo,0.63038,0.83984,1,1
+I1,2026-12-14,Juventus,Monza,gv_mas:0.5,Goles por equipo,0.55297,0.68516,1,1
+I1,2026-12-14,Juventus,Monza,gv_menos:0.5,Goles por equipo,0.44703,0.31484,0,1
+I1,2026-12-14,Juventus,Monza,gv_mas:1.5,Goles por equipo,0.19189,0.34922,1,1
+I1,2026-12-14,Juventus,Monza,gv_menos:1.5,Goles por equipo,0.80811,0.65078,0,1
+I1,2026-12-14,Juventus,Monza,gv_mas:2.5,Goles por equipo,0.04748,0.12187,0,1
+I1,2026-12-14,Juventus,Monza,gv_menos:2.5,Goles por equipo,0.95252,0.87813,1,1
+I1,2026-12-14,Juventus,Monza,gana_cero_1,Goles por equipo,0.39532,0.23828,0,1
+I1,2026-12-14,Juventus,Monza,gana_cero_2,Goles por equipo,0.06063,0.18359,0,1
+I1,2026-12-14,Juventus,Monza,par,Goles,0.50425,0.49844,0,1
+I1,2026-12-14,Juventus,Monza,impar,Goles,0.49575,0.50156,1,1
+I1,2026-12-14,Juventus,Monza,ms:2-0,Marcador exacto,0.11995,0.06953,0,1
+I1,2026-12-14,Juventus,Monza,ms:1-0,Marcador exacto,0.11114,0.10469,0,1
+I1,2026-12-14,Juventus,Monza,ms:2-1,Marcador exacto,0.09728,0.09062,0,1
+I1,2026-12-14,Juventus,Monza,ms:1-1,Marcador exacto,0.09114,0.11875,0,1
+I1,2026-12-14,Juventus,Monza,ms:3-0,Marcador exacto,0.08661,0.03984,0,1
+I1,2026-12-14,Juventus,Monza,ms:3-1,Marcador exacto,0.07024,0.02813,0,1
+I1,2026-12-14,Juventus,Monza,ms:0-0,Marcador exacto,0.0517,0.07656,0,1
+I1,2026-12-14,Juventus,Monza,ms:4-0,Marcador exacto,0.0469,0.01797,0,1
+I1,2026-12-14,Juventus,Monza,1t_1,1er tiempo,0.46317,0.30938,1,1
+I1,2026-12-14,Juventus,Monza,1t_X,1er tiempo,0.39196,0.42188,0,1
+I1,2026-12-14,Juventus,Monza,1t_2,1er tiempo,0.14487,0.26875,0,1
+I1,2026-12-14,Juventus,Monza,2t_mas:0.5,2º tiempo,0.79941,0.78125,1,1
+I1,2026-12-14,Juventus,Monza,2t_menos:0.5,2º tiempo,0.20059,0.21875,0,1
+I1,2026-12-14,Juventus,Monza,2t_mas:1.5,2º tiempo,0.46789,0.43125,1,1
+I1,2026-12-14,Juventus,Monza,2t_menos:1.5,2º tiempo,0.53211,0.56875,0,1
+I1,2026-12-14,Juventus,Monza,htft:1/1,Descanso/final,0.4214,0.23438,0,1
+I1,2026-12-14,Juventus,Monza,htft:X/1,Descanso/final,0.22669,0.15078,0,1
+I1,2026-12-14,Juventus,Monza,htft:X/X,Descanso/final,0.11438,0.15859,0,1
+I1,2026-12-14,Juventus,Monza,htft:2/2,Descanso/final,0.06849,0.18438,0,1
+I1,2026-12-14,Juventus,Monza,htft:X/2,Descanso/final,0.05089,0.1125,0,1
+I1,2026-12-14,Juventus,Monza,htft:2/X,Descanso/final,0.04009,0.05859,0,1
+I1,2026-12-14,Juventus,Monza,htft:2/1,Descanso/final,0.03629,0.02578,0,1
+I1,2026-12-14,Juventus,Monza,htft:1/X,Descanso/final,0.03382,0.05234,0,1
+I1,2026-12-14,Juventus,Monza,htft:1/2,Descanso/final,0.00795,0.02266,1,1

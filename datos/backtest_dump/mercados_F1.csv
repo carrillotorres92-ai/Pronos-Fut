@@ -13193,719 +13193,1437 @@ F1,2026-11-29 00:00:00,Lyon,Monaco,htft:1/X,Descanso/final,0.05498,0.0413,0,1
 F1,2026-11-29 00:00:00,Lyon,Monaco,htft:2/X,Descanso/final,0.0462,0.05703,0,1
 F1,2026-11-29 00:00:00,Lyon,Monaco,htft:1/2,Descanso/final,0.02376,0.02163,0,1
 F1,2026-11-29 00:00:00,Lyon,Monaco,htft:2/1,Descanso/final,0.02365,0.02458,0,1
-F1,2026-12-04,Toulouse,Paris SG,goles_mas:1.5,Goles,0.88145,0.77193,1,1
-F1,2026-12-04,Toulouse,Paris SG,goles_menos:1.5,Goles,0.11855,0.22807,0,1
-F1,2026-12-04,Toulouse,Paris SG,goles_mas:2.5,Goles,0.70451,0.53996,0,1
-F1,2026-12-04,Toulouse,Paris SG,goles_menos:2.5,Goles,0.29549,0.46004,1,1
-F1,2026-12-04,Toulouse,Paris SG,goles_mas:3.5,Goles,0.49354,0.32651,0,1
-F1,2026-12-04,Toulouse,Paris SG,goles_menos:3.5,Goles,0.50646,0.67349,1,1
-F1,2026-12-04,Toulouse,Paris SG,btts_si,Ambos marcan,0.67808,0.54483,0,1
-F1,2026-12-04,Toulouse,Paris SG,btts_no,Ambos marcan,0.32192,0.45517,1,1
-F1,2026-12-04,Toulouse,Paris SG,1t_mas:0.5,1er tiempo,0.73848,0.7154,1,1
-F1,2026-12-04,Toulouse,Paris SG,1t_menos:0.5,1er tiempo,0.26152,0.2846,0,1
-F1,2026-12-04,Toulouse,Paris SG,1t_mas:1.5,1er tiempo,0.38573,0.35185,1,1
-F1,2026-12-04,Toulouse,Paris SG,1t_menos:1.5,1er tiempo,0.61427,0.64815,0,1
-F1,2026-12-04,Toulouse,Paris SG,tap_mas:8.5,Tiros a puerta,0.5602,0.54971,0,1
-F1,2026-12-04,Toulouse,Paris SG,tap_menos:8.5,Tiros a puerta,0.4398,0.45029,1,1
-F1,2026-12-04,Toulouse,Paris SG,tap_mas:9.5,Tiros a puerta,0.44063,0.43372,0,1
-F1,2026-12-04,Toulouse,Paris SG,tap_menos:9.5,Tiros a puerta,0.55937,0.56628,1,1
-F1,2026-12-04,Toulouse,Paris SG,tap_mas:10.5,Tiros a puerta,0.32467,0.31774,0,1
-F1,2026-12-04,Toulouse,Paris SG,tap_menos:10.5,Tiros a puerta,0.67533,0.68226,1,1
-F1,2026-12-04,Toulouse,Paris SG,cor_mas:8.5,Córners,0.55741,0.5731,1,1
-F1,2026-12-04,Toulouse,Paris SG,cor_menos:8.5,Córners,0.44259,0.4269,0,1
-F1,2026-12-04,Toulouse,Paris SG,cor_mas:9.5,Córners,0.44293,0.45614,1,1
-F1,2026-12-04,Toulouse,Paris SG,cor_menos:9.5,Córners,0.55707,0.54386,0,1
-F1,2026-12-04,Toulouse,Paris SG,cor_mas:10.5,Córners,0.33606,0.34503,1,1
-F1,2026-12-04,Toulouse,Paris SG,cor_menos:10.5,Córners,0.66394,0.65497,0,1
-F1,2026-12-04,Toulouse,Paris SG,ama_mas:3.5,Amarillas,0.48733,0.54678,1,1
-F1,2026-12-04,Toulouse,Paris SG,ama_menos:3.5,Amarillas,0.51267,0.45322,0,1
-F1,2026-12-04,Toulouse,Paris SG,ama_mas:4.5,Amarillas,0.28154,0.32261,1,1
-F1,2026-12-04,Toulouse,Paris SG,ama_menos:4.5,Amarillas,0.71846,0.67739,0,1
-F1,2026-12-04,Toulouse,Paris SG,ama_mas:5.5,Amarillas,0.13879,0.16082,0,1
-F1,2026-12-04,Toulouse,Paris SG,ama_menos:5.5,Amarillas,0.86121,0.83918,1,1
-F1,2026-12-04,Toulouse,Paris SG,hc_l:-1.5,Hándicap,0.09777,0.23977,0,1
-F1,2026-12-04,Toulouse,Paris SG,hc_v:+1.5,Hándicap,0.90223,0.76023,1,1
-F1,2026-12-04,Toulouse,Paris SG,hc_l:+1.5,Hándicap,0.65737,0.84113,0,1
-F1,2026-12-04,Toulouse,Paris SG,hc_v:-1.5,Hándicap,0.34263,0.15887,1,1
-F1,2026-12-04,Toulouse,Paris SG,hc_l:-2.5,Hándicap,0.03426,0.09649,0,1
-F1,2026-12-04,Toulouse,Paris SG,hc_v:+2.5,Hándicap,0.96574,0.90351,1,1
-F1,2026-12-04,Toulouse,Paris SG,hc_l:+2.5,Hándicap,0.82232,0.9386,1,1
-F1,2026-12-04,Toulouse,Paris SG,hc_v:-2.5,Hándicap,0.17768,0.0614,0,1
-F1,2026-12-04,Toulouse,Paris SG,dnb_1,Empate no válido,0.28837,0.57707,0,1
-F1,2026-12-04,Toulouse,Paris SG,dnb_2,Empate no válido,0.71163,0.42293,1,1
-F1,2026-12-04,Toulouse,Paris SG,gl_mas:0.5,Goles por equipo,0.75619,0.77778,0,1
-F1,2026-12-04,Toulouse,Paris SG,gl_menos:0.5,Goles por equipo,0.24381,0.22222,1,1
-F1,2026-12-04,Toulouse,Paris SG,gl_mas:1.5,Goles por equipo,0.40885,0.45517,0,1
-F1,2026-12-04,Toulouse,Paris SG,gl_menos:1.5,Goles por equipo,0.59115,0.54483,1,1
-F1,2026-12-04,Toulouse,Paris SG,gl_mas:2.5,Goles por equipo,0.16559,0.21248,0,1
-F1,2026-12-04,Toulouse,Paris SG,gl_menos:2.5,Goles por equipo,0.83441,0.78752,1,1
-F1,2026-12-04,Toulouse,Paris SG,gv_mas:0.5,Goles por equipo,0.89381,0.69786,1,1
-F1,2026-12-04,Toulouse,Paris SG,gv_menos:0.5,Goles por equipo,0.10619,0.30214,0,1
-F1,2026-12-04,Toulouse,Paris SG,gv_mas:1.5,Goles por equipo,0.65203,0.36647,1,1
-F1,2026-12-04,Toulouse,Paris SG,gv_menos:1.5,Goles por equipo,0.34797,0.63353,0,1
-F1,2026-12-04,Toulouse,Paris SG,gv_mas:2.5,Goles por equipo,0.38301,0.15302,0,1
-F1,2026-12-04,Toulouse,Paris SG,gv_menos:2.5,Goles por equipo,0.61699,0.84698,1,1
-F1,2026-12-04,Toulouse,Paris SG,gana_cero_1,Goles por equipo,0.07423,0.23294,0,1
-F1,2026-12-04,Toulouse,Paris SG,gana_cero_2,Goles por equipo,0.21186,0.15302,1,1
-F1,2026-12-04,Toulouse,Paris SG,par,Goles,0.51864,0.52144,1,1
-F1,2026-12-04,Toulouse,Paris SG,impar,Goles,0.48136,0.47856,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:1-1,Marcador exacto,0.09327,0.10136,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:1-2,Marcador exacto,0.09093,0.07212,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:2-2,Marcador exacto,0.07071,0.05068,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:1-3,Marcador exacto,0.06758,0.03704,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:0-2,Marcador exacto,0.0644,0.05361,1,1
-F1,2026-12-04,Toulouse,Paris SG,ms:2-1,Marcador exacto,0.05528,0.07992,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:0-1,Marcador exacto,0.05467,0.0653,0,1
-F1,2026-12-04,Toulouse,Paris SG,ms:0-3,Marcador exacto,0.04786,0.02339,0,1
-F1,2026-12-04,Toulouse,Paris SG,1t_1,1er tiempo,0.21044,0.34016,0,1
-F1,2026-12-04,Toulouse,Paris SG,1t_X,1er tiempo,0.35961,0.39279,0,1
-F1,2026-12-04,Toulouse,Paris SG,1t_2,1er tiempo,0.42995,0.26706,1,1
-F1,2026-12-04,Toulouse,Paris SG,2t_mas:0.5,2º tiempo,0.8339,0.80019,0,1
-F1,2026-12-04,Toulouse,Paris SG,2t_menos:0.5,2º tiempo,0.1661,0.19981,1,1
-F1,2026-12-04,Toulouse,Paris SG,2t_mas:1.5,2º tiempo,0.53768,0.47271,0,1
-F1,2026-12-04,Toulouse,Paris SG,2t_menos:1.5,2º tiempo,0.46232,0.52729,1,1
-F1,2026-12-04,Toulouse,Paris SG,htft:2/2,Descanso/final,0.35338,0.18616,1,1
-F1,2026-12-04,Toulouse,Paris SG,htft:X/2,Descanso/final,0.1685,0.11598,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:1/1,Descanso/final,0.12552,0.27778,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:X/X,Descanso/final,0.10254,0.13743,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:X/1,Descanso/final,0.08857,0.13938,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:2/X,Descanso/final,0.05237,0.05653,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:1/X,Descanso/final,0.04656,0.04094,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:1/2,Descanso/final,0.03837,0.02144,0,1
-F1,2026-12-04,Toulouse,Paris SG,htft:2/1,Descanso/final,0.02419,0.02437,0,1
-F1,2026-12-05,Lille,Auxerre,goles_mas:1.5,Goles,0.7801,0.77193,1,1
-F1,2026-12-05,Lille,Auxerre,goles_menos:1.5,Goles,0.2199,0.22807,0,1
-F1,2026-12-05,Lille,Auxerre,goles_mas:2.5,Goles,0.54074,0.53996,0,1
-F1,2026-12-05,Lille,Auxerre,goles_menos:2.5,Goles,0.45926,0.46004,1,1
-F1,2026-12-05,Lille,Auxerre,goles_mas:3.5,Goles,0.31765,0.32651,0,1
-F1,2026-12-05,Lille,Auxerre,goles_menos:3.5,Goles,0.68235,0.67349,1,1
-F1,2026-12-05,Lille,Auxerre,btts_si,Ambos marcan,0.52186,0.54483,1,1
-F1,2026-12-05,Lille,Auxerre,btts_no,Ambos marcan,0.47814,0.45517,0,1
-F1,2026-12-05,Lille,Auxerre,1t_mas:0.5,1er tiempo,0.69827,0.7154,1,1
-F1,2026-12-05,Lille,Auxerre,1t_menos:0.5,1er tiempo,0.30173,0.2846,0,1
-F1,2026-12-05,Lille,Auxerre,1t_mas:1.5,1er tiempo,0.33392,0.35185,0,1
-F1,2026-12-05,Lille,Auxerre,1t_menos:1.5,1er tiempo,0.66608,0.64815,1,1
-F1,2026-12-05,Lille,Auxerre,tap_mas:8.5,Tiros a puerta,0.52922,0.54971,0,1
-F1,2026-12-05,Lille,Auxerre,tap_menos:8.5,Tiros a puerta,0.47078,0.45029,1,1
-F1,2026-12-05,Lille,Auxerre,tap_mas:9.5,Tiros a puerta,0.40983,0.43372,0,1
-F1,2026-12-05,Lille,Auxerre,tap_menos:9.5,Tiros a puerta,0.59017,0.56628,1,1
-F1,2026-12-05,Lille,Auxerre,tap_mas:10.5,Tiros a puerta,0.2968,0.31774,0,1
-F1,2026-12-05,Lille,Auxerre,tap_menos:10.5,Tiros a puerta,0.7032,0.68226,1,1
-F1,2026-12-05,Lille,Auxerre,cor_mas:8.5,Córners,0.58195,0.5731,1,1
-F1,2026-12-05,Lille,Auxerre,cor_menos:8.5,Córners,0.41805,0.4269,0,1
-F1,2026-12-05,Lille,Auxerre,cor_mas:9.5,Córners,0.46782,0.45614,1,1
-F1,2026-12-05,Lille,Auxerre,cor_menos:9.5,Córners,0.53218,0.54386,0,1
-F1,2026-12-05,Lille,Auxerre,cor_mas:10.5,Córners,0.35951,0.34503,1,1
-F1,2026-12-05,Lille,Auxerre,cor_menos:10.5,Córners,0.64049,0.65497,0,1
-F1,2026-12-05,Lille,Auxerre,ama_mas:3.5,Amarillas,0.5481,0.54678,1,1
-F1,2026-12-05,Lille,Auxerre,ama_menos:3.5,Amarillas,0.4519,0.45322,0,1
-F1,2026-12-05,Lille,Auxerre,ama_mas:4.5,Amarillas,0.33552,0.32261,1,1
-F1,2026-12-05,Lille,Auxerre,ama_menos:4.5,Amarillas,0.66448,0.67739,0,1
-F1,2026-12-05,Lille,Auxerre,ama_mas:5.5,Amarillas,0.17728,0.16082,1,1
-F1,2026-12-05,Lille,Auxerre,ama_menos:5.5,Amarillas,0.82272,0.83918,0,1
-F1,2026-12-05,Lille,Auxerre,hc_l:-1.5,Hándicap,0.35929,0.23977,0,1
-F1,2026-12-05,Lille,Auxerre,hc_v:+1.5,Hándicap,0.64071,0.76023,1,1
-F1,2026-12-05,Lille,Auxerre,hc_l:+1.5,Hándicap,0.94097,0.84113,1,1
-F1,2026-12-05,Lille,Auxerre,hc_v:-1.5,Hándicap,0.05903,0.15887,0,1
-F1,2026-12-05,Lille,Auxerre,hc_l:-2.5,Hándicap,0.17297,0.09649,0,1
-F1,2026-12-05,Lille,Auxerre,hc_v:+2.5,Hándicap,0.82703,0.90351,1,1
-F1,2026-12-05,Lille,Auxerre,hc_l:+2.5,Hándicap,0.98481,0.9386,1,1
-F1,2026-12-05,Lille,Auxerre,hc_v:-2.5,Hándicap,0.01519,0.0614,0,1
-F1,2026-12-05,Lille,Auxerre,gl_mas:0.5,Goles por equipo,0.8535,0.77778,1,1
-F1,2026-12-05,Lille,Auxerre,gl_menos:0.5,Goles por equipo,0.1465,0.22222,0,1
-F1,2026-12-05,Lille,Auxerre,gl_mas:1.5,Goles por equipo,0.57141,0.45517,0,1
-F1,2026-12-05,Lille,Auxerre,gl_menos:1.5,Goles por equipo,0.42859,0.54483,1,1
-F1,2026-12-05,Lille,Auxerre,gl_mas:2.5,Goles por equipo,0.30026,0.21248,0,1
-F1,2026-12-05,Lille,Auxerre,gl_menos:2.5,Goles por equipo,0.69974,0.78752,1,1
-F1,2026-12-05,Lille,Auxerre,gv_mas:0.5,Goles por equipo,0.60594,0.69786,1,1
-F1,2026-12-05,Lille,Auxerre,gv_menos:0.5,Goles por equipo,0.39406,0.30214,0,1
-F1,2026-12-05,Lille,Auxerre,gv_mas:1.5,Goles por equipo,0.23888,0.36647,0,1
-F1,2026-12-05,Lille,Auxerre,gv_menos:1.5,Goles por equipo,0.76112,0.63353,1,1
-F1,2026-12-05,Lille,Auxerre,gv_mas:2.5,Goles por equipo,0.06817,0.15302,0,1
-F1,2026-12-05,Lille,Auxerre,gv_menos:2.5,Goles por equipo,0.93183,0.84698,1,1
-F1,2026-12-05,Lille,Auxerre,gana_cero_1,Goles por equipo,0.33246,0.23294,0,1
-F1,2026-12-05,Lille,Auxerre,gana_cero_2,Goles por equipo,0.0849,0.15302,0,1
-F1,2026-12-05,Lille,Auxerre,par,Goles,0.50869,0.52144,1,1
-F1,2026-12-05,Lille,Auxerre,impar,Goles,0.49131,0.47856,0,1
-F1,2026-12-05,Lille,Auxerre,ms:1-0,Marcador exacto,0.10804,0.09357,0,1
-F1,2026-12-05,Lille,Auxerre,ms:1-1,Marcador exacto,0.10696,0.10136,1,1
-F1,2026-12-05,Lille,Auxerre,ms:2-0,Marcador exacto,0.10673,0.077,0,1
-F1,2026-12-05,Lille,Auxerre,ms:2-1,Marcador exacto,0.10007,0.07992,0,1
-F1,2026-12-05,Lille,Auxerre,ms:3-0,Marcador exacto,0.06779,0.03801,0,1
-F1,2026-12-05,Lille,Auxerre,ms:3-1,Marcador exacto,0.06356,0.05653,0,1
-F1,2026-12-05,Lille,Auxerre,ms:0-0,Marcador exacto,0.0616,0.0692,0,1
-F1,2026-12-05,Lille,Auxerre,ms:0-1,Marcador exacto,0.0497,0.0653,0,1
-F1,2026-12-05,Lille,Auxerre,1t_1,1er tiempo,0.36096,0.34016,0,1
-F1,2026-12-05,Lille,Auxerre,1t_X,1er tiempo,0.43231,0.39279,0,1
-F1,2026-12-05,Lille,Auxerre,1t_2,1er tiempo,0.20673,0.26706,1,1
-F1,2026-12-05,Lille,Auxerre,2t_mas:0.5,2º tiempo,0.80896,0.80019,1,1
-F1,2026-12-05,Lille,Auxerre,2t_menos:0.5,2º tiempo,0.19104,0.19981,0,1
-F1,2026-12-05,Lille,Auxerre,2t_mas:1.5,2º tiempo,0.4896,0.47271,0,1
-F1,2026-12-05,Lille,Auxerre,2t_menos:1.5,2º tiempo,0.5104,0.52729,1,1
-F1,2026-12-05,Lille,Auxerre,htft:1/1,Descanso/final,0.31966,0.27778,0,1
-F1,2026-12-05,Lille,Auxerre,htft:X/1,Descanso/final,0.23559,0.13938,0,1
-F1,2026-12-05,Lille,Auxerre,htft:X/X,Descanso/final,0.13169,0.13743,0,1
-F1,2026-12-05,Lille,Auxerre,htft:2/2,Descanso/final,0.10685,0.18616,0,1
-F1,2026-12-05,Lille,Auxerre,htft:X/2,Descanso/final,0.06504,0.11598,0,1
-F1,2026-12-05,Lille,Auxerre,htft:2/X,Descanso/final,0.05469,0.05653,1,1
-F1,2026-12-05,Lille,Auxerre,htft:2/1,Descanso/final,0.04519,0.02437,0,1
-F1,2026-12-05,Lille,Auxerre,htft:1/X,Descanso/final,0.03274,0.04094,0,1
-F1,2026-12-05,Lille,Auxerre,htft:1/2,Descanso/final,0.00856,0.02144,0,1
-F1,2026-12-05,Lens,Le Havre,goles_mas:1.5,Goles,0.83555,0.77193,0,1
-F1,2026-12-05,Lens,Le Havre,goles_menos:1.5,Goles,0.16445,0.22807,1,1
-F1,2026-12-05,Lens,Le Havre,goles_mas:2.5,Goles,0.6256,0.53996,0,1
-F1,2026-12-05,Lens,Le Havre,goles_menos:2.5,Goles,0.3744,0.46004,1,1
-F1,2026-12-05,Lens,Le Havre,goles_mas:3.5,Goles,0.40338,0.32651,0,1
-F1,2026-12-05,Lens,Le Havre,goles_menos:3.5,Goles,0.59662,0.67349,1,1
-F1,2026-12-05,Lens,Le Havre,btts_si,Ambos marcan,0.56304,0.54483,0,1
-F1,2026-12-05,Lens,Le Havre,btts_no,Ambos marcan,0.43696,0.45517,1,1
-F1,2026-12-05,Lens,Le Havre,1t_mas:0.5,1er tiempo,0.72568,0.7154,1,1
-F1,2026-12-05,Lens,Le Havre,1t_menos:0.5,1er tiempo,0.27432,0.2846,0,1
-F1,2026-12-05,Lens,Le Havre,1t_mas:1.5,1er tiempo,0.36761,0.35185,0,1
-F1,2026-12-05,Lens,Le Havre,1t_menos:1.5,1er tiempo,0.63239,0.64815,1,1
-F1,2026-12-05,Lens,Le Havre,tap_mas:8.5,Tiros a puerta,0.56322,0.54971,0,1
-F1,2026-12-05,Lens,Le Havre,tap_menos:8.5,Tiros a puerta,0.43678,0.45029,1,1
-F1,2026-12-05,Lens,Le Havre,tap_mas:9.5,Tiros a puerta,0.44374,0.43372,0,1
-F1,2026-12-05,Lens,Le Havre,tap_menos:9.5,Tiros a puerta,0.55626,0.56628,1,1
-F1,2026-12-05,Lens,Le Havre,tap_mas:10.5,Tiros a puerta,0.32758,0.31774,0,1
-F1,2026-12-05,Lens,Le Havre,tap_menos:10.5,Tiros a puerta,0.67242,0.68226,1,1
-F1,2026-12-05,Lens,Le Havre,cor_mas:8.5,Córners,0.57908,0.5731,1,1
-F1,2026-12-05,Lens,Le Havre,cor_menos:8.5,Córners,0.42092,0.4269,0,1
-F1,2026-12-05,Lens,Le Havre,cor_mas:9.5,Córners,0.46486,0.45614,1,1
-F1,2026-12-05,Lens,Le Havre,cor_menos:9.5,Córners,0.53514,0.54386,0,1
-F1,2026-12-05,Lens,Le Havre,cor_mas:10.5,Córners,0.35667,0.34503,1,1
-F1,2026-12-05,Lens,Le Havre,cor_menos:10.5,Córners,0.64333,0.65497,0,1
-F1,2026-12-05,Lens,Le Havre,ama_mas:3.5,Amarillas,0.53535,0.54678,1,1
-F1,2026-12-05,Lens,Le Havre,ama_menos:3.5,Amarillas,0.46465,0.45322,0,1
-F1,2026-12-05,Lens,Le Havre,ama_mas:4.5,Amarillas,0.32328,0.32261,0,1
-F1,2026-12-05,Lens,Le Havre,ama_menos:4.5,Amarillas,0.67672,0.67739,1,1
-F1,2026-12-05,Lens,Le Havre,ama_mas:5.5,Amarillas,0.16789,0.16082,0,1
-F1,2026-12-05,Lens,Le Havre,ama_menos:5.5,Amarillas,0.83211,0.83918,1,1
-F1,2026-12-05,Lens,Le Havre,hc_l:-1.5,Hándicap,0.44452,0.23977,0,1
-F1,2026-12-05,Lens,Le Havre,hc_v:+1.5,Hándicap,0.55548,0.76023,1,1
-F1,2026-12-05,Lens,Le Havre,hc_l:+1.5,Hándicap,0.95314,0.84113,1,1
-F1,2026-12-05,Lens,Le Havre,hc_v:-1.5,Hándicap,0.04686,0.15887,0,1
-F1,2026-12-05,Lens,Le Havre,hc_l:-2.5,Hándicap,0.23982,0.09649,0,1
-F1,2026-12-05,Lens,Le Havre,hc_v:+2.5,Hándicap,0.76018,0.90351,1,1
-F1,2026-12-05,Lens,Le Havre,hc_l:+2.5,Hándicap,0.98766,0.9386,1,1
-F1,2026-12-05,Lens,Le Havre,hc_v:-2.5,Hándicap,0.01234,0.0614,0,1
-F1,2026-12-05,Lens,Le Havre,dnb_1,Empate no válido,0.83346,0.57707,0,1
-F1,2026-12-05,Lens,Le Havre,dnb_2,Empate no válido,0.16654,0.42293,1,1
-F1,2026-12-05,Lens,Le Havre,gl_mas:0.5,Goles por equipo,0.90232,0.77778,0,1
-F1,2026-12-05,Lens,Le Havre,gl_menos:0.5,Goles por equipo,0.09768,0.22222,1,1
-F1,2026-12-05,Lens,Le Havre,gl_mas:1.5,Goles por equipo,0.6723,0.45517,0,1
-F1,2026-12-05,Lens,Le Havre,gl_menos:1.5,Goles por equipo,0.3277,0.54483,1,1
-F1,2026-12-05,Lens,Le Havre,gl_mas:2.5,Goles por equipo,0.40237,0.21248,0,1
-F1,2026-12-05,Lens,Le Havre,gl_menos:2.5,Goles por equipo,0.59763,0.78752,1,1
-F1,2026-12-05,Lens,Le Havre,gv_mas:0.5,Goles por equipo,0.61574,0.69786,1,1
-F1,2026-12-05,Lens,Le Havre,gv_menos:0.5,Goles por equipo,0.38426,0.30214,0,1
-F1,2026-12-05,Lens,Le Havre,gv_mas:1.5,Goles por equipo,0.24746,0.36647,0,1
-F1,2026-12-05,Lens,Le Havre,gv_menos:1.5,Goles por equipo,0.75254,0.63353,1,1
-F1,2026-12-05,Lens,Le Havre,gv_mas:2.5,Goles por equipo,0.07242,0.15302,0,1
-F1,2026-12-05,Lens,Le Havre,gv_menos:2.5,Goles por equipo,0.92758,0.84698,1,1
-F1,2026-12-05,Lens,Le Havre,gana_cero_1,Goles por equipo,0.34414,0.23294,0,1
-F1,2026-12-05,Lens,Le Havre,gana_cero_2,Goles por equipo,0.05756,0.15302,1,1
-F1,2026-12-05,Lens,Le Havre,par,Goles,0.50163,0.52144,0,1
-F1,2026-12-05,Lens,Le Havre,impar,Goles,0.49837,0.47856,1,1
-F1,2026-12-05,Lens,Le Havre,ms:2-0,Marcador exacto,0.10384,0.077,0,1
-F1,2026-12-05,Lens,Le Havre,ms:2-1,Marcador exacto,0.10219,0.07992,0,1
-F1,2026-12-05,Lens,Le Havre,ms:1-0,Marcador exacto,0.08915,0.09357,0,1
-F1,2026-12-05,Lens,Le Havre,ms:1-1,Marcador exacto,0.0848,0.10136,0,1
-F1,2026-12-05,Lens,Le Havre,ms:3-0,Marcador exacto,0.07762,0.03801,0,1
-F1,2026-12-05,Lens,Le Havre,ms:3-1,Marcador exacto,0.07639,0.05653,0,1
-F1,2026-12-05,Lens,Le Havre,ms:2-2,Marcador exacto,0.04507,0.05068,0,1
-F1,2026-12-05,Lens,Le Havre,ms:4-0,Marcador exacto,0.04352,0.01657,0,1
-F1,2026-12-05,Lens,Le Havre,1t_1,1er tiempo,0.45198,0.34016,0,1
-F1,2026-12-05,Lens,Le Havre,1t_X,1er tiempo,0.37425,0.39279,0,1
-F1,2026-12-05,Lens,Le Havre,1t_2,1er tiempo,0.17377,0.26706,1,1
-F1,2026-12-05,Lens,Le Havre,2t_mas:0.5,2º tiempo,0.81879,0.80019,0,1
-F1,2026-12-05,Lens,Le Havre,2t_menos:0.5,2º tiempo,0.18121,0.19981,1,1
-F1,2026-12-05,Lens,Le Havre,2t_mas:1.5,2º tiempo,0.50729,0.47271,0,1
-F1,2026-12-05,Lens,Le Havre,2t_menos:1.5,2º tiempo,0.49271,0.52729,1,1
-F1,2026-12-05,Lens,Le Havre,htft:1/1,Descanso/final,0.40488,0.27778,0,1
-F1,2026-12-05,Lens,Le Havre,htft:X/1,Descanso/final,0.2113,0.13938,0,1
-F1,2026-12-05,Lens,Le Havre,htft:X/X,Descanso/final,0.10681,0.13743,0,1
-F1,2026-12-05,Lens,Le Havre,htft:2/2,Descanso/final,0.08626,0.18616,1,1
-F1,2026-12-05,Lens,Le Havre,htft:X/2,Descanso/final,0.05614,0.11598,0,1
-F1,2026-12-05,Lens,Le Havre,htft:2/X,Descanso/final,0.04564,0.05653,0,1
-F1,2026-12-05,Lens,Le Havre,htft:2/1,Descanso/final,0.04186,0.02437,0,1
-F1,2026-12-05,Lens,Le Havre,htft:1/X,Descanso/final,0.0368,0.04094,0,1
-F1,2026-12-05,Lens,Le Havre,htft:1/2,Descanso/final,0.0103,0.02144,0,1
-F1,2026-12-05,Monaco,Angers,goles_mas:1.5,Goles,0.83333,0.77193,1,1
-F1,2026-12-05,Monaco,Angers,goles_menos:1.5,Goles,0.16667,0.22807,0,1
-F1,2026-12-05,Monaco,Angers,goles_mas:2.5,Goles,0.62237,0.53996,1,1
-F1,2026-12-05,Monaco,Angers,goles_menos:2.5,Goles,0.37763,0.46004,0,1
-F1,2026-12-05,Monaco,Angers,goles_mas:3.5,Goles,0.39991,0.32651,0,1
-F1,2026-12-05,Monaco,Angers,goles_menos:3.5,Goles,0.60009,0.67349,1,1
-F1,2026-12-05,Monaco,Angers,btts_si,Ambos marcan,0.52665,0.54483,1,1
-F1,2026-12-05,Monaco,Angers,btts_no,Ambos marcan,0.47335,0.45517,0,1
-F1,2026-12-05,Monaco,Angers,1t_mas:0.5,1er tiempo,0.72351,0.7154,1,1
-F1,2026-12-05,Monaco,Angers,1t_menos:0.5,1er tiempo,0.27649,0.2846,0,1
-F1,2026-12-05,Monaco,Angers,1t_mas:1.5,1er tiempo,0.3647,0.35185,1,1
-F1,2026-12-05,Monaco,Angers,1t_menos:1.5,1er tiempo,0.6353,0.64815,0,1
-F1,2026-12-05,Monaco,Angers,tap_mas:8.5,Tiros a puerta,0.56136,0.54971,0,1
-F1,2026-12-05,Monaco,Angers,tap_menos:8.5,Tiros a puerta,0.43864,0.45029,1,1
-F1,2026-12-05,Monaco,Angers,tap_mas:9.5,Tiros a puerta,0.44183,0.43372,0,1
-F1,2026-12-05,Monaco,Angers,tap_menos:9.5,Tiros a puerta,0.55817,0.56628,1,1
-F1,2026-12-05,Monaco,Angers,tap_mas:10.5,Tiros a puerta,0.32579,0.31774,0,1
-F1,2026-12-05,Monaco,Angers,tap_menos:10.5,Tiros a puerta,0.67421,0.68226,1,1
-F1,2026-12-05,Monaco,Angers,cor_mas:8.5,Córners,0.56335,0.5731,1,1
-F1,2026-12-05,Monaco,Angers,cor_menos:8.5,Córners,0.43665,0.4269,0,1
-F1,2026-12-05,Monaco,Angers,cor_mas:9.5,Córners,0.44886,0.45614,1,1
-F1,2026-12-05,Monaco,Angers,cor_menos:9.5,Córners,0.55114,0.54386,0,1
-F1,2026-12-05,Monaco,Angers,cor_mas:10.5,Córners,0.34156,0.34503,0,1
-F1,2026-12-05,Monaco,Angers,cor_menos:10.5,Córners,0.65844,0.65497,1,1
-F1,2026-12-05,Monaco,Angers,ama_mas:3.5,Amarillas,0.4982,0.54678,0,1
-F1,2026-12-05,Monaco,Angers,ama_menos:3.5,Amarillas,0.5018,0.45322,1,1
-F1,2026-12-05,Monaco,Angers,ama_mas:4.5,Amarillas,0.2904,0.32261,0,1
-F1,2026-12-05,Monaco,Angers,ama_menos:4.5,Amarillas,0.7096,0.67739,1,1
-F1,2026-12-05,Monaco,Angers,ama_mas:5.5,Amarillas,0.14458,0.16082,0,1
-F1,2026-12-05,Monaco,Angers,ama_menos:5.5,Amarillas,0.85542,0.83918,1,1
-F1,2026-12-05,Monaco,Angers,hc_l:-1.5,Hándicap,0.47506,0.23977,0,1
-F1,2026-12-05,Monaco,Angers,hc_v:+1.5,Hándicap,0.52494,0.76023,1,1
-F1,2026-12-05,Monaco,Angers,hc_l:+1.5,Hándicap,0.96211,0.84113,1,1
-F1,2026-12-05,Monaco,Angers,hc_v:-1.5,Hándicap,0.03789,0.15887,0,1
-F1,2026-12-05,Monaco,Angers,hc_l:-2.5,Hándicap,0.26726,0.09649,0,1
-F1,2026-12-05,Monaco,Angers,hc_v:+2.5,Hándicap,0.73274,0.90351,1,1
-F1,2026-12-05,Monaco,Angers,hc_l:+2.5,Hándicap,0.99107,0.9386,1,1
-F1,2026-12-05,Monaco,Angers,hc_v:-2.5,Hándicap,0.00893,0.0614,0,1
-F1,2026-12-05,Monaco,Angers,dnb_1,Empate no válido,0.85251,0.57707,1,1
-F1,2026-12-05,Monaco,Angers,dnb_2,Empate no válido,0.14749,0.42293,0,1
-F1,2026-12-05,Monaco,Angers,gl_mas:0.5,Goles por equipo,0.90362,0.77778,1,1
-F1,2026-12-05,Monaco,Angers,gl_menos:0.5,Goles por equipo,0.09638,0.22222,0,1
-F1,2026-12-05,Monaco,Angers,gl_mas:1.5,Goles por equipo,0.67912,0.45517,1,1
-F1,2026-12-05,Monaco,Angers,gl_menos:1.5,Goles por equipo,0.32088,0.54483,0,1
-F1,2026-12-05,Monaco,Angers,gl_mas:2.5,Goles por equipo,0.41592,0.21248,0,1
-F1,2026-12-05,Monaco,Angers,gl_menos:2.5,Goles por equipo,0.58408,0.78752,1,1
-F1,2026-12-05,Monaco,Angers,gv_mas:0.5,Goles por equipo,0.57972,0.69786,1,1
-F1,2026-12-05,Monaco,Angers,gv_menos:0.5,Goles por equipo,0.42028,0.30214,0,1
-F1,2026-12-05,Monaco,Angers,gv_mas:1.5,Goles por equipo,0.21609,0.36647,0,1
-F1,2026-12-05,Monaco,Angers,gv_menos:1.5,Goles por equipo,0.78391,0.63353,1,1
-F1,2026-12-05,Monaco,Angers,gv_mas:2.5,Goles por equipo,0.05796,0.15302,0,1
-F1,2026-12-05,Monaco,Angers,gv_menos:2.5,Goles por equipo,0.94204,0.84698,1,1
-F1,2026-12-05,Monaco,Angers,gana_cero_1,Goles por equipo,0.37753,0.23294,0,1
-F1,2026-12-05,Monaco,Angers,gana_cero_2,Goles por equipo,0.05363,0.15302,0,1
-F1,2026-12-05,Monaco,Angers,par,Goles,0.5049,0.52144,0,1
-F1,2026-12-05,Monaco,Angers,impar,Goles,0.4951,0.47856,1,1
-F1,2026-12-05,Monaco,Angers,ms:2-0,Marcador exacto,0.11092,0.077,0,1
-F1,2026-12-05,Monaco,Angers,ms:2-1,Marcador exacto,0.09596,0.07992,1,1
-F1,2026-12-05,Monaco,Angers,ms:1-0,Marcador exacto,0.09146,0.09357,0,1
-F1,2026-12-05,Monaco,Angers,ms:3-0,Marcador exacto,0.08674,0.03801,0,1
-F1,2026-12-05,Monaco,Angers,ms:1-1,Marcador exacto,0.0836,0.10136,0,1
-F1,2026-12-05,Monaco,Angers,ms:3-1,Marcador exacto,0.07504,0.05653,0,1
-F1,2026-12-05,Monaco,Angers,ms:4-0,Marcador exacto,0.05087,0.01657,0,1
-F1,2026-12-05,Monaco,Angers,ms:4-1,Marcador exacto,0.04401,0.01852,0,1
-F1,2026-12-05,Monaco,Angers,1t_1,1er tiempo,0.51322,0.34016,0,1
-F1,2026-12-05,Monaco,Angers,1t_X,1er tiempo,0.36133,0.39279,1,1
-F1,2026-12-05,Monaco,Angers,1t_2,1er tiempo,0.12546,0.26706,0,1
-F1,2026-12-05,Monaco,Angers,2t_mas:0.5,2º tiempo,0.81911,0.80019,1,1
-F1,2026-12-05,Monaco,Angers,2t_menos:0.5,2º tiempo,0.18089,0.19981,0,1
-F1,2026-12-05,Monaco,Angers,2t_mas:1.5,2º tiempo,0.50789,0.47271,0,1
-F1,2026-12-05,Monaco,Angers,2t_menos:1.5,2º tiempo,0.49211,0.52729,1,1
-F1,2026-12-05,Monaco,Angers,htft:1/1,Descanso/final,0.46428,0.27778,0,1
-F1,2026-12-05,Monaco,Angers,htft:X/1,Descanso/final,0.20773,0.13938,1,1
-F1,2026-12-05,Monaco,Angers,htft:X/X,Descanso/final,0.10183,0.13743,0,1
-F1,2026-12-05,Monaco,Angers,htft:2/2,Descanso/final,0.05928,0.18616,0,1
-F1,2026-12-05,Monaco,Angers,htft:X/2,Descanso/final,0.05177,0.11598,0,1
-F1,2026-12-05,Monaco,Angers,htft:1/X,Descanso/final,0.03853,0.04094,0,1
-F1,2026-12-05,Monaco,Angers,htft:2/X,Descanso/final,0.03395,0.05653,0,1
-F1,2026-12-05,Monaco,Angers,htft:2/1,Descanso/final,0.03223,0.02437,0,1
-F1,2026-12-05,Monaco,Angers,htft:1/2,Descanso/final,0.01041,0.02144,0,1
-F1,2026-12-05,Paris FC,Le Mans,goles_mas:1.5,Goles,0.80545,0.77193,0,1
-F1,2026-12-05,Paris FC,Le Mans,goles_menos:1.5,Goles,0.19455,0.22807,1,1
-F1,2026-12-05,Paris FC,Le Mans,goles_mas:2.5,Goles,0.57776,0.53996,0,1
-F1,2026-12-05,Paris FC,Le Mans,goles_menos:2.5,Goles,0.42224,0.46004,1,1
-F1,2026-12-05,Paris FC,Le Mans,goles_mas:3.5,Goles,0.35371,0.32651,0,1
-F1,2026-12-05,Paris FC,Le Mans,goles_menos:3.5,Goles,0.64629,0.67349,1,1
-F1,2026-12-05,Paris FC,Le Mans,btts_si,Ambos marcan,0.57518,0.54483,0,1
-F1,2026-12-05,Paris FC,Le Mans,btts_no,Ambos marcan,0.42482,0.45517,1,1
-F1,2026-12-05,Paris FC,Le Mans,1t_mas:0.5,1er tiempo,0.7106,0.7154,0,1
-F1,2026-12-05,Paris FC,Le Mans,1t_menos:0.5,1er tiempo,0.2894,0.2846,1,1
-F1,2026-12-05,Paris FC,Le Mans,1t_mas:1.5,1er tiempo,0.34829,0.35185,0,1
-F1,2026-12-05,Paris FC,Le Mans,1t_menos:1.5,1er tiempo,0.65171,0.64815,1,1
-F1,2026-12-05,Paris FC,Le Mans,tap_mas:8.5,Tiros a puerta,0.53652,0.54971,1,1
-F1,2026-12-05,Paris FC,Le Mans,tap_menos:8.5,Tiros a puerta,0.46348,0.45029,0,1
-F1,2026-12-05,Paris FC,Le Mans,tap_mas:9.5,Tiros a puerta,0.41691,0.43372,0,1
-F1,2026-12-05,Paris FC,Le Mans,tap_menos:9.5,Tiros a puerta,0.58309,0.56628,1,1
-F1,2026-12-05,Paris FC,Le Mans,tap_mas:10.5,Tiros a puerta,0.30306,0.31774,0,1
-F1,2026-12-05,Paris FC,Le Mans,tap_menos:10.5,Tiros a puerta,0.69694,0.68226,1,1
-F1,2026-12-05,Paris FC,Le Mans,cor_mas:8.5,Córners,0.54627,0.5731,0,1
-F1,2026-12-05,Paris FC,Le Mans,cor_menos:8.5,Córners,0.45373,0.4269,1,1
-F1,2026-12-05,Paris FC,Le Mans,cor_mas:9.5,Córners,0.43199,0.45614,0,1
-F1,2026-12-05,Paris FC,Le Mans,cor_menos:9.5,Córners,0.56801,0.54386,1,1
-F1,2026-12-05,Paris FC,Le Mans,cor_mas:10.5,Córners,0.32607,0.34503,0,1
-F1,2026-12-05,Paris FC,Le Mans,cor_menos:10.5,Córners,0.67393,0.65497,1,1
-F1,2026-12-05,Paris FC,Le Mans,ama_mas:3.5,Amarillas,0.56727,0.54678,1,1
-F1,2026-12-05,Paris FC,Le Mans,ama_menos:3.5,Amarillas,0.43273,0.45322,0,1
-F1,2026-12-05,Paris FC,Le Mans,ama_mas:4.5,Amarillas,0.35488,0.32261,1,1
-F1,2026-12-05,Paris FC,Le Mans,ama_menos:4.5,Amarillas,0.64512,0.67739,0,1
-F1,2026-12-05,Paris FC,Le Mans,ama_mas:5.5,Amarillas,0.19293,0.16082,1,1
-F1,2026-12-05,Paris FC,Le Mans,ama_menos:5.5,Amarillas,0.80707,0.83918,0,1
-F1,2026-12-05,Paris FC,Le Mans,hc_l:-1.5,Hándicap,0.32318,0.23977,0,1
-F1,2026-12-05,Paris FC,Le Mans,hc_v:+1.5,Hándicap,0.67682,0.76023,1,1
-F1,2026-12-05,Paris FC,Le Mans,hc_l:+1.5,Hándicap,0.91724,0.84113,1,1
-F1,2026-12-05,Paris FC,Le Mans,hc_v:-1.5,Hándicap,0.08276,0.15887,0,1
-F1,2026-12-05,Paris FC,Le Mans,hc_l:-2.5,Hándicap,0.15208,0.09649,0,1
-F1,2026-12-05,Paris FC,Le Mans,hc_v:+2.5,Hándicap,0.84792,0.90351,1,1
-F1,2026-12-05,Paris FC,Le Mans,hc_l:+2.5,Hándicap,0.97535,0.9386,1,1
-F1,2026-12-05,Paris FC,Le Mans,hc_v:-2.5,Hándicap,0.02465,0.0614,0,1
-F1,2026-12-05,Paris FC,Le Mans,gl_mas:0.5,Goles por equipo,0.85098,0.77778,0,1
-F1,2026-12-05,Paris FC,Le Mans,gl_menos:0.5,Goles por equipo,0.14902,0.22222,1,1
-F1,2026-12-05,Paris FC,Le Mans,gl_mas:1.5,Goles por equipo,0.56665,0.45517,0,1
-F1,2026-12-05,Paris FC,Le Mans,gl_menos:1.5,Goles por equipo,0.43335,0.54483,1,1
-F1,2026-12-05,Paris FC,Le Mans,gl_mas:2.5,Goles por equipo,0.29558,0.21248,0,1
-F1,2026-12-05,Paris FC,Le Mans,gl_menos:2.5,Goles por equipo,0.70442,0.78752,1,1
-F1,2026-12-05,Paris FC,Le Mans,gv_mas:0.5,Goles por equipo,0.67032,0.69786,0,1
-F1,2026-12-05,Paris FC,Le Mans,gv_menos:0.5,Goles por equipo,0.32968,0.30214,1,1
-F1,2026-12-05,Paris FC,Le Mans,gv_mas:1.5,Goles por equipo,0.30431,0.36647,0,1
-F1,2026-12-05,Paris FC,Le Mans,gv_menos:1.5,Goles por equipo,0.69569,0.63353,1,1
-F1,2026-12-05,Paris FC,Le Mans,gv_mas:2.5,Goles por equipo,0.10162,0.15302,0,1
-F1,2026-12-05,Paris FC,Le Mans,gv_menos:2.5,Goles por equipo,0.89838,0.84698,1,1
-F1,2026-12-05,Paris FC,Le Mans,gana_cero_1,Goles por equipo,0.27659,0.23294,0,1
-F1,2026-12-05,Paris FC,Le Mans,gana_cero_2,Goles por equipo,0.09593,0.15302,0,1
-F1,2026-12-05,Paris FC,Le Mans,par,Goles,0.50844,0.52144,1,1
-F1,2026-12-05,Paris FC,Le Mans,impar,Goles,0.49156,0.47856,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:1-1,Marcador exacto,0.10763,0.10136,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:2-1,Marcador exacto,0.09988,0.07992,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:1-0,Marcador exacto,0.09066,0.09357,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:2-0,Marcador exacto,0.08924,0.077,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:3-1,Marcador exacto,0.06276,0.05653,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:1-2,Marcador exacto,0.05713,0.07212,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:3-0,Marcador exacto,0.05608,0.03801,0,1
-F1,2026-12-05,Paris FC,Le Mans,ms:2-2,Marcador exacto,0.05469,0.05068,0,1
-F1,2026-12-05,Paris FC,Le Mans,1t_1,1er tiempo,0.43672,0.34016,0,1
-F1,2026-12-05,Paris FC,Le Mans,1t_X,1er tiempo,0.39988,0.39279,1,1
-F1,2026-12-05,Paris FC,Le Mans,1t_2,1er tiempo,0.16339,0.26706,0,1
-F1,2026-12-05,Paris FC,Le Mans,2t_mas:0.5,2º tiempo,0.81325,0.80019,0,1
-F1,2026-12-05,Paris FC,Le Mans,2t_menos:0.5,2º tiempo,0.18675,0.19981,1,1
-F1,2026-12-05,Paris FC,Le Mans,2t_mas:1.5,2º tiempo,0.49716,0.47271,0,1
-F1,2026-12-05,Paris FC,Le Mans,2t_menos:1.5,2º tiempo,0.50284,0.52729,1,1
-F1,2026-12-05,Paris FC,Le Mans,htft:1/1,Descanso/final,0.35673,0.27778,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:X/1,Descanso/final,0.17104,0.13938,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:X/X,Descanso/final,0.1294,0.13743,1,1
-F1,2026-12-05,Paris FC,Le Mans,htft:2/2,Descanso/final,0.10118,0.18616,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:X/2,Descanso/final,0.09945,0.11598,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:1/X,Descanso/final,0.05721,0.04094,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:2/X,Descanso/final,0.03751,0.05653,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:2/1,Descanso/final,0.0247,0.02437,0,1
-F1,2026-12-05,Paris FC,Le Mans,htft:1/2,Descanso/final,0.02278,0.02144,0,1
-F1,2026-12-05,Strasbourg,Lorient,goles_mas:1.5,Goles,0.73345,0.77193,1,1
-F1,2026-12-05,Strasbourg,Lorient,goles_menos:1.5,Goles,0.26655,0.22807,0,1
-F1,2026-12-05,Strasbourg,Lorient,goles_mas:2.5,Goles,0.4767,0.53996,0,1
-F1,2026-12-05,Strasbourg,Lorient,goles_menos:2.5,Goles,0.5233,0.46004,1,1
-F1,2026-12-05,Strasbourg,Lorient,goles_mas:3.5,Goles,0.2598,0.32651,0,1
-F1,2026-12-05,Strasbourg,Lorient,goles_menos:3.5,Goles,0.7402,0.67349,1,1
-F1,2026-12-05,Strasbourg,Lorient,btts_si,Ambos marcan,0.51157,0.54483,0,1
-F1,2026-12-05,Strasbourg,Lorient,btts_no,Ambos marcan,0.48843,0.45517,1,1
-F1,2026-12-05,Strasbourg,Lorient,1t_mas:0.5,1er tiempo,0.66287,0.7154,0,1
-F1,2026-12-05,Strasbourg,Lorient,1t_menos:0.5,1er tiempo,0.33713,0.2846,1,1
-F1,2026-12-05,Strasbourg,Lorient,1t_mas:1.5,1er tiempo,0.29879,0.35185,0,1
-F1,2026-12-05,Strasbourg,Lorient,1t_menos:1.5,1er tiempo,0.70121,0.64815,1,1
-F1,2026-12-05,Strasbourg,Lorient,tap_mas:8.5,Tiros a puerta,0.53305,0.54971,1,1
-F1,2026-12-05,Strasbourg,Lorient,tap_menos:8.5,Tiros a puerta,0.46695,0.45029,0,1
-F1,2026-12-05,Strasbourg,Lorient,tap_mas:9.5,Tiros a puerta,0.41353,0.43372,1,1
-F1,2026-12-05,Strasbourg,Lorient,tap_menos:9.5,Tiros a puerta,0.58647,0.56628,0,1
-F1,2026-12-05,Strasbourg,Lorient,tap_mas:10.5,Tiros a puerta,0.30006,0.31774,0,1
-F1,2026-12-05,Strasbourg,Lorient,tap_menos:10.5,Tiros a puerta,0.69994,0.68226,1,1
-F1,2026-12-05,Strasbourg,Lorient,cor_mas:8.5,Córners,0.54464,0.5731,1,1
-F1,2026-12-05,Strasbourg,Lorient,cor_menos:8.5,Córners,0.45536,0.4269,0,1
-F1,2026-12-05,Strasbourg,Lorient,cor_mas:9.5,Córners,0.43041,0.45614,1,1
-F1,2026-12-05,Strasbourg,Lorient,cor_menos:9.5,Córners,0.56959,0.54386,0,1
-F1,2026-12-05,Strasbourg,Lorient,cor_mas:10.5,Córners,0.32464,0.34503,1,1
-F1,2026-12-05,Strasbourg,Lorient,cor_menos:10.5,Córners,0.67536,0.65497,0,1
-F1,2026-12-05,Strasbourg,Lorient,ama_mas:3.5,Amarillas,0.51975,0.54678,0,1
-F1,2026-12-05,Strasbourg,Lorient,ama_menos:3.5,Amarillas,0.48025,0.45322,1,1
-F1,2026-12-05,Strasbourg,Lorient,ama_mas:4.5,Amarillas,0.30899,0.32261,0,1
-F1,2026-12-05,Strasbourg,Lorient,ama_menos:4.5,Amarillas,0.69101,0.67739,1,1
-F1,2026-12-05,Strasbourg,Lorient,ama_mas:5.5,Amarillas,0.15741,0.16082,0,1
-F1,2026-12-05,Strasbourg,Lorient,ama_menos:5.5,Amarillas,0.84259,0.83918,1,1
-F1,2026-12-05,Strasbourg,Lorient,hc_l:-1.5,Hándicap,0.25155,0.23977,0,1
-F1,2026-12-05,Strasbourg,Lorient,hc_v:+1.5,Hándicap,0.74845,0.76023,1,1
-F1,2026-12-05,Strasbourg,Lorient,hc_l:+1.5,Hándicap,0.9005,0.84113,0,1
-F1,2026-12-05,Strasbourg,Lorient,hc_v:-1.5,Hándicap,0.0995,0.15887,1,1
-F1,2026-12-05,Strasbourg,Lorient,hc_l:-2.5,Hándicap,0.10255,0.09649,0,1
-F1,2026-12-05,Strasbourg,Lorient,hc_v:+2.5,Hándicap,0.89745,0.90351,1,1
-F1,2026-12-05,Strasbourg,Lorient,hc_l:+2.5,Hándicap,0.97173,0.9386,1,1
-F1,2026-12-05,Strasbourg,Lorient,hc_v:-2.5,Hándicap,0.02827,0.0614,0,1
-F1,2026-12-05,Strasbourg,Lorient,dnb_1,Empate no válido,0.64648,0.57707,0,1
-F1,2026-12-05,Strasbourg,Lorient,dnb_2,Empate no válido,0.35352,0.42293,1,1
-F1,2026-12-05,Strasbourg,Lorient,gl_mas:0.5,Goles por equipo,0.78261,0.77778,0,1
-F1,2026-12-05,Strasbourg,Lorient,gl_menos:0.5,Goles por equipo,0.21739,0.22222,1,1
-F1,2026-12-05,Strasbourg,Lorient,gl_mas:1.5,Goles por equipo,0.45459,0.45517,0,1
-F1,2026-12-05,Strasbourg,Lorient,gl_menos:1.5,Goles por equipo,0.54541,0.54483,1,1
-F1,2026-12-05,Strasbourg,Lorient,gl_mas:2.5,Goles por equipo,0.20192,0.21248,0,1
-F1,2026-12-05,Strasbourg,Lorient,gl_menos:2.5,Goles por equipo,0.79808,0.78752,1,1
-F1,2026-12-05,Strasbourg,Lorient,gv_mas:0.5,Goles por equipo,0.6498,0.69786,1,1
-F1,2026-12-05,Strasbourg,Lorient,gv_menos:0.5,Goles por equipo,0.3502,0.30214,0,1
-F1,2026-12-05,Strasbourg,Lorient,gv_mas:1.5,Goles por equipo,0.2848,0.36647,1,1
-F1,2026-12-05,Strasbourg,Lorient,gv_menos:1.5,Goles por equipo,0.7152,0.63353,0,1
-F1,2026-12-05,Strasbourg,Lorient,gv_mas:2.5,Goles por equipo,0.09076,0.15302,0,1
-F1,2026-12-05,Strasbourg,Lorient,gv_menos:2.5,Goles por equipo,0.90924,0.84698,1,1
-F1,2026-12-05,Strasbourg,Lorient,gana_cero_1,Goles por equipo,0.2742,0.23294,0,1
-F1,2026-12-05,Strasbourg,Lorient,gana_cero_2,Goles por equipo,0.14139,0.15302,1,1
-F1,2026-12-05,Strasbourg,Lorient,par,Goles,0.50176,0.52144,1,1
-F1,2026-12-05,Strasbourg,Lorient,impar,Goles,0.49824,0.47856,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:1-1,Marcador exacto,0.11888,0.10136,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:1-0,Marcador exacto,0.11198,0.09357,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:2-1,Marcador exacto,0.09315,0.07992,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:2-0,Marcador exacto,0.09022,0.077,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:0-1,Marcador exacto,0.07863,0.0653,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:0-0,Marcador exacto,0.076,0.0692,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:1-2,Marcador exacto,0.06677,0.07212,0,1
-F1,2026-12-05,Strasbourg,Lorient,ms:3-1,Marcador exacto,0.04807,0.05653,0,1
-F1,2026-12-05,Strasbourg,Lorient,1t_1,1er tiempo,0.29197,0.34016,0,1
-F1,2026-12-05,Strasbourg,Lorient,1t_X,1er tiempo,0.49831,0.39279,1,1
-F1,2026-12-05,Strasbourg,Lorient,1t_2,1er tiempo,0.20973,0.26706,0,1
-F1,2026-12-05,Strasbourg,Lorient,2t_mas:0.5,2º tiempo,0.80729,0.80019,1,1
-F1,2026-12-05,Strasbourg,Lorient,2t_menos:0.5,2º tiempo,0.19271,0.19981,0,1
-F1,2026-12-05,Strasbourg,Lorient,2t_mas:1.5,2º tiempo,0.48675,0.47271,1,1
-F1,2026-12-05,Strasbourg,Lorient,2t_menos:1.5,2º tiempo,0.51325,0.52729,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:1/1,Descanso/final,0.23754,0.27778,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:X/1,Descanso/final,0.22188,0.13938,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:X/X,Descanso/final,0.16445,0.13743,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:2/2,Descanso/final,0.12653,0.18616,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:X/2,Descanso/final,0.11198,0.11598,1,1
-F1,2026-12-05,Strasbourg,Lorient,htft:2/X,Descanso/final,0.0501,0.05653,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:1/X,Descanso/final,0.04009,0.04094,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:2/1,Descanso/final,0.03309,0.02437,0,1
-F1,2026-12-05,Strasbourg,Lorient,htft:1/2,Descanso/final,0.01433,0.02144,0,1
-F1,2026-12-06,Rennes,Brest,goles_mas:1.5,Goles,0.82193,0.77193,1,1
-F1,2026-12-06,Rennes,Brest,goles_menos:1.5,Goles,0.17807,0.22807,0,1
-F1,2026-12-06,Rennes,Brest,goles_mas:2.5,Goles,0.60295,0.53996,1,1
-F1,2026-12-06,Rennes,Brest,goles_menos:2.5,Goles,0.39705,0.46004,0,1
-F1,2026-12-06,Rennes,Brest,goles_mas:3.5,Goles,0.37942,0.32651,1,1
-F1,2026-12-06,Rennes,Brest,goles_menos:3.5,Goles,0.62058,0.67349,0,1
-F1,2026-12-06,Rennes,Brest,btts_si,Ambos marcan,0.61537,0.54483,1,1
-F1,2026-12-06,Rennes,Brest,btts_no,Ambos marcan,0.38463,0.45517,0,1
-F1,2026-12-06,Rennes,Brest,1t_mas:0.5,1er tiempo,0.75394,0.7154,1,1
-F1,2026-12-06,Rennes,Brest,1t_menos:0.5,1er tiempo,0.24606,0.2846,0,1
-F1,2026-12-06,Rennes,Brest,1t_mas:1.5,1er tiempo,0.41006,0.35185,1,1
-F1,2026-12-06,Rennes,Brest,1t_menos:1.5,1er tiempo,0.58994,0.64815,0,1
-F1,2026-12-06,Rennes,Brest,tap_mas:8.5,Tiros a puerta,0.55621,0.54971,1,1
-F1,2026-12-06,Rennes,Brest,tap_menos:8.5,Tiros a puerta,0.44379,0.45029,0,1
-F1,2026-12-06,Rennes,Brest,tap_mas:9.5,Tiros a puerta,0.43656,0.43372,1,1
-F1,2026-12-06,Rennes,Brest,tap_menos:9.5,Tiros a puerta,0.56344,0.56628,0,1
-F1,2026-12-06,Rennes,Brest,tap_mas:10.5,Tiros a puerta,0.32089,0.31774,1,1
-F1,2026-12-06,Rennes,Brest,tap_menos:10.5,Tiros a puerta,0.67911,0.68226,0,1
-F1,2026-12-06,Rennes,Brest,cor_mas:8.5,Córners,0.59578,0.5731,0,1
-F1,2026-12-06,Rennes,Brest,cor_menos:8.5,Córners,0.40422,0.4269,1,1
-F1,2026-12-06,Rennes,Brest,cor_mas:9.5,Córners,0.48234,0.45614,0,1
-F1,2026-12-06,Rennes,Brest,cor_menos:9.5,Córners,0.51766,0.54386,1,1
-F1,2026-12-06,Rennes,Brest,cor_mas:10.5,Córners,0.37365,0.34503,0,1
-F1,2026-12-06,Rennes,Brest,cor_menos:10.5,Córners,0.62635,0.65497,1,1
-F1,2026-12-06,Rennes,Brest,ama_mas:3.5,Amarillas,0.54025,0.54678,0,1
-F1,2026-12-06,Rennes,Brest,ama_menos:3.5,Amarillas,0.45975,0.45322,1,1
-F1,2026-12-06,Rennes,Brest,ama_mas:4.5,Amarillas,0.32793,0.32261,0,1
-F1,2026-12-06,Rennes,Brest,ama_menos:4.5,Amarillas,0.67207,0.67739,1,1
-F1,2026-12-06,Rennes,Brest,ama_mas:5.5,Amarillas,0.17141,0.16082,0,1
-F1,2026-12-06,Rennes,Brest,ama_menos:5.5,Amarillas,0.82859,0.83918,1,1
-F1,2026-12-06,Rennes,Brest,hc_l:-1.5,Hándicap,0.26159,0.23977,0,1
-F1,2026-12-06,Rennes,Brest,hc_v:+1.5,Hándicap,0.73841,0.76023,1,1
-F1,2026-12-06,Rennes,Brest,hc_l:+1.5,Hándicap,0.87502,0.84113,1,1
-F1,2026-12-06,Rennes,Brest,hc_v:-1.5,Hándicap,0.12498,0.15887,0,1
-F1,2026-12-06,Rennes,Brest,hc_l:-2.5,Hándicap,0.11718,0.09649,0,1
-F1,2026-12-06,Rennes,Brest,hc_v:+2.5,Hándicap,0.88282,0.90351,1,1
-F1,2026-12-06,Rennes,Brest,hc_l:+2.5,Hándicap,0.95738,0.9386,1,1
-F1,2026-12-06,Rennes,Brest,hc_v:-2.5,Hándicap,0.04262,0.0614,0,1
-F1,2026-12-06,Rennes,Brest,dnb_1,Empate no válido,0.62115,0.57707,1,1
-F1,2026-12-06,Rennes,Brest,dnb_2,Empate no válido,0.37885,0.42293,0,1
-F1,2026-12-06,Rennes,Brest,gl_mas:0.5,Goles por equipo,0.83007,0.77778,1,1
-F1,2026-12-06,Rennes,Brest,gl_menos:0.5,Goles por equipo,0.16993,0.22222,0,1
-F1,2026-12-06,Rennes,Brest,gl_mas:1.5,Goles por equipo,0.52948,0.45517,1,1
-F1,2026-12-06,Rennes,Brest,gl_menos:1.5,Goles por equipo,0.47052,0.54483,0,1
-F1,2026-12-06,Rennes,Brest,gl_mas:2.5,Goles por equipo,0.26394,0.21248,1,1
-F1,2026-12-06,Rennes,Brest,gl_menos:2.5,Goles por equipo,0.73606,0.78752,0,1
-F1,2026-12-06,Rennes,Brest,gv_mas:0.5,Goles por equipo,0.73754,0.69786,1,1
-F1,2026-12-06,Rennes,Brest,gv_menos:0.5,Goles por equipo,0.26246,0.30214,0,1
-F1,2026-12-06,Rennes,Brest,gv_mas:1.5,Goles por equipo,0.38669,0.36647,1,1
-F1,2026-12-06,Rennes,Brest,gv_menos:1.5,Goles por equipo,0.61331,0.63353,0,1
-F1,2026-12-06,Rennes,Brest,gv_mas:2.5,Goles por equipo,0.15125,0.15302,1,1
-F1,2026-12-06,Rennes,Brest,gv_menos:2.5,Goles por equipo,0.84875,0.84698,0,1
-F1,2026-12-06,Rennes,Brest,gana_cero_1,Goles por equipo,0.2139,0.23294,0,1
-F1,2026-12-06,Rennes,Brest,gana_cero_2,Goles por equipo,0.12137,0.15302,0,1
-F1,2026-12-06,Rennes,Brest,par,Goles,0.50951,0.52144,0,1
-F1,2026-12-06,Rennes,Brest,impar,Goles,0.49049,0.47856,1,1
-F1,2026-12-06,Rennes,Brest,ms:1-1,Marcador exacto,0.10974,0.10136,0,1
-F1,2026-12-06,Rennes,Brest,ms:2-1,Marcador exacto,0.09206,0.07992,0,1
-F1,2026-12-06,Rennes,Brest,ms:1-0,Marcador exacto,0.07369,0.09357,0,1
-F1,2026-12-06,Rennes,Brest,ms:1-2,Marcador exacto,0.07177,0.07212,0,1
-F1,2026-12-06,Rennes,Brest,ms:2-0,Marcador exacto,0.06986,0.077,0,1
-F1,2026-12-06,Rennes,Brest,ms:2-2,Marcador exacto,0.06274,0.05068,0,1
-F1,2026-12-06,Rennes,Brest,ms:0-1,Marcador exacto,0.05633,0.0653,0,1
-F1,2026-12-06,Rennes,Brest,ms:3-1,Marcador exacto,0.05528,0.05653,0,1
-F1,2026-12-06,Rennes,Brest,1t_1,1er tiempo,0.36805,0.34016,1,1
-F1,2026-12-06,Rennes,Brest,1t_X,1er tiempo,0.34294,0.39279,0,1
-F1,2026-12-06,Rennes,Brest,1t_2,1er tiempo,0.28901,0.26706,0,1
-F1,2026-12-06,Rennes,Brest,2t_mas:0.5,2º tiempo,0.78621,0.80019,1,1
-F1,2026-12-06,Rennes,Brest,2t_menos:0.5,2º tiempo,0.21379,0.19981,0,1
-F1,2026-12-06,Rennes,Brest,2t_mas:1.5,2º tiempo,0.45363,0.47271,1,1
-F1,2026-12-06,Rennes,Brest,2t_menos:1.5,2º tiempo,0.54637,0.52729,0,1
-F1,2026-12-06,Rennes,Brest,htft:1/1,Descanso/final,0.31187,0.27778,1,1
-F1,2026-12-06,Rennes,Brest,htft:2/2,Descanso/final,0.19436,0.18616,0,1
-F1,2026-12-06,Rennes,Brest,htft:X/1,Descanso/final,0.14335,0.13938,0,1
-F1,2026-12-06,Rennes,Brest,htft:X/X,Descanso/final,0.12564,0.13743,0,1
-F1,2026-12-06,Rennes,Brest,htft:X/2,Descanso/final,0.07395,0.11598,0,1
-F1,2026-12-06,Rennes,Brest,htft:2/X,Descanso/final,0.06155,0.05653,0,1
-F1,2026-12-06,Rennes,Brest,htft:1/X,Descanso/final,0.04328,0.04094,0,1
-F1,2026-12-06,Rennes,Brest,htft:2/1,Descanso/final,0.0331,0.02437,0,1
-F1,2026-12-06,Rennes,Brest,htft:1/2,Descanso/final,0.01289,0.02144,0,1
-F1,2026-12-06,Troyes,Lyon,goles_mas:1.5,Goles,0.75345,0.77193,1,1
-F1,2026-12-06,Troyes,Lyon,goles_menos:1.5,Goles,0.24655,0.22807,0,1
-F1,2026-12-06,Troyes,Lyon,goles_mas:2.5,Goles,0.503,0.53996,1,1
-F1,2026-12-06,Troyes,Lyon,goles_menos:2.5,Goles,0.497,0.46004,0,1
-F1,2026-12-06,Troyes,Lyon,goles_mas:3.5,Goles,0.28288,0.32651,0,1
-F1,2026-12-06,Troyes,Lyon,goles_menos:3.5,Goles,0.71712,0.67349,1,1
-F1,2026-12-06,Troyes,Lyon,btts_si,Ambos marcan,0.54552,0.54483,1,1
-F1,2026-12-06,Troyes,Lyon,btts_no,Ambos marcan,0.45448,0.45517,0,1
-F1,2026-12-06,Troyes,Lyon,1t_mas:0.5,1er tiempo,0.72825,0.7154,1,1
-F1,2026-12-06,Troyes,Lyon,1t_menos:0.5,1er tiempo,0.27175,0.2846,0,1
-F1,2026-12-06,Troyes,Lyon,1t_mas:1.5,1er tiempo,0.37111,0.35185,0,1
-F1,2026-12-06,Troyes,Lyon,1t_menos:1.5,1er tiempo,0.62889,0.64815,1,1
-F1,2026-12-06,Troyes,Lyon,tap_mas:8.5,Tiros a puerta,0.52333,0.54971,1,1
-F1,2026-12-06,Troyes,Lyon,tap_menos:8.5,Tiros a puerta,0.47667,0.45029,0,1
-F1,2026-12-06,Troyes,Lyon,tap_mas:9.5,Tiros a puerta,0.40418,0.43372,0,1
-F1,2026-12-06,Troyes,Lyon,tap_menos:9.5,Tiros a puerta,0.59582,0.56628,1,1
-F1,2026-12-06,Troyes,Lyon,tap_mas:10.5,Tiros a puerta,0.29188,0.31774,0,1
-F1,2026-12-06,Troyes,Lyon,tap_menos:10.5,Tiros a puerta,0.70812,0.68226,1,1
-F1,2026-12-06,Troyes,Lyon,cor_mas:8.5,Córners,0.58318,0.5731,0,1
-F1,2026-12-06,Troyes,Lyon,cor_menos:8.5,Córners,0.41682,0.4269,1,1
-F1,2026-12-06,Troyes,Lyon,cor_mas:9.5,Córners,0.4691,0.45614,0,1
-F1,2026-12-06,Troyes,Lyon,cor_menos:9.5,Córners,0.5309,0.54386,1,1
-F1,2026-12-06,Troyes,Lyon,cor_mas:10.5,Córners,0.36074,0.34503,0,1
-F1,2026-12-06,Troyes,Lyon,cor_menos:10.5,Córners,0.63926,0.65497,1,1
-F1,2026-12-06,Troyes,Lyon,ama_mas:3.5,Amarillas,0.53317,0.54678,0,1
-F1,2026-12-06,Troyes,Lyon,ama_menos:3.5,Amarillas,0.46683,0.45322,1,1
-F1,2026-12-06,Troyes,Lyon,ama_mas:4.5,Amarillas,0.32124,0.32261,0,1
-F1,2026-12-06,Troyes,Lyon,ama_menos:4.5,Amarillas,0.67876,0.67739,1,1
-F1,2026-12-06,Troyes,Lyon,ama_mas:5.5,Amarillas,0.16636,0.16082,0,1
-F1,2026-12-06,Troyes,Lyon,ama_menos:5.5,Amarillas,0.83364,0.83918,1,1
-F1,2026-12-06,Troyes,Lyon,hc_l:-1.5,Hándicap,0.11795,0.23977,0,1
-F1,2026-12-06,Troyes,Lyon,hc_v:+1.5,Hándicap,0.88205,0.76023,1,1
-F1,2026-12-06,Troyes,Lyon,hc_l:+1.5,Hándicap,0.76994,0.84113,1,1
-F1,2026-12-06,Troyes,Lyon,hc_v:-1.5,Hándicap,0.23006,0.15887,0,1
-F1,2026-12-06,Troyes,Lyon,hc_l:-2.5,Hándicap,0.03812,0.09649,0,1
-F1,2026-12-06,Troyes,Lyon,hc_v:+2.5,Hándicap,0.96188,0.90351,1,1
-F1,2026-12-06,Troyes,Lyon,hc_l:+2.5,Hándicap,0.9104,0.9386,1,1
-F1,2026-12-06,Troyes,Lyon,hc_v:-2.5,Hándicap,0.0896,0.0614,0,1
-F1,2026-12-06,Troyes,Lyon,dnb_1,Empate no válido,0.37737,0.57707,0,1
-F1,2026-12-06,Troyes,Lyon,dnb_2,Empate no válido,0.62263,0.42293,1,1
-F1,2026-12-06,Troyes,Lyon,gl_mas:0.5,Goles por equipo,0.68563,0.77778,1,1
-F1,2026-12-06,Troyes,Lyon,gl_menos:0.5,Goles por equipo,0.31437,0.22222,0,1
-F1,2026-12-06,Troyes,Lyon,gl_mas:1.5,Goles por equipo,0.32313,0.45517,0,1
-F1,2026-12-06,Troyes,Lyon,gl_menos:1.5,Goles por equipo,0.67687,0.54483,1,1
-F1,2026-12-06,Troyes,Lyon,gl_mas:2.5,Goles por equipo,0.11371,0.21248,0,1
-F1,2026-12-06,Troyes,Lyon,gl_menos:2.5,Goles por equipo,0.88629,0.78752,1,1
-F1,2026-12-06,Troyes,Lyon,gv_mas:0.5,Goles por equipo,0.78697,0.69786,1,1
-F1,2026-12-06,Troyes,Lyon,gv_menos:0.5,Goles por equipo,0.21303,0.30214,0,1
-F1,2026-12-06,Troyes,Lyon,gv_mas:1.5,Goles por equipo,0.45636,0.36647,1,1
-F1,2026-12-06,Troyes,Lyon,gv_menos:1.5,Goles por equipo,0.54364,0.63353,0,1
-F1,2026-12-06,Troyes,Lyon,gv_mas:2.5,Goles por equipo,0.19884,0.15302,0,1
-F1,2026-12-06,Troyes,Lyon,gv_menos:2.5,Goles por equipo,0.80116,0.84698,1,1
-F1,2026-12-06,Troyes,Lyon,gana_cero_1,Goles por equipo,0.1431,0.23294,0,1
-F1,2026-12-06,Troyes,Lyon,gana_cero_2,Goles por equipo,0.24444,0.15302,0,1
-F1,2026-12-06,Troyes,Lyon,par,Goles,0.50569,0.52144,0,1
-F1,2026-12-06,Troyes,Lyon,impar,Goles,0.49431,0.47856,1,1
-F1,2026-12-06,Troyes,Lyon,ms:1-1,Marcador exacto,0.12129,0.10136,0,1
-F1,2026-12-06,Troyes,Lyon,ms:0-1,Marcador exacto,0.10357,0.0653,0,1
-F1,2026-12-06,Troyes,Lyon,ms:1-2,Marcador exacto,0.09681,0.07212,1,1
-F1,2026-12-06,Troyes,Lyon,ms:0-2,Marcador exacto,0.08052,0.05361,0,1
-F1,2026-12-06,Troyes,Lyon,ms:1-0,Marcador exacto,0.07183,0.09357,0,1
-F1,2026-12-06,Troyes,Lyon,ms:0-0,Marcador exacto,0.06993,0.0692,0,1
-F1,2026-12-06,Troyes,Lyon,ms:2-1,Marcador exacto,0.06791,0.07992,0,1
-F1,2026-12-06,Troyes,Lyon,ms:2-2,Marcador exacto,0.05212,0.05068,0,1
-F1,2026-12-06,Troyes,Lyon,1t_1,1er tiempo,0.29137,0.34016,0,1
-F1,2026-12-06,Troyes,Lyon,1t_X,1er tiempo,0.38679,0.39279,0,1
-F1,2026-12-06,Troyes,Lyon,1t_2,1er tiempo,0.32184,0.26706,1,1
-F1,2026-12-06,Troyes,Lyon,2t_mas:0.5,2º tiempo,0.77217,0.80019,1,1
-F1,2026-12-06,Troyes,Lyon,2t_menos:0.5,2º tiempo,0.22783,0.19981,0,1
-F1,2026-12-06,Troyes,Lyon,2t_mas:1.5,2º tiempo,0.43429,0.47271,1,1
-F1,2026-12-06,Troyes,Lyon,2t_menos:1.5,2º tiempo,0.56571,0.52729,0,1
-F1,2026-12-06,Troyes,Lyon,htft:2/2,Descanso/final,0.26517,0.18616,1,1
-F1,2026-12-06,Troyes,Lyon,htft:1/1,Descanso/final,0.20462,0.27778,0,1
-F1,2026-12-06,Troyes,Lyon,htft:X/X,Descanso/final,0.15248,0.13743,0,1
-F1,2026-12-06,Troyes,Lyon,htft:X/2,Descanso/final,0.14461,0.11598,0,1
-F1,2026-12-06,Troyes,Lyon,htft:X/1,Descanso/final,0.08971,0.13938,0,1
-F1,2026-12-06,Troyes,Lyon,htft:1/X,Descanso/final,0.05972,0.04094,0,1
-F1,2026-12-06,Troyes,Lyon,htft:2/X,Descanso/final,0.04377,0.05653,0,1
-F1,2026-12-06,Troyes,Lyon,htft:1/2,Descanso/final,0.02703,0.02144,0,1
-F1,2026-12-06,Troyes,Lyon,htft:2/1,Descanso/final,0.0129,0.02437,0,1
-F1,2026-12-06,Marseille,Nice,goles_mas:1.5,Goles,0.80824,0.77193,0,1
-F1,2026-12-06,Marseille,Nice,goles_menos:1.5,Goles,0.19176,0.22807,1,1
-F1,2026-12-06,Marseille,Nice,goles_mas:2.5,Goles,0.58191,0.53996,0,1
-F1,2026-12-06,Marseille,Nice,goles_menos:2.5,Goles,0.41809,0.46004,1,1
-F1,2026-12-06,Marseille,Nice,goles_mas:3.5,Goles,0.35789,0.32651,0,1
-F1,2026-12-06,Marseille,Nice,goles_menos:3.5,Goles,0.64211,0.67349,1,1
-F1,2026-12-06,Marseille,Nice,btts_si,Ambos marcan,0.58449,0.54483,0,1
-F1,2026-12-06,Marseille,Nice,btts_no,Ambos marcan,0.41551,0.45517,1,1
-F1,2026-12-06,Marseille,Nice,1t_mas:0.5,1er tiempo,0.73146,0.7154,0,1
-F1,2026-12-06,Marseille,Nice,1t_menos:0.5,1er tiempo,0.26854,0.2846,1,1
-F1,2026-12-06,Marseille,Nice,1t_mas:1.5,1er tiempo,0.37558,0.35185,0,1
-F1,2026-12-06,Marseille,Nice,1t_menos:1.5,1er tiempo,0.62442,0.64815,1,1
-F1,2026-12-06,Marseille,Nice,tap_mas:8.5,Tiros a puerta,0.58032,0.54971,1,1
-F1,2026-12-06,Marseille,Nice,tap_menos:8.5,Tiros a puerta,0.41968,0.45029,0,1
-F1,2026-12-06,Marseille,Nice,tap_mas:9.5,Tiros a puerta,0.4617,0.43372,0,1
-F1,2026-12-06,Marseille,Nice,tap_menos:9.5,Tiros a puerta,0.5383,0.56628,1,1
-F1,2026-12-06,Marseille,Nice,tap_mas:10.5,Tiros a puerta,0.34472,0.31774,0,1
-F1,2026-12-06,Marseille,Nice,tap_menos:10.5,Tiros a puerta,0.65528,0.68226,1,1
-F1,2026-12-06,Marseille,Nice,cor_mas:8.5,Córners,0.57632,0.5731,1,1
-F1,2026-12-06,Marseille,Nice,cor_menos:8.5,Córners,0.42368,0.4269,0,1
-F1,2026-12-06,Marseille,Nice,cor_mas:9.5,Córners,0.46202,0.45614,1,1
-F1,2026-12-06,Marseille,Nice,cor_menos:9.5,Córners,0.53798,0.54386,0,1
-F1,2026-12-06,Marseille,Nice,cor_mas:10.5,Córners,0.35395,0.34503,1,1
-F1,2026-12-06,Marseille,Nice,cor_menos:10.5,Córners,0.64605,0.65497,0,1
-F1,2026-12-06,Marseille,Nice,ama_mas:3.5,Amarillas,0.54097,0.54678,1,1
-F1,2026-12-06,Marseille,Nice,ama_menos:3.5,Amarillas,0.45903,0.45322,0,1
-F1,2026-12-06,Marseille,Nice,ama_mas:4.5,Amarillas,0.32861,0.32261,1,1
-F1,2026-12-06,Marseille,Nice,ama_menos:4.5,Amarillas,0.67139,0.67739,0,1
-F1,2026-12-06,Marseille,Nice,ama_mas:5.5,Amarillas,0.17193,0.16082,0,1
-F1,2026-12-06,Marseille,Nice,ama_menos:5.5,Amarillas,0.82807,0.83918,1,1
-F1,2026-12-06,Marseille,Nice,hc_l:-1.5,Hándicap,0.31316,0.23977,0,1
-F1,2026-12-06,Marseille,Nice,hc_v:+1.5,Hándicap,0.68684,0.76023,1,1
-F1,2026-12-06,Marseille,Nice,hc_l:+1.5,Hándicap,0.90728,0.84113,1,1
-F1,2026-12-06,Marseille,Nice,hc_v:-1.5,Hándicap,0.09272,0.15887,0,1
-F1,2026-12-06,Marseille,Nice,hc_l:-2.5,Hándicap,0.14537,0.09649,0,1
-F1,2026-12-06,Marseille,Nice,hc_v:+2.5,Hándicap,0.85463,0.90351,1,1
-F1,2026-12-06,Marseille,Nice,hc_l:+2.5,Hándicap,0.97146,0.9386,1,1
-F1,2026-12-06,Marseille,Nice,hc_v:-2.5,Hándicap,0.02854,0.0614,0,1
-F1,2026-12-06,Marseille,Nice,dnb_1,Empate no válido,0.70049,0.57707,1,1
-F1,2026-12-06,Marseille,Nice,dnb_2,Empate no válido,0.29951,0.42293,0,1
-F1,2026-12-06,Marseille,Nice,gl_mas:0.5,Goles por equipo,0.84712,0.77778,1,1
-F1,2026-12-06,Marseille,Nice,gl_menos:0.5,Goles por equipo,0.15288,0.22222,0,1
-F1,2026-12-06,Marseille,Nice,gl_mas:1.5,Goles por equipo,0.56146,0.45517,0,1
-F1,2026-12-06,Marseille,Nice,gl_menos:1.5,Goles por equipo,0.43854,0.54483,1,1
-F1,2026-12-06,Marseille,Nice,gl_mas:2.5,Goles por equipo,0.29092,0.21248,0,1
-F1,2026-12-06,Marseille,Nice,gl_menos:2.5,Goles por equipo,0.70908,0.78752,1,1
-F1,2026-12-06,Marseille,Nice,gv_mas:0.5,Goles por equipo,0.6842,0.69786,0,1
-F1,2026-12-06,Marseille,Nice,gv_menos:0.5,Goles por equipo,0.3158,0.30214,1,1
-F1,2026-12-06,Marseille,Nice,gv_mas:1.5,Goles por equipo,0.32192,0.36647,0,1
-F1,2026-12-06,Marseille,Nice,gv_menos:1.5,Goles por equipo,0.67808,0.63353,1,1
-F1,2026-12-06,Marseille,Nice,gv_mas:2.5,Goles por equipo,0.11214,0.15302,0,1
-F1,2026-12-06,Marseille,Nice,gv_menos:2.5,Goles por equipo,0.88786,0.84698,1,1
-F1,2026-12-06,Marseille,Nice,gana_cero_1,Goles por equipo,0.26611,0.23294,1,1
-F1,2026-12-06,Marseille,Nice,gana_cero_2,Goles por equipo,0.1032,0.15302,0,1
-F1,2026-12-06,Marseille,Nice,par,Goles,0.501,0.52144,0,1
-F1,2026-12-06,Marseille,Nice,impar,Goles,0.499,0.47856,1,1
-F1,2026-12-06,Marseille,Nice,ms:1-1,Marcador exacto,0.10309,0.10136,0,1
-F1,2026-12-06,Marseille,Nice,ms:2-1,Marcador exacto,0.10027,0.07992,0,1
-F1,2026-12-06,Marseille,Nice,ms:1-0,Marcador exacto,0.0886,0.09357,1,1
-F1,2026-12-06,Marseille,Nice,ms:2-0,Marcador exacto,0.08618,0.077,0,1
-F1,2026-12-06,Marseille,Nice,ms:3-1,Marcador exacto,0.06215,0.05653,0,1
-F1,2026-12-06,Marseille,Nice,ms:1-2,Marcador exacto,0.06129,0.07212,0,1
-F1,2026-12-06,Marseille,Nice,ms:2-2,Marcador exacto,0.05372,0.05068,0,1
-F1,2026-12-06,Marseille,Nice,ms:3-0,Marcador exacto,0.05342,0.03801,0,1
-F1,2026-12-06,Marseille,Nice,1t_1,1er tiempo,0.44183,0.34016,0,1
-F1,2026-12-06,Marseille,Nice,1t_X,1er tiempo,0.36787,0.39279,1,1
-F1,2026-12-06,Marseille,Nice,1t_2,1er tiempo,0.19031,0.26706,0,1
-F1,2026-12-06,Marseille,Nice,2t_mas:0.5,2º tiempo,0.80049,0.80019,1,1
-F1,2026-12-06,Marseille,Nice,2t_menos:0.5,2º tiempo,0.19951,0.19981,0,1
-F1,2026-12-06,Marseille,Nice,2t_mas:1.5,2º tiempo,0.47547,0.47271,0,1
-F1,2026-12-06,Marseille,Nice,2t_menos:1.5,2º tiempo,0.52453,0.52729,1,1
-F1,2026-12-06,Marseille,Nice,htft:1/1,Descanso/final,0.36371,0.27778,0,1
-F1,2026-12-06,Marseille,Nice,htft:X/1,Descanso/final,0.1487,0.13938,1,1
-F1,2026-12-06,Marseille,Nice,htft:X/X,Descanso/final,0.12743,0.13743,0,1
-F1,2026-12-06,Marseille,Nice,htft:2/2,Descanso/final,0.12437,0.18616,0,1
-F1,2026-12-06,Marseille,Nice,htft:X/2,Descanso/final,0.09173,0.11598,0,1
-F1,2026-12-06,Marseille,Nice,htft:1/X,Descanso/final,0.05721,0.04094,0,1
-F1,2026-12-06,Marseille,Nice,htft:2/X,Descanso/final,0.04193,0.05653,0,1
-F1,2026-12-06,Marseille,Nice,htft:2/1,Descanso/final,0.024,0.02437,0,1
-F1,2026-12-06,Marseille,Nice,htft:1/2,Descanso/final,0.02091,0.02144,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,goles_mas:1.5,Goles,0.88145,0.77193,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,goles_menos:1.5,Goles,0.11855,0.22807,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,goles_mas:2.5,Goles,0.70451,0.53996,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,goles_menos:2.5,Goles,0.29549,0.46004,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,goles_mas:3.5,Goles,0.49354,0.32651,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,goles_menos:3.5,Goles,0.50646,0.67349,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,btts_si,Ambos marcan,0.67808,0.54483,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,btts_no,Ambos marcan,0.32192,0.45517,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_mas:0.5,1er tiempo,0.73848,0.7154,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_menos:0.5,1er tiempo,0.26152,0.2846,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_mas:1.5,1er tiempo,0.38573,0.35185,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_menos:1.5,1er tiempo,0.61427,0.64815,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,tap_mas:8.5,Tiros a puerta,0.5602,0.54971,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,tap_menos:8.5,Tiros a puerta,0.4398,0.45029,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,tap_mas:9.5,Tiros a puerta,0.44063,0.43372,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,tap_menos:9.5,Tiros a puerta,0.55937,0.56628,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,tap_mas:10.5,Tiros a puerta,0.32467,0.31774,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,tap_menos:10.5,Tiros a puerta,0.67533,0.68226,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,cor_mas:8.5,Córners,0.55741,0.5731,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,cor_menos:8.5,Córners,0.44259,0.4269,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,cor_mas:9.5,Córners,0.44293,0.45614,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,cor_menos:9.5,Córners,0.55707,0.54386,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,cor_mas:10.5,Córners,0.33606,0.34503,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,cor_menos:10.5,Córners,0.66394,0.65497,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ama_mas:3.5,Amarillas,0.48733,0.54678,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ama_menos:3.5,Amarillas,0.51267,0.45322,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ama_mas:4.5,Amarillas,0.28154,0.32261,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ama_menos:4.5,Amarillas,0.71846,0.67739,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ama_mas:5.5,Amarillas,0.13879,0.16082,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ama_menos:5.5,Amarillas,0.86121,0.83918,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_l:-1.5,Hándicap,0.09777,0.23977,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_v:+1.5,Hándicap,0.90223,0.76023,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_l:+1.5,Hándicap,0.65737,0.84113,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_v:-1.5,Hándicap,0.34263,0.15887,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_l:-2.5,Hándicap,0.03426,0.09649,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_v:+2.5,Hándicap,0.96574,0.90351,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_l:+2.5,Hándicap,0.82232,0.9386,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,hc_v:-2.5,Hándicap,0.17768,0.0614,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,dnb_1,Empate no válido,0.28837,0.57707,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,dnb_2,Empate no válido,0.71163,0.42293,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gl_mas:0.5,Goles por equipo,0.75619,0.77778,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gl_menos:0.5,Goles por equipo,0.24381,0.22222,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gl_mas:1.5,Goles por equipo,0.40885,0.45517,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gl_menos:1.5,Goles por equipo,0.59115,0.54483,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gl_mas:2.5,Goles por equipo,0.16559,0.21248,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gl_menos:2.5,Goles por equipo,0.83441,0.78752,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gv_mas:0.5,Goles por equipo,0.89381,0.69786,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gv_menos:0.5,Goles por equipo,0.10619,0.30214,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gv_mas:1.5,Goles por equipo,0.65203,0.36647,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gv_menos:1.5,Goles por equipo,0.34797,0.63353,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gv_mas:2.5,Goles por equipo,0.38301,0.15302,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gv_menos:2.5,Goles por equipo,0.61699,0.84698,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gana_cero_1,Goles por equipo,0.07423,0.23294,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,gana_cero_2,Goles por equipo,0.21186,0.15302,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,par,Goles,0.51864,0.52144,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,impar,Goles,0.48136,0.47856,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:1-1,Marcador exacto,0.09327,0.10136,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:1-2,Marcador exacto,0.09093,0.07212,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:2-2,Marcador exacto,0.07071,0.05068,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:1-3,Marcador exacto,0.06758,0.03704,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:0-2,Marcador exacto,0.0644,0.05361,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:2-1,Marcador exacto,0.05528,0.07992,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:0-1,Marcador exacto,0.05467,0.0653,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,ms:0-3,Marcador exacto,0.04786,0.02339,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_1,1er tiempo,0.21044,0.34016,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_X,1er tiempo,0.35961,0.39279,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,1t_2,1er tiempo,0.42995,0.26706,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,2t_mas:0.5,2º tiempo,0.8339,0.80019,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,2t_menos:0.5,2º tiempo,0.1661,0.19981,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,2t_mas:1.5,2º tiempo,0.53768,0.47271,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,2t_menos:1.5,2º tiempo,0.46232,0.52729,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:2/2,Descanso/final,0.35338,0.18616,1,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:X/2,Descanso/final,0.1685,0.11598,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:1/1,Descanso/final,0.12552,0.27778,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:X/X,Descanso/final,0.10254,0.13743,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:X/1,Descanso/final,0.08857,0.13938,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:2/X,Descanso/final,0.05237,0.05653,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:1/X,Descanso/final,0.04656,0.04094,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:1/2,Descanso/final,0.03837,0.02144,0,1
+F1,2026-12-04 00:00:00,Toulouse,Paris SG,htft:2/1,Descanso/final,0.02419,0.02437,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,goles_mas:1.5,Goles,0.7801,0.77193,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,goles_menos:1.5,Goles,0.2199,0.22807,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,goles_mas:2.5,Goles,0.54074,0.53996,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,goles_menos:2.5,Goles,0.45926,0.46004,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,goles_mas:3.5,Goles,0.31765,0.32651,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,goles_menos:3.5,Goles,0.68235,0.67349,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,btts_si,Ambos marcan,0.52186,0.54483,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,btts_no,Ambos marcan,0.47814,0.45517,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_mas:0.5,1er tiempo,0.69827,0.7154,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_menos:0.5,1er tiempo,0.30173,0.2846,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_mas:1.5,1er tiempo,0.33392,0.35185,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_menos:1.5,1er tiempo,0.66608,0.64815,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,tap_mas:8.5,Tiros a puerta,0.52922,0.54971,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,tap_menos:8.5,Tiros a puerta,0.47078,0.45029,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,tap_mas:9.5,Tiros a puerta,0.40983,0.43372,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,tap_menos:9.5,Tiros a puerta,0.59017,0.56628,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,tap_mas:10.5,Tiros a puerta,0.2968,0.31774,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,tap_menos:10.5,Tiros a puerta,0.7032,0.68226,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,cor_mas:8.5,Córners,0.58195,0.5731,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,cor_menos:8.5,Córners,0.41805,0.4269,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,cor_mas:9.5,Córners,0.46782,0.45614,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,cor_menos:9.5,Córners,0.53218,0.54386,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,cor_mas:10.5,Córners,0.35951,0.34503,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,cor_menos:10.5,Córners,0.64049,0.65497,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ama_mas:3.5,Amarillas,0.5481,0.54678,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ama_menos:3.5,Amarillas,0.4519,0.45322,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ama_mas:4.5,Amarillas,0.33552,0.32261,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ama_menos:4.5,Amarillas,0.66448,0.67739,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ama_mas:5.5,Amarillas,0.17728,0.16082,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ama_menos:5.5,Amarillas,0.82272,0.83918,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_l:-1.5,Hándicap,0.35929,0.23977,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_v:+1.5,Hándicap,0.64071,0.76023,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_l:+1.5,Hándicap,0.94097,0.84113,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_v:-1.5,Hándicap,0.05903,0.15887,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_l:-2.5,Hándicap,0.17297,0.09649,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_v:+2.5,Hándicap,0.82703,0.90351,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_l:+2.5,Hándicap,0.98481,0.9386,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,hc_v:-2.5,Hándicap,0.01519,0.0614,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gl_mas:0.5,Goles por equipo,0.8535,0.77778,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gl_menos:0.5,Goles por equipo,0.1465,0.22222,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gl_mas:1.5,Goles por equipo,0.57141,0.45517,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gl_menos:1.5,Goles por equipo,0.42859,0.54483,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gl_mas:2.5,Goles por equipo,0.30026,0.21248,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gl_menos:2.5,Goles por equipo,0.69974,0.78752,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gv_mas:0.5,Goles por equipo,0.60594,0.69786,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gv_menos:0.5,Goles por equipo,0.39406,0.30214,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gv_mas:1.5,Goles por equipo,0.23888,0.36647,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gv_menos:1.5,Goles por equipo,0.76112,0.63353,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gv_mas:2.5,Goles por equipo,0.06817,0.15302,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gv_menos:2.5,Goles por equipo,0.93183,0.84698,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gana_cero_1,Goles por equipo,0.33246,0.23294,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,gana_cero_2,Goles por equipo,0.0849,0.15302,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,par,Goles,0.50869,0.52144,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,impar,Goles,0.49131,0.47856,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:1-0,Marcador exacto,0.10804,0.09357,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:1-1,Marcador exacto,0.10696,0.10136,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:2-0,Marcador exacto,0.10673,0.077,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:2-1,Marcador exacto,0.10007,0.07992,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:3-0,Marcador exacto,0.06779,0.03801,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:3-1,Marcador exacto,0.06356,0.05653,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:0-0,Marcador exacto,0.0616,0.0692,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,ms:0-1,Marcador exacto,0.0497,0.0653,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_1,1er tiempo,0.36096,0.34016,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_X,1er tiempo,0.43231,0.39279,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,1t_2,1er tiempo,0.20673,0.26706,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,2t_mas:0.5,2º tiempo,0.80896,0.80019,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,2t_menos:0.5,2º tiempo,0.19104,0.19981,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,2t_mas:1.5,2º tiempo,0.4896,0.47271,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,2t_menos:1.5,2º tiempo,0.5104,0.52729,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:1/1,Descanso/final,0.31966,0.27778,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:X/1,Descanso/final,0.23559,0.13938,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:X/X,Descanso/final,0.13169,0.13743,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:2/2,Descanso/final,0.10685,0.18616,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:X/2,Descanso/final,0.06504,0.11598,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:2/X,Descanso/final,0.05469,0.05653,1,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:2/1,Descanso/final,0.04519,0.02437,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:1/X,Descanso/final,0.03274,0.04094,0,1
+F1,2026-12-05 00:00:00,Lille,Auxerre,htft:1/2,Descanso/final,0.00856,0.02144,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,goles_mas:1.5,Goles,0.83555,0.77193,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,goles_menos:1.5,Goles,0.16445,0.22807,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,goles_mas:2.5,Goles,0.6256,0.53996,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,goles_menos:2.5,Goles,0.3744,0.46004,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,goles_mas:3.5,Goles,0.40338,0.32651,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,goles_menos:3.5,Goles,0.59662,0.67349,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,btts_si,Ambos marcan,0.56304,0.54483,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,btts_no,Ambos marcan,0.43696,0.45517,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_mas:0.5,1er tiempo,0.72568,0.7154,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_menos:0.5,1er tiempo,0.27432,0.2846,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_mas:1.5,1er tiempo,0.36761,0.35185,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_menos:1.5,1er tiempo,0.63239,0.64815,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,tap_mas:8.5,Tiros a puerta,0.56322,0.54971,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,tap_menos:8.5,Tiros a puerta,0.43678,0.45029,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,tap_mas:9.5,Tiros a puerta,0.44374,0.43372,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,tap_menos:9.5,Tiros a puerta,0.55626,0.56628,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,tap_mas:10.5,Tiros a puerta,0.32758,0.31774,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,tap_menos:10.5,Tiros a puerta,0.67242,0.68226,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,cor_mas:8.5,Córners,0.57908,0.5731,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,cor_menos:8.5,Córners,0.42092,0.4269,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,cor_mas:9.5,Córners,0.46486,0.45614,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,cor_menos:9.5,Córners,0.53514,0.54386,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,cor_mas:10.5,Córners,0.35667,0.34503,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,cor_menos:10.5,Córners,0.64333,0.65497,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ama_mas:3.5,Amarillas,0.53535,0.54678,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ama_menos:3.5,Amarillas,0.46465,0.45322,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ama_mas:4.5,Amarillas,0.32328,0.32261,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ama_menos:4.5,Amarillas,0.67672,0.67739,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ama_mas:5.5,Amarillas,0.16789,0.16082,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ama_menos:5.5,Amarillas,0.83211,0.83918,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_l:-1.5,Hándicap,0.44452,0.23977,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_v:+1.5,Hándicap,0.55548,0.76023,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_l:+1.5,Hándicap,0.95314,0.84113,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_v:-1.5,Hándicap,0.04686,0.15887,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_l:-2.5,Hándicap,0.23982,0.09649,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_v:+2.5,Hándicap,0.76018,0.90351,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_l:+2.5,Hándicap,0.98766,0.9386,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,hc_v:-2.5,Hándicap,0.01234,0.0614,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,dnb_1,Empate no válido,0.83346,0.57707,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,dnb_2,Empate no válido,0.16654,0.42293,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gl_mas:0.5,Goles por equipo,0.90232,0.77778,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gl_menos:0.5,Goles por equipo,0.09768,0.22222,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gl_mas:1.5,Goles por equipo,0.6723,0.45517,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gl_menos:1.5,Goles por equipo,0.3277,0.54483,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gl_mas:2.5,Goles por equipo,0.40237,0.21248,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gl_menos:2.5,Goles por equipo,0.59763,0.78752,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gv_mas:0.5,Goles por equipo,0.61574,0.69786,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gv_menos:0.5,Goles por equipo,0.38426,0.30214,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gv_mas:1.5,Goles por equipo,0.24746,0.36647,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gv_menos:1.5,Goles por equipo,0.75254,0.63353,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gv_mas:2.5,Goles por equipo,0.07242,0.15302,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gv_menos:2.5,Goles por equipo,0.92758,0.84698,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gana_cero_1,Goles por equipo,0.34414,0.23294,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,gana_cero_2,Goles por equipo,0.05756,0.15302,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,par,Goles,0.50163,0.52144,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,impar,Goles,0.49837,0.47856,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:2-0,Marcador exacto,0.10384,0.077,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:2-1,Marcador exacto,0.10219,0.07992,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:1-0,Marcador exacto,0.08915,0.09357,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:1-1,Marcador exacto,0.0848,0.10136,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:3-0,Marcador exacto,0.07762,0.03801,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:3-1,Marcador exacto,0.07639,0.05653,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:2-2,Marcador exacto,0.04507,0.05068,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,ms:4-0,Marcador exacto,0.04352,0.01657,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_1,1er tiempo,0.45198,0.34016,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_X,1er tiempo,0.37425,0.39279,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,1t_2,1er tiempo,0.17377,0.26706,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,2t_mas:0.5,2º tiempo,0.81879,0.80019,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,2t_menos:0.5,2º tiempo,0.18121,0.19981,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,2t_mas:1.5,2º tiempo,0.50729,0.47271,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,2t_menos:1.5,2º tiempo,0.49271,0.52729,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:1/1,Descanso/final,0.40488,0.27778,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:X/1,Descanso/final,0.2113,0.13938,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:X/X,Descanso/final,0.10681,0.13743,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:2/2,Descanso/final,0.08626,0.18616,1,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:X/2,Descanso/final,0.05614,0.11598,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:2/X,Descanso/final,0.04564,0.05653,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:2/1,Descanso/final,0.04186,0.02437,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:1/X,Descanso/final,0.0368,0.04094,0,1
+F1,2026-12-05 00:00:00,Lens,Le Havre,htft:1/2,Descanso/final,0.0103,0.02144,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,goles_mas:1.5,Goles,0.83333,0.77193,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,goles_menos:1.5,Goles,0.16667,0.22807,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,goles_mas:2.5,Goles,0.62237,0.53996,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,goles_menos:2.5,Goles,0.37763,0.46004,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,goles_mas:3.5,Goles,0.39991,0.32651,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,goles_menos:3.5,Goles,0.60009,0.67349,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,btts_si,Ambos marcan,0.52665,0.54483,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,btts_no,Ambos marcan,0.47335,0.45517,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_mas:0.5,1er tiempo,0.72351,0.7154,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_menos:0.5,1er tiempo,0.27649,0.2846,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_mas:1.5,1er tiempo,0.3647,0.35185,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_menos:1.5,1er tiempo,0.6353,0.64815,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,tap_mas:8.5,Tiros a puerta,0.56136,0.54971,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,tap_menos:8.5,Tiros a puerta,0.43864,0.45029,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,tap_mas:9.5,Tiros a puerta,0.44183,0.43372,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,tap_menos:9.5,Tiros a puerta,0.55817,0.56628,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,tap_mas:10.5,Tiros a puerta,0.32579,0.31774,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,tap_menos:10.5,Tiros a puerta,0.67421,0.68226,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,cor_mas:8.5,Córners,0.56335,0.5731,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,cor_menos:8.5,Córners,0.43665,0.4269,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,cor_mas:9.5,Córners,0.44886,0.45614,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,cor_menos:9.5,Córners,0.55114,0.54386,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,cor_mas:10.5,Córners,0.34156,0.34503,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,cor_menos:10.5,Córners,0.65844,0.65497,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ama_mas:3.5,Amarillas,0.4982,0.54678,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ama_menos:3.5,Amarillas,0.5018,0.45322,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ama_mas:4.5,Amarillas,0.2904,0.32261,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ama_menos:4.5,Amarillas,0.7096,0.67739,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ama_mas:5.5,Amarillas,0.14458,0.16082,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ama_menos:5.5,Amarillas,0.85542,0.83918,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_l:-1.5,Hándicap,0.47506,0.23977,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_v:+1.5,Hándicap,0.52494,0.76023,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_l:+1.5,Hándicap,0.96211,0.84113,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_v:-1.5,Hándicap,0.03789,0.15887,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_l:-2.5,Hándicap,0.26726,0.09649,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_v:+2.5,Hándicap,0.73274,0.90351,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_l:+2.5,Hándicap,0.99107,0.9386,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,hc_v:-2.5,Hándicap,0.00893,0.0614,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,dnb_1,Empate no válido,0.85251,0.57707,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,dnb_2,Empate no válido,0.14749,0.42293,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gl_mas:0.5,Goles por equipo,0.90362,0.77778,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gl_menos:0.5,Goles por equipo,0.09638,0.22222,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gl_mas:1.5,Goles por equipo,0.67912,0.45517,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gl_menos:1.5,Goles por equipo,0.32088,0.54483,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gl_mas:2.5,Goles por equipo,0.41592,0.21248,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gl_menos:2.5,Goles por equipo,0.58408,0.78752,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gv_mas:0.5,Goles por equipo,0.57972,0.69786,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gv_menos:0.5,Goles por equipo,0.42028,0.30214,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gv_mas:1.5,Goles por equipo,0.21609,0.36647,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gv_menos:1.5,Goles por equipo,0.78391,0.63353,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gv_mas:2.5,Goles por equipo,0.05796,0.15302,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gv_menos:2.5,Goles por equipo,0.94204,0.84698,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gana_cero_1,Goles por equipo,0.37753,0.23294,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,gana_cero_2,Goles por equipo,0.05363,0.15302,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,par,Goles,0.5049,0.52144,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,impar,Goles,0.4951,0.47856,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:2-0,Marcador exacto,0.11092,0.077,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:2-1,Marcador exacto,0.09596,0.07992,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:1-0,Marcador exacto,0.09146,0.09357,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:3-0,Marcador exacto,0.08674,0.03801,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:1-1,Marcador exacto,0.0836,0.10136,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:3-1,Marcador exacto,0.07504,0.05653,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:4-0,Marcador exacto,0.05087,0.01657,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,ms:4-1,Marcador exacto,0.04401,0.01852,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_1,1er tiempo,0.51322,0.34016,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_X,1er tiempo,0.36133,0.39279,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,1t_2,1er tiempo,0.12546,0.26706,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,2t_mas:0.5,2º tiempo,0.81911,0.80019,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,2t_menos:0.5,2º tiempo,0.18089,0.19981,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,2t_mas:1.5,2º tiempo,0.50789,0.47271,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,2t_menos:1.5,2º tiempo,0.49211,0.52729,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:1/1,Descanso/final,0.46428,0.27778,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:X/1,Descanso/final,0.20773,0.13938,1,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:X/X,Descanso/final,0.10183,0.13743,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:2/2,Descanso/final,0.05928,0.18616,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:X/2,Descanso/final,0.05177,0.11598,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:1/X,Descanso/final,0.03853,0.04094,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:2/X,Descanso/final,0.03395,0.05653,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:2/1,Descanso/final,0.03223,0.02437,0,1
+F1,2026-12-05 00:00:00,Monaco,Angers,htft:1/2,Descanso/final,0.01041,0.02144,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,goles_mas:1.5,Goles,0.80545,0.77193,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,goles_menos:1.5,Goles,0.19455,0.22807,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,goles_mas:2.5,Goles,0.57776,0.53996,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,goles_menos:2.5,Goles,0.42224,0.46004,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,goles_mas:3.5,Goles,0.35371,0.32651,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,goles_menos:3.5,Goles,0.64629,0.67349,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,btts_si,Ambos marcan,0.57518,0.54483,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,btts_no,Ambos marcan,0.42482,0.45517,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_mas:0.5,1er tiempo,0.7106,0.7154,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_menos:0.5,1er tiempo,0.2894,0.2846,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_mas:1.5,1er tiempo,0.34829,0.35185,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_menos:1.5,1er tiempo,0.65171,0.64815,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,tap_mas:8.5,Tiros a puerta,0.53652,0.54971,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,tap_menos:8.5,Tiros a puerta,0.46348,0.45029,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,tap_mas:9.5,Tiros a puerta,0.41691,0.43372,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,tap_menos:9.5,Tiros a puerta,0.58309,0.56628,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,tap_mas:10.5,Tiros a puerta,0.30306,0.31774,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,tap_menos:10.5,Tiros a puerta,0.69694,0.68226,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,cor_mas:8.5,Córners,0.54627,0.5731,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,cor_menos:8.5,Córners,0.45373,0.4269,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,cor_mas:9.5,Córners,0.43199,0.45614,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,cor_menos:9.5,Córners,0.56801,0.54386,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,cor_mas:10.5,Córners,0.32607,0.34503,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,cor_menos:10.5,Córners,0.67393,0.65497,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ama_mas:3.5,Amarillas,0.56727,0.54678,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ama_menos:3.5,Amarillas,0.43273,0.45322,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ama_mas:4.5,Amarillas,0.35488,0.32261,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ama_menos:4.5,Amarillas,0.64512,0.67739,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ama_mas:5.5,Amarillas,0.19293,0.16082,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ama_menos:5.5,Amarillas,0.80707,0.83918,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_l:-1.5,Hándicap,0.32318,0.23977,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_v:+1.5,Hándicap,0.67682,0.76023,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_l:+1.5,Hándicap,0.91724,0.84113,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_v:-1.5,Hándicap,0.08276,0.15887,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_l:-2.5,Hándicap,0.15208,0.09649,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_v:+2.5,Hándicap,0.84792,0.90351,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_l:+2.5,Hándicap,0.97535,0.9386,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,hc_v:-2.5,Hándicap,0.02465,0.0614,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gl_mas:0.5,Goles por equipo,0.85098,0.77778,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gl_menos:0.5,Goles por equipo,0.14902,0.22222,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gl_mas:1.5,Goles por equipo,0.56665,0.45517,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gl_menos:1.5,Goles por equipo,0.43335,0.54483,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gl_mas:2.5,Goles por equipo,0.29558,0.21248,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gl_menos:2.5,Goles por equipo,0.70442,0.78752,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gv_mas:0.5,Goles por equipo,0.67032,0.69786,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gv_menos:0.5,Goles por equipo,0.32968,0.30214,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gv_mas:1.5,Goles por equipo,0.30431,0.36647,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gv_menos:1.5,Goles por equipo,0.69569,0.63353,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gv_mas:2.5,Goles por equipo,0.10162,0.15302,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gv_menos:2.5,Goles por equipo,0.89838,0.84698,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gana_cero_1,Goles por equipo,0.27659,0.23294,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,gana_cero_2,Goles por equipo,0.09593,0.15302,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,par,Goles,0.50844,0.52144,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,impar,Goles,0.49156,0.47856,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:1-1,Marcador exacto,0.10763,0.10136,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:2-1,Marcador exacto,0.09988,0.07992,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:1-0,Marcador exacto,0.09066,0.09357,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:2-0,Marcador exacto,0.08924,0.077,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:3-1,Marcador exacto,0.06276,0.05653,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:1-2,Marcador exacto,0.05713,0.07212,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:3-0,Marcador exacto,0.05608,0.03801,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,ms:2-2,Marcador exacto,0.05469,0.05068,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_1,1er tiempo,0.43672,0.34016,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_X,1er tiempo,0.39988,0.39279,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,1t_2,1er tiempo,0.16339,0.26706,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,2t_mas:0.5,2º tiempo,0.81325,0.80019,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,2t_menos:0.5,2º tiempo,0.18675,0.19981,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,2t_mas:1.5,2º tiempo,0.49716,0.47271,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,2t_menos:1.5,2º tiempo,0.50284,0.52729,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:1/1,Descanso/final,0.35673,0.27778,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:X/1,Descanso/final,0.17104,0.13938,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:X/X,Descanso/final,0.1294,0.13743,1,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:2/2,Descanso/final,0.10118,0.18616,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:X/2,Descanso/final,0.09945,0.11598,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:1/X,Descanso/final,0.05721,0.04094,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:2/X,Descanso/final,0.03751,0.05653,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:2/1,Descanso/final,0.0247,0.02437,0,1
+F1,2026-12-05 00:00:00,Paris FC,Le Mans,htft:1/2,Descanso/final,0.02278,0.02144,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,goles_mas:1.5,Goles,0.73345,0.77193,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,goles_menos:1.5,Goles,0.26655,0.22807,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,goles_mas:2.5,Goles,0.4767,0.53996,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,goles_menos:2.5,Goles,0.5233,0.46004,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,goles_mas:3.5,Goles,0.2598,0.32651,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,goles_menos:3.5,Goles,0.7402,0.67349,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,btts_si,Ambos marcan,0.51157,0.54483,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,btts_no,Ambos marcan,0.48843,0.45517,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_mas:0.5,1er tiempo,0.66287,0.7154,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_menos:0.5,1er tiempo,0.33713,0.2846,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_mas:1.5,1er tiempo,0.29879,0.35185,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_menos:1.5,1er tiempo,0.70121,0.64815,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,tap_mas:8.5,Tiros a puerta,0.53305,0.54971,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,tap_menos:8.5,Tiros a puerta,0.46695,0.45029,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,tap_mas:9.5,Tiros a puerta,0.41353,0.43372,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,tap_menos:9.5,Tiros a puerta,0.58647,0.56628,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,tap_mas:10.5,Tiros a puerta,0.30006,0.31774,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,tap_menos:10.5,Tiros a puerta,0.69994,0.68226,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,cor_mas:8.5,Córners,0.54464,0.5731,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,cor_menos:8.5,Córners,0.45536,0.4269,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,cor_mas:9.5,Córners,0.43041,0.45614,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,cor_menos:9.5,Córners,0.56959,0.54386,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,cor_mas:10.5,Córners,0.32464,0.34503,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,cor_menos:10.5,Córners,0.67536,0.65497,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ama_mas:3.5,Amarillas,0.51975,0.54678,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ama_menos:3.5,Amarillas,0.48025,0.45322,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ama_mas:4.5,Amarillas,0.30899,0.32261,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ama_menos:4.5,Amarillas,0.69101,0.67739,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ama_mas:5.5,Amarillas,0.15741,0.16082,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ama_menos:5.5,Amarillas,0.84259,0.83918,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_l:-1.5,Hándicap,0.25155,0.23977,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_v:+1.5,Hándicap,0.74845,0.76023,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_l:+1.5,Hándicap,0.9005,0.84113,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_v:-1.5,Hándicap,0.0995,0.15887,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_l:-2.5,Hándicap,0.10255,0.09649,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_v:+2.5,Hándicap,0.89745,0.90351,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_l:+2.5,Hándicap,0.97173,0.9386,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,hc_v:-2.5,Hándicap,0.02827,0.0614,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,dnb_1,Empate no válido,0.64648,0.57707,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,dnb_2,Empate no válido,0.35352,0.42293,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gl_mas:0.5,Goles por equipo,0.78261,0.77778,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gl_menos:0.5,Goles por equipo,0.21739,0.22222,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gl_mas:1.5,Goles por equipo,0.45459,0.45517,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gl_menos:1.5,Goles por equipo,0.54541,0.54483,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gl_mas:2.5,Goles por equipo,0.20192,0.21248,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gl_menos:2.5,Goles por equipo,0.79808,0.78752,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gv_mas:0.5,Goles por equipo,0.6498,0.69786,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gv_menos:0.5,Goles por equipo,0.3502,0.30214,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gv_mas:1.5,Goles por equipo,0.2848,0.36647,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gv_menos:1.5,Goles por equipo,0.7152,0.63353,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gv_mas:2.5,Goles por equipo,0.09076,0.15302,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gv_menos:2.5,Goles por equipo,0.90924,0.84698,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gana_cero_1,Goles por equipo,0.2742,0.23294,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,gana_cero_2,Goles por equipo,0.14139,0.15302,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,par,Goles,0.50176,0.52144,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,impar,Goles,0.49824,0.47856,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:1-1,Marcador exacto,0.11888,0.10136,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:1-0,Marcador exacto,0.11198,0.09357,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:2-1,Marcador exacto,0.09315,0.07992,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:2-0,Marcador exacto,0.09022,0.077,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:0-1,Marcador exacto,0.07863,0.0653,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:0-0,Marcador exacto,0.076,0.0692,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:1-2,Marcador exacto,0.06677,0.07212,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,ms:3-1,Marcador exacto,0.04807,0.05653,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_1,1er tiempo,0.29197,0.34016,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_X,1er tiempo,0.49831,0.39279,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,1t_2,1er tiempo,0.20973,0.26706,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,2t_mas:0.5,2º tiempo,0.80729,0.80019,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,2t_menos:0.5,2º tiempo,0.19271,0.19981,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,2t_mas:1.5,2º tiempo,0.48675,0.47271,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,2t_menos:1.5,2º tiempo,0.51325,0.52729,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:1/1,Descanso/final,0.23754,0.27778,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:X/1,Descanso/final,0.22188,0.13938,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:X/X,Descanso/final,0.16445,0.13743,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:2/2,Descanso/final,0.12653,0.18616,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:X/2,Descanso/final,0.11198,0.11598,1,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:2/X,Descanso/final,0.0501,0.05653,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:1/X,Descanso/final,0.04009,0.04094,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:2/1,Descanso/final,0.03309,0.02437,0,1
+F1,2026-12-05 00:00:00,Strasbourg,Lorient,htft:1/2,Descanso/final,0.01433,0.02144,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,goles_mas:1.5,Goles,0.82193,0.77193,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,goles_menos:1.5,Goles,0.17807,0.22807,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,goles_mas:2.5,Goles,0.60295,0.53996,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,goles_menos:2.5,Goles,0.39705,0.46004,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,goles_mas:3.5,Goles,0.37942,0.32651,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,goles_menos:3.5,Goles,0.62058,0.67349,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,btts_si,Ambos marcan,0.61537,0.54483,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,btts_no,Ambos marcan,0.38463,0.45517,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_mas:0.5,1er tiempo,0.75394,0.7154,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_menos:0.5,1er tiempo,0.24606,0.2846,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_mas:1.5,1er tiempo,0.41006,0.35185,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_menos:1.5,1er tiempo,0.58994,0.64815,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,tap_mas:8.5,Tiros a puerta,0.55621,0.54971,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,tap_menos:8.5,Tiros a puerta,0.44379,0.45029,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,tap_mas:9.5,Tiros a puerta,0.43656,0.43372,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,tap_menos:9.5,Tiros a puerta,0.56344,0.56628,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,tap_mas:10.5,Tiros a puerta,0.32089,0.31774,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,tap_menos:10.5,Tiros a puerta,0.67911,0.68226,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,cor_mas:8.5,Córners,0.59578,0.5731,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,cor_menos:8.5,Córners,0.40422,0.4269,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,cor_mas:9.5,Córners,0.48234,0.45614,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,cor_menos:9.5,Córners,0.51766,0.54386,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,cor_mas:10.5,Córners,0.37365,0.34503,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,cor_menos:10.5,Córners,0.62635,0.65497,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ama_mas:3.5,Amarillas,0.54025,0.54678,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ama_menos:3.5,Amarillas,0.45975,0.45322,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ama_mas:4.5,Amarillas,0.32793,0.32261,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ama_menos:4.5,Amarillas,0.67207,0.67739,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ama_mas:5.5,Amarillas,0.17141,0.16082,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ama_menos:5.5,Amarillas,0.82859,0.83918,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_l:-1.5,Hándicap,0.26159,0.23977,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_v:+1.5,Hándicap,0.73841,0.76023,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_l:+1.5,Hándicap,0.87502,0.84113,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_v:-1.5,Hándicap,0.12498,0.15887,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_l:-2.5,Hándicap,0.11718,0.09649,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_v:+2.5,Hándicap,0.88282,0.90351,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_l:+2.5,Hándicap,0.95738,0.9386,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,hc_v:-2.5,Hándicap,0.04262,0.0614,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,dnb_1,Empate no válido,0.62115,0.57707,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,dnb_2,Empate no válido,0.37885,0.42293,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gl_mas:0.5,Goles por equipo,0.83007,0.77778,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gl_menos:0.5,Goles por equipo,0.16993,0.22222,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gl_mas:1.5,Goles por equipo,0.52948,0.45517,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gl_menos:1.5,Goles por equipo,0.47052,0.54483,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gl_mas:2.5,Goles por equipo,0.26394,0.21248,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gl_menos:2.5,Goles por equipo,0.73606,0.78752,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gv_mas:0.5,Goles por equipo,0.73754,0.69786,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gv_menos:0.5,Goles por equipo,0.26246,0.30214,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gv_mas:1.5,Goles por equipo,0.38669,0.36647,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gv_menos:1.5,Goles por equipo,0.61331,0.63353,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gv_mas:2.5,Goles por equipo,0.15125,0.15302,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gv_menos:2.5,Goles por equipo,0.84875,0.84698,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gana_cero_1,Goles por equipo,0.2139,0.23294,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,gana_cero_2,Goles por equipo,0.12137,0.15302,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,par,Goles,0.50951,0.52144,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,impar,Goles,0.49049,0.47856,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:1-1,Marcador exacto,0.10974,0.10136,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:2-1,Marcador exacto,0.09206,0.07992,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:1-0,Marcador exacto,0.07369,0.09357,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:1-2,Marcador exacto,0.07177,0.07212,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:2-0,Marcador exacto,0.06986,0.077,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:2-2,Marcador exacto,0.06274,0.05068,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:0-1,Marcador exacto,0.05633,0.0653,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,ms:3-1,Marcador exacto,0.05528,0.05653,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_1,1er tiempo,0.36805,0.34016,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_X,1er tiempo,0.34294,0.39279,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,1t_2,1er tiempo,0.28901,0.26706,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,2t_mas:0.5,2º tiempo,0.78621,0.80019,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,2t_menos:0.5,2º tiempo,0.21379,0.19981,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,2t_mas:1.5,2º tiempo,0.45363,0.47271,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,2t_menos:1.5,2º tiempo,0.54637,0.52729,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:1/1,Descanso/final,0.31187,0.27778,1,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:2/2,Descanso/final,0.19436,0.18616,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:X/1,Descanso/final,0.14335,0.13938,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:X/X,Descanso/final,0.12564,0.13743,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:X/2,Descanso/final,0.07395,0.11598,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:2/X,Descanso/final,0.06155,0.05653,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:1/X,Descanso/final,0.04328,0.04094,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:2/1,Descanso/final,0.0331,0.02437,0,1
+F1,2026-12-06 00:00:00,Rennes,Brest,htft:1/2,Descanso/final,0.01289,0.02144,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,goles_mas:1.5,Goles,0.75345,0.77193,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,goles_menos:1.5,Goles,0.24655,0.22807,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,goles_mas:2.5,Goles,0.503,0.53996,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,goles_menos:2.5,Goles,0.497,0.46004,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,goles_mas:3.5,Goles,0.28288,0.32651,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,goles_menos:3.5,Goles,0.71712,0.67349,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,btts_si,Ambos marcan,0.54552,0.54483,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,btts_no,Ambos marcan,0.45448,0.45517,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_mas:0.5,1er tiempo,0.72825,0.7154,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_menos:0.5,1er tiempo,0.27175,0.2846,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_mas:1.5,1er tiempo,0.37111,0.35185,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_menos:1.5,1er tiempo,0.62889,0.64815,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,tap_mas:8.5,Tiros a puerta,0.52333,0.54971,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,tap_menos:8.5,Tiros a puerta,0.47667,0.45029,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,tap_mas:9.5,Tiros a puerta,0.40418,0.43372,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,tap_menos:9.5,Tiros a puerta,0.59582,0.56628,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,tap_mas:10.5,Tiros a puerta,0.29188,0.31774,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,tap_menos:10.5,Tiros a puerta,0.70812,0.68226,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,cor_mas:8.5,Córners,0.58318,0.5731,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,cor_menos:8.5,Córners,0.41682,0.4269,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,cor_mas:9.5,Córners,0.4691,0.45614,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,cor_menos:9.5,Córners,0.5309,0.54386,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,cor_mas:10.5,Córners,0.36074,0.34503,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,cor_menos:10.5,Córners,0.63926,0.65497,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ama_mas:3.5,Amarillas,0.53317,0.54678,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ama_menos:3.5,Amarillas,0.46683,0.45322,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ama_mas:4.5,Amarillas,0.32124,0.32261,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ama_menos:4.5,Amarillas,0.67876,0.67739,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ama_mas:5.5,Amarillas,0.16636,0.16082,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ama_menos:5.5,Amarillas,0.83364,0.83918,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_l:-1.5,Hándicap,0.11795,0.23977,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_v:+1.5,Hándicap,0.88205,0.76023,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_l:+1.5,Hándicap,0.76994,0.84113,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_v:-1.5,Hándicap,0.23006,0.15887,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_l:-2.5,Hándicap,0.03812,0.09649,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_v:+2.5,Hándicap,0.96188,0.90351,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_l:+2.5,Hándicap,0.9104,0.9386,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,hc_v:-2.5,Hándicap,0.0896,0.0614,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,dnb_1,Empate no válido,0.37737,0.57707,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,dnb_2,Empate no válido,0.62263,0.42293,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gl_mas:0.5,Goles por equipo,0.68563,0.77778,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gl_menos:0.5,Goles por equipo,0.31437,0.22222,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gl_mas:1.5,Goles por equipo,0.32313,0.45517,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gl_menos:1.5,Goles por equipo,0.67687,0.54483,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gl_mas:2.5,Goles por equipo,0.11371,0.21248,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gl_menos:2.5,Goles por equipo,0.88629,0.78752,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gv_mas:0.5,Goles por equipo,0.78697,0.69786,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gv_menos:0.5,Goles por equipo,0.21303,0.30214,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gv_mas:1.5,Goles por equipo,0.45636,0.36647,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gv_menos:1.5,Goles por equipo,0.54364,0.63353,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gv_mas:2.5,Goles por equipo,0.19884,0.15302,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gv_menos:2.5,Goles por equipo,0.80116,0.84698,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gana_cero_1,Goles por equipo,0.1431,0.23294,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,gana_cero_2,Goles por equipo,0.24444,0.15302,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,par,Goles,0.50569,0.52144,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,impar,Goles,0.49431,0.47856,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:1-1,Marcador exacto,0.12129,0.10136,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:0-1,Marcador exacto,0.10357,0.0653,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:1-2,Marcador exacto,0.09681,0.07212,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:0-2,Marcador exacto,0.08052,0.05361,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:1-0,Marcador exacto,0.07183,0.09357,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:0-0,Marcador exacto,0.06993,0.0692,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:2-1,Marcador exacto,0.06791,0.07992,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,ms:2-2,Marcador exacto,0.05212,0.05068,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_1,1er tiempo,0.29137,0.34016,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_X,1er tiempo,0.38679,0.39279,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,1t_2,1er tiempo,0.32184,0.26706,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,2t_mas:0.5,2º tiempo,0.77217,0.80019,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,2t_menos:0.5,2º tiempo,0.22783,0.19981,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,2t_mas:1.5,2º tiempo,0.43429,0.47271,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,2t_menos:1.5,2º tiempo,0.56571,0.52729,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:2/2,Descanso/final,0.26517,0.18616,1,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:1/1,Descanso/final,0.20462,0.27778,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:X/X,Descanso/final,0.15248,0.13743,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:X/2,Descanso/final,0.14461,0.11598,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:X/1,Descanso/final,0.08971,0.13938,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:1/X,Descanso/final,0.05972,0.04094,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:2/X,Descanso/final,0.04377,0.05653,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:1/2,Descanso/final,0.02703,0.02144,0,1
+F1,2026-12-06 00:00:00,Troyes,Lyon,htft:2/1,Descanso/final,0.0129,0.02437,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,goles_mas:1.5,Goles,0.80824,0.77193,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,goles_menos:1.5,Goles,0.19176,0.22807,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,goles_mas:2.5,Goles,0.58191,0.53996,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,goles_menos:2.5,Goles,0.41809,0.46004,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,goles_mas:3.5,Goles,0.35789,0.32651,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,goles_menos:3.5,Goles,0.64211,0.67349,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,btts_si,Ambos marcan,0.58449,0.54483,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,btts_no,Ambos marcan,0.41551,0.45517,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_mas:0.5,1er tiempo,0.73146,0.7154,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_menos:0.5,1er tiempo,0.26854,0.2846,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_mas:1.5,1er tiempo,0.37558,0.35185,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_menos:1.5,1er tiempo,0.62442,0.64815,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,tap_mas:8.5,Tiros a puerta,0.58032,0.54971,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,tap_menos:8.5,Tiros a puerta,0.41968,0.45029,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,tap_mas:9.5,Tiros a puerta,0.4617,0.43372,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,tap_menos:9.5,Tiros a puerta,0.5383,0.56628,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,tap_mas:10.5,Tiros a puerta,0.34472,0.31774,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,tap_menos:10.5,Tiros a puerta,0.65528,0.68226,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,cor_mas:8.5,Córners,0.57632,0.5731,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,cor_menos:8.5,Córners,0.42368,0.4269,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,cor_mas:9.5,Córners,0.46202,0.45614,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,cor_menos:9.5,Córners,0.53798,0.54386,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,cor_mas:10.5,Córners,0.35395,0.34503,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,cor_menos:10.5,Córners,0.64605,0.65497,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ama_mas:3.5,Amarillas,0.54097,0.54678,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ama_menos:3.5,Amarillas,0.45903,0.45322,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ama_mas:4.5,Amarillas,0.32861,0.32261,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ama_menos:4.5,Amarillas,0.67139,0.67739,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ama_mas:5.5,Amarillas,0.17193,0.16082,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ama_menos:5.5,Amarillas,0.82807,0.83918,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_l:-1.5,Hándicap,0.31316,0.23977,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_v:+1.5,Hándicap,0.68684,0.76023,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_l:+1.5,Hándicap,0.90728,0.84113,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_v:-1.5,Hándicap,0.09272,0.15887,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_l:-2.5,Hándicap,0.14537,0.09649,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_v:+2.5,Hándicap,0.85463,0.90351,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_l:+2.5,Hándicap,0.97146,0.9386,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,hc_v:-2.5,Hándicap,0.02854,0.0614,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,dnb_1,Empate no válido,0.70049,0.57707,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,dnb_2,Empate no válido,0.29951,0.42293,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gl_mas:0.5,Goles por equipo,0.84712,0.77778,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gl_menos:0.5,Goles por equipo,0.15288,0.22222,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gl_mas:1.5,Goles por equipo,0.56146,0.45517,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gl_menos:1.5,Goles por equipo,0.43854,0.54483,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gl_mas:2.5,Goles por equipo,0.29092,0.21248,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gl_menos:2.5,Goles por equipo,0.70908,0.78752,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gv_mas:0.5,Goles por equipo,0.6842,0.69786,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gv_menos:0.5,Goles por equipo,0.3158,0.30214,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gv_mas:1.5,Goles por equipo,0.32192,0.36647,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gv_menos:1.5,Goles por equipo,0.67808,0.63353,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gv_mas:2.5,Goles por equipo,0.11214,0.15302,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gv_menos:2.5,Goles por equipo,0.88786,0.84698,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gana_cero_1,Goles por equipo,0.26611,0.23294,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,gana_cero_2,Goles por equipo,0.1032,0.15302,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,par,Goles,0.501,0.52144,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,impar,Goles,0.499,0.47856,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:1-1,Marcador exacto,0.10309,0.10136,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:2-1,Marcador exacto,0.10027,0.07992,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:1-0,Marcador exacto,0.0886,0.09357,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:2-0,Marcador exacto,0.08618,0.077,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:3-1,Marcador exacto,0.06215,0.05653,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:1-2,Marcador exacto,0.06129,0.07212,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:2-2,Marcador exacto,0.05372,0.05068,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,ms:3-0,Marcador exacto,0.05342,0.03801,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_1,1er tiempo,0.44183,0.34016,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_X,1er tiempo,0.36787,0.39279,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,1t_2,1er tiempo,0.19031,0.26706,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,2t_mas:0.5,2º tiempo,0.80049,0.80019,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,2t_menos:0.5,2º tiempo,0.19951,0.19981,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,2t_mas:1.5,2º tiempo,0.47547,0.47271,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,2t_menos:1.5,2º tiempo,0.52453,0.52729,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:1/1,Descanso/final,0.36371,0.27778,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:X/1,Descanso/final,0.1487,0.13938,1,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:X/X,Descanso/final,0.12743,0.13743,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:2/2,Descanso/final,0.12437,0.18616,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:X/2,Descanso/final,0.09173,0.11598,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:1/X,Descanso/final,0.05721,0.04094,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:2/X,Descanso/final,0.04193,0.05653,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:2/1,Descanso/final,0.024,0.02437,0,1
+F1,2026-12-06 00:00:00,Marseille,Nice,htft:1/2,Descanso/final,0.02091,0.02144,0,1
+F1,2026-12-11,Auxerre,Toulouse,goles_mas:1.5,Goles,0.7638,0.77101,1,1
+F1,2026-12-11,Auxerre,Toulouse,goles_menos:1.5,Goles,0.2362,0.22899,0,1
+F1,2026-12-11,Auxerre,Toulouse,goles_mas:2.5,Goles,0.51784,0.53816,0,1
+F1,2026-12-11,Auxerre,Toulouse,goles_menos:2.5,Goles,0.48216,0.46184,1,1
+F1,2026-12-11,Auxerre,Toulouse,goles_mas:3.5,Goles,0.29631,0.32464,0,1
+F1,2026-12-11,Auxerre,Toulouse,goles_menos:3.5,Goles,0.70369,0.67536,1,1
+F1,2026-12-11,Auxerre,Toulouse,btts_si,Ambos marcan,0.56011,0.54396,1,1
+F1,2026-12-11,Auxerre,Toulouse,btts_no,Ambos marcan,0.43989,0.45604,0,1
+F1,2026-12-11,Auxerre,Toulouse,1t_mas:0.5,1er tiempo,0.6994,0.71498,0,1
+F1,2026-12-11,Auxerre,Toulouse,1t_menos:0.5,1er tiempo,0.3006,0.28502,1,1
+F1,2026-12-11,Auxerre,Toulouse,1t_mas:1.5,1er tiempo,0.33536,0.35169,0,1
+F1,2026-12-11,Auxerre,Toulouse,1t_menos:1.5,1er tiempo,0.66464,0.64831,1,1
+F1,2026-12-11,Auxerre,Toulouse,tap_mas:8.5,Tiros a puerta,0.52135,0.54976,1,1
+F1,2026-12-11,Auxerre,Toulouse,tap_menos:8.5,Tiros a puerta,0.47865,0.45024,0,1
+F1,2026-12-11,Auxerre,Toulouse,tap_mas:9.5,Tiros a puerta,0.40094,0.43188,0,1
+F1,2026-12-11,Auxerre,Toulouse,tap_menos:9.5,Tiros a puerta,0.59906,0.56812,1,1
+F1,2026-12-11,Auxerre,Toulouse,tap_mas:10.5,Tiros a puerta,0.28876,0.31594,0,1
+F1,2026-12-11,Auxerre,Toulouse,tap_menos:10.5,Tiros a puerta,0.71124,0.68406,1,1
+F1,2026-12-11,Auxerre,Toulouse,cor_mas:8.5,Córners,0.57633,0.57391,1,1
+F1,2026-12-11,Auxerre,Toulouse,cor_menos:8.5,Córners,0.42367,0.42609,0,1
+F1,2026-12-11,Auxerre,Toulouse,cor_mas:9.5,Córners,0.46249,0.45797,1,1
+F1,2026-12-11,Auxerre,Toulouse,cor_menos:9.5,Córners,0.53751,0.54203,0,1
+F1,2026-12-11,Auxerre,Toulouse,cor_mas:10.5,Córners,0.35433,0.34686,1,1
+F1,2026-12-11,Auxerre,Toulouse,cor_menos:10.5,Córners,0.64567,0.65314,0,1
+F1,2026-12-11,Auxerre,Toulouse,ama_mas:3.5,Amarillas,0.5506,0.54686,1,1
+F1,2026-12-11,Auxerre,Toulouse,ama_menos:3.5,Amarillas,0.4494,0.45314,0,1
+F1,2026-12-11,Auxerre,Toulouse,ama_mas:4.5,Amarillas,0.33857,0.32367,0,1
+F1,2026-12-11,Auxerre,Toulouse,ama_menos:4.5,Amarillas,0.66143,0.67633,1,1
+F1,2026-12-11,Auxerre,Toulouse,ama_mas:5.5,Amarillas,0.1795,0.16135,0,1
+F1,2026-12-11,Auxerre,Toulouse,ama_menos:5.5,Amarillas,0.8205,0.83865,1,1
+F1,2026-12-11,Auxerre,Toulouse,hc_l:-1.5,Hándicap,0.14546,0.23768,0,1
+F1,2026-12-11,Auxerre,Toulouse,hc_v:+1.5,Hándicap,0.85454,0.76232,1,1
+F1,2026-12-11,Auxerre,Toulouse,hc_l:+1.5,Hándicap,0.80368,0.84058,1,1
+F1,2026-12-11,Auxerre,Toulouse,hc_v:-1.5,Hándicap,0.19632,0.15942,0,1
+F1,2026-12-11,Auxerre,Toulouse,hc_l:-2.5,Hándicap,0.04995,0.09565,0,1
+F1,2026-12-11,Auxerre,Toulouse,hc_v:+2.5,Hándicap,0.95005,0.90435,1,1
+F1,2026-12-11,Auxerre,Toulouse,hc_l:+2.5,Hándicap,0.92524,0.93913,1,1
+F1,2026-12-11,Auxerre,Toulouse,hc_v:-2.5,Hándicap,0.07476,0.06087,0,1
+F1,2026-12-11,Auxerre,Toulouse,gl_mas:0.5,Goles por equipo,0.72501,0.77585,1,1
+F1,2026-12-11,Auxerre,Toulouse,gl_menos:0.5,Goles por equipo,0.27499,0.22415,0,1
+F1,2026-12-11,Auxerre,Toulouse,gl_mas:1.5,Goles por equipo,0.36962,0.45314,0,1
+F1,2026-12-11,Auxerre,Toulouse,gl_menos:1.5,Goles por equipo,0.63038,0.54686,1,1
+F1,2026-12-11,Auxerre,Toulouse,gl_mas:2.5,Goles por equipo,0.1406,0.21159,0,1
+F1,2026-12-11,Auxerre,Toulouse,gl_menos:2.5,Goles por equipo,0.8594,0.78841,1,1
+F1,2026-12-11,Auxerre,Toulouse,gv_mas:0.5,Goles por equipo,0.76689,0.69855,1,1
+F1,2026-12-11,Auxerre,Toulouse,gv_menos:0.5,Goles por equipo,0.23311,0.30145,0,1
+F1,2026-12-11,Auxerre,Toulouse,gv_mas:1.5,Goles por equipo,0.42695,0.36715,0,1
+F1,2026-12-11,Auxerre,Toulouse,gv_menos:1.5,Goles por equipo,0.57305,0.63285,1,1
+F1,2026-12-11,Auxerre,Toulouse,gv_mas:2.5,Goles por equipo,0.17973,0.15266,0,1
+F1,2026-12-11,Auxerre,Toulouse,gv_menos:2.5,Goles por equipo,0.82027,0.84734,1,1
+F1,2026-12-11,Auxerre,Toulouse,gana_cero_1,Goles por equipo,0.16435,0.23188,0,1
+F1,2026-12-11,Auxerre,Toulouse,gana_cero_2,Goles por equipo,0.20623,0.15459,0,1
+F1,2026-12-11,Auxerre,Toulouse,par,Goles,0.51172,0.52077,1,1
+F1,2026-12-11,Auxerre,Toulouse,impar,Goles,0.48828,0.47923,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:1-1,Marcador exacto,0.12569,0.10145,1,1
+F1,2026-12-11,Auxerre,Toulouse,ms:0-1,Marcador exacto,0.08918,0.0657,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:1-2,Marcador exacto,0.08764,0.07246,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:1-0,Marcador exacto,0.07831,0.09372,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:2-1,Marcador exacto,0.07739,0.08019,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:0-0,Marcador exacto,0.06876,0.06957,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:0-2,Marcador exacto,0.06776,0.05507,0,1
+F1,2026-12-11,Auxerre,Toulouse,ms:2-2,Marcador exacto,0.05716,0.05024,0,1
+F1,2026-12-11,Auxerre,Toulouse,1t_1,1er tiempo,0.33117,0.33816,0,1
+F1,2026-12-11,Auxerre,Toulouse,1t_X,1er tiempo,0.43327,0.39324,1,1
+F1,2026-12-11,Auxerre,Toulouse,1t_2,1er tiempo,0.23557,0.2686,0,1
+F1,2026-12-11,Auxerre,Toulouse,2t_mas:0.5,2º tiempo,0.80026,0.79903,1,1
+F1,2026-12-11,Auxerre,Toulouse,2t_menos:0.5,2º tiempo,0.19974,0.20097,0,1
+F1,2026-12-11,Auxerre,Toulouse,2t_mas:1.5,2º tiempo,0.4755,0.4715,1,1
+F1,2026-12-11,Auxerre,Toulouse,2t_menos:1.5,2º tiempo,0.5245,0.5285,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:1/1,Descanso/final,0.21919,0.27633,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:2/2,Descanso/final,0.18822,0.18744,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:X/2,Descanso/final,0.17986,0.11594,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:X/X,Descanso/final,0.14917,0.1372,1,1
+F1,2026-12-11,Auxerre,Toulouse,htft:X/1,Descanso/final,0.10425,0.1401,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:1/X,Descanso/final,0.07076,0.04058,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:1/2,Descanso/final,0.04122,0.02126,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:2/X,Descanso/final,0.03474,0.057,0,1
+F1,2026-12-11,Auxerre,Toulouse,htft:2/1,Descanso/final,0.01261,0.02415,0,1
+F1,2026-12-12,Paris SG,Paris FC,goles_mas:1.5,Goles,0.82291,0.77101,1,1
+F1,2026-12-12,Paris SG,Paris FC,goles_menos:1.5,Goles,0.17709,0.22899,0,1
+F1,2026-12-12,Paris SG,Paris FC,goles_mas:2.5,Goles,0.60569,0.53816,0,1
+F1,2026-12-12,Paris SG,Paris FC,goles_menos:2.5,Goles,0.39431,0.46184,1,1
+F1,2026-12-12,Paris SG,Paris FC,goles_mas:3.5,Goles,0.38227,0.32464,0,1
+F1,2026-12-12,Paris SG,Paris FC,goles_menos:3.5,Goles,0.61773,0.67536,1,1
+F1,2026-12-12,Paris SG,Paris FC,btts_si,Ambos marcan,0.57469,0.54396,0,1
+F1,2026-12-12,Paris SG,Paris FC,btts_no,Ambos marcan,0.42531,0.45604,1,1
+F1,2026-12-12,Paris SG,Paris FC,1t_mas:0.5,1er tiempo,0.71253,0.71498,1,1
+F1,2026-12-12,Paris SG,Paris FC,1t_menos:0.5,1er tiempo,0.28747,0.28502,0,1
+F1,2026-12-12,Paris SG,Paris FC,1t_mas:1.5,1er tiempo,0.35086,0.35169,1,1
+F1,2026-12-12,Paris SG,Paris FC,1t_menos:1.5,1er tiempo,0.64914,0.64831,0,1
+F1,2026-12-12,Paris SG,Paris FC,tap_mas:8.5,Tiros a puerta,0.55765,0.54976,0,1
+F1,2026-12-12,Paris SG,Paris FC,tap_menos:8.5,Tiros a puerta,0.44235,0.45024,1,1
+F1,2026-12-12,Paris SG,Paris FC,tap_mas:9.5,Tiros a puerta,0.43666,0.43188,0,1
+F1,2026-12-12,Paris SG,Paris FC,tap_menos:9.5,Tiros a puerta,0.56334,0.56812,1,1
+F1,2026-12-12,Paris SG,Paris FC,tap_mas:10.5,Tiros a puerta,0.32071,0.31594,0,1
+F1,2026-12-12,Paris SG,Paris FC,tap_menos:10.5,Tiros a puerta,0.67929,0.68406,1,1
+F1,2026-12-12,Paris SG,Paris FC,cor_mas:8.5,Córners,0.56995,0.57391,1,1
+F1,2026-12-12,Paris SG,Paris FC,cor_menos:8.5,Córners,0.43005,0.42609,0,1
+F1,2026-12-12,Paris SG,Paris FC,cor_mas:9.5,Córners,0.45598,0.45797,1,1
+F1,2026-12-12,Paris SG,Paris FC,cor_menos:9.5,Córners,0.54402,0.54203,0,1
+F1,2026-12-12,Paris SG,Paris FC,cor_mas:10.5,Córners,0.34817,0.34686,1,1
+F1,2026-12-12,Paris SG,Paris FC,cor_menos:10.5,Córners,0.65183,0.65314,0,1
+F1,2026-12-12,Paris SG,Paris FC,ama_mas:3.5,Amarillas,0.49229,0.54686,0,1
+F1,2026-12-12,Paris SG,Paris FC,ama_menos:3.5,Amarillas,0.50771,0.45314,1,1
+F1,2026-12-12,Paris SG,Paris FC,ama_mas:4.5,Amarillas,0.28614,0.32367,0,1
+F1,2026-12-12,Paris SG,Paris FC,ama_menos:4.5,Amarillas,0.71386,0.67633,1,1
+F1,2026-12-12,Paris SG,Paris FC,ama_mas:5.5,Amarillas,0.14168,0.16135,0,1
+F1,2026-12-12,Paris SG,Paris FC,ama_menos:5.5,Amarillas,0.85832,0.83865,1,1
+F1,2026-12-12,Paris SG,Paris FC,hc_l:-1.5,Hándicap,0.38616,0.23768,1,1
+F1,2026-12-12,Paris SG,Paris FC,hc_v:+1.5,Hándicap,0.61384,0.76232,0,1
+F1,2026-12-12,Paris SG,Paris FC,hc_l:+1.5,Hándicap,0.9375,0.84058,1,1
+F1,2026-12-12,Paris SG,Paris FC,hc_v:-1.5,Hándicap,0.0625,0.15942,0,1
+F1,2026-12-12,Paris SG,Paris FC,hc_l:-2.5,Hándicap,0.19556,0.09565,0,1
+F1,2026-12-12,Paris SG,Paris FC,hc_v:+2.5,Hándicap,0.80444,0.90435,1,1
+F1,2026-12-12,Paris SG,Paris FC,hc_l:+2.5,Hándicap,0.98235,0.93913,1,1
+F1,2026-12-12,Paris SG,Paris FC,hc_v:-2.5,Hándicap,0.01765,0.06087,0,1
+F1,2026-12-12,Paris SG,Paris FC,dnb_1,Empate no válido,0.78552,0.57576,1,1
+F1,2026-12-12,Paris SG,Paris FC,dnb_2,Empate no válido,0.21448,0.42424,0,1
+F1,2026-12-12,Paris SG,Paris FC,gl_mas:0.5,Goles por equipo,0.88149,0.77585,1,1
+F1,2026-12-12,Paris SG,Paris FC,gl_menos:0.5,Goles por equipo,0.11851,0.22415,0,1
+F1,2026-12-12,Paris SG,Paris FC,gl_mas:1.5,Goles por equipo,0.62663,0.45314,1,1
+F1,2026-12-12,Paris SG,Paris FC,gl_menos:1.5,Goles por equipo,0.37337,0.54686,0,1
+F1,2026-12-12,Paris SG,Paris FC,gl_mas:2.5,Goles por equipo,0.35322,0.21159,0,1
+F1,2026-12-12,Paris SG,Paris FC,gl_menos:2.5,Goles por equipo,0.64678,0.78841,1,1
+F1,2026-12-12,Paris SG,Paris FC,gv_mas:0.5,Goles por equipo,0.645,0.69855,0,1
+F1,2026-12-12,Paris SG,Paris FC,gv_menos:0.5,Goles por equipo,0.355,0.30145,1,1
+F1,2026-12-12,Paris SG,Paris FC,gv_mas:1.5,Goles por equipo,0.27675,0.36715,0,1
+F1,2026-12-12,Paris SG,Paris FC,gv_menos:1.5,Goles por equipo,0.72325,0.63285,1,1
+F1,2026-12-12,Paris SG,Paris FC,gv_mas:2.5,Goles por equipo,0.08705,0.15266,0,1
+F1,2026-12-12,Paris SG,Paris FC,gv_menos:2.5,Goles por equipo,0.91295,0.84734,1,1
+F1,2026-12-12,Paris SG,Paris FC,gana_cero_1,Goles por equipo,0.31007,0.23188,1,1
+F1,2026-12-12,Paris SG,Paris FC,gana_cero_2,Goles por equipo,0.07357,0.15459,0,1
+F1,2026-12-12,Paris SG,Paris FC,par,Goles,0.50372,0.52077,1,1
+F1,2026-12-12,Paris SG,Paris FC,impar,Goles,0.49628,0.47923,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:2-1,Marcador exacto,0.10288,0.08019,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:2-0,Marcador exacto,0.09695,0.07633,1,1
+F1,2026-12-12,Paris SG,Paris FC,ms:1-1,Marcador exacto,0.09505,0.10145,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:1-0,Marcador exacto,0.09031,0.09372,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:3-1,Marcador exacto,0.07101,0.05604,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:3-0,Marcador exacto,0.06692,0.03768,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:2-2,Marcador exacto,0.05052,0.05024,0,1
+F1,2026-12-12,Paris SG,Paris FC,ms:1-2,Marcador exacto,0.04723,0.07246,0,1
+F1,2026-12-12,Paris SG,Paris FC,1t_1,1er tiempo,0.38744,0.33816,1,1
+F1,2026-12-12,Paris SG,Paris FC,1t_X,1er tiempo,0.40572,0.39324,0,1
+F1,2026-12-12,Paris SG,Paris FC,1t_2,1er tiempo,0.20685,0.2686,0,1
+F1,2026-12-12,Paris SG,Paris FC,2t_mas:0.5,2º tiempo,0.81947,0.79903,0,1
+F1,2026-12-12,Paris SG,Paris FC,2t_menos:0.5,2º tiempo,0.18053,0.20097,1,1
+F1,2026-12-12,Paris SG,Paris FC,2t_mas:1.5,2º tiempo,0.50916,0.4715,0,1
+F1,2026-12-12,Paris SG,Paris FC,2t_menos:1.5,2º tiempo,0.49084,0.5285,1,1
+F1,2026-12-12,Paris SG,Paris FC,htft:1/1,Descanso/final,0.33928,0.27633,1,1
+F1,2026-12-12,Paris SG,Paris FC,htft:X/1,Descanso/final,0.22035,0.1401,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:X/X,Descanso/final,0.1175,0.1372,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:2/2,Descanso/final,0.10771,0.18744,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:X/2,Descanso/final,0.06786,0.11594,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:2/X,Descanso/final,0.05269,0.057,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:2/1,Descanso/final,0.04644,0.02415,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:1/X,Descanso/final,0.03679,0.04058,0,1
+F1,2026-12-12,Paris SG,Paris FC,htft:1/2,Descanso/final,0.01137,0.02126,0,1
+F1,2026-12-12,Angers,Strasbourg,goles_mas:1.5,Goles,0.76758,0.77101,0,1
+F1,2026-12-12,Angers,Strasbourg,goles_menos:1.5,Goles,0.23242,0.22899,1,1
+F1,2026-12-12,Angers,Strasbourg,goles_mas:2.5,Goles,0.52333,0.53816,0,1
+F1,2026-12-12,Angers,Strasbourg,goles_menos:2.5,Goles,0.47667,0.46184,1,1
+F1,2026-12-12,Angers,Strasbourg,goles_mas:3.5,Goles,0.30136,0.32464,0,1
+F1,2026-12-12,Angers,Strasbourg,goles_menos:3.5,Goles,0.69864,0.67536,1,1
+F1,2026-12-12,Angers,Strasbourg,btts_si,Ambos marcan,0.5426,0.54396,0,1
+F1,2026-12-12,Angers,Strasbourg,btts_no,Ambos marcan,0.4574,0.45604,1,1
+F1,2026-12-12,Angers,Strasbourg,1t_mas:0.5,1er tiempo,0.69189,0.71498,1,1
+F1,2026-12-12,Angers,Strasbourg,1t_menos:0.5,1er tiempo,0.30811,0.28502,0,1
+F1,2026-12-12,Angers,Strasbourg,1t_mas:1.5,1er tiempo,0.32711,0.35169,0,1
+F1,2026-12-12,Angers,Strasbourg,1t_menos:1.5,1er tiempo,0.67289,0.64831,1,1
+F1,2026-12-12,Angers,Strasbourg,tap_mas:8.5,Tiros a puerta,0.54948,0.54976,0,1
+F1,2026-12-12,Angers,Strasbourg,tap_menos:8.5,Tiros a puerta,0.45052,0.45024,1,1
+F1,2026-12-12,Angers,Strasbourg,tap_mas:9.5,Tiros a puerta,0.42839,0.43188,0,1
+F1,2026-12-12,Angers,Strasbourg,tap_menos:9.5,Tiros a puerta,0.57161,0.56812,1,1
+F1,2026-12-12,Angers,Strasbourg,tap_mas:10.5,Tiros a puerta,0.3131,0.31594,0,1
+F1,2026-12-12,Angers,Strasbourg,tap_menos:10.5,Tiros a puerta,0.6869,0.68406,1,1
+F1,2026-12-12,Angers,Strasbourg,cor_mas:8.5,Córners,0.54712,0.57391,1,1
+F1,2026-12-12,Angers,Strasbourg,cor_menos:8.5,Córners,0.45288,0.42609,0,1
+F1,2026-12-12,Angers,Strasbourg,cor_mas:9.5,Córners,0.4333,0.45797,1,1
+F1,2026-12-12,Angers,Strasbourg,cor_menos:9.5,Córners,0.5667,0.54203,0,1
+F1,2026-12-12,Angers,Strasbourg,cor_mas:10.5,Córners,0.32724,0.34686,1,1
+F1,2026-12-12,Angers,Strasbourg,cor_menos:10.5,Córners,0.67276,0.65314,0,1
+F1,2026-12-12,Angers,Strasbourg,ama_mas:3.5,Amarillas,0.49333,0.54686,1,1
+F1,2026-12-12,Angers,Strasbourg,ama_menos:3.5,Amarillas,0.50667,0.45314,0,1
+F1,2026-12-12,Angers,Strasbourg,ama_mas:4.5,Amarillas,0.28699,0.32367,1,1
+F1,2026-12-12,Angers,Strasbourg,ama_menos:4.5,Amarillas,0.71301,0.67633,0,1
+F1,2026-12-12,Angers,Strasbourg,ama_mas:5.5,Amarillas,0.14223,0.16135,1,1
+F1,2026-12-12,Angers,Strasbourg,ama_menos:5.5,Amarillas,0.85777,0.83865,0,1
+F1,2026-12-12,Angers,Strasbourg,hc_l:-1.5,Hándicap,0.09527,0.23768,0,1
+F1,2026-12-12,Angers,Strasbourg,hc_v:+1.5,Hándicap,0.90473,0.76232,1,1
+F1,2026-12-12,Angers,Strasbourg,hc_l:+1.5,Hándicap,0.7217,0.84058,1,1
+F1,2026-12-12,Angers,Strasbourg,hc_v:-1.5,Hándicap,0.2783,0.15942,0,1
+F1,2026-12-12,Angers,Strasbourg,hc_l:-2.5,Hándicap,0.0279,0.09565,0,1
+F1,2026-12-12,Angers,Strasbourg,hc_v:+2.5,Hándicap,0.9721,0.90435,1,1
+F1,2026-12-12,Angers,Strasbourg,hc_l:+2.5,Hándicap,0.87911,0.93913,1,1
+F1,2026-12-12,Angers,Strasbourg,hc_v:-2.5,Hándicap,0.12089,0.06087,0,1
+F1,2026-12-12,Angers,Strasbourg,dnb_1,Empate no válido,0.32784,0.57576,1,1
+F1,2026-12-12,Angers,Strasbourg,dnb_2,Empate no válido,0.67216,0.42424,0,1
+F1,2026-12-12,Angers,Strasbourg,gl_mas:0.5,Goles por equipo,0.6638,0.77585,1,1
+F1,2026-12-12,Angers,Strasbourg,gl_menos:0.5,Goles por equipo,0.3362,0.22415,0,1
+F1,2026-12-12,Angers,Strasbourg,gl_mas:1.5,Goles por equipo,0.29899,0.45314,0,1
+F1,2026-12-12,Angers,Strasbourg,gl_menos:1.5,Goles por equipo,0.70101,0.54686,1,1
+F1,2026-12-12,Angers,Strasbourg,gl_mas:2.5,Goles por equipo,0.09859,0.21159,0,1
+F1,2026-12-12,Angers,Strasbourg,gl_menos:2.5,Goles por equipo,0.90141,0.78841,1,1
+F1,2026-12-12,Angers,Strasbourg,gv_mas:0.5,Goles por equipo,0.81268,0.69855,0,1
+F1,2026-12-12,Angers,Strasbourg,gv_menos:0.5,Goles por equipo,0.18732,0.30145,1,1
+F1,2026-12-12,Angers,Strasbourg,gv_mas:1.5,Goles por equipo,0.50124,0.36715,0,1
+F1,2026-12-12,Angers,Strasbourg,gv_menos:1.5,Goles por equipo,0.49876,0.63285,1,1
+F1,2026-12-12,Angers,Strasbourg,gv_mas:2.5,Goles por equipo,0.23899,0.15266,0,1
+F1,2026-12-12,Angers,Strasbourg,gv_menos:2.5,Goles por equipo,0.76101,0.84734,1,1
+F1,2026-12-12,Angers,Strasbourg,gana_cero_1,Goles por equipo,0.12314,0.23188,1,1
+F1,2026-12-12,Angers,Strasbourg,gana_cero_2,Goles por equipo,0.27202,0.15459,0,1
+F1,2026-12-12,Angers,Strasbourg,par,Goles,0.50339,0.52077,0,1
+F1,2026-12-12,Angers,Strasbourg,impar,Goles,0.49661,0.47923,1,1
+F1,2026-12-12,Angers,Strasbourg,ms:1-1,Marcador exacto,0.11413,0.10145,0,1
+F1,2026-12-12,Angers,Strasbourg,ms:0-1,Marcador exacto,0.10177,0.0657,0,1
+F1,2026-12-12,Angers,Strasbourg,ms:1-2,Marcador exacto,0.09641,0.07246,0,1
+F1,2026-12-12,Angers,Strasbourg,ms:0-2,Marcador exacto,0.08914,0.05507,0,1
+F1,2026-12-12,Angers,Strasbourg,ms:1-0,Marcador exacto,0.06655,0.09372,1,1
+F1,2026-12-12,Angers,Strasbourg,ms:2-1,Marcador exacto,0.06441,0.08019,0,1
+F1,2026-12-12,Angers,Strasbourg,ms:0-0,Marcador exacto,0.06418,0.06957,0,1
+F1,2026-12-12,Angers,Strasbourg,ms:1-3,Marcador exacto,0.05426,0.03671,0,1
+F1,2026-12-12,Angers,Strasbourg,1t_1,1er tiempo,0.17726,0.33816,1,1
+F1,2026-12-12,Angers,Strasbourg,1t_X,1er tiempo,0.43848,0.39324,0,1
+F1,2026-12-12,Angers,Strasbourg,1t_2,1er tiempo,0.38426,0.2686,0,1
+F1,2026-12-12,Angers,Strasbourg,2t_mas:0.5,2º tiempo,0.80628,0.79903,0,1
+F1,2026-12-12,Angers,Strasbourg,2t_menos:0.5,2º tiempo,0.19372,0.20097,1,1
+F1,2026-12-12,Angers,Strasbourg,2t_mas:1.5,2º tiempo,0.48549,0.4715,0,1
+F1,2026-12-12,Angers,Strasbourg,2t_menos:1.5,2º tiempo,0.51451,0.5285,1,1
+F1,2026-12-12,Angers,Strasbourg,htft:2/2,Descanso/final,0.30956,0.18744,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:X/2,Descanso/final,0.18126,0.11594,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:X/X,Descanso/final,0.14698,0.1372,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:1/1,Descanso/final,0.11207,0.27633,1,1
+F1,2026-12-12,Angers,Strasbourg,htft:X/1,Descanso/final,0.11024,0.1401,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:2/X,Descanso/final,0.05384,0.057,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:1/X,Descanso/final,0.04043,0.04058,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:1/2,Descanso/final,0.02477,0.02126,0,1
+F1,2026-12-12,Angers,Strasbourg,htft:2/1,Descanso/final,0.02086,0.02415,0,1
+F1,2026-12-12,Brest,Troyes,goles_mas:1.5,Goles,0.78172,0.77101,0,1
+F1,2026-12-12,Brest,Troyes,goles_menos:1.5,Goles,0.21828,0.22899,1,1
+F1,2026-12-12,Brest,Troyes,goles_mas:2.5,Goles,0.54334,0.53816,0,1
+F1,2026-12-12,Brest,Troyes,goles_menos:2.5,Goles,0.45666,0.46184,1,1
+F1,2026-12-12,Brest,Troyes,goles_mas:3.5,Goles,0.32012,0.32464,0,1
+F1,2026-12-12,Brest,Troyes,goles_menos:3.5,Goles,0.67988,0.67536,1,1
+F1,2026-12-12,Brest,Troyes,btts_si,Ambos marcan,0.55766,0.54396,0,1
+F1,2026-12-12,Brest,Troyes,btts_no,Ambos marcan,0.44234,0.45604,1,1
+F1,2026-12-12,Brest,Troyes,1t_mas:0.5,1er tiempo,0.75026,0.71498,0,1
+F1,2026-12-12,Brest,Troyes,1t_menos:0.5,1er tiempo,0.24974,0.28502,1,1
+F1,2026-12-12,Brest,Troyes,1t_mas:1.5,1er tiempo,0.40432,0.35169,0,1
+F1,2026-12-12,Brest,Troyes,1t_menos:1.5,1er tiempo,0.59568,0.64831,1,1
+F1,2026-12-12,Brest,Troyes,tap_mas:8.5,Tiros a puerta,0.51234,0.54976,1,1
+F1,2026-12-12,Brest,Troyes,tap_menos:8.5,Tiros a puerta,0.48766,0.45024,0,1
+F1,2026-12-12,Brest,Troyes,tap_mas:9.5,Tiros a puerta,0.39247,0.43188,0,1
+F1,2026-12-12,Brest,Troyes,tap_menos:9.5,Tiros a puerta,0.60753,0.56812,1,1
+F1,2026-12-12,Brest,Troyes,tap_mas:10.5,Tiros a puerta,0.28152,0.31594,0,1
+F1,2026-12-12,Brest,Troyes,tap_menos:10.5,Tiros a puerta,0.71848,0.68406,1,1
+F1,2026-12-12,Brest,Troyes,cor_mas:8.5,Córners,0.55599,0.57391,0,1
+F1,2026-12-12,Brest,Troyes,cor_menos:8.5,Córners,0.44401,0.42609,1,1
+F1,2026-12-12,Brest,Troyes,cor_mas:9.5,Córners,0.44201,0.45797,0,1
+F1,2026-12-12,Brest,Troyes,cor_menos:9.5,Córners,0.55799,0.54203,1,1
+F1,2026-12-12,Brest,Troyes,cor_mas:10.5,Córners,0.33518,0.34686,0,1
+F1,2026-12-12,Brest,Troyes,cor_menos:10.5,Córners,0.66482,0.65314,1,1
+F1,2026-12-12,Brest,Troyes,ama_mas:3.5,Amarillas,0.52404,0.54686,1,1
+F1,2026-12-12,Brest,Troyes,ama_menos:3.5,Amarillas,0.47596,0.45314,0,1
+F1,2026-12-12,Brest,Troyes,ama_mas:4.5,Amarillas,0.31345,0.32367,1,1
+F1,2026-12-12,Brest,Troyes,ama_menos:4.5,Amarillas,0.68655,0.67633,0,1
+F1,2026-12-12,Brest,Troyes,ama_mas:5.5,Amarillas,0.16048,0.16135,1,1
+F1,2026-12-12,Brest,Troyes,ama_menos:5.5,Amarillas,0.83952,0.83865,0,1
+F1,2026-12-12,Brest,Troyes,hc_l:-1.5,Hándicap,0.2963,0.23768,0,1
+F1,2026-12-12,Brest,Troyes,hc_v:+1.5,Hándicap,0.7037,0.76232,1,1
+F1,2026-12-12,Brest,Troyes,hc_l:+1.5,Hándicap,0.91299,0.84058,1,1
+F1,2026-12-12,Brest,Troyes,hc_v:-1.5,Hándicap,0.08701,0.15942,0,1
+F1,2026-12-12,Brest,Troyes,hc_l:-2.5,Hándicap,0.13135,0.09565,0,1
+F1,2026-12-12,Brest,Troyes,hc_v:+2.5,Hándicap,0.86865,0.90435,1,1
+F1,2026-12-12,Brest,Troyes,hc_l:+2.5,Hándicap,0.97396,0.93913,1,1
+F1,2026-12-12,Brest,Troyes,hc_v:-2.5,Hándicap,0.02604,0.06087,0,1
+F1,2026-12-12,Brest,Troyes,dnb_1,Empate no válido,0.70528,0.57576,0,1
+F1,2026-12-12,Brest,Troyes,dnb_2,Empate no válido,0.29472,0.42424,1,1
+F1,2026-12-12,Brest,Troyes,gl_mas:0.5,Goles por equipo,0.83278,0.77585,0,1
+F1,2026-12-12,Brest,Troyes,gl_menos:0.5,Goles por equipo,0.16722,0.22415,1,1
+F1,2026-12-12,Brest,Troyes,gl_mas:1.5,Goles por equipo,0.53148,0.45314,0,1
+F1,2026-12-12,Brest,Troyes,gl_menos:1.5,Goles por equipo,0.46852,0.54686,1,1
+F1,2026-12-12,Brest,Troyes,gl_mas:2.5,Goles por equipo,0.26151,0.21159,0,1
+F1,2026-12-12,Brest,Troyes,gl_menos:2.5,Goles por equipo,0.73849,0.78841,1,1
+F1,2026-12-12,Brest,Troyes,gv_mas:0.5,Goles por equipo,0.66285,0.69855,1,1
+F1,2026-12-12,Brest,Troyes,gv_menos:0.5,Goles por equipo,0.33715,0.30145,0,1
+F1,2026-12-12,Brest,Troyes,gv_mas:1.5,Goles por equipo,0.29573,0.36715,0,1
+F1,2026-12-12,Brest,Troyes,gv_menos:1.5,Goles por equipo,0.70427,0.63285,1,1
+F1,2026-12-12,Brest,Troyes,gv_mas:2.5,Goles por equipo,0.09728,0.15266,0,1
+F1,2026-12-12,Brest,Troyes,gv_menos:2.5,Goles por equipo,0.90272,0.84734,1,1
+F1,2026-12-12,Brest,Troyes,gana_cero_1,Goles por equipo,0.27661,0.23188,0,1
+F1,2026-12-12,Brest,Troyes,gana_cero_2,Goles por equipo,0.10669,0.15459,1,1
+F1,2026-12-12,Brest,Troyes,par,Goles,0.50839,0.52077,0,1
+F1,2026-12-12,Brest,Troyes,impar,Goles,0.49161,0.47923,1,1
+F1,2026-12-12,Brest,Troyes,ms:1-1,Marcador exacto,0.11389,0.10145,0,1
+F1,2026-12-12,Brest,Troyes,ms:2-1,Marcador exacto,0.10073,0.08019,0,1
+F1,2026-12-12,Brest,Troyes,ms:1-0,Marcador exacto,0.10003,0.09372,0,1
+F1,2026-12-12,Brest,Troyes,ms:2-0,Marcador exacto,0.0904,0.07633,0,1
+F1,2026-12-12,Brest,Troyes,ms:0-0,Marcador exacto,0.06054,0.06957,0,1
+F1,2026-12-12,Brest,Troyes,ms:3-1,Marcador exacto,0.05842,0.05604,0,1
+F1,2026-12-12,Brest,Troyes,ms:1-2,Marcador exacto,0.05813,0.07246,0,1
+F1,2026-12-12,Brest,Troyes,ms:0-1,Marcador exacto,0.05647,0.0657,1,1
+F1,2026-12-12,Brest,Troyes,1t_1,1er tiempo,0.42956,0.33816,0,1
+F1,2026-12-12,Brest,Troyes,1t_X,1er tiempo,0.3415,0.39324,1,1
+F1,2026-12-12,Brest,Troyes,1t_2,1er tiempo,0.22894,0.2686,0,1
+F1,2026-12-12,Brest,Troyes,2t_mas:0.5,2º tiempo,0.76234,0.79903,1,1
+F1,2026-12-12,Brest,Troyes,2t_menos:0.5,2º tiempo,0.23766,0.20097,0,1
+F1,2026-12-12,Brest,Troyes,2t_mas:1.5,2º tiempo,0.42197,0.4715,0,1
+F1,2026-12-12,Brest,Troyes,2t_menos:1.5,2º tiempo,0.57803,0.5285,1,1
+F1,2026-12-12,Brest,Troyes,htft:1/1,Descanso/final,0.36846,0.27633,0,1
+F1,2026-12-12,Brest,Troyes,htft:2/2,Descanso/final,0.15856,0.18744,0,1
+F1,2026-12-12,Brest,Troyes,htft:X/X,Descanso/final,0.13921,0.1372,0,1
+F1,2026-12-12,Brest,Troyes,htft:X/1,Descanso/final,0.1301,0.1401,0,1
+F1,2026-12-12,Brest,Troyes,htft:X/2,Descanso/final,0.07219,0.11594,1,1
+F1,2026-12-12,Brest,Troyes,htft:2/X,Descanso/final,0.04879,0.057,0,1
+F1,2026-12-12,Brest,Troyes,htft:1/X,Descanso/final,0.04861,0.04058,0,1
+F1,2026-12-12,Brest,Troyes,htft:2/1,Descanso/final,0.02158,0.02415,0,1
+F1,2026-12-12,Brest,Troyes,htft:1/2,Descanso/final,0.0125,0.02126,0,1
+F1,2026-12-12,Le Havre,Le Mans,goles_mas:1.5,Goles,0.73223,0.77101,1,1
+F1,2026-12-12,Le Havre,Le Mans,goles_menos:1.5,Goles,0.26777,0.22899,0,1
+F1,2026-12-12,Le Havre,Le Mans,goles_mas:2.5,Goles,0.4756,0.53816,0,1
+F1,2026-12-12,Le Havre,Le Mans,goles_menos:2.5,Goles,0.5244,0.46184,1,1
+F1,2026-12-12,Le Havre,Le Mans,goles_mas:3.5,Goles,0.25885,0.32464,0,1
+F1,2026-12-12,Le Havre,Le Mans,goles_menos:3.5,Goles,0.74115,0.67536,1,1
+F1,2026-12-12,Le Havre,Le Mans,btts_si,Ambos marcan,0.52857,0.54396,0,1
+F1,2026-12-12,Le Havre,Le Mans,btts_no,Ambos marcan,0.47143,0.45604,1,1
+F1,2026-12-12,Le Havre,Le Mans,1t_mas:0.5,1er tiempo,0.69217,0.71498,1,1
+F1,2026-12-12,Le Havre,Le Mans,1t_menos:0.5,1er tiempo,0.30783,0.28502,0,1
+F1,2026-12-12,Le Havre,Le Mans,1t_mas:1.5,1er tiempo,0.32742,0.35169,0,1
+F1,2026-12-12,Le Havre,Le Mans,1t_menos:1.5,1er tiempo,0.67258,0.64831,1,1
+F1,2026-12-12,Le Havre,Le Mans,tap_mas:8.5,Tiros a puerta,0.54235,0.54976,0,1
+F1,2026-12-12,Le Havre,Le Mans,tap_menos:8.5,Tiros a puerta,0.45765,0.45024,1,1
+F1,2026-12-12,Le Havre,Le Mans,tap_mas:9.5,Tiros a puerta,0.42129,0.43188,0,1
+F1,2026-12-12,Le Havre,Le Mans,tap_menos:9.5,Tiros a puerta,0.57871,0.56812,1,1
+F1,2026-12-12,Le Havre,Le Mans,tap_mas:10.5,Tiros a puerta,0.30667,0.31594,0,1
+F1,2026-12-12,Le Havre,Le Mans,tap_menos:10.5,Tiros a puerta,0.69333,0.68406,1,1
+F1,2026-12-12,Le Havre,Le Mans,cor_mas:8.5,Córners,0.5427,0.57391,1,1
+F1,2026-12-12,Le Havre,Le Mans,cor_menos:8.5,Córners,0.4573,0.42609,0,1
+F1,2026-12-12,Le Havre,Le Mans,cor_mas:9.5,Córners,0.42902,0.45797,1,1
+F1,2026-12-12,Le Havre,Le Mans,cor_menos:9.5,Córners,0.57098,0.54203,0,1
+F1,2026-12-12,Le Havre,Le Mans,cor_mas:10.5,Córners,0.32338,0.34686,1,1
+F1,2026-12-12,Le Havre,Le Mans,cor_menos:10.5,Córners,0.67662,0.65314,0,1
+F1,2026-12-12,Le Havre,Le Mans,ama_mas:3.5,Amarillas,0.57082,0.54686,1,1
+F1,2026-12-12,Le Havre,Le Mans,ama_menos:3.5,Amarillas,0.42918,0.45314,0,1
+F1,2026-12-12,Le Havre,Le Mans,ama_mas:4.5,Amarillas,0.35918,0.32367,1,1
+F1,2026-12-12,Le Havre,Le Mans,ama_menos:4.5,Amarillas,0.64082,0.67633,0,1
+F1,2026-12-12,Le Havre,Le Mans,ama_mas:5.5,Amarillas,0.19632,0.16135,0,1
+F1,2026-12-12,Le Havre,Le Mans,ama_menos:5.5,Amarillas,0.80368,0.83865,1,1
+F1,2026-12-12,Le Havre,Le Mans,hc_l:-1.5,Hándicap,0.16207,0.23768,1,1
+F1,2026-12-12,Le Havre,Le Mans,hc_v:+1.5,Hándicap,0.83793,0.76232,0,1
+F1,2026-12-12,Le Havre,Le Mans,hc_l:+1.5,Hándicap,0.83,0.84058,1,1
+F1,2026-12-12,Le Havre,Le Mans,hc_v:-1.5,Hándicap,0.17,0.15942,0,1
+F1,2026-12-12,Le Havre,Le Mans,hc_l:-2.5,Hándicap,0.05698,0.09565,0,1
+F1,2026-12-12,Le Havre,Le Mans,hc_v:+2.5,Hándicap,0.94302,0.90435,1,1
+F1,2026-12-12,Le Havre,Le Mans,hc_l:+2.5,Hándicap,0.94214,0.93913,1,1
+F1,2026-12-12,Le Havre,Le Mans,hc_v:-2.5,Hándicap,0.05786,0.06087,0,1
+F1,2026-12-12,Le Havre,Le Mans,dnb_1,Empate no válido,0.4808,0.57576,1,1
+F1,2026-12-12,Le Havre,Le Mans,dnb_2,Empate no válido,0.5192,0.42424,0,1
+F1,2026-12-12,Le Havre,Le Mans,gl_mas:0.5,Goles por equipo,0.71745,0.77585,1,1
+F1,2026-12-12,Le Havre,Le Mans,gl_menos:0.5,Goles por equipo,0.28255,0.22415,0,1
+F1,2026-12-12,Le Havre,Le Mans,gl_mas:1.5,Goles por equipo,0.36434,0.45314,1,1
+F1,2026-12-12,Le Havre,Le Mans,gl_menos:1.5,Goles por equipo,0.63566,0.54686,0,1
+F1,2026-12-12,Le Havre,Le Mans,gl_mas:2.5,Goles por equipo,0.13951,0.21159,0,1
+F1,2026-12-12,Le Havre,Le Mans,gl_menos:2.5,Goles por equipo,0.86049,0.78841,1,1
+F1,2026-12-12,Le Havre,Le Mans,gv_mas:0.5,Goles por equipo,0.73175,0.69855,0,1
+F1,2026-12-12,Le Havre,Le Mans,gv_menos:0.5,Goles por equipo,0.26825,0.30145,1,1
+F1,2026-12-12,Le Havre,Le Mans,gv_mas:1.5,Goles por equipo,0.38009,0.36715,0,1
+F1,2026-12-12,Le Havre,Le Mans,gv_menos:1.5,Goles por equipo,0.61991,0.63285,1,1
+F1,2026-12-12,Le Havre,Le Mans,gv_mas:2.5,Goles por equipo,0.14551,0.15266,0,1
+F1,2026-12-12,Le Havre,Le Mans,gv_menos:2.5,Goles por equipo,0.85449,0.84734,1,1
+F1,2026-12-12,Le Havre,Le Mans,gana_cero_1,Goles por equipo,0.19307,0.23188,1,1
+F1,2026-12-12,Le Havre,Le Mans,gana_cero_2,Goles por equipo,0.20737,0.15459,0,1
+F1,2026-12-12,Le Havre,Le Mans,par,Goles,0.49947,0.52077,1,1
+F1,2026-12-12,Le Havre,Le Mans,impar,Goles,0.50053,0.47923,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:1-1,Marcador exacto,0.12209,0.10145,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:0-1,Marcador exacto,0.10084,0.0657,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:1-0,Marcador exacto,0.09129,0.09372,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:1-2,Marcador exacto,0.08748,0.07246,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:2-1,Marcador exacto,0.07907,0.08019,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:0-0,Marcador exacto,0.07518,0.06957,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:0-2,Marcador exacto,0.0667,0.05507,0,1
+F1,2026-12-12,Le Havre,Le Mans,ms:2-0,Marcador exacto,0.06251,0.07633,1,1
+F1,2026-12-12,Le Havre,Le Mans,1t_1,1er tiempo,0.28172,0.33816,1,1
+F1,2026-12-12,Le Havre,Le Mans,1t_X,1er tiempo,0.44773,0.39324,0,1
+F1,2026-12-12,Le Havre,Le Mans,1t_2,1er tiempo,0.27055,0.2686,0,1
+F1,2026-12-12,Le Havre,Le Mans,2t_mas:0.5,2º tiempo,0.79047,0.79903,1,1
+F1,2026-12-12,Le Havre,Le Mans,2t_menos:0.5,2º tiempo,0.20953,0.20097,0,1
+F1,2026-12-12,Le Havre,Le Mans,2t_mas:1.5,2º tiempo,0.46023,0.4715,0,1
+F1,2026-12-12,Le Havre,Le Mans,2t_menos:1.5,2º tiempo,0.53977,0.5285,1,1
+F1,2026-12-12,Le Havre,Le Mans,htft:1/1,Descanso/final,0.21028,0.27633,1,1
+F1,2026-12-12,Le Havre,Le Mans,htft:2/2,Descanso/final,0.19739,0.18744,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:X/X,Descanso/final,0.16426,0.1372,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:X/1,Descanso/final,0.14565,0.1401,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:X/2,Descanso/final,0.13783,0.11594,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:2/X,Descanso/final,0.05071,0.057,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:1/X,Descanso/final,0.05027,0.04058,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:2/1,Descanso/final,0.02245,0.02415,0,1
+F1,2026-12-12,Le Havre,Le Mans,htft:1/2,Descanso/final,0.02117,0.02126,0,1
+F1,2026-12-12,Nice,Lens,goles_mas:1.5,Goles,0.79487,0.77101,1,1
+F1,2026-12-12,Nice,Lens,goles_menos:1.5,Goles,0.20513,0.22899,0,1
+F1,2026-12-12,Nice,Lens,goles_mas:2.5,Goles,0.56227,0.53816,1,1
+F1,2026-12-12,Nice,Lens,goles_menos:2.5,Goles,0.43773,0.46184,0,1
+F1,2026-12-12,Nice,Lens,goles_mas:3.5,Goles,0.33838,0.32464,0,1
+F1,2026-12-12,Nice,Lens,goles_menos:3.5,Goles,0.66162,0.67536,1,1
+F1,2026-12-12,Nice,Lens,btts_si,Ambos marcan,0.59379,0.54396,1,1
+F1,2026-12-12,Nice,Lens,btts_no,Ambos marcan,0.40621,0.45604,0,1
+F1,2026-12-12,Nice,Lens,1t_mas:0.5,1er tiempo,0.741,0.71498,1,1
+F1,2026-12-12,Nice,Lens,1t_menos:0.5,1er tiempo,0.259,0.28502,0,1
+F1,2026-12-12,Nice,Lens,1t_mas:1.5,1er tiempo,0.38979,0.35169,0,1
+F1,2026-12-12,Nice,Lens,1t_menos:1.5,1er tiempo,0.61021,0.64831,1,1
+F1,2026-12-12,Nice,Lens,tap_mas:8.5,Tiros a puerta,0.56399,0.54976,0,1
+F1,2026-12-12,Nice,Lens,tap_menos:8.5,Tiros a puerta,0.43601,0.45024,1,1
+F1,2026-12-12,Nice,Lens,tap_mas:9.5,Tiros a puerta,0.44317,0.43188,0,1
+F1,2026-12-12,Nice,Lens,tap_menos:9.5,Tiros a puerta,0.55683,0.56812,1,1
+F1,2026-12-12,Nice,Lens,tap_mas:10.5,Tiros a puerta,0.32678,0.31594,0,1
+F1,2026-12-12,Nice,Lens,tap_menos:10.5,Tiros a puerta,0.67322,0.68406,1,1
+F1,2026-12-12,Nice,Lens,cor_mas:8.5,Córners,0.59594,0.57391,1,1
+F1,2026-12-12,Nice,Lens,cor_menos:8.5,Córners,0.40406,0.42609,0,1
+F1,2026-12-12,Nice,Lens,cor_mas:9.5,Córners,0.48296,0.45797,1,1
+F1,2026-12-12,Nice,Lens,cor_menos:9.5,Córners,0.51704,0.54203,0,1
+F1,2026-12-12,Nice,Lens,cor_mas:10.5,Córners,0.37416,0.34686,0,1
+F1,2026-12-12,Nice,Lens,cor_menos:10.5,Córners,0.62584,0.65314,1,1
+F1,2026-12-12,Nice,Lens,ama_mas:3.5,Amarillas,0.54264,0.54686,0,1
+F1,2026-12-12,Nice,Lens,ama_menos:3.5,Amarillas,0.45736,0.45314,1,1
+F1,2026-12-12,Nice,Lens,ama_mas:4.5,Amarillas,0.33081,0.32367,0,1
+F1,2026-12-12,Nice,Lens,ama_menos:4.5,Amarillas,0.66919,0.67633,1,1
+F1,2026-12-12,Nice,Lens,ama_mas:5.5,Amarillas,0.17345,0.16135,0,1
+F1,2026-12-12,Nice,Lens,ama_menos:5.5,Amarillas,0.82655,0.83865,1,1
+F1,2026-12-12,Nice,Lens,hc_l:-1.5,Hándicap,0.15256,0.23768,0,1
+F1,2026-12-12,Nice,Lens,hc_v:+1.5,Hándicap,0.84744,0.76232,1,1
+F1,2026-12-12,Nice,Lens,hc_l:+1.5,Hándicap,0.7903,0.84058,1,1
+F1,2026-12-12,Nice,Lens,hc_v:-1.5,Hándicap,0.2097,0.15942,0,1
+F1,2026-12-12,Nice,Lens,hc_l:-2.5,Hándicap,0.05438,0.09565,0,1
+F1,2026-12-12,Nice,Lens,hc_v:+2.5,Hándicap,0.94562,0.90435,1,1
+F1,2026-12-12,Nice,Lens,hc_l:+2.5,Hándicap,0.91576,0.93913,1,1
+F1,2026-12-12,Nice,Lens,hc_v:-2.5,Hándicap,0.08424,0.06087,0,1
+F1,2026-12-12,Nice,Lens,dnb_1,Empate no válido,0.44754,0.57576,0,1
+F1,2026-12-12,Nice,Lens,dnb_2,Empate no válido,0.55246,0.42424,1,1
+F1,2026-12-12,Nice,Lens,gl_mas:0.5,Goles por equipo,0.74765,0.77585,1,1
+F1,2026-12-12,Nice,Lens,gl_menos:0.5,Goles por equipo,0.25235,0.22415,0,1
+F1,2026-12-12,Nice,Lens,gl_mas:1.5,Goles por equipo,0.40085,0.45314,0,1
+F1,2026-12-12,Nice,Lens,gl_menos:1.5,Goles por equipo,0.59915,0.54686,1,1
+F1,2026-12-12,Nice,Lens,gl_mas:2.5,Goles por equipo,0.16126,0.21159,0,1
+F1,2026-12-12,Nice,Lens,gl_menos:2.5,Goles por equipo,0.83874,0.78841,1,1
+F1,2026-12-12,Nice,Lens,gv_mas:0.5,Goles por equipo,0.78924,0.69855,1,1
+F1,2026-12-12,Nice,Lens,gv_menos:0.5,Goles por equipo,0.21076,0.30145,0,1
+F1,2026-12-12,Nice,Lens,gv_mas:1.5,Goles por equipo,0.46202,0.36715,1,1
+F1,2026-12-12,Nice,Lens,gv_menos:1.5,Goles por equipo,0.53798,0.63285,0,1
+F1,2026-12-12,Nice,Lens,gv_mas:2.5,Goles por equipo,0.20694,0.15266,0,1
+F1,2026-12-12,Nice,Lens,gv_menos:2.5,Goles por equipo,0.79306,0.84734,1,1
+F1,2026-12-12,Nice,Lens,gana_cero_1,Goles por equipo,0.15472,0.23188,0,1
+F1,2026-12-12,Nice,Lens,gana_cero_2,Goles por equipo,0.19631,0.15459,0,1
+F1,2026-12-12,Nice,Lens,par,Goles,0.5064,0.52077,0,1
+F1,2026-12-12,Nice,Lens,impar,Goles,0.4936,0.47923,1,1
+F1,2026-12-12,Nice,Lens,ms:1-1,Marcador exacto,0.11589,0.10145,0,1
+F1,2026-12-12,Nice,Lens,ms:1-2,Marcador exacto,0.08863,0.07246,1,1
+F1,2026-12-12,Nice,Lens,ms:2-1,Marcador exacto,0.07948,0.08019,0,1
+F1,2026-12-12,Nice,Lens,ms:0-1,Marcador exacto,0.07886,0.0657,0,1
+F1,2026-12-12,Nice,Lens,ms:1-0,Marcador exacto,0.07022,0.09372,0,1
+F1,2026-12-12,Nice,Lens,ms:0-2,Marcador exacto,0.06478,0.05507,0,1
+F1,2026-12-12,Nice,Lens,ms:2-2,Marcador exacto,0.06012,0.05024,0,1
+F1,2026-12-12,Nice,Lens,ms:0-0,Marcador exacto,0.05604,0.06957,0,1
+F1,2026-12-12,Nice,Lens,1t_1,1er tiempo,0.3352,0.33816,0,1
+F1,2026-12-12,Nice,Lens,1t_X,1er tiempo,0.36507,0.39324,0,1
+F1,2026-12-12,Nice,Lens,1t_2,1er tiempo,0.29974,0.2686,1,1
+F1,2026-12-12,Nice,Lens,2t_mas:0.5,2º tiempo,0.78288,0.79903,1,1
+F1,2026-12-12,Nice,Lens,2t_menos:0.5,2º tiempo,0.21712,0.20097,0,1
+F1,2026-12-12,Nice,Lens,2t_mas:1.5,2º tiempo,0.44913,0.4715,1,1
+F1,2026-12-12,Nice,Lens,2t_menos:1.5,2º tiempo,0.55087,0.5285,0,1
+F1,2026-12-12,Nice,Lens,htft:2/2,Descanso/final,0.24605,0.18744,1,1
+F1,2026-12-12,Nice,Lens,htft:1/1,Descanso/final,0.23459,0.27633,0,1
+F1,2026-12-12,Nice,Lens,htft:X/2,Descanso/final,0.1425,0.11594,0,1
+F1,2026-12-12,Nice,Lens,htft:X/X,Descanso/final,0.13667,0.1372,0,1
+F1,2026-12-12,Nice,Lens,htft:X/1,Descanso/final,0.08589,0.1401,0,1
+F1,2026-12-12,Nice,Lens,htft:1/X,Descanso/final,0.06726,0.04058,0,1
+F1,2026-12-12,Nice,Lens,htft:2/X,Descanso/final,0.04075,0.057,0,1
+F1,2026-12-12,Nice,Lens,htft:1/2,Descanso/final,0.03334,0.02126,0,1
+F1,2026-12-12,Nice,Lens,htft:2/1,Descanso/final,0.01294,0.02415,0,1
+F1,2026-12-13,Rennes,Monaco,goles_mas:1.5,Goles,0.82809,0.77101,1,1
+F1,2026-12-13,Rennes,Monaco,goles_menos:1.5,Goles,0.17191,0.22899,0,1
+F1,2026-12-13,Rennes,Monaco,goles_mas:2.5,Goles,0.61335,0.53816,1,1
+F1,2026-12-13,Rennes,Monaco,goles_menos:2.5,Goles,0.38665,0.46184,0,1
+F1,2026-12-13,Rennes,Monaco,goles_mas:3.5,Goles,0.39032,0.32464,1,1
+F1,2026-12-13,Rennes,Monaco,goles_menos:3.5,Goles,0.60968,0.67536,0,1
+F1,2026-12-13,Rennes,Monaco,btts_si,Ambos marcan,0.63315,0.54396,1,1
+F1,2026-12-13,Rennes,Monaco,btts_no,Ambos marcan,0.36685,0.45604,0,1
+F1,2026-12-13,Rennes,Monaco,1t_mas:0.5,1er tiempo,0.73491,0.71498,1,1
+F1,2026-12-13,Rennes,Monaco,1t_menos:0.5,1er tiempo,0.26509,0.28502,0,1
+F1,2026-12-13,Rennes,Monaco,1t_mas:1.5,1er tiempo,0.38078,0.35169,1,1
+F1,2026-12-13,Rennes,Monaco,1t_menos:1.5,1er tiempo,0.61922,0.64831,0,1
+F1,2026-12-13,Rennes,Monaco,tap_mas:8.5,Tiros a puerta,0.56719,0.54976,1,1
+F1,2026-12-13,Rennes,Monaco,tap_menos:8.5,Tiros a puerta,0.43281,0.45024,0,1
+F1,2026-12-13,Rennes,Monaco,tap_mas:9.5,Tiros a puerta,0.44649,0.43188,1,1
+F1,2026-12-13,Rennes,Monaco,tap_menos:9.5,Tiros a puerta,0.55351,0.56812,0,1
+F1,2026-12-13,Rennes,Monaco,tap_mas:10.5,Tiros a puerta,0.32991,0.31594,1,1
+F1,2026-12-13,Rennes,Monaco,tap_menos:10.5,Tiros a puerta,0.67009,0.68406,0,1
+F1,2026-12-13,Rennes,Monaco,cor_mas:8.5,Córners,0.57657,0.57391,1,1
+F1,2026-12-13,Rennes,Monaco,cor_menos:8.5,Córners,0.42343,0.42609,0,1
+F1,2026-12-13,Rennes,Monaco,cor_mas:9.5,Córners,0.46274,0.45797,1,1
+F1,2026-12-13,Rennes,Monaco,cor_menos:9.5,Córners,0.53726,0.54203,0,1
+F1,2026-12-13,Rennes,Monaco,cor_mas:10.5,Córners,0.35457,0.34686,1,1
+F1,2026-12-13,Rennes,Monaco,cor_menos:10.5,Córners,0.64543,0.65314,0,1
+F1,2026-12-13,Rennes,Monaco,ama_mas:3.5,Amarillas,0.54423,0.54686,1,1
+F1,2026-12-13,Rennes,Monaco,ama_menos:3.5,Amarillas,0.45577,0.45314,0,1
+F1,2026-12-13,Rennes,Monaco,ama_mas:4.5,Amarillas,0.33234,0.32367,0,1
+F1,2026-12-13,Rennes,Monaco,ama_menos:4.5,Amarillas,0.66766,0.67633,1,1
+F1,2026-12-13,Rennes,Monaco,ama_mas:5.5,Amarillas,0.17463,0.16135,0,1
+F1,2026-12-13,Rennes,Monaco,ama_menos:5.5,Amarillas,0.82537,0.83865,1,1
+F1,2026-12-13,Rennes,Monaco,hc_l:-1.5,Hándicap,0.21623,0.23768,1,1
+F1,2026-12-13,Rennes,Monaco,hc_v:+1.5,Hándicap,0.78377,0.76232,0,1
+F1,2026-12-13,Rennes,Monaco,hc_l:+1.5,Hándicap,0.83616,0.84058,1,1
+F1,2026-12-13,Rennes,Monaco,hc_v:-1.5,Hándicap,0.16384,0.15942,0,1
+F1,2026-12-13,Rennes,Monaco,hc_l:-2.5,Hándicap,0.09106,0.09565,0,1
+F1,2026-12-13,Rennes,Monaco,hc_v:+2.5,Hándicap,0.90894,0.90435,1,1
+F1,2026-12-13,Rennes,Monaco,hc_l:+2.5,Hándicap,0.93833,0.93913,1,1
+F1,2026-12-13,Rennes,Monaco,hc_v:-2.5,Hándicap,0.06167,0.06087,0,1
+F1,2026-12-13,Rennes,Monaco,dnb_1,Empate no válido,0.54402,0.57576,1,1
+F1,2026-12-13,Rennes,Monaco,dnb_2,Empate no válido,0.45598,0.42424,0,1
+F1,2026-12-13,Rennes,Monaco,gl_mas:0.5,Goles por equipo,0.81044,0.77585,1,1
+F1,2026-12-13,Rennes,Monaco,gl_menos:0.5,Goles por equipo,0.18956,0.22415,0,1
+F1,2026-12-13,Rennes,Monaco,gl_mas:1.5,Goles por equipo,0.49576,0.45314,1,1
+F1,2026-12-13,Rennes,Monaco,gl_menos:1.5,Goles por equipo,0.50424,0.54686,0,1
+F1,2026-12-13,Rennes,Monaco,gl_mas:2.5,Goles por equipo,0.23458,0.21159,1,1
+F1,2026-12-13,Rennes,Monaco,gl_menos:2.5,Goles por equipo,0.76542,0.78841,0,1
+F1,2026-12-13,Rennes,Monaco,gv_mas:0.5,Goles por equipo,0.77717,0.69855,1,1
+F1,2026-12-13,Rennes,Monaco,gv_menos:0.5,Goles por equipo,0.22283,0.30145,0,1
+F1,2026-12-13,Rennes,Monaco,gv_mas:1.5,Goles por equipo,0.44299,0.36715,1,1
+F1,2026-12-13,Rennes,Monaco,gv_menos:1.5,Goles por equipo,0.55701,0.63285,0,1
+F1,2026-12-13,Rennes,Monaco,gv_mas:2.5,Goles por equipo,0.19118,0.15266,0,1
+F1,2026-12-13,Rennes,Monaco,gv_menos:2.5,Goles por equipo,0.80882,0.84734,1,1
+F1,2026-12-13,Rennes,Monaco,gana_cero_1,Goles por equipo,0.17744,0.23188,0,1
+F1,2026-12-13,Rennes,Monaco,gana_cero_2,Goles por equipo,0.14418,0.15459,0,1
+F1,2026-12-13,Rennes,Monaco,par,Goles,0.50689,0.52077,1,1
+F1,2026-12-13,Rennes,Monaco,impar,Goles,0.49311,0.47923,0,1
+F1,2026-12-13,Rennes,Monaco,ms:1-1,Marcador exacto,0.10813,0.10145,0,1
+F1,2026-12-13,Rennes,Monaco,ms:2-1,Marcador exacto,0.08664,0.08019,0,1
+F1,2026-12-13,Rennes,Monaco,ms:1-2,Marcador exacto,0.08045,0.07246,0,1
+F1,2026-12-13,Rennes,Monaco,ms:1-0,Marcador exacto,0.0659,0.09372,0,1
+F1,2026-12-13,Rennes,Monaco,ms:2-2,Marcador exacto,0.06535,0.05024,0,1
+F1,2026-12-13,Rennes,Monaco,ms:0-1,Marcador exacto,0.06076,0.0657,0,1
+F1,2026-12-13,Rennes,Monaco,ms:2-0,Marcador exacto,0.05846,0.07633,0,1
+F1,2026-12-13,Rennes,Monaco,ms:3-1,Marcador exacto,0.04869,0.05604,0,1
+F1,2026-12-13,Rennes,Monaco,1t_1,1er tiempo,0.3651,0.33816,1,1
+F1,2026-12-13,Rennes,Monaco,1t_X,1er tiempo,0.37316,0.39324,0,1
+F1,2026-12-13,Rennes,Monaco,1t_2,1er tiempo,0.26174,0.2686,0,1
+F1,2026-12-13,Rennes,Monaco,2t_mas:0.5,2º tiempo,0.80783,0.79903,1,1
+F1,2026-12-13,Rennes,Monaco,2t_menos:0.5,2º tiempo,0.19217,0.20097,0,1
+F1,2026-12-13,Rennes,Monaco,2t_mas:1.5,2º tiempo,0.48813,0.4715,1,1
+F1,2026-12-13,Rennes,Monaco,2t_menos:1.5,2º tiempo,0.51187,0.5285,0,1
+F1,2026-12-13,Rennes,Monaco,htft:1/1,Descanso/final,0.27569,0.27633,1,1
+F1,2026-12-13,Rennes,Monaco,htft:2/2,Descanso/final,0.1897,0.18744,0,1
+F1,2026-12-13,Rennes,Monaco,htft:X/1,Descanso/final,0.1266,0.1401,0,1
+F1,2026-12-13,Rennes,Monaco,htft:X/X,Descanso/final,0.12612,0.1372,0,1
+F1,2026-12-13,Rennes,Monaco,htft:X/2,Descanso/final,0.12043,0.11594,0,1
+F1,2026-12-13,Rennes,Monaco,htft:1/X,Descanso/final,0.0604,0.04058,0,1
+F1,2026-12-13,Rennes,Monaco,htft:2/X,Descanso/final,0.04781,0.057,0,1
+F1,2026-12-13,Rennes,Monaco,htft:1/2,Descanso/final,0.029,0.02126,0,1
+F1,2026-12-13,Rennes,Monaco,htft:2/1,Descanso/final,0.02423,0.02415,0,1
+F1,2026-12-13,Lorient,Lille,goles_mas:1.5,Goles,0.68247,0.77101,1,1
+F1,2026-12-13,Lorient,Lille,goles_menos:1.5,Goles,0.31753,0.22899,0,1
+F1,2026-12-13,Lorient,Lille,goles_mas:2.5,Goles,0.41437,0.53816,0,1
+F1,2026-12-13,Lorient,Lille,goles_menos:2.5,Goles,0.58563,0.46184,1,1
+F1,2026-12-13,Lorient,Lille,goles_mas:3.5,Goles,0.2087,0.32464,0,1
+F1,2026-12-13,Lorient,Lille,goles_menos:3.5,Goles,0.7913,0.67536,1,1
+F1,2026-12-13,Lorient,Lille,btts_si,Ambos marcan,0.47361,0.54396,0,1
+F1,2026-12-13,Lorient,Lille,btts_no,Ambos marcan,0.52639,0.45604,1,1
+F1,2026-12-13,Lorient,Lille,1t_mas:0.5,1er tiempo,0.66141,0.71498,0,1
+F1,2026-12-13,Lorient,Lille,1t_menos:0.5,1er tiempo,0.33859,0.28502,1,1
+F1,2026-12-13,Lorient,Lille,1t_mas:1.5,1er tiempo,0.29765,0.35169,0,1
+F1,2026-12-13,Lorient,Lille,1t_menos:1.5,1er tiempo,0.70235,0.64831,1,1
+F1,2026-12-13,Lorient,Lille,tap_mas:8.5,Tiros a puerta,0.50249,0.54976,1,1
+F1,2026-12-13,Lorient,Lille,tap_menos:8.5,Tiros a puerta,0.49751,0.45024,0,1
+F1,2026-12-13,Lorient,Lille,tap_mas:9.5,Tiros a puerta,0.38339,0.43188,1,1
+F1,2026-12-13,Lorient,Lille,tap_menos:9.5,Tiros a puerta,0.61661,0.56812,0,1
+F1,2026-12-13,Lorient,Lille,tap_mas:10.5,Tiros a puerta,0.27391,0.31594,1,1
+F1,2026-12-13,Lorient,Lille,tap_menos:10.5,Tiros a puerta,0.72609,0.68406,0,1
+F1,2026-12-13,Lorient,Lille,cor_mas:8.5,Córners,0.56522,0.57391,1,1
+F1,2026-12-13,Lorient,Lille,cor_menos:8.5,Córners,0.43478,0.42609,0,1
+F1,2026-12-13,Lorient,Lille,cor_mas:9.5,Córners,0.45121,0.45797,0,1
+F1,2026-12-13,Lorient,Lille,cor_menos:9.5,Córners,0.54879,0.54203,1,1
+F1,2026-12-13,Lorient,Lille,cor_mas:10.5,Córners,0.3437,0.34686,0,1
+F1,2026-12-13,Lorient,Lille,cor_menos:10.5,Córners,0.6563,0.65314,1,1
+F1,2026-12-13,Lorient,Lille,ama_mas:3.5,Amarillas,0.53926,0.54686,0,1
+F1,2026-12-13,Lorient,Lille,ama_menos:3.5,Amarillas,0.46074,0.45314,1,1
+F1,2026-12-13,Lorient,Lille,ama_mas:4.5,Amarillas,0.32758,0.32367,0,1
+F1,2026-12-13,Lorient,Lille,ama_menos:4.5,Amarillas,0.67242,0.67633,1,1
+F1,2026-12-13,Lorient,Lille,ama_mas:5.5,Amarillas,0.17098,0.16135,0,1
+F1,2026-12-13,Lorient,Lille,ama_menos:5.5,Amarillas,0.82902,0.83865,1,1
+F1,2026-12-13,Lorient,Lille,hc_l:-1.5,Hándicap,0.11672,0.23768,1,1
+F1,2026-12-13,Lorient,Lille,hc_v:+1.5,Hándicap,0.88328,0.76232,0,1
+F1,2026-12-13,Lorient,Lille,hc_l:+1.5,Hándicap,0.80729,0.84058,1,1
+F1,2026-12-13,Lorient,Lille,hc_v:-1.5,Hándicap,0.19271,0.15942,0,1
+F1,2026-12-13,Lorient,Lille,hc_l:-2.5,Hándicap,0.0335,0.09565,0,1
+F1,2026-12-13,Lorient,Lille,hc_v:+2.5,Hándicap,0.9665,0.90435,1,1
+F1,2026-12-13,Lorient,Lille,hc_l:+2.5,Hándicap,0.93119,0.93913,1,1
+F1,2026-12-13,Lorient,Lille,hc_v:-2.5,Hándicap,0.06881,0.06087,0,1
+F1,2026-12-13,Lorient,Lille,dnb_1,Empate no válido,0.42448,0.57576,1,1
+F1,2026-12-13,Lorient,Lille,dnb_2,Empate no válido,0.57552,0.42424,0,1
+F1,2026-12-13,Lorient,Lille,gl_mas:0.5,Goles por equipo,0.65159,0.77585,1,1
+F1,2026-12-13,Lorient,Lille,gl_menos:0.5,Goles por equipo,0.34841,0.22415,0,1
+F1,2026-12-13,Lorient,Lille,gl_mas:1.5,Goles por equipo,0.28505,0.45314,1,1
+F1,2026-12-13,Lorient,Lille,gl_menos:1.5,Goles por equipo,0.71495,0.54686,0,1
+F1,2026-12-13,Lorient,Lille,gl_mas:2.5,Goles por equipo,0.09024,0.21159,0,1
+F1,2026-12-13,Lorient,Lille,gl_menos:2.5,Goles por equipo,0.90976,0.78841,1,1
+F1,2026-12-13,Lorient,Lille,gv_mas:0.5,Goles por equipo,0.72247,0.69855,0,1
+F1,2026-12-13,Lorient,Lille,gv_menos:0.5,Goles por equipo,0.27753,0.30145,1,1
+F1,2026-12-13,Lorient,Lille,gv_mas:1.5,Goles por equipo,0.36972,0.36715,0,1
+F1,2026-12-13,Lorient,Lille,gv_menos:1.5,Goles por equipo,0.63028,0.63285,1,1
+F1,2026-12-13,Lorient,Lille,gv_mas:2.5,Goles por equipo,0.14211,0.15266,0,1
+F1,2026-12-13,Lorient,Lille,gv_menos:2.5,Goles por equipo,0.85789,0.84734,1,1
+F1,2026-12-13,Lorient,Lille,gana_cero_1,Goles por equipo,0.17985,0.23188,1,1
+F1,2026-12-13,Lorient,Lille,gana_cero_2,Goles por equipo,0.25073,0.15459,0,1
+F1,2026-12-13,Lorient,Lille,par,Goles,0.50675,0.52077,1,1
+F1,2026-12-13,Lorient,Lille,impar,Goles,0.49325,0.47923,0,1
+F1,2026-12-13,Lorient,Lille,ms:1-1,Marcador exacto,0.13022,0.10145,0,1
+F1,2026-12-13,Lorient,Lille,ms:0-1,Marcador exacto,0.11912,0.0657,0,1
+F1,2026-12-13,Lorient,Lille,ms:1-0,Marcador exacto,0.10096,0.09372,0,1
+F1,2026-12-13,Lorient,Lille,ms:0-0,Marcador exacto,0.09768,0.06957,0,1
+F1,2026-12-13,Lorient,Lille,ms:1-2,Marcador exacto,0.08317,0.07246,0,1
+F1,2026-12-13,Lorient,Lille,ms:0-2,Marcador exacto,0.08086,0.05507,0,1
+F1,2026-12-13,Lorient,Lille,ms:2-1,Marcador exacto,0.07118,0.08019,0,1
+F1,2026-12-13,Lorient,Lille,ms:2-0,Marcador exacto,0.05431,0.07633,1,1
+F1,2026-12-13,Lorient,Lille,1t_1,1er tiempo,0.2374,0.33816,0,1
+F1,2026-12-13,Lorient,Lille,1t_X,1er tiempo,0.50191,0.39324,1,1
+F1,2026-12-13,Lorient,Lille,1t_2,1er tiempo,0.26069,0.2686,0,1
+F1,2026-12-13,Lorient,Lille,2t_mas:0.5,2º tiempo,0.78738,0.79903,1,1
+F1,2026-12-13,Lorient,Lille,2t_menos:0.5,2º tiempo,0.21262,0.20097,0,1
+F1,2026-12-13,Lorient,Lille,2t_mas:1.5,2º tiempo,0.45563,0.4715,1,1
+F1,2026-12-13,Lorient,Lille,2t_menos:1.5,2º tiempo,0.54437,0.5285,0,1
+F1,2026-12-13,Lorient,Lille,htft:2/2,Descanso/final,0.20733,0.18744,0,1
+F1,2026-12-13,Lorient,Lille,htft:X/2,Descanso/final,0.19556,0.11594,0,1
+F1,2026-12-13,Lorient,Lille,htft:X/X,Descanso/final,0.18443,0.1372,0,1
+F1,2026-12-13,Lorient,Lille,htft:1/1,Descanso/final,0.15696,0.27633,0,1
+F1,2026-12-13,Lorient,Lille,htft:X/1,Descanso/final,0.12192,0.1401,1,1
+F1,2026-12-13,Lorient,Lille,htft:1/X,Descanso/final,0.053,0.04058,0,1
+F1,2026-12-13,Lorient,Lille,htft:2/X,Descanso/final,0.03986,0.057,0,1
+F1,2026-12-13,Lorient,Lille,htft:1/2,Descanso/final,0.02744,0.02126,0,1
+F1,2026-12-13,Lorient,Lille,htft:2/1,Descanso/final,0.01349,0.02415,0,1
+F1,2026-12-13,Lyon,Marseille,goles_mas:1.5,Goles,0.77924,0.77101,1,1
+F1,2026-12-13,Lyon,Marseille,goles_menos:1.5,Goles,0.22076,0.22899,0,1
+F1,2026-12-13,Lyon,Marseille,goles_mas:2.5,Goles,0.53953,0.53816,1,1
+F1,2026-12-13,Lyon,Marseille,goles_menos:2.5,Goles,0.46047,0.46184,0,1
+F1,2026-12-13,Lyon,Marseille,goles_mas:3.5,Goles,0.31651,0.32464,0,1
+F1,2026-12-13,Lyon,Marseille,goles_menos:3.5,Goles,0.68349,0.67536,1,1
+F1,2026-12-13,Lyon,Marseille,btts_si,Ambos marcan,0.57789,0.54396,1,1
+F1,2026-12-13,Lyon,Marseille,btts_no,Ambos marcan,0.42211,0.45604,0,1
+F1,2026-12-13,Lyon,Marseille,1t_mas:0.5,1er tiempo,0.68738,0.71498,1,1
+F1,2026-12-13,Lyon,Marseille,1t_menos:0.5,1er tiempo,0.31262,0.28502,0,1
+F1,2026-12-13,Lyon,Marseille,1t_mas:1.5,1er tiempo,0.32236,0.35169,1,1
+F1,2026-12-13,Lyon,Marseille,1t_menos:1.5,1er tiempo,0.67764,0.64831,0,1
+F1,2026-12-13,Lyon,Marseille,tap_mas:8.5,Tiros a puerta,0.57517,0.54976,1,1
+F1,2026-12-13,Lyon,Marseille,tap_menos:8.5,Tiros a puerta,0.42483,0.45024,0,1
+F1,2026-12-13,Lyon,Marseille,tap_mas:9.5,Tiros a puerta,0.45486,0.43188,1,1
+F1,2026-12-13,Lyon,Marseille,tap_menos:9.5,Tiros a puerta,0.54514,0.56812,0,1
+F1,2026-12-13,Lyon,Marseille,tap_mas:10.5,Tiros a puerta,0.33789,0.31594,0,1
+F1,2026-12-13,Lyon,Marseille,tap_menos:10.5,Tiros a puerta,0.66211,0.68406,1,1
+F1,2026-12-13,Lyon,Marseille,cor_mas:8.5,Córners,0.57593,0.57391,1,1
+F1,2026-12-13,Lyon,Marseille,cor_menos:8.5,Córners,0.42407,0.42609,0,1
+F1,2026-12-13,Lyon,Marseille,cor_mas:9.5,Córners,0.46208,0.45797,1,1
+F1,2026-12-13,Lyon,Marseille,cor_menos:9.5,Córners,0.53792,0.54203,0,1
+F1,2026-12-13,Lyon,Marseille,cor_mas:10.5,Córners,0.35394,0.34686,1,1
+F1,2026-12-13,Lyon,Marseille,cor_menos:10.5,Córners,0.64606,0.65314,0,1
+F1,2026-12-13,Lyon,Marseille,ama_mas:3.5,Amarillas,0.54052,0.54686,0,1
+F1,2026-12-13,Lyon,Marseille,ama_menos:3.5,Amarillas,0.45948,0.45314,1,1
+F1,2026-12-13,Lyon,Marseille,ama_mas:4.5,Amarillas,0.32878,0.32367,0,1
+F1,2026-12-13,Lyon,Marseille,ama_menos:4.5,Amarillas,0.67122,0.67633,1,1
+F1,2026-12-13,Lyon,Marseille,ama_mas:5.5,Amarillas,0.17189,0.16135,0,1
+F1,2026-12-13,Lyon,Marseille,ama_menos:5.5,Amarillas,0.82811,0.83865,1,1
+F1,2026-12-13,Lyon,Marseille,hc_l:-1.5,Hándicap,0.19796,0.23768,0,1
+F1,2026-12-13,Lyon,Marseille,hc_v:+1.5,Hándicap,0.80204,0.76232,1,1
+F1,2026-12-13,Lyon,Marseille,hc_l:+1.5,Hándicap,0.84057,0.84058,1,1
+F1,2026-12-13,Lyon,Marseille,hc_v:-1.5,Hándicap,0.15943,0.15942,0,1
+F1,2026-12-13,Lyon,Marseille,hc_l:-2.5,Hándicap,0.07573,0.09565,0,1
+F1,2026-12-13,Lyon,Marseille,hc_v:+2.5,Hándicap,0.92427,0.90435,1,1
+F1,2026-12-13,Lyon,Marseille,hc_l:+2.5,Hándicap,0.94288,0.93913,1,1
+F1,2026-12-13,Lyon,Marseille,hc_v:-2.5,Hándicap,0.05712,0.06087,0,1
+F1,2026-12-13,Lyon,Marseille,dnb_1,Empate no válido,0.53926,0.57576,0,1
+F1,2026-12-13,Lyon,Marseille,dnb_2,Empate no válido,0.46074,0.42424,1,1
+F1,2026-12-13,Lyon,Marseille,gl_mas:0.5,Goles por equipo,0.77335,0.77585,1,1
+F1,2026-12-13,Lyon,Marseille,gl_menos:0.5,Goles por equipo,0.22665,0.22415,0,1
+F1,2026-12-13,Lyon,Marseille,gl_mas:1.5,Goles por equipo,0.43927,0.45314,0,1
+F1,2026-12-13,Lyon,Marseille,gl_menos:1.5,Goles por equipo,0.56073,0.54686,1,1
+F1,2026-12-13,Lyon,Marseille,gl_mas:2.5,Goles por equipo,0.18884,0.21159,0,1
+F1,2026-12-13,Lyon,Marseille,gl_menos:2.5,Goles por equipo,0.81116,0.78841,1,1
+F1,2026-12-13,Lyon,Marseille,gv_mas:0.5,Goles por equipo,0.74199,0.69855,1,1
+F1,2026-12-13,Lyon,Marseille,gv_menos:0.5,Goles por equipo,0.25801,0.30145,0,1
+F1,2026-12-13,Lyon,Marseille,gv_mas:1.5,Goles por equipo,0.39515,0.36715,1,1
+F1,2026-12-13,Lyon,Marseille,gv_menos:1.5,Goles por equipo,0.60485,0.63285,0,1
+F1,2026-12-13,Lyon,Marseille,gv_mas:2.5,Goles por equipo,0.15843,0.15266,0,1
+F1,2026-12-13,Lyon,Marseille,gv_menos:2.5,Goles por equipo,0.84157,0.84734,1,1
+F1,2026-12-13,Lyon,Marseille,gana_cero_1,Goles por equipo,0.19924,0.23188,0,1
+F1,2026-12-13,Lyon,Marseille,gana_cero_2,Goles por equipo,0.16787,0.15459,0,1
+F1,2026-12-13,Lyon,Marseille,par,Goles,0.49952,0.52077,0,1
+F1,2026-12-13,Lyon,Marseille,impar,Goles,0.50048,0.47923,1,1
+F1,2026-12-13,Lyon,Marseille,ms:1-1,Marcador exacto,0.11443,0.10145,0,1
+F1,2026-12-13,Lyon,Marseille,ms:2-1,Marcador exacto,0.08961,0.08019,0,1
+F1,2026-12-13,Lyon,Marseille,ms:1-0,Marcador exacto,0.08506,0.09372,0,1
+F1,2026-12-13,Lyon,Marseille,ms:1-2,Marcador exacto,0.08082,0.07246,1,1
+F1,2026-12-13,Lyon,Marseille,ms:0-1,Marcador exacto,0.07642,0.0657,0,1
+F1,2026-12-13,Lyon,Marseille,ms:2-0,Marcador exacto,0.0656,0.07633,0,1
+F1,2026-12-13,Lyon,Marseille,ms:0-0,Marcador exacto,0.05878,0.06957,0,1
+F1,2026-12-13,Lyon,Marseille,ms:2-2,Marcador exacto,0.05565,0.05024,0,1
+F1,2026-12-13,Lyon,Marseille,1t_1,1er tiempo,0.26802,0.33816,0,1
+F1,2026-12-13,Lyon,Marseille,1t_X,1er tiempo,0.45606,0.39324,0,1
+F1,2026-12-13,Lyon,Marseille,1t_2,1er tiempo,0.27591,0.2686,1,1
+F1,2026-12-13,Lyon,Marseille,2t_mas:0.5,2º tiempo,0.81327,0.79903,0,1
+F1,2026-12-13,Lyon,Marseille,2t_menos:0.5,2º tiempo,0.18673,0.20097,1,1
+F1,2026-12-13,Lyon,Marseille,2t_mas:1.5,2º tiempo,0.4977,0.4715,0,1
+F1,2026-12-13,Lyon,Marseille,2t_menos:1.5,2º tiempo,0.5023,0.5285,1,1
+F1,2026-12-13,Lyon,Marseille,htft:1/1,Descanso/final,0.19968,0.27633,0,1
+F1,2026-12-13,Lyon,Marseille,htft:2/2,Descanso/final,0.19021,0.18744,1,1
+F1,2026-12-13,Lyon,Marseille,htft:X/1,Descanso/final,0.16786,0.1401,0,1
+F1,2026-12-13,Lyon,Marseille,htft:X/X,Descanso/final,0.14963,0.1372,0,1
+F1,2026-12-13,Lyon,Marseille,htft:X/2,Descanso/final,0.13858,0.11594,0,1
+F1,2026-12-13,Lyon,Marseille,htft:2/X,Descanso/final,0.05466,0.057,0,1
+F1,2026-12-13,Lyon,Marseille,htft:1/X,Descanso/final,0.04617,0.04058,0,1
+F1,2026-12-13,Lyon,Marseille,htft:2/1,Descanso/final,0.03104,0.02415,0,1
+F1,2026-12-13,Lyon,Marseille,htft:1/2,Descanso/final,0.02217,0.02126,0,1

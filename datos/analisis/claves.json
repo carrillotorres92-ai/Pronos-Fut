@@ -1,35 +1,63 @@
 {
  "general": [
   [
-   "Copas en el centro",
-   "Hoy y mañana dominan las copas: Copa del Rey, Copa de la Liga inglesa y Copa Italia. En partido único el empate no cierra la eliminatoria."
+   "Copas con rotación",
+   "Real Madrid viaja a Ávila sin Mbappé, Bellingham, Courtois ni Valverde. Athletic va sin Guruzeta a Granada."
   ],
   [
-   "Rotaciones",
-   "Varios favoritos llegan con cambios en el once. Las bajas confirmadas ya están en los números."
+   "Conference: última jornada",
+   "Se cierra la fase de liga. Varios equipos se juegan el pase y alinearán a sus titulares."
   ],
   [
-   "Cierre de la Conference",
-   "El jueves se juega la última jornada de la fase de liga de la Conference League."
+   "Bayern con bajas",
+   "Bayern recibe al Werder sin Kimmich, Kane ni Musiala, tras dos derrotas seguidas."
+  ],
+  [
+   "Ayer",
+   "El modelo acertó el ganador en 13 de 16 partidos comparados."
   ]
  ],
  "ligas": {
   "Conference League": [
    [
-    "Getafe con bajas",
-    "Getafe viaja a Ámsterdam sin cinco jugadores por lesión."
+    "Hearts",
+    "Viaja a Pafos con dudas en defensa y sin Ageu."
    ],
    [
-    "Jornada simultánea",
-    "Todos los partidos empiezan a la misma hora."
+    "Midtjylland",
+    "Recibe a un Hajduk que no anota en Europa desde hace tres partidos."
    ]
   ],
-  "Carabao Cup": [
+  "Serie A": [
    [
-    "Cuartos de final",
-    "Palace, Liverpool y Everton buscan las semifinales en partido único."
+    "Inter",
+    "Visita Lecce con Bastoni de vuelta y Thuram en el banquillo."
+   ],
+   [
+    "Lazio",
+    "Va a Frosinone con la duda de Zaccagni."
+   ]
+  ],
+  "Bundesliga": [
+   [
+    "Bayern",
+    "Seis bajas, entre ellas Kimmich por sanción."
+   ],
+   [
+    "Presión",
+    "Bayern suma dos derrotas seguidas en liga."
+   ]
+  ],
+  "Superliga de Turquía": [
+   [
+    "Fenerbahçe",
+    "Sin Asensio ni Oosterwolde y con Lukaku en duda."
+   ],
+   [
+    "Amedspor",
+    "Sin Ballet y con una tribuna cerrada."
    ]
   ]
  },
- "escrito": "2026-12-16"
+ "escrito": "2026-12-17"
 }

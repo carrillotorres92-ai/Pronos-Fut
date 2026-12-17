@@ -1,222 +1,190 @@
 [
  {
   "liga": "CDR",
-  "local": "Cadiz",
-  "visitante": "Sp Gijon",
-  "bajas": [],
-  "estado": "duda",
-  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/14/alejo-sarco-duda-para-la-copa-tras-lesionarse-en-eibar/",
-  "publicado": "2026-12-14",
-  "nota": "Sporting con Alejo Sarco en duda tras lesionarse en Éibar."
- },
- {
-  "liga": "CDR",
-  "local": "Arosa",
-  "visitante": "Ath Madrid",
+  "local": "Real Ávila",
+  "visitante": "Real Madrid",
   "bajas": [
    {
     "equipo": "visitante",
-    "jugador": "Julián Álvarez",
+    "jugador": "Mbappé",
     "rol": "goleador"
    },
    {
     "equipo": "visitante",
-    "jugador": "Álex Baena",
+    "jugador": "Bellingham",
     "rol": "clave"
    },
    {
     "equipo": "visitante",
-    "jugador": "Rotación de Simeone",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "probable",
-  "fuente": "Infobae (EFE) https://www.infobae.com/america/agencias/2026/12/15/presion-revancha-y-dudas-del-atletico-en-arosa/",
-  "publicado": "2026-12-15",
-  "nota": "Atlético sin Julián Álvarez, Baena, Lookman ni Sorloth, lesionados. Grimaldo descansaría. Se espera un once con muchos cambios."
- },
- {
-  "liga": "CDR",
-  "local": "Sant Andreu",
-  "visitante": "Valencia",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Dimitrievski",
+    "jugador": "Courtois",
     "rol": "portero"
    },
    {
     "equipo": "visitante",
-    "jugador": "Gayà",
+    "jugador": "Valverde",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Konaté",
+    "rol": "clave"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Huijsen",
     "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "VAVEL https://www.vavel.com/es/futbol/2026/12/15/valencia-cf/1283920-el-valencia-busca-trasladar-su-ilusion-actual-a-la-copa.html",
-  "publicado": "2026-12-15",
-  "nota": "Aguirre deja fuera por decisión técnica a Dimitrievski, Guido, Copete y Gayà. Dieng sigue lesionado. Vuelve Jesús Vázquez."
+  "fuente": "Eurosport https://www.eurosport.es/futbol/copa-del-rey/2026-2027/lista-convocados-real-madrid-avila-dieciseisavos-jose-mourinho-ausencias-titulares-canteranos-vinicius-endrick-polemica-hoy_sto23365508/story.shtml",
+  "publicado": "2026-12-17",
+  "nota": "Mourinho deja en Madrid a Mbappé, Bellingham, Courtois, Valverde, Cucurella y Konaté; Huijsen lesionado. Viajan Vinícius y Endrick, con varios canteranos."
  },
  {
   "liga": "CDR",
-  "local": "Girona",
-  "visitante": "Alaves",
+  "local": "Granada",
+  "visitante": "Ath Bilbao",
+  "bajas": [
+   {
+    "equipo": "visitante",
+    "jugador": "Guruzeta",
+    "rol": "goleador"
+   },
+   {
+    "equipo": "visitante",
+    "jugador": "Yeray Álvarez",
+    "rol": "clave"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "FútbolFantasy https://www.futbolfantasy.com/copa-del-rey/noticias/157714-imga-y-gerenabarrena-vuelven-a-la-lista-para-granada-y-djalo-se-queda-fuera",
+  "publicado": "2026-12-16",
+  "nota": "Terzić cita a 23: vuelven Imga y Gerenabarrena, Djaló fuera; Guruzeta y Yeray siguen lesionados."
+ },
+ {
+  "liga": "CDR",
+  "local": "Andorra",
+  "visitante": "Tenerife",
+  "bajas": [
+   {
+    "equipo": "local",
+    "jugador": "Owono",
+    "rol": "portero"
+   }
+  ],
+  "estado": "confirmada",
+  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/16/el-andorra-y-el-tenerife-disputan-el-partido-que-nadie-queria-jugar-en-la-copa-del-rey/",
+  "publicado": "2026-12-16",
+  "nota": "Andorra sin Owono (sancionado). Tenerife con seis lesionados y descanso para Nacho Gil y Landázuri; solo un central sano."
+ },
+ {
+  "liga": "CDR",
+  "local": "Cadiz",
+  "visitante": "Sp Gijon",
+  "bajas": [],
+  "estado": "probable",
+  "fuente": "Cádiz Directo https://www.cadizdirecto.com/cadiz/el-cadiz-cf-busca-una-alegria-en-la-copa-del-rey-antes-de-su-final-en-andorra",
+  "publicado": "2026-12-16",
+  "nota": "Cádiz sin Tabatadze. Sporting con varias bajas (Corredera, Manu Rodríguez, Gularte, Konrad) y rotaciones previstas de Larcamón; las fuentes no coinciden en la lista."
+ },
+ {
+  "liga": "CRB",
+  "local": "Fleetwood Town",
+  "visitante": "Everton",
+  "bajas": [],
+  "estado": "confirmada",
+  "fuente": "Everton FC https://www.evertonfc.com/news/2026/december/16/everton-team-news-carabao-cup-fleetwood",
+  "publicado": "2026-12-16",
+  "nota": "Irvine promete un Everton fuerte; solo falta Nørgaard (operado) y Moyes cumple sanción de banda. Fleetwood con dudas de Andrew y Thompson Summers."
+ },
+ {
+  "liga": "UECL",
+  "local": "Midtjylland",
+  "visitante": "Hajduk Split",
   "bajas": [],
   "estado": "duda",
-  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/15/el-girona-quiere-recuperar-su-mejor-version-en-la-copa-contra-un-alaves-que-no-se-fia/",
-  "publicado": "2026-12-15",
-  "nota": "Stuani es duda por un golpe en el tobillo y se esperan rotaciones en el Girona. Alavés recupera a Novoa; Boyé es duda."
+  "fuente": "Yahoo Sports https://sports.yahoo.com/soccer/articles/preview-midtjylland-vs-hajduk-split-194000679.html",
+  "publicado": "2026-12-16",
+  "nota": "Midtjylland sin Castillo, Martínez y Brumado. Para Hajduk las fuentes no coinciden: algunas citan bajas de Livaja e Ivušić y otras ninguna."
  },
  {
-  "liga": "CDR",
-  "local": "Rayo Majadahonda",
-  "visitante": "Osasuna",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Del Castillo",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Rotación de Osasuna",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "COPE https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-no-fia-rayo-majadahonda-avisa-copa-no-margen-error-20261215_3494135.html",
-  "publicado": "2026-12-15",
-  "nota": "Osasuna cita a 22. Del Castillo se queda fuera por fiebre. Tampoco van Moi Gómez, Bretones ni Aitor Fernández."
- },
- {
-  "liga": "CRB",
-  "local": "Liverpool",
-  "visitante": "Bournemouth",
+  "liga": "D1",
+  "local": "Bayern Munich",
+  "visitante": "Werder Bremen",
   "bajas": [
    {
     "equipo": "local",
-    "jugador": "Van Dijk",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Gravenberch",
+    "jugador": "Kimmich",
     "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "This Is Anfield https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-ruled-out-bournemouth/",
-  "publicado": "2026-12-15",
-  "nota": "El técnico descarta a Van Dijk y Gravenberch. Siguen fuera Ekitike, Leoni, Bradley y Endo. Vuelven Mac Allister y Barcola."
+  "fuente": "Fussballdaten https://www.fussballdaten.de/news/olise-weitere-stars-bayern-drohen-noch-mehr-ausfaelle/",
+  "publicado": "2026-12-17",
+  "nota": "Bayern sin Kimmich (sancionado) además de Neuer, Laimer, Saibari, Musiala y Kane; Kompany habla de más dudas sin dar nombres."
  },
  {
-  "liga": "CRB",
-  "local": "Crystal Palace",
-  "visitante": "Sunderland",
+  "liga": "I1",
+  "local": "Lecce",
+  "visitante": "Inter",
+  "bajas": [],
+  "estado": "probable",
+  "fuente": "Tuttosport https://www.tuttosport.com/news/calcio/serie-a/2026/12/17-153358099/lecce-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a",
+  "publicado": "2026-12-17",
+  "nota": "Inter con Lautaro y Esposito arriba; Thuram al banquillo y Diouf fuera. Lecce sin Berisha, Pierotti ni Ilic."
+ },
+ {
+  "liga": "I1",
+  "local": "Frosinone",
+  "visitante": "Lazio",
   "bajas": [
    {
-    "equipo": "visitante",
-    "jugador": "Xhaka",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Le Fée",
+    "equipo": "local",
+    "jugador": "Monterisi",
     "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "Sunderland AFC https://www.safc.com/news/2026/december/15/le-bris--team-news-update-and-previews-carabao-cup-quarter-final/",
-  "publicado": "2026-12-15",
-  "nota": "Le Bris descarta a Xhaka, Le Fée y Browne. Meunier vuelve tras sanción. Talbi e Isidor, en duda."
+  "fuente": "Lazionews https://www.lazionews.eu/notizie/probabili-formazioni-frosinone-lazio/",
+  "publicado": "2026-12-17",
+  "nota": "Frosinone sin Monterisi (sancionado). Lazio sin Sutalo; duda Zaccagni."
  },
  {
-  "liga": "CIT",
-  "local": "Napoli",
-  "visitante": "Fiorentina",
+  "liga": "T1",
+  "local": "Kasimpasa",
+  "visitante": "Fenerbahce",
   "bajas": [
    {
-    "equipo": "local",
-    "jugador": "Buongiorno",
+    "equipo": "visitante",
+    "jugador": "Asensio",
     "rol": "clave"
    },
    {
-    "equipo": "local",
-    "jugador": "Rotación de Allegri",
-    "rol": "rotacion"
-   },
-   {
     "equipo": "visitante",
-    "jugador": "Pongracic",
+    "jugador": "Oosterwolde",
     "rol": "clave"
    }
   ],
   "estado": "probable",
-  "fuente": "MondoNapoli https://www.mondonapoli.it/editoriali/2026/12/15/napoli-fiorentina-allegri-e-vanoli-si-giocano-tantissimo-de-bruyne-verso-laddio-al-maradona-e-sfida-da-dentro-o-fuori/",
-  "publicado": "2026-12-15",
-  "nota": "Napoli sin Meret, Buongiorno, Neres ni Vergara; De Bruyne en duda y se espera rotación. Fiorentina sin Pongracic ni Parisi."
+  "fuente": "Mynet https://www.mynet.com/kasimpasa-fenerbahce-2026-12-18-maci-oncesi-analiz-529664-myspor",
+  "publicado": "2026-12-17",
+  "nota": "Fenerbahçe sin Asensio ni Oosterwolde y con Lukaku en duda. Kasımpaşa sin Çörekçi, Frimpong y Mouanga."
  },
  {
-  "liga": "CDR",
-  "local": "Castellon",
-  "visitante": "Albacete",
+  "liga": "T1",
+  "local": "Amedspor",
+  "visitante": "Goztep",
   "bajas": [
    {
     "equipo": "local",
-    "jugador": "Mati",
-    "rol": "clave"
-   },
-   {
-    "equipo": "local",
-    "jugador": "Juanjo Nieto",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Dani Bernabéu",
+    "jugador": "Ballet",
     "rol": "clave"
    }
   ],
   "estado": "confirmada",
-  "fuente": "El Digital de Albacete https://www.eldigitaldealbacete.com/2026/12/15/pablo-hernandez-pone-sobre-aviso-al-castellon-antes-de-recibir-al-albacete-nos-van-a-exigir-mucho/",
-  "publicado": "2026-12-15",
-  "nota": "Pablo Hernández confirma las bajas de Mati y Juanjo Nieto por molestias. En el Albacete, Bernabéu cumple sanción."
- },
- {
-  "liga": "CDR",
-  "local": "Mirandes",
-  "visitante": "La Coruna",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Rotación de Hidalgo",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "El Ideal Gallego https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-15/antonio-hidalgo-vamos-a-sufrir-muchisimo-en-anduva-habra-que-ir-al-limite-896806.html",
-  "publicado": "2026-12-15",
-  "nota": "Hidalgo anuncia cambios en el once y cuenta con Ochoa y Xabi Campos."
- },
- {
-  "liga": "CDR",
-  "local": "Reus FC Reddis",
-  "visitante": "Sociedad",
-  "bajas": [
-   {
-    "equipo": "visitante",
-    "jugador": "Barrenetxea",
-    "rol": "clave"
-   },
-   {
-    "equipo": "visitante",
-    "jugador": "Odriozola",
-    "rol": "rotacion"
-   }
-  ],
-  "estado": "confirmada",
-  "fuente": "Infobae (EFE) https://www.infobae.com/espana/agencias/2026/12/15/el-reus-quiere-repetir-sorpresa-ante-una-real-sociedad-que-inicia-la-defensa-del-titulo/",
-  "publicado": "2026-12-15",
-  "nota": "Matarazzo cita a 24 con Oyarzabal, Kubo y Guedes. Barrenetxea y Odriozola siguen lesionados. En el Reus falta Calcagno."
+  "fuente": "Güneydoğu Ekspres https://www.guneydoguekspres.com/super-ligde-16-hafta-amedspor-goztepe-maci-ile-aciliyor-her-iki-takimin-eksiklikleri-ve-muhtemel-11leri",
+  "publicado": "2026-12-17",
+  "nota": "Amedspor sin Ballet (sanción por amarillas) y con dudas de Krasniqi y Bülbül. Göztepe sin Furkan Bayır ni Miroshi; unos 10 mil aficionados no podrán entrar por sanción de tribuna."
  },
  {
   "liga": "UECL",

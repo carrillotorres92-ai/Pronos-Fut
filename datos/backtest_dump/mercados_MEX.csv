@@ -14655,319 +14655,441 @@ MEX,2026-11-30 00:00:00,Cruz Azul,Club Leon,htft:2/X,Descanso/final,0.04625,0.04
 MEX,2026-11-30 00:00:00,Cruz Azul,Club Leon,htft:2/1,Descanso/final,0.0402,0.02412,0,0
 MEX,2026-11-30 00:00:00,Cruz Azul,Club Leon,htft:1/X,Descanso/final,0.04009,0.05168,0,0
 MEX,2026-11-30 00:00:00,Cruz Azul,Club Leon,htft:1/2,Descanso/final,0.01201,0.02412,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,goles_mas:1.5,Goles,0.79898,0.7808,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,goles_menos:1.5,Goles,0.20102,0.2192,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,goles_mas:2.5,Goles,0.56927,0.54376,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,goles_menos:2.5,Goles,0.43073,0.45624,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,goles_mas:3.5,Goles,0.3418,0.31351,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,goles_menos:3.5,Goles,0.6582,0.68649,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,btts_si,Ambos marcan,0.5935,0.57009,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,btts_no,Ambos marcan,0.4065,0.42991,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_mas:0.5,1er tiempo,0.7324,0.7083,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_menos:0.5,1er tiempo,0.2676,0.2917,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_mas:1.5,1er tiempo,0.40239,0.38409,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_menos:1.5,1er tiempo,0.59761,0.61591,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,tap_mas:8.5,Tiros a puerta,0.58995,0.56032,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,tap_menos:8.5,Tiros a puerta,0.41005,0.43968,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,tap_mas:9.5,Tiros a puerta,0.45931,0.42806,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,tap_menos:9.5,Tiros a puerta,0.54069,0.57194,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,tap_mas:10.5,Tiros a puerta,0.34244,0.31635,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,tap_menos:10.5,Tiros a puerta,0.65756,0.68365,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,cor_mas:9.5,Córners,0.52659,0.52547,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,cor_menos:9.5,Córners,0.47341,0.47453,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,cor_mas:10.5,Córners,0.41408,0.40661,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,cor_menos:10.5,Córners,0.58592,0.59339,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,cor_mas:11.5,Córners,0.31044,0.29669,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,cor_menos:11.5,Córners,0.68956,0.70331,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,ama_mas:3.5,Amarillas,0.64581,0.66411,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,ama_menos:3.5,Amarillas,0.35419,0.33589,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ama_mas:4.5,Amarillas,0.4451,0.45865,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,ama_menos:4.5,Amarillas,0.5549,0.54135,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ama_mas:5.5,Amarillas,0.28732,0.30605,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,ama_menos:5.5,Amarillas,0.71268,0.69395,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_l:-1.5,Hándicap,0.22485,0.22515,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_v:+1.5,Hándicap,0.77515,0.77485,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_l:+1.5,Hándicap,0.85202,0.88445,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_v:-1.5,Hándicap,0.14798,0.11555,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_l:-2.5,Hándicap,0.09606,0.10705,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_v:+2.5,Hándicap,0.90394,0.89295,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_l:+2.5,Hándicap,0.94588,0.96177,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,hc_v:-2.5,Hándicap,0.05412,0.03823,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,dnb_1,Empate no válido,0.56965,0.61276,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,dnb_2,Empate no válido,0.43035,0.38724,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gl_mas:0.5,Goles por equipo,0.81577,0.80544,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,gl_menos:0.5,Goles por equipo,0.18423,0.19456,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gl_mas:1.5,Goles por equipo,0.50204,0.47664,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,gl_menos:1.5,Goles por equipo,0.49796,0.52336,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gl_mas:2.5,Goles por equipo,0.23911,0.226,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gl_menos:2.5,Goles por equipo,0.76089,0.774,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,gv_mas:0.5,Goles por equipo,0.76476,0.70263,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,gv_menos:0.5,Goles por equipo,0.23524,0.29737,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gv_mas:1.5,Goles por equipo,0.42221,0.35429,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gv_menos:1.5,Goles por equipo,0.57779,0.64571,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,gv_mas:2.5,Goles por equipo,0.17536,0.12829,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gv_menos:2.5,Goles por equipo,0.82464,0.87171,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,gana_cero_1,Goles por equipo,0.18391,0.23534,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,gana_cero_2,Goles por equipo,0.1329,0.13254,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,par,Goles,0.52026,0.48428,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,impar,Goles,0.47974,0.51572,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:1-1,Marcador exacto,0.11738,0.12574,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:2-1,Marcador exacto,0.08734,0.09091,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:1-2,Marcador exacto,0.07606,0.07647,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:2-2,Marcador exacto,0.06832,0.05183,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:1-0,Marcador exacto,0.06623,0.09856,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:2-0,Marcador exacto,0.06104,0.06287,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:0-1,Marcador exacto,0.05679,0.05862,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,ms:0-0,Marcador exacto,0.05133,0.06202,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_1,1er tiempo,0.36639,0.35329,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_X,1er tiempo,0.37068,0.42515,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,1t_2,1er tiempo,0.26293,0.22156,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,2t_mas:0.5,2º tiempo,0.80257,0.79555,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,2t_menos:0.5,2º tiempo,0.19743,0.20445,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,2t_mas:1.5,2º tiempo,0.47804,0.46364,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,2t_menos:1.5,2º tiempo,0.52196,0.53636,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:1/1,Descanso/final,0.28395,0.27716,1,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:2/2,Descanso/final,0.18663,0.14799,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:X/1,Descanso/final,0.13264,0.15654,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:X/X,Descanso/final,0.12701,0.1497,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:X/2,Descanso/final,0.11103,0.11891,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:1/X,Descanso/final,0.0572,0.05218,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:2/X,Descanso/final,0.05017,0.04876,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:2/1,Descanso/final,0.02613,0.02481,0,0
-MEX,2026-12-03,Toluca,Cruz Azul,htft:1/2,Descanso/final,0.02525,0.02395,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,goles_mas:1.5,Goles,0.7784,0.7808,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,goles_menos:1.5,Goles,0.2216,0.2192,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,goles_mas:2.5,Goles,0.5384,0.54376,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,goles_menos:2.5,Goles,0.4616,0.45624,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,goles_mas:3.5,Goles,0.31127,0.31351,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,goles_menos:3.5,Goles,0.68873,0.68649,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,btts_si,Ambos marcan,0.57038,0.57009,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,btts_no,Ambos marcan,0.42962,0.42991,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_mas:0.5,1er tiempo,0.71637,0.7083,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_menos:0.5,1er tiempo,0.28363,0.2917,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_mas:1.5,1er tiempo,0.38025,0.38409,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_menos:1.5,1er tiempo,0.61975,0.61591,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,tap_mas:8.5,Tiros a puerta,0.56614,0.56032,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,tap_menos:8.5,Tiros a puerta,0.43386,0.43968,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,tap_mas:9.5,Tiros a puerta,0.43424,0.42806,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,tap_menos:9.5,Tiros a puerta,0.56576,0.57194,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,tap_mas:10.5,Tiros a puerta,0.31869,0.31635,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,tap_menos:10.5,Tiros a puerta,0.68131,0.68365,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,cor_mas:9.5,Córners,0.51478,0.52547,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,cor_menos:9.5,Córners,0.48522,0.47453,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,cor_mas:10.5,Córners,0.4025,0.40661,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,cor_menos:10.5,Córners,0.5975,0.59339,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,cor_mas:11.5,Córners,0.29977,0.29669,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,cor_menos:11.5,Córners,0.70023,0.70331,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ama_mas:3.5,Amarillas,0.64392,0.66411,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ama_menos:3.5,Amarillas,0.35608,0.33589,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ama_mas:4.5,Amarillas,0.44308,0.45865,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ama_menos:4.5,Amarillas,0.55692,0.54135,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ama_mas:5.5,Amarillas,0.28561,0.30605,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ama_menos:5.5,Amarillas,0.71439,0.69395,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_l:-1.5,Hándicap,0.19841,0.22515,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_v:+1.5,Hándicap,0.80159,0.77485,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_l:+1.5,Hándicap,0.85388,0.88445,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_v:-1.5,Hándicap,0.14612,0.11555,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_l:-2.5,Hándicap,0.07757,0.10705,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_v:+2.5,Hándicap,0.92243,0.89295,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_l:+2.5,Hándicap,0.94991,0.96177,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,hc_v:-2.5,Hándicap,0.05009,0.03823,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gl_mas:0.5,Goles por equipo,0.77143,0.80544,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gl_menos:0.5,Goles por equipo,0.22857,0.19456,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gl_mas:1.5,Goles por equipo,0.43346,0.47664,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gl_menos:1.5,Goles por equipo,0.56654,0.52336,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gl_mas:2.5,Goles por equipo,0.18577,0.226,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gl_menos:2.5,Goles por equipo,0.81423,0.774,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gv_mas:0.5,Goles por equipo,0.73257,0.70263,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gv_menos:0.5,Goles por equipo,0.26743,0.29737,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gv_mas:1.5,Goles por equipo,0.37853,0.35429,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gv_menos:1.5,Goles por equipo,0.62147,0.64571,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gv_mas:2.5,Goles por equipo,0.14533,0.12829,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gv_menos:2.5,Goles por equipo,0.85467,0.87171,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gana_cero_1,Goles por equipo,0.19859,0.23534,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,gana_cero_2,Goles por equipo,0.15973,0.13254,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,par,Goles,0.51869,0.48428,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,impar,Goles,0.48131,0.51572,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:1-1,Marcador exacto,0.12825,0.12574,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:2-1,Marcador exacto,0.08557,0.09091,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:1-0,Marcador exacto,0.08207,0.09856,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:1-2,Marcador exacto,0.07891,0.07647,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:0-1,Marcador exacto,0.07483,0.05862,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:0-0,Marcador exacto,0.06884,0.06202,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:2-0,Marcador exacto,0.06604,0.06287,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,ms:2-2,Marcador exacto,0.05945,0.05183,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_1,1er tiempo,0.33172,0.35329,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_X,1er tiempo,0.3989,0.42515,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,1t_2,1er tiempo,0.26938,0.22156,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,2t_mas:0.5,2º tiempo,0.78768,0.79555,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,2t_menos:0.5,2º tiempo,0.21232,0.20445,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,2t_mas:1.5,2º tiempo,0.45446,0.46364,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,2t_menos:1.5,2º tiempo,0.54554,0.53636,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:1/1,Descanso/final,0.25844,0.27716,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:2/2,Descanso/final,0.19305,0.14799,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:X/X,Descanso/final,0.1465,0.1497,1,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:X/1,Descanso/final,0.13871,0.15654,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:X/2,Descanso/final,0.11369,0.11891,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:1/X,Descanso/final,0.05275,0.05218,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:2/X,Descanso/final,0.05205,0.04876,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:2/1,Descanso/final,0.02429,0.02481,0,0
-MEX,2026-12-04,Monterrey,Guadalajara Chivas,htft:1/2,Descanso/final,0.02053,0.02395,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,goles_mas:1.5,Goles,0.80027,0.7808,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,goles_menos:1.5,Goles,0.19973,0.2192,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,goles_mas:2.5,Goles,0.5714,0.54376,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,goles_menos:2.5,Goles,0.4286,0.45624,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,goles_mas:3.5,Goles,0.34403,0.31351,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,goles_menos:3.5,Goles,0.65597,0.68649,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,btts_si,Ambos marcan,0.59184,0.57009,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,btts_no,Ambos marcan,0.40816,0.42991,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_mas:0.5,1er tiempo,0.73305,0.7083,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_menos:0.5,1er tiempo,0.26695,0.2917,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_mas:1.5,1er tiempo,0.40335,0.38409,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_menos:1.5,1er tiempo,0.59665,0.61591,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,tap_mas:8.5,Tiros a puerta,0.59241,0.56032,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,tap_menos:8.5,Tiros a puerta,0.40759,0.43968,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,tap_mas:9.5,Tiros a puerta,0.46196,0.42806,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,tap_menos:9.5,Tiros a puerta,0.53804,0.57194,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,tap_mas:10.5,Tiros a puerta,0.34503,0.31635,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,tap_menos:10.5,Tiros a puerta,0.65497,0.68365,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,cor_mas:9.5,Córners,0.52654,0.52547,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,cor_menos:9.5,Córners,0.47346,0.47453,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,cor_mas:10.5,Córners,0.41404,0.40661,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,cor_menos:10.5,Córners,0.58596,0.59339,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,cor_mas:11.5,Córners,0.3104,0.29669,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,cor_menos:11.5,Córners,0.6896,0.70331,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,ama_mas:3.5,Amarillas,0.64511,0.66411,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,ama_menos:3.5,Amarillas,0.35489,0.33589,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ama_mas:4.5,Amarillas,0.44434,0.45865,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,ama_menos:4.5,Amarillas,0.55566,0.54135,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ama_mas:5.5,Amarillas,0.28668,0.30605,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ama_menos:5.5,Amarillas,0.71332,0.69395,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_l:-1.5,Hándicap,0.2776,0.22515,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_v:+1.5,Hándicap,0.7224,0.77485,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_l:+1.5,Hándicap,0.88653,0.88445,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_v:-1.5,Hándicap,0.11347,0.11555,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_l:-2.5,Hándicap,0.12538,0.10705,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_v:+2.5,Hándicap,0.87462,0.89295,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_l:+2.5,Hándicap,0.96085,0.96177,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,hc_v:-2.5,Hándicap,0.03915,0.03823,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,dnb_1,Empate no válido,0.65825,0.61276,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,dnb_2,Empate no válido,0.34175,0.38724,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gl_mas:0.5,Goles por equipo,0.8455,0.80544,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gl_menos:0.5,Goles por equipo,0.1545,0.19456,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gl_mas:1.5,Goles por equipo,0.5544,0.47664,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gl_menos:1.5,Goles por equipo,0.4456,0.52336,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gl_mas:2.5,Goles por equipo,0.28267,0.226,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gl_menos:2.5,Goles por equipo,0.71733,0.774,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gv_mas:0.5,Goles por equipo,0.73121,0.70263,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gv_menos:0.5,Goles por equipo,0.26879,0.29737,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gv_mas:1.5,Goles por equipo,0.37587,0.35429,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gv_menos:1.5,Goles por equipo,0.62413,0.64571,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gv_mas:2.5,Goles por equipo,0.1448,0.12829,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,gv_menos:2.5,Goles por equipo,0.8552,0.87171,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gana_cero_1,Goles por equipo,0.22004,0.23534,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,gana_cero_2,Goles por equipo,0.10574,0.13254,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,par,Goles,0.5166,0.48428,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,impar,Goles,0.4834,0.51572,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:1-1,Marcador exacto,0.11149,0.12574,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:2-1,Marcador exacto,0.09668,0.09091,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:1-0,Marcador exacto,0.07367,0.09856,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:2-0,Marcador exacto,0.07214,0.06287,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:2-2,Marcador exacto,0.0649,0.05183,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:1-2,Marcador exacto,0.06431,0.07647,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:3-1,Marcador exacto,0.05883,0.04503,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,ms:0-0,Marcador exacto,0.04875,0.06202,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_1,1er tiempo,0.38155,0.35329,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_X,1er tiempo,0.3682,0.42515,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,1t_2,1er tiempo,0.25026,0.22156,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,2t_mas:0.5,2º tiempo,0.8039,0.79555,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,2t_menos:0.5,2º tiempo,0.1961,0.20445,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,2t_mas:1.5,2º tiempo,0.48028,0.46364,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,2t_menos:1.5,2º tiempo,0.51972,0.53636,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:1/1,Descanso/final,0.30896,0.27716,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:2/2,Descanso/final,0.1668,0.14799,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:X/1,Descanso/final,0.14907,0.15654,1,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:X/X,Descanso/final,0.12397,0.1497,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:X/2,Descanso/final,0.09516,0.11891,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:2/X,Descanso/final,0.05251,0.04876,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:1/X,Descanso/final,0.0521,0.05218,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:2/1,Descanso/final,0.03096,0.02481,0,0
-MEX,2026-12-06,Cruz Azul,Toluca,htft:1/2,Descanso/final,0.02048,0.02395,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,goles_mas:1.5,Goles,0.7805,0.7808,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,goles_menos:1.5,Goles,0.2195,0.2192,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,goles_mas:2.5,Goles,0.54147,0.54376,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,goles_menos:2.5,Goles,0.45853,0.45624,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,goles_mas:3.5,Goles,0.31414,0.31351,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,goles_menos:3.5,Goles,0.68586,0.68649,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,btts_si,Ambos marcan,0.56827,0.57009,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,btts_no,Ambos marcan,0.43173,0.42991,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_mas:0.5,1er tiempo,0.71858,0.7083,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_menos:0.5,1er tiempo,0.28142,0.2917,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_mas:1.5,1er tiempo,0.38315,0.38409,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_menos:1.5,1er tiempo,0.61685,0.61591,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,tap_mas:8.5,Tiros a puerta,0.5676,0.56032,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,tap_menos:8.5,Tiros a puerta,0.4324,0.43968,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,tap_mas:9.5,Tiros a puerta,0.43574,0.42806,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,tap_menos:9.5,Tiros a puerta,0.56426,0.57194,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,tap_mas:10.5,Tiros a puerta,0.32008,0.31635,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,tap_menos:10.5,Tiros a puerta,0.67992,0.68365,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,cor_mas:9.5,Córners,0.51911,0.52547,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,cor_menos:9.5,Córners,0.48089,0.47453,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,cor_mas:10.5,Córners,0.40671,0.40661,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,cor_menos:10.5,Córners,0.59329,0.59339,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,cor_mas:11.5,Córners,0.30363,0.29669,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,cor_menos:11.5,Córners,0.69637,0.70331,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ama_mas:3.5,Amarillas,0.6436,0.66411,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ama_menos:3.5,Amarillas,0.3564,0.33589,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ama_mas:4.5,Amarillas,0.44274,0.45865,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ama_menos:4.5,Amarillas,0.55726,0.54135,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ama_mas:5.5,Amarillas,0.28531,0.30605,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ama_menos:5.5,Amarillas,0.71469,0.69395,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_l:-1.5,Hándicap,0.26879,0.22515,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_v:+1.5,Hándicap,0.73121,0.77485,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_l:+1.5,Hándicap,0.89983,0.88445,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_v:-1.5,Hándicap,0.10017,0.11555,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_l:-2.5,Hándicap,0.11403,0.10705,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_v:+2.5,Hándicap,0.88597,0.89295,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_l:+2.5,Hándicap,0.96847,0.96177,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,hc_v:-2.5,Hándicap,0.03153,0.03823,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gl_mas:0.5,Goles por equipo,0.8196,0.80544,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gl_menos:0.5,Goles por equipo,0.1804,0.19456,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gl_mas:1.5,Goles por equipo,0.5081,0.47664,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gl_menos:1.5,Goles por equipo,0.4919,0.52336,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gl_mas:2.5,Goles por equipo,0.2406,0.226,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gl_menos:2.5,Goles por equipo,0.7594,0.774,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gv_mas:0.5,Goles por equipo,0.6805,0.70263,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gv_menos:0.5,Goles por equipo,0.3195,0.29737,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gv_mas:1.5,Goles por equipo,0.31506,0.35429,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gv_menos:1.5,Goles por equipo,0.68494,0.64571,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gv_mas:2.5,Goles por equipo,0.10834,0.12829,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gv_menos:2.5,Goles por equipo,0.89166,0.87171,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gana_cero_1,Goles por equipo,0.25528,0.23534,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,gana_cero_2,Goles por equipo,0.11618,0.13254,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,par,Goles,0.51343,0.48428,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,impar,Goles,0.48657,0.51572,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:1-1,Marcador exacto,0.11965,0.12574,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:2-1,Marcador exacto,0.09967,0.09091,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:1-0,Marcador exacto,0.09621,0.09856,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:2-0,Marcador exacto,0.08457,0.06287,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:0-0,Marcador exacto,0.06422,0.06202,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:1-2,Marcador exacto,0.06201,0.07647,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:0-1,Marcador exacto,0.05832,0.05862,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,ms:2-2,Marcador exacto,0.05546,0.05183,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_1,1er tiempo,0.38267,0.35329,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_X,1er tiempo,0.39071,0.42515,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,1t_2,1er tiempo,0.22662,0.22156,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,2t_mas:0.5,2º tiempo,0.78873,0.79555,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,2t_menos:0.5,2º tiempo,0.21127,0.20445,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,2t_mas:1.5,2º tiempo,0.45604,0.46364,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,2t_menos:1.5,2º tiempo,0.54396,0.53636,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:1/1,Descanso/final,0.31023,0.27716,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:2/2,Descanso/final,0.15384,0.14799,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:X/1,Descanso/final,0.14947,0.15654,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:X/X,Descanso/final,0.14178,0.1497,1,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:X/2,Descanso/final,0.09947,0.11891,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:1/X,Descanso/final,0.05349,0.05218,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:2/X,Descanso/final,0.04804,0.04876,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:2/1,Descanso/final,0.02474,0.02481,0,0
-MEX,2026-12-07,Guadalajara Chivas,Monterrey,htft:1/2,Descanso/final,0.01895,0.02395,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,goles_mas:1.5,Goles,0.79898,0.7808,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,goles_menos:1.5,Goles,0.20102,0.2192,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,goles_mas:2.5,Goles,0.56927,0.54376,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,goles_menos:2.5,Goles,0.43073,0.45624,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,goles_mas:3.5,Goles,0.3418,0.31351,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,goles_menos:3.5,Goles,0.6582,0.68649,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,btts_si,Ambos marcan,0.5935,0.57009,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,btts_no,Ambos marcan,0.4065,0.42991,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_mas:0.5,1er tiempo,0.7324,0.7083,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_menos:0.5,1er tiempo,0.2676,0.2917,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_mas:1.5,1er tiempo,0.40239,0.38409,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_menos:1.5,1er tiempo,0.59761,0.61591,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,tap_mas:8.5,Tiros a puerta,0.58995,0.56032,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,tap_menos:8.5,Tiros a puerta,0.41005,0.43968,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,tap_mas:9.5,Tiros a puerta,0.45931,0.42806,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,tap_menos:9.5,Tiros a puerta,0.54069,0.57194,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,tap_mas:10.5,Tiros a puerta,0.34244,0.31635,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,tap_menos:10.5,Tiros a puerta,0.65756,0.68365,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,cor_mas:9.5,Córners,0.52659,0.52547,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,cor_menos:9.5,Córners,0.47341,0.47453,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,cor_mas:10.5,Córners,0.41408,0.40661,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,cor_menos:10.5,Córners,0.58592,0.59339,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,cor_mas:11.5,Córners,0.31044,0.29669,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,cor_menos:11.5,Córners,0.68956,0.70331,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ama_mas:3.5,Amarillas,0.64581,0.66411,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ama_menos:3.5,Amarillas,0.35419,0.33589,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ama_mas:4.5,Amarillas,0.4451,0.45865,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ama_menos:4.5,Amarillas,0.5549,0.54135,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ama_mas:5.5,Amarillas,0.28732,0.30605,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ama_menos:5.5,Amarillas,0.71268,0.69395,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_l:-1.5,Hándicap,0.22485,0.22515,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_v:+1.5,Hándicap,0.77515,0.77485,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_l:+1.5,Hándicap,0.85202,0.88445,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_v:-1.5,Hándicap,0.14798,0.11555,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_l:-2.5,Hándicap,0.09606,0.10705,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_v:+2.5,Hándicap,0.90394,0.89295,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_l:+2.5,Hándicap,0.94588,0.96177,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,hc_v:-2.5,Hándicap,0.05412,0.03823,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,dnb_1,Empate no válido,0.56965,0.61276,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,dnb_2,Empate no válido,0.43035,0.38724,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gl_mas:0.5,Goles por equipo,0.81577,0.80544,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gl_menos:0.5,Goles por equipo,0.18423,0.19456,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gl_mas:1.5,Goles por equipo,0.50204,0.47664,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gl_menos:1.5,Goles por equipo,0.49796,0.52336,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gl_mas:2.5,Goles por equipo,0.23911,0.226,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gl_menos:2.5,Goles por equipo,0.76089,0.774,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gv_mas:0.5,Goles por equipo,0.76476,0.70263,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gv_menos:0.5,Goles por equipo,0.23524,0.29737,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gv_mas:1.5,Goles por equipo,0.42221,0.35429,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gv_menos:1.5,Goles por equipo,0.57779,0.64571,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gv_mas:2.5,Goles por equipo,0.17536,0.12829,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gv_menos:2.5,Goles por equipo,0.82464,0.87171,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gana_cero_1,Goles por equipo,0.18391,0.23534,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,gana_cero_2,Goles por equipo,0.1329,0.13254,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,par,Goles,0.52026,0.48428,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,impar,Goles,0.47974,0.51572,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:1-1,Marcador exacto,0.11738,0.12574,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:2-1,Marcador exacto,0.08734,0.09091,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:1-2,Marcador exacto,0.07606,0.07647,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:2-2,Marcador exacto,0.06832,0.05183,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:1-0,Marcador exacto,0.06623,0.09856,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:2-0,Marcador exacto,0.06104,0.06287,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:0-1,Marcador exacto,0.05679,0.05862,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,ms:0-0,Marcador exacto,0.05133,0.06202,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_1,1er tiempo,0.36639,0.35329,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_X,1er tiempo,0.37068,0.42515,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,1t_2,1er tiempo,0.26293,0.22156,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,2t_mas:0.5,2º tiempo,0.80257,0.79555,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,2t_menos:0.5,2º tiempo,0.19743,0.20445,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,2t_mas:1.5,2º tiempo,0.47804,0.46364,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,2t_menos:1.5,2º tiempo,0.52196,0.53636,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:1/1,Descanso/final,0.28395,0.27716,1,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:2/2,Descanso/final,0.18663,0.14799,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:X/1,Descanso/final,0.13264,0.15654,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:X/X,Descanso/final,0.12701,0.1497,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:X/2,Descanso/final,0.11103,0.11891,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:1/X,Descanso/final,0.0572,0.05218,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:2/X,Descanso/final,0.05017,0.04876,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:2/1,Descanso/final,0.02613,0.02481,0,0
+MEX,2026-12-03 00:00:00,Toluca,Cruz Azul,htft:1/2,Descanso/final,0.02525,0.02395,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,goles_mas:1.5,Goles,0.7784,0.7808,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,goles_menos:1.5,Goles,0.2216,0.2192,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,goles_mas:2.5,Goles,0.5384,0.54376,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,goles_menos:2.5,Goles,0.4616,0.45624,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,goles_mas:3.5,Goles,0.31127,0.31351,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,goles_menos:3.5,Goles,0.68873,0.68649,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,btts_si,Ambos marcan,0.57038,0.57009,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,btts_no,Ambos marcan,0.42962,0.42991,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_mas:0.5,1er tiempo,0.71637,0.7083,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_menos:0.5,1er tiempo,0.28363,0.2917,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_mas:1.5,1er tiempo,0.38025,0.38409,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_menos:1.5,1er tiempo,0.61975,0.61591,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,tap_mas:8.5,Tiros a puerta,0.56614,0.56032,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,tap_menos:8.5,Tiros a puerta,0.43386,0.43968,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,tap_mas:9.5,Tiros a puerta,0.43424,0.42806,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,tap_menos:9.5,Tiros a puerta,0.56576,0.57194,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,tap_mas:10.5,Tiros a puerta,0.31869,0.31635,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,tap_menos:10.5,Tiros a puerta,0.68131,0.68365,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,cor_mas:9.5,Córners,0.51478,0.52547,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,cor_menos:9.5,Córners,0.48522,0.47453,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,cor_mas:10.5,Córners,0.4025,0.40661,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,cor_menos:10.5,Córners,0.5975,0.59339,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,cor_mas:11.5,Córners,0.29977,0.29669,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,cor_menos:11.5,Córners,0.70023,0.70331,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ama_mas:3.5,Amarillas,0.64392,0.66411,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ama_menos:3.5,Amarillas,0.35608,0.33589,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ama_mas:4.5,Amarillas,0.44308,0.45865,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ama_menos:4.5,Amarillas,0.55692,0.54135,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ama_mas:5.5,Amarillas,0.28561,0.30605,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ama_menos:5.5,Amarillas,0.71439,0.69395,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_l:-1.5,Hándicap,0.19841,0.22515,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_v:+1.5,Hándicap,0.80159,0.77485,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_l:+1.5,Hándicap,0.85388,0.88445,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_v:-1.5,Hándicap,0.14612,0.11555,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_l:-2.5,Hándicap,0.07757,0.10705,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_v:+2.5,Hándicap,0.92243,0.89295,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_l:+2.5,Hándicap,0.94991,0.96177,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,hc_v:-2.5,Hándicap,0.05009,0.03823,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gl_mas:0.5,Goles por equipo,0.77143,0.80544,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gl_menos:0.5,Goles por equipo,0.22857,0.19456,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gl_mas:1.5,Goles por equipo,0.43346,0.47664,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gl_menos:1.5,Goles por equipo,0.56654,0.52336,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gl_mas:2.5,Goles por equipo,0.18577,0.226,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gl_menos:2.5,Goles por equipo,0.81423,0.774,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gv_mas:0.5,Goles por equipo,0.73257,0.70263,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gv_menos:0.5,Goles por equipo,0.26743,0.29737,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gv_mas:1.5,Goles por equipo,0.37853,0.35429,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gv_menos:1.5,Goles por equipo,0.62147,0.64571,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gv_mas:2.5,Goles por equipo,0.14533,0.12829,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gv_menos:2.5,Goles por equipo,0.85467,0.87171,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gana_cero_1,Goles por equipo,0.19859,0.23534,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,gana_cero_2,Goles por equipo,0.15973,0.13254,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,par,Goles,0.51869,0.48428,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,impar,Goles,0.48131,0.51572,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:1-1,Marcador exacto,0.12825,0.12574,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:2-1,Marcador exacto,0.08557,0.09091,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:1-0,Marcador exacto,0.08207,0.09856,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:1-2,Marcador exacto,0.07891,0.07647,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:0-1,Marcador exacto,0.07483,0.05862,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:0-0,Marcador exacto,0.06884,0.06202,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:2-0,Marcador exacto,0.06604,0.06287,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,ms:2-2,Marcador exacto,0.05945,0.05183,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_1,1er tiempo,0.33172,0.35329,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_X,1er tiempo,0.3989,0.42515,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,1t_2,1er tiempo,0.26938,0.22156,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,2t_mas:0.5,2º tiempo,0.78768,0.79555,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,2t_menos:0.5,2º tiempo,0.21232,0.20445,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,2t_mas:1.5,2º tiempo,0.45446,0.46364,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,2t_menos:1.5,2º tiempo,0.54554,0.53636,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:1/1,Descanso/final,0.25844,0.27716,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:2/2,Descanso/final,0.19305,0.14799,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:X/X,Descanso/final,0.1465,0.1497,1,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:X/1,Descanso/final,0.13871,0.15654,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:X/2,Descanso/final,0.11369,0.11891,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:1/X,Descanso/final,0.05275,0.05218,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:2/X,Descanso/final,0.05205,0.04876,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:2/1,Descanso/final,0.02429,0.02481,0,0
+MEX,2026-12-04 00:00:00,Monterrey,Guadalajara Chivas,htft:1/2,Descanso/final,0.02053,0.02395,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,goles_mas:1.5,Goles,0.80027,0.7808,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,goles_menos:1.5,Goles,0.19973,0.2192,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,goles_mas:2.5,Goles,0.5714,0.54376,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,goles_menos:2.5,Goles,0.4286,0.45624,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,goles_mas:3.5,Goles,0.34403,0.31351,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,goles_menos:3.5,Goles,0.65597,0.68649,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,btts_si,Ambos marcan,0.59184,0.57009,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,btts_no,Ambos marcan,0.40816,0.42991,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_mas:0.5,1er tiempo,0.73305,0.7083,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_menos:0.5,1er tiempo,0.26695,0.2917,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_mas:1.5,1er tiempo,0.40335,0.38409,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_menos:1.5,1er tiempo,0.59665,0.61591,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,tap_mas:8.5,Tiros a puerta,0.59241,0.56032,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,tap_menos:8.5,Tiros a puerta,0.40759,0.43968,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,tap_mas:9.5,Tiros a puerta,0.46196,0.42806,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,tap_menos:9.5,Tiros a puerta,0.53804,0.57194,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,tap_mas:10.5,Tiros a puerta,0.34503,0.31635,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,tap_menos:10.5,Tiros a puerta,0.65497,0.68365,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,cor_mas:9.5,Córners,0.52654,0.52547,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,cor_menos:9.5,Córners,0.47346,0.47453,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,cor_mas:10.5,Córners,0.41404,0.40661,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,cor_menos:10.5,Córners,0.58596,0.59339,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,cor_mas:11.5,Córners,0.3104,0.29669,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,cor_menos:11.5,Córners,0.6896,0.70331,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ama_mas:3.5,Amarillas,0.64511,0.66411,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ama_menos:3.5,Amarillas,0.35489,0.33589,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ama_mas:4.5,Amarillas,0.44434,0.45865,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ama_menos:4.5,Amarillas,0.55566,0.54135,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ama_mas:5.5,Amarillas,0.28668,0.30605,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ama_menos:5.5,Amarillas,0.71332,0.69395,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_l:-1.5,Hándicap,0.2776,0.22515,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_v:+1.5,Hándicap,0.7224,0.77485,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_l:+1.5,Hándicap,0.88653,0.88445,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_v:-1.5,Hándicap,0.11347,0.11555,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_l:-2.5,Hándicap,0.12538,0.10705,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_v:+2.5,Hándicap,0.87462,0.89295,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_l:+2.5,Hándicap,0.96085,0.96177,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,hc_v:-2.5,Hándicap,0.03915,0.03823,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,dnb_1,Empate no válido,0.65825,0.61276,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,dnb_2,Empate no válido,0.34175,0.38724,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gl_mas:0.5,Goles por equipo,0.8455,0.80544,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gl_menos:0.5,Goles por equipo,0.1545,0.19456,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gl_mas:1.5,Goles por equipo,0.5544,0.47664,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gl_menos:1.5,Goles por equipo,0.4456,0.52336,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gl_mas:2.5,Goles por equipo,0.28267,0.226,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gl_menos:2.5,Goles por equipo,0.71733,0.774,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gv_mas:0.5,Goles por equipo,0.73121,0.70263,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gv_menos:0.5,Goles por equipo,0.26879,0.29737,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gv_mas:1.5,Goles por equipo,0.37587,0.35429,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gv_menos:1.5,Goles por equipo,0.62413,0.64571,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gv_mas:2.5,Goles por equipo,0.1448,0.12829,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gv_menos:2.5,Goles por equipo,0.8552,0.87171,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gana_cero_1,Goles por equipo,0.22004,0.23534,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,gana_cero_2,Goles por equipo,0.10574,0.13254,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,par,Goles,0.5166,0.48428,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,impar,Goles,0.4834,0.51572,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:1-1,Marcador exacto,0.11149,0.12574,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:2-1,Marcador exacto,0.09668,0.09091,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:1-0,Marcador exacto,0.07367,0.09856,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:2-0,Marcador exacto,0.07214,0.06287,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:2-2,Marcador exacto,0.0649,0.05183,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:1-2,Marcador exacto,0.06431,0.07647,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:3-1,Marcador exacto,0.05883,0.04503,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,ms:0-0,Marcador exacto,0.04875,0.06202,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_1,1er tiempo,0.38155,0.35329,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_X,1er tiempo,0.3682,0.42515,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,1t_2,1er tiempo,0.25026,0.22156,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,2t_mas:0.5,2º tiempo,0.8039,0.79555,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,2t_menos:0.5,2º tiempo,0.1961,0.20445,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,2t_mas:1.5,2º tiempo,0.48028,0.46364,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,2t_menos:1.5,2º tiempo,0.51972,0.53636,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:1/1,Descanso/final,0.30896,0.27716,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:2/2,Descanso/final,0.1668,0.14799,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:X/1,Descanso/final,0.14907,0.15654,1,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:X/X,Descanso/final,0.12397,0.1497,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:X/2,Descanso/final,0.09516,0.11891,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:2/X,Descanso/final,0.05251,0.04876,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:1/X,Descanso/final,0.0521,0.05218,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:2/1,Descanso/final,0.03096,0.02481,0,0
+MEX,2026-12-06 00:00:00,Cruz Azul,Toluca,htft:1/2,Descanso/final,0.02048,0.02395,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,goles_mas:1.5,Goles,0.7805,0.7808,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,goles_menos:1.5,Goles,0.2195,0.2192,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,goles_mas:2.5,Goles,0.54147,0.54376,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,goles_menos:2.5,Goles,0.45853,0.45624,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,goles_mas:3.5,Goles,0.31414,0.31351,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,goles_menos:3.5,Goles,0.68586,0.68649,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,btts_si,Ambos marcan,0.56827,0.57009,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,btts_no,Ambos marcan,0.43173,0.42991,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_mas:0.5,1er tiempo,0.71858,0.7083,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_menos:0.5,1er tiempo,0.28142,0.2917,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_mas:1.5,1er tiempo,0.38315,0.38409,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_menos:1.5,1er tiempo,0.61685,0.61591,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,tap_mas:8.5,Tiros a puerta,0.5676,0.56032,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,tap_menos:8.5,Tiros a puerta,0.4324,0.43968,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,tap_mas:9.5,Tiros a puerta,0.43574,0.42806,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,tap_menos:9.5,Tiros a puerta,0.56426,0.57194,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,tap_mas:10.5,Tiros a puerta,0.32008,0.31635,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,tap_menos:10.5,Tiros a puerta,0.67992,0.68365,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,cor_mas:9.5,Córners,0.51911,0.52547,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,cor_menos:9.5,Córners,0.48089,0.47453,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,cor_mas:10.5,Córners,0.40671,0.40661,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,cor_menos:10.5,Córners,0.59329,0.59339,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,cor_mas:11.5,Córners,0.30363,0.29669,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,cor_menos:11.5,Córners,0.69637,0.70331,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ama_mas:3.5,Amarillas,0.6436,0.66411,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ama_menos:3.5,Amarillas,0.3564,0.33589,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ama_mas:4.5,Amarillas,0.44274,0.45865,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ama_menos:4.5,Amarillas,0.55726,0.54135,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ama_mas:5.5,Amarillas,0.28531,0.30605,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ama_menos:5.5,Amarillas,0.71469,0.69395,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_l:-1.5,Hándicap,0.26879,0.22515,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_v:+1.5,Hándicap,0.73121,0.77485,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_l:+1.5,Hándicap,0.89983,0.88445,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_v:-1.5,Hándicap,0.10017,0.11555,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_l:-2.5,Hándicap,0.11403,0.10705,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_v:+2.5,Hándicap,0.88597,0.89295,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_l:+2.5,Hándicap,0.96847,0.96177,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,hc_v:-2.5,Hándicap,0.03153,0.03823,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gl_mas:0.5,Goles por equipo,0.8196,0.80544,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gl_menos:0.5,Goles por equipo,0.1804,0.19456,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gl_mas:1.5,Goles por equipo,0.5081,0.47664,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gl_menos:1.5,Goles por equipo,0.4919,0.52336,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gl_mas:2.5,Goles por equipo,0.2406,0.226,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gl_menos:2.5,Goles por equipo,0.7594,0.774,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gv_mas:0.5,Goles por equipo,0.6805,0.70263,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gv_menos:0.5,Goles por equipo,0.3195,0.29737,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gv_mas:1.5,Goles por equipo,0.31506,0.35429,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gv_menos:1.5,Goles por equipo,0.68494,0.64571,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gv_mas:2.5,Goles por equipo,0.10834,0.12829,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gv_menos:2.5,Goles por equipo,0.89166,0.87171,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gana_cero_1,Goles por equipo,0.25528,0.23534,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,gana_cero_2,Goles por equipo,0.11618,0.13254,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,par,Goles,0.51343,0.48428,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,impar,Goles,0.48657,0.51572,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:1-1,Marcador exacto,0.11965,0.12574,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:2-1,Marcador exacto,0.09967,0.09091,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:1-0,Marcador exacto,0.09621,0.09856,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:2-0,Marcador exacto,0.08457,0.06287,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:0-0,Marcador exacto,0.06422,0.06202,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:1-2,Marcador exacto,0.06201,0.07647,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:0-1,Marcador exacto,0.05832,0.05862,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,ms:2-2,Marcador exacto,0.05546,0.05183,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_1,1er tiempo,0.38267,0.35329,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_X,1er tiempo,0.39071,0.42515,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,1t_2,1er tiempo,0.22662,0.22156,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,2t_mas:0.5,2º tiempo,0.78873,0.79555,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,2t_menos:0.5,2º tiempo,0.21127,0.20445,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,2t_mas:1.5,2º tiempo,0.45604,0.46364,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,2t_menos:1.5,2º tiempo,0.54396,0.53636,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:1/1,Descanso/final,0.31023,0.27716,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:2/2,Descanso/final,0.15384,0.14799,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:X/1,Descanso/final,0.14947,0.15654,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:X/X,Descanso/final,0.14178,0.1497,1,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:X/2,Descanso/final,0.09947,0.11891,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:1/X,Descanso/final,0.05349,0.05218,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:2/X,Descanso/final,0.04804,0.04876,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:2/1,Descanso/final,0.02474,0.02481,0,0
+MEX,2026-12-07 00:00:00,Guadalajara Chivas,Monterrey,htft:1/2,Descanso/final,0.01895,0.02395,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,goles_mas:1.5,Goles,0.77952,0.78069,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,goles_menos:1.5,Goles,0.22048,0.21931,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,goles_mas:2.5,Goles,0.53897,0.54276,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,goles_menos:2.5,Goles,0.46103,0.45724,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,goles_mas:3.5,Goles,0.31172,0.31245,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,goles_menos:3.5,Goles,0.68828,0.68755,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,btts_si,Ambos marcan,0.56539,0.56986,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,btts_no,Ambos marcan,0.43461,0.43014,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_mas:0.5,1er tiempo,0.71235,0.70759,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_menos:0.5,1er tiempo,0.28765,0.29241,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_mas:1.5,1er tiempo,0.37586,0.38448,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_menos:1.5,1er tiempo,0.62414,0.61552,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,tap_mas:8.5,Tiros a puerta,0.56841,0.56011,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,tap_menos:8.5,Tiros a puerta,0.43159,0.43989,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,tap_mas:9.5,Tiros a puerta,0.43686,0.42832,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,tap_menos:9.5,Tiros a puerta,0.56314,0.57168,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,tap_mas:10.5,Tiros a puerta,0.32084,0.31612,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,tap_menos:10.5,Tiros a puerta,0.67916,0.68388,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,cor_mas:9.5,Córners,0.51488,0.52449,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,cor_menos:9.5,Córners,0.48512,0.47551,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,cor_mas:10.5,Córners,0.40285,0.40606,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,cor_menos:10.5,Córners,0.59715,0.59394,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,cor_mas:11.5,Córners,0.29978,0.29564,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,cor_menos:11.5,Córners,0.70022,0.70436,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ama_mas:3.5,Amarillas,0.65572,0.66525,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ama_menos:3.5,Amarillas,0.34428,0.33475,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ama_mas:4.5,Amarillas,0.4562,0.46049,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ama_menos:4.5,Amarillas,0.5438,0.53951,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ama_mas:5.5,Amarillas,0.2964,0.30671,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ama_menos:5.5,Amarillas,0.7036,0.69329,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_l:-1.5,Hándicap,0.27127,0.22523,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_v:+1.5,Hándicap,0.72873,0.77477,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_l:+1.5,Hándicap,0.90279,0.88484,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_v:-1.5,Hándicap,0.09721,0.11516,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_l:-2.5,Hándicap,0.11666,0.10669,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_v:+2.5,Hándicap,0.88334,0.89331,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_l:+2.5,Hándicap,0.97034,0.9619,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,hc_v:-2.5,Hándicap,0.02966,0.0381,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,dnb_1,Empate no válido,0.67345,0.61364,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,dnb_2,Empate no válido,0.32655,0.38636,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gl_mas:0.5,Goles por equipo,0.81661,0.80525,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gl_menos:0.5,Goles por equipo,0.18339,0.19475,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gl_mas:1.5,Goles por equipo,0.50421,0.47671,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gl_menos:1.5,Goles por equipo,0.49579,0.52329,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gl_mas:2.5,Goles por equipo,0.23942,0.22523,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gl_menos:2.5,Goles por equipo,0.76058,0.77477,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gv_mas:0.5,Goles por equipo,0.67473,0.70195,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gv_menos:0.5,Goles por equipo,0.32527,0.29805,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gv_mas:1.5,Goles por equipo,0.30864,0.35309,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gv_menos:1.5,Goles por equipo,0.69136,0.64691,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gv_mas:2.5,Goles por equipo,0.10406,0.12786,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gv_menos:2.5,Goles por equipo,0.89594,0.87214,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gana_cero_1,Goles por equipo,0.25777,0.23539,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,gana_cero_2,Goles por equipo,0.1159,0.13209,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,par,Goles,0.51739,0.48518,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,impar,Goles,0.48261,0.51482,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:1-1,Marcador exacto,0.12221,0.12616,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:2-1,Marcador exacto,0.09724,0.09145,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:1-0,Marcador exacto,0.09519,0.09822,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:2-0,Marcador exacto,0.0856,0.06351,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:0-0,Marcador exacto,0.0675,0.06266,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:1-2,Marcador exacto,0.06266,0.07621,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:0-1,Marcador exacto,0.0592,0.05843,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,ms:2-2,Marcador exacto,0.05485,0.05165,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_1,1er tiempo,0.32662,0.35294,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_X,1er tiempo,0.40504,0.42626,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,1t_2,1er tiempo,0.26834,0.2208,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,2t_mas:0.5,2º tiempo,0.791,0.79454,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,2t_menos:0.5,2º tiempo,0.209,0.20546,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,2t_mas:1.5,2º tiempo,0.45999,0.46292,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,2t_menos:1.5,2º tiempo,0.54001,0.53708,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:1/1,Descanso/final,0.27698,0.27707,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:X/1,Descanso/final,0.18399,0.15686,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:2/2,Descanso/final,0.16677,0.14749,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:X/X,Descanso/final,0.14079,0.1509,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:X/2,Descanso/final,0.08027,0.1185,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:2/X,Descanso/final,0.06284,0.04859,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:2/1,Descanso/final,0.03874,0.02472,1,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:1/X,Descanso/final,0.03835,0.052,0,0
+MEX,2026-12-11,Cruz Azul,Guadalajara Chivas,htft:1/2,Descanso/final,0.01129,0.02387,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,goles_mas:1.5,Goles,0.77634,0.78069,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,goles_menos:1.5,Goles,0.22366,0.21931,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,goles_mas:2.5,Goles,0.53434,0.54276,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,goles_menos:2.5,Goles,0.46566,0.45724,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,goles_mas:3.5,Goles,0.30742,0.31245,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,goles_menos:3.5,Goles,0.69258,0.68755,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,btts_si,Ambos marcan,0.56856,0.56986,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,btts_no,Ambos marcan,0.43144,0.43014,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_l:-1.5,Hándicap,0.19492,0.22523,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_v:+1.5,Hándicap,0.80508,0.77477,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_l:+1.5,Hándicap,0.85347,0.88484,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_v:-1.5,Hándicap,0.14653,0.11516,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_l:-2.5,Hándicap,0.07417,0.10669,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_v:+2.5,Hándicap,0.92583,0.89331,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_l:+2.5,Hándicap,0.94921,0.9619,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,hc_v:-2.5,Hándicap,0.05079,0.0381,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,dnb_1,Empate no válido,0.55062,0.61364,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,dnb_2,Empate no válido,0.44938,0.38636,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gl_mas:0.5,Goles por equipo,0.76811,0.80525,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gl_menos:0.5,Goles por equipo,0.23189,0.19475,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gl_mas:1.5,Goles por equipo,0.42807,0.47671,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gl_menos:1.5,Goles por equipo,0.57193,0.52329,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gl_mas:2.5,Goles por equipo,0.18026,0.22523,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gl_menos:2.5,Goles por equipo,0.81974,0.77477,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gv_mas:0.5,Goles por equipo,0.728,0.70195,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gv_menos:0.5,Goles por equipo,0.272,0.29805,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gv_mas:1.5,Goles por equipo,0.37293,0.35309,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gv_menos:1.5,Goles por equipo,0.62707,0.64691,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gv_mas:2.5,Goles por equipo,0.14283,0.12786,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gv_menos:2.5,Goles por equipo,0.85717,0.87214,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gana_cero_1,Goles por equipo,0.20021,0.23539,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,gana_cero_2,Goles por equipo,0.1601,0.13209,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,par,Goles,0.52022,0.48518,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,impar,Goles,0.47978,0.51482,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:1-1,Marcador exacto,0.12998,0.12616,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:2-1,Marcador exacto,0.0875,0.09145,1,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:1-0,Marcador exacto,0.0847,0.09822,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:1-2,Marcador exacto,0.07708,0.07621,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:0-1,Marcador exacto,0.0739,0.05843,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:0-0,Marcador exacto,0.07179,0.06266,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:2-0,Marcador exacto,0.06685,0.06351,0,0
+MEX,2026-12-14,Guadalajara Chivas,Cruz Azul,ms:2-2,Marcador exacto,0.05834,0.05165,0,0

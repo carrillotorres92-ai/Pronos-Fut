@@ -158,13 +158,5 @@
   "rps_mercado": null,
   "partidos": 265,
   "fecha": "2026-12-14"
- },
- {
-  "liga": "Copa Italia",
-  "rps_base": 0.1948,
-  "rps_modelo": 0.1826,
-  "rps_mercado": null,
-  "partidos": 111,
-  "fecha": "2026-12-16"
  }
 ]

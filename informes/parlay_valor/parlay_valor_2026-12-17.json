@@ -1,0 +1,60 @@
+{
+ "generado_utc": "2026-12-17T15:08:46Z",
+ "patas_con_valor": 1,
+ "parlays": {
+  "2": [],
+  "3": []
+ },
+ "por_que": [
+  {
+   "casa": "onexbet",
+   "partido": "Frosinone vs Lazio",
+   "seleccion": "Lazio",
+   "competicion": "Serie A - Italy",
+   "fecha": "2026-12-18 11:30",
+   "p": 0.445,
+   "o": 2.32,
+   "ev": 0.032399999999999984,
+   "justo": 2.25,
+   "doble": false,
+   "local": "Frosinone",
+   "visitante": "Lazio",
+   "forma_equipo": {
+    "suerte": 1.14,
+    "partidos": 8,
+    "dif_goles": 1.38,
+    "dif_tiros_puerta": 0.88,
+    "equipo_fd": "Lazio"
+   },
+   "forma_rival": {
+    "suerte": -0.01,
+    "partidos": 8,
+    "dif_goles": 0.62,
+    "dif_tiros_puerta": 2.38,
+    "equipo_fd": "Frosinone"
+   },
+   "razones": [
+    [
+     "mas",
+     "Precio: onexbet paga 2.32 y el precio justo (Pinnacle sin margen) es 2.25, +3.2%. Solo 1 de 9 casas pagan eso; la mediana paga 2.18: esa casa se quedó atrás del mercado."
+    ],
+    [
+     "menos",
+     "Ojo: le va mejor de lo que merece. Diferencia de goles +1.38 por partido con tiros a puerta +0.88 en los últimos 8: +1.14 de suerte que puede revertirse."
+    ],
+    [
+     "menos",
+     "Nuestro modelo le da solo 40% contra 44% del mercado: no coincide; esta pata se sostiene solo por el precio."
+    ],
+    [
+     "mas",
+     "El dinero va a su favor: el mercado pasó de 41% a 44% desde el 2026-12-13; onexbet todavía no ajusta."
+    ],
+    [
+     "info",
+     "Noticia registrada: Frosinone sin Monterisi (sancionado). Lazio sin Sutalo; duda Zaccagni."
+    ]
+   ]
+  }
+ ]
+}

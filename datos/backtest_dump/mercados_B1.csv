@@ -30459,321 +30459,1035 @@ B1,2026-11-28 00:00:00,Westerlo,RAAL La Louviere,htft:1/X,Descanso/final,0.04733
 B1,2026-11-28 00:00:00,Westerlo,RAAL La Louviere,htft:2/X,Descanso/final,0.0442,0.0547,0,0
 B1,2026-11-28 00:00:00,Westerlo,RAAL La Louviere,htft:2/1,Descanso/final,0.03125,0.02591,0,0
 B1,2026-11-28 00:00:00,Westerlo,RAAL La Louviere,htft:1/2,Descanso/final,0.01545,0.02015,0,0
-B1,2026-11-29,St Truiden,Genk,goles_mas:1.5,Goles,0.81595,0.76336,1,1
-B1,2026-11-29,St Truiden,Genk,goles_menos:1.5,Goles,0.18405,0.23664,0,1
-B1,2026-11-29,St Truiden,Genk,goles_mas:2.5,Goles,0.59701,0.53053,1,1
-B1,2026-11-29,St Truiden,Genk,goles_menos:2.5,Goles,0.40299,0.46947,0,1
-B1,2026-11-29,St Truiden,Genk,goles_mas:3.5,Goles,0.37327,0.30821,1,1
-B1,2026-11-29,St Truiden,Genk,goles_menos:3.5,Goles,0.62673,0.69179,0,1
-B1,2026-11-29,St Truiden,Genk,btts_si,Ambos marcan,0.62096,0.53435,1,1
-B1,2026-11-29,St Truiden,Genk,btts_no,Ambos marcan,0.37904,0.46565,0,1
-B1,2026-11-29,St Truiden,Genk,1t_mas:0.5,1er tiempo,0.73866,0.72493,1,1
-B1,2026-11-29,St Truiden,Genk,1t_menos:0.5,1er tiempo,0.26134,0.27507,0,1
-B1,2026-11-29,St Truiden,Genk,1t_mas:1.5,1er tiempo,0.3809,0.35721,0,1
-B1,2026-11-29,St Truiden,Genk,1t_menos:1.5,1er tiempo,0.6191,0.64279,1,1
-B1,2026-11-29,St Truiden,Genk,tap_mas:8.5,Tiros a puerta,0.55672,0.55778,1,1
-B1,2026-11-29,St Truiden,Genk,tap_menos:8.5,Tiros a puerta,0.44328,0.44222,0,1
-B1,2026-11-29,St Truiden,Genk,tap_mas:9.5,Tiros a puerta,0.43241,0.4384,1,1
-B1,2026-11-29,St Truiden,Genk,tap_menos:9.5,Tiros a puerta,0.56759,0.5616,0,1
-B1,2026-11-29,St Truiden,Genk,tap_mas:10.5,Tiros a puerta,0.32095,0.33238,0,1
-B1,2026-11-29,St Truiden,Genk,tap_menos:10.5,Tiros a puerta,0.67905,0.66762,1,1
-B1,2026-11-29,St Truiden,Genk,cor_mas:9.5,Córners,0.52137,0.53104,0,1
-B1,2026-11-29,St Truiden,Genk,cor_menos:9.5,Córners,0.47863,0.46896,1,1
-B1,2026-11-29,St Truiden,Genk,cor_mas:10.5,Córners,0.4155,0.42598,0,1
-B1,2026-11-29,St Truiden,Genk,cor_menos:10.5,Córners,0.5845,0.57402,1,1
-B1,2026-11-29,St Truiden,Genk,cor_mas:11.5,Córners,0.30192,0.30086,0,1
-B1,2026-11-29,St Truiden,Genk,cor_menos:11.5,Córners,0.69808,0.69914,1,1
-B1,2026-11-29,St Truiden,Genk,ama_mas:3.5,Amarillas,0.51373,0.54155,0,1
-B1,2026-11-29,St Truiden,Genk,ama_menos:3.5,Amarillas,0.48627,0.45845,1,1
-B1,2026-11-29,St Truiden,Genk,ama_mas:4.5,Amarillas,0.32547,0.35435,0,1
-B1,2026-11-29,St Truiden,Genk,ama_menos:4.5,Amarillas,0.67453,0.64565,1,1
-B1,2026-11-29,St Truiden,Genk,ama_mas:5.5,Amarillas,0.17199,0.18816,0,1
-B1,2026-11-29,St Truiden,Genk,ama_menos:5.5,Amarillas,0.82801,0.81184,1,1
-B1,2026-11-29,St Truiden,Genk,hc_l:-1.5,Hándicap,0.18236,0.22996,0,1
-B1,2026-11-29,St Truiden,Genk,hc_v:+1.5,Hándicap,0.81764,0.77004,1,1
-B1,2026-11-29,St Truiden,Genk,hc_l:+1.5,Hándicap,0.82374,0.86164,1,1
-B1,2026-11-29,St Truiden,Genk,hc_v:-1.5,Hándicap,0.17626,0.13836,0,1
-B1,2026-11-29,St Truiden,Genk,hc_l:-2.5,Hándicap,0.07189,0.11927,0,1
-B1,2026-11-29,St Truiden,Genk,hc_v:+2.5,Hándicap,0.92811,0.88073,1,1
-B1,2026-11-29,St Truiden,Genk,hc_l:+2.5,Hándicap,0.93113,0.94943,1,1
-B1,2026-11-29,St Truiden,Genk,hc_v:-2.5,Hándicap,0.06887,0.05057,0,1
-B1,2026-11-29,St Truiden,Genk,gl_mas:0.5,Goles por equipo,0.78971,0.77672,1,1
-B1,2026-11-29,St Truiden,Genk,gl_menos:0.5,Goles por equipo,0.21029,0.22328,0,1
-B1,2026-11-29,St Truiden,Genk,gl_mas:1.5,Goles por equipo,0.45724,0.43989,1,1
-B1,2026-11-29,St Truiden,Genk,gl_menos:1.5,Goles por equipo,0.54276,0.56011,0,1
-B1,2026-11-29,St Truiden,Genk,gl_mas:2.5,Goles por equipo,0.20127,0.21565,1,1
-B1,2026-11-29,St Truiden,Genk,gl_menos:2.5,Goles por equipo,0.79873,0.78435,0,1
-B1,2026-11-29,St Truiden,Genk,gv_mas:0.5,Goles por equipo,0.7852,0.68798,1,1
-B1,2026-11-29,St Truiden,Genk,gv_menos:0.5,Goles por equipo,0.2148,0.31202,0,1
-B1,2026-11-29,St Truiden,Genk,gv_mas:1.5,Goles por equipo,0.45033,0.34542,1,1
-B1,2026-11-29,St Truiden,Genk,gv_menos:1.5,Goles por equipo,0.54967,0.65458,0,1
-B1,2026-11-29,St Truiden,Genk,gv_mas:2.5,Goles por equipo,0.19616,0.13359,1,1
-B1,2026-11-29,St Truiden,Genk,gv_menos:2.5,Goles por equipo,0.80384,0.86641,0,1
-B1,2026-11-29,St Truiden,Genk,gana_cero_1,Goles por equipo,0.16259,0.24237,0,1
-B1,2026-11-29,St Truiden,Genk,gana_cero_2,Goles por equipo,0.15808,0.15363,0,1
-B1,2026-11-29,St Truiden,Genk,par,Goles,0.52128,0.50382,1,1
-B1,2026-11-29,St Truiden,Genk,impar,Goles,0.47872,0.49618,0,1
-B1,2026-11-29,St Truiden,Genk,ms:1-1,Marcador exacto,0.12192,0.12309,0,1
-B1,2026-11-29,St Truiden,Genk,ms:2-1,Marcador exacto,0.08182,0.08111,0,1
-B1,2026-11-29,St Truiden,Genk,ms:1-2,Marcador exacto,0.08036,0.07156,0,1
-B1,2026-11-29,St Truiden,Genk,ms:2-2,Marcador exacto,0.07162,0.05153,0,1
-B1,2026-11-29,St Truiden,Genk,ms:1-0,Marcador exacto,0.06671,0.09447,0,1
-B1,2026-11-29,St Truiden,Genk,ms:0-1,Marcador exacto,0.0655,0.07252,0,1
-B1,2026-11-29,St Truiden,Genk,ms:2-0,Marcador exacto,0.0532,0.06393,0,1
-B1,2026-11-29,St Truiden,Genk,ms:0-0,Marcador exacto,0.0522,0.06966,0,1
-B1,2026-11-29,St Truiden,Genk,1t_1,1er tiempo,0.25928,0.34288,1,1
-B1,2026-11-29,St Truiden,Genk,1t_X,1er tiempo,0.3768,0.39733,0,1
-B1,2026-11-29,St Truiden,Genk,1t_2,1er tiempo,0.36392,0.25979,0,1
-B1,2026-11-29,St Truiden,Genk,2t_mas:0.5,2º tiempo,0.79214,0.77937,1,1
-B1,2026-11-29,St Truiden,Genk,2t_menos:0.5,2º tiempo,0.20786,0.22063,0,1
-B1,2026-11-29,St Truiden,Genk,2t_mas:1.5,2º tiempo,0.47772,0.46514,1,1
-B1,2026-11-29,St Truiden,Genk,2t_menos:1.5,2º tiempo,0.52228,0.53486,0,1
-B1,2026-11-29,St Truiden,Genk,htft:2/2,Descanso/final,0.25667,0.17956,0,1
-B1,2026-11-29,St Truiden,Genk,htft:1/1,Descanso/final,0.20194,0.27412,0,1
-B1,2026-11-29,St Truiden,Genk,htft:X/1,Descanso/final,0.14419,0.13658,0,1
-B1,2026-11-29,St Truiden,Genk,htft:X/X,Descanso/final,0.12892,0.15664,0,1
-B1,2026-11-29,St Truiden,Genk,htft:X/2,Descanso/final,0.10369,0.10411,0,1
-B1,2026-11-29,St Truiden,Genk,htft:2/X,Descanso/final,0.06938,0.05444,0,1
-B1,2026-11-29,St Truiden,Genk,htft:1/X,Descanso/final,0.04057,0.04871,1,1
-B1,2026-11-29,St Truiden,Genk,htft:2/1,Descanso/final,0.03787,0.02579,0,1
-B1,2026-11-29,St Truiden,Genk,htft:1/2,Descanso/final,0.01676,0.02006,0,1
-B1,2026-11-29,Antwerp,Anderlecht,goles_mas:1.5,Goles,0.80966,0.76336,0,1
-B1,2026-11-29,Antwerp,Anderlecht,goles_menos:1.5,Goles,0.19034,0.23664,1,1
-B1,2026-11-29,Antwerp,Anderlecht,goles_mas:2.5,Goles,0.58731,0.53053,0,1
-B1,2026-11-29,Antwerp,Anderlecht,goles_menos:2.5,Goles,0.41269,0.46947,1,1
-B1,2026-11-29,Antwerp,Anderlecht,goles_mas:3.5,Goles,0.36335,0.30821,0,1
-B1,2026-11-29,Antwerp,Anderlecht,goles_menos:3.5,Goles,0.63665,0.69179,1,1
-B1,2026-11-29,Antwerp,Anderlecht,btts_si,Ambos marcan,0.6135,0.53435,0,1
-B1,2026-11-29,Antwerp,Anderlecht,btts_no,Ambos marcan,0.3865,0.46565,1,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_mas:0.5,1er tiempo,0.72861,0.72493,0,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_menos:0.5,1er tiempo,0.27139,0.27507,1,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_mas:1.5,1er tiempo,0.36709,0.35721,0,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_menos:1.5,1er tiempo,0.63291,0.64279,1,1
-B1,2026-11-29,Antwerp,Anderlecht,tap_mas:8.5,Tiros a puerta,0.58131,0.55778,0,1
-B1,2026-11-29,Antwerp,Anderlecht,tap_menos:8.5,Tiros a puerta,0.41869,0.44222,1,1
-B1,2026-11-29,Antwerp,Anderlecht,tap_mas:9.5,Tiros a puerta,0.45788,0.4384,0,1
-B1,2026-11-29,Antwerp,Anderlecht,tap_menos:9.5,Tiros a puerta,0.54212,0.5616,1,1
-B1,2026-11-29,Antwerp,Anderlecht,tap_mas:10.5,Tiros a puerta,0.3447,0.33238,0,1
-B1,2026-11-29,Antwerp,Anderlecht,tap_menos:10.5,Tiros a puerta,0.6553,0.66762,1,1
-B1,2026-11-29,Antwerp,Anderlecht,cor_mas:9.5,Córners,0.51918,0.53104,0,1
-B1,2026-11-29,Antwerp,Anderlecht,cor_menos:9.5,Córners,0.48082,0.46896,1,1
-B1,2026-11-29,Antwerp,Anderlecht,cor_mas:10.5,Córners,0.41336,0.42598,0,1
-B1,2026-11-29,Antwerp,Anderlecht,cor_menos:10.5,Córners,0.58664,0.57402,1,1
-B1,2026-11-29,Antwerp,Anderlecht,cor_mas:11.5,Córners,0.29998,0.30086,0,1
-B1,2026-11-29,Antwerp,Anderlecht,cor_menos:11.5,Córners,0.70002,0.69914,1,1
-B1,2026-11-29,Antwerp,Anderlecht,ama_mas:3.5,Amarillas,0.57923,0.54155,1,1
-B1,2026-11-29,Antwerp,Anderlecht,ama_menos:3.5,Amarillas,0.42077,0.45845,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ama_mas:4.5,Amarillas,0.39003,0.35435,1,1
-B1,2026-11-29,Antwerp,Anderlecht,ama_menos:4.5,Amarillas,0.60997,0.64565,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ama_mas:5.5,Amarillas,0.22308,0.18816,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ama_menos:5.5,Amarillas,0.77692,0.81184,1,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_l:-1.5,Hándicap,0.16672,0.22996,0,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_v:+1.5,Hándicap,0.83328,0.77004,1,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_l:+1.5,Hándicap,0.808,0.86164,1,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_v:-1.5,Hándicap,0.192,0.13836,0,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_l:-2.5,Hándicap,0.06453,0.11927,0,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_v:+2.5,Hándicap,0.93547,0.88073,1,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_l:+2.5,Hándicap,0.92503,0.94943,1,1
-B1,2026-11-29,Antwerp,Anderlecht,hc_v:-2.5,Hándicap,0.07497,0.05057,0,1
-B1,2026-11-29,Antwerp,Anderlecht,dnb_1,Empate no válido,0.46674,0.59021,0,1
-B1,2026-11-29,Antwerp,Anderlecht,dnb_2,Empate no válido,0.53326,0.40979,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gl_mas:0.5,Goles por equipo,0.77133,0.77672,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gl_menos:0.5,Goles por equipo,0.22867,0.22328,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gl_mas:1.5,Goles por equipo,0.43103,0.43989,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gl_menos:1.5,Goles por equipo,0.56897,0.56011,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gl_mas:2.5,Goles por equipo,0.18352,0.21565,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gl_menos:2.5,Goles por equipo,0.81648,0.78435,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gv_mas:0.5,Goles por equipo,0.79356,0.68798,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gv_menos:0.5,Goles por equipo,0.20644,0.31202,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gv_mas:1.5,Goles por equipo,0.46386,0.34542,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gv_menos:1.5,Goles por equipo,0.53614,0.65458,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gv_mas:2.5,Goles por equipo,0.20511,0.13359,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gv_menos:2.5,Goles por equipo,0.79489,0.86641,1,1
-B1,2026-11-29,Antwerp,Anderlecht,gana_cero_1,Goles por equipo,0.15347,0.24237,0,1
-B1,2026-11-29,Antwerp,Anderlecht,gana_cero_2,Goles por equipo,0.17571,0.15363,1,1
-B1,2026-11-29,Antwerp,Anderlecht,par,Goles,0.51663,0.50382,0,1
-B1,2026-11-29,Antwerp,Anderlecht,impar,Goles,0.48337,0.49618,1,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:1-1,Marcador exacto,0.12031,0.12309,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:1-2,Marcador exacto,0.08711,0.07156,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:2-1,Marcador exacto,0.07683,0.08111,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:0-1,Marcador exacto,0.07313,0.07252,1,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:2-2,Marcador exacto,0.06866,0.05153,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:1-0,Marcador exacto,0.06448,0.09447,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:0-2,Marcador exacto,0.05746,0.0458,0,1
-B1,2026-11-29,Antwerp,Anderlecht,ms:0-0,Marcador exacto,0.05297,0.06966,0,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_1,1er tiempo,0.37043,0.34288,0,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_X,1er tiempo,0.39209,0.39733,1,1
-B1,2026-11-29,Antwerp,Anderlecht,1t_2,1er tiempo,0.23748,0.25979,0,1
-B1,2026-11-29,Antwerp,Anderlecht,2t_mas:0.5,2º tiempo,0.79618,0.77937,1,1
-B1,2026-11-29,Antwerp,Anderlecht,2t_menos:0.5,2º tiempo,0.20382,0.22063,0,1
-B1,2026-11-29,Antwerp,Anderlecht,2t_mas:1.5,2º tiempo,0.48457,0.46514,0,1
-B1,2026-11-29,Antwerp,Anderlecht,2t_menos:1.5,2º tiempo,0.51543,0.53486,1,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:1/1,Descanso/final,0.2556,0.27412,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:2/2,Descanso/final,0.18499,0.17956,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:X/2,Descanso/final,0.15577,0.10411,1,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:X/X,Descanso/final,0.13111,0.15664,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:X/1,Descanso/final,0.10521,0.13658,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:1/X,Descanso/final,0.07268,0.04871,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:1/2,Descanso/final,0.04215,0.02006,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:2/X,Descanso/final,0.03705,0.05444,0,1
-B1,2026-11-29,Antwerp,Anderlecht,htft:2/1,Descanso/final,0.01544,0.02579,0,1
-B1,2026-11-29,Standard,Club Brugge,goles_mas:1.5,Goles,0.8551,0.76336,1,1
-B1,2026-11-29,Standard,Club Brugge,goles_menos:1.5,Goles,0.1449,0.23664,0,1
-B1,2026-11-29,Standard,Club Brugge,goles_mas:2.5,Goles,0.66106,0.53053,1,1
-B1,2026-11-29,Standard,Club Brugge,goles_menos:2.5,Goles,0.33894,0.46947,0,1
-B1,2026-11-29,Standard,Club Brugge,goles_mas:3.5,Goles,0.44254,0.30821,1,1
-B1,2026-11-29,Standard,Club Brugge,goles_menos:3.5,Goles,0.55746,0.69179,0,1
-B1,2026-11-29,Standard,Club Brugge,btts_si,Ambos marcan,0.6201,0.53435,1,1
-B1,2026-11-29,Standard,Club Brugge,btts_no,Ambos marcan,0.3799,0.46565,0,1
-B1,2026-11-29,Standard,Club Brugge,1t_mas:0.5,1er tiempo,0.74016,0.72493,1,1
-B1,2026-11-29,Standard,Club Brugge,1t_menos:0.5,1er tiempo,0.25984,0.27507,0,1
-B1,2026-11-29,Standard,Club Brugge,1t_mas:1.5,1er tiempo,0.38305,0.35721,0,1
-B1,2026-11-29,Standard,Club Brugge,1t_menos:1.5,1er tiempo,0.61695,0.64279,1,1
-B1,2026-11-29,Standard,Club Brugge,tap_mas:8.5,Tiros a puerta,0.5637,0.55778,1,1
-B1,2026-11-29,Standard,Club Brugge,tap_menos:8.5,Tiros a puerta,0.4363,0.44222,0,1
-B1,2026-11-29,Standard,Club Brugge,tap_mas:9.5,Tiros a puerta,0.4395,0.4384,1,1
-B1,2026-11-29,Standard,Club Brugge,tap_menos:9.5,Tiros a puerta,0.5605,0.5616,0,1
-B1,2026-11-29,Standard,Club Brugge,tap_mas:10.5,Tiros a puerta,0.32744,0.33238,1,1
-B1,2026-11-29,Standard,Club Brugge,tap_menos:10.5,Tiros a puerta,0.67256,0.66762,0,1
-B1,2026-11-29,Standard,Club Brugge,cor_mas:9.5,Córners,0.54459,0.53104,1,1
-B1,2026-11-29,Standard,Club Brugge,cor_menos:9.5,Córners,0.45541,0.46896,0,1
-B1,2026-11-29,Standard,Club Brugge,cor_mas:10.5,Córners,0.43861,0.42598,1,1
-B1,2026-11-29,Standard,Club Brugge,cor_menos:10.5,Córners,0.56139,0.57402,0,1
-B1,2026-11-29,Standard,Club Brugge,cor_mas:11.5,Córners,0.32339,0.30086,1,1
-B1,2026-11-29,Standard,Club Brugge,cor_menos:11.5,Córners,0.67661,0.69914,0,1
-B1,2026-11-29,Standard,Club Brugge,ama_mas:3.5,Amarillas,0.5081,0.54155,0,1
-B1,2026-11-29,Standard,Club Brugge,ama_menos:3.5,Amarillas,0.4919,0.45845,1,1
-B1,2026-11-29,Standard,Club Brugge,ama_mas:4.5,Amarillas,0.32054,0.35435,0,1
-B1,2026-11-29,Standard,Club Brugge,ama_menos:4.5,Amarillas,0.67946,0.64565,1,1
-B1,2026-11-29,Standard,Club Brugge,ama_mas:5.5,Amarillas,0.16853,0.18816,0,1
-B1,2026-11-29,Standard,Club Brugge,ama_menos:5.5,Amarillas,0.83147,0.81184,1,1
-B1,2026-11-29,Standard,Club Brugge,hc_l:-1.5,Hándicap,0.06977,0.22996,1,1
-B1,2026-11-29,Standard,Club Brugge,hc_v:+1.5,Hándicap,0.93023,0.77004,0,1
-B1,2026-11-29,Standard,Club Brugge,hc_l:+1.5,Hándicap,0.6239,0.86164,1,1
-B1,2026-11-29,Standard,Club Brugge,hc_v:-1.5,Hándicap,0.3761,0.13836,0,1
-B1,2026-11-29,Standard,Club Brugge,hc_l:-2.5,Hándicap,0.02134,0.11927,0,1
-B1,2026-11-29,Standard,Club Brugge,hc_v:+2.5,Hándicap,0.97866,0.88073,1,1
-B1,2026-11-29,Standard,Club Brugge,hc_l:+2.5,Hándicap,0.80191,0.94943,1,1
-B1,2026-11-29,Standard,Club Brugge,hc_v:-2.5,Hándicap,0.19809,0.05057,0,1
-B1,2026-11-29,Standard,Club Brugge,dnb_1,Empate no válido,0.23277,0.59021,1,1
-B1,2026-11-29,Standard,Club Brugge,dnb_2,Empate no válido,0.76723,0.40979,0,1
-B1,2026-11-29,Standard,Club Brugge,gl_mas:0.5,Goles por equipo,0.6954,0.77672,1,1
-B1,2026-11-29,Standard,Club Brugge,gl_menos:0.5,Goles por equipo,0.3046,0.22328,0,1
-B1,2026-11-29,Standard,Club Brugge,gl_mas:1.5,Goles por equipo,0.32931,0.43989,1,1
-B1,2026-11-29,Standard,Club Brugge,gl_menos:1.5,Goles por equipo,0.67069,0.56011,0,1
-B1,2026-11-29,Standard,Club Brugge,gl_mas:2.5,Goles por equipo,0.11411,0.21565,1,1
-B1,2026-11-29,Standard,Club Brugge,gl_menos:2.5,Goles por equipo,0.88589,0.78435,0,1
-B1,2026-11-29,Standard,Club Brugge,gv_mas:0.5,Goles por equipo,0.89177,0.68798,1,1
-B1,2026-11-29,Standard,Club Brugge,gv_menos:0.5,Goles por equipo,0.10823,0.31202,0,1
-B1,2026-11-29,Standard,Club Brugge,gv_mas:1.5,Goles por equipo,0.64616,0.34542,0,1
-B1,2026-11-29,Standard,Club Brugge,gv_menos:1.5,Goles por equipo,0.35384,0.65458,1,1
-B1,2026-11-29,Standard,Club Brugge,gv_mas:2.5,Goles por equipo,0.37712,0.13359,0,1
-B1,2026-11-29,Standard,Club Brugge,gv_menos:2.5,Goles por equipo,0.62288,0.86641,1,1
-B1,2026-11-29,Standard,Club Brugge,gana_cero_1,Goles por equipo,0.06916,0.24237,0,1
-B1,2026-11-29,Standard,Club Brugge,gana_cero_2,Goles por equipo,0.26553,0.15363,0,1
-B1,2026-11-29,Standard,Club Brugge,par,Goles,0.51988,0.50382,1,1
-B1,2026-11-29,Standard,Club Brugge,impar,Goles,0.48012,0.49618,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:1-1,Marcador exacto,0.1,0.12309,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:1-2,Marcador exacto,0.09493,0.07156,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:0-2,Marcador exacto,0.08016,0.0458,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:0-1,Marcador exacto,0.07077,0.07252,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:1-3,Marcador exacto,0.07024,0.0334,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:2-2,Marcador exacto,0.06463,0.05153,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:0-3,Marcador exacto,0.05932,0.0229,0,1
-B1,2026-11-29,Standard,Club Brugge,ms:2-1,Marcador exacto,0.04841,0.08111,0,1
-B1,2026-11-29,Standard,Club Brugge,1t_1,1er tiempo,0.15713,0.34288,1,1
-B1,2026-11-29,Standard,Club Brugge,1t_X,1er tiempo,0.35241,0.39733,0,1
-B1,2026-11-29,Standard,Club Brugge,1t_2,1er tiempo,0.49046,0.25979,0,1
-B1,2026-11-29,Standard,Club Brugge,2t_mas:0.5,2º tiempo,0.81153,0.77937,1,1
-B1,2026-11-29,Standard,Club Brugge,2t_menos:0.5,2º tiempo,0.18847,0.22063,0,1
-B1,2026-11-29,Standard,Club Brugge,2t_mas:1.5,2º tiempo,0.5128,0.46514,1,1
-B1,2026-11-29,Standard,Club Brugge,2t_menos:1.5,2º tiempo,0.4872,0.53486,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:2/2,Descanso/final,0.41324,0.17956,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:X/2,Descanso/final,0.16615,0.10411,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:X/X,Descanso/final,0.10576,0.15664,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:1/1,Descanso/final,0.09142,0.27412,1,1
-B1,2026-11-29,Standard,Club Brugge,htft:X/1,Descanso/final,0.0805,0.13658,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:2/X,Descanso/final,0.05515,0.05444,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:1/X,Descanso/final,0.03695,0.04871,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:1/2,Descanso/final,0.02876,0.02006,0,1
-B1,2026-11-29,Standard,Club Brugge,htft:2/1,Descanso/final,0.02207,0.02579,0,1
-B1,2026-11-29,St. Gilloise,Gent,goles_mas:1.5,Goles,0.77165,0.76336,1,1
-B1,2026-11-29,St. Gilloise,Gent,goles_menos:1.5,Goles,0.22835,0.23664,0,1
-B1,2026-11-29,St. Gilloise,Gent,goles_mas:2.5,Goles,0.5322,0.53053,1,1
-B1,2026-11-29,St. Gilloise,Gent,goles_menos:2.5,Goles,0.4678,0.46947,0,1
-B1,2026-11-29,St. Gilloise,Gent,goles_mas:3.5,Goles,0.3096,0.30821,1,1
-B1,2026-11-29,St. Gilloise,Gent,goles_menos:3.5,Goles,0.6904,0.69179,0,1
-B1,2026-11-29,St. Gilloise,Gent,btts_si,Ambos marcan,0.45636,0.53435,1,1
-B1,2026-11-29,St. Gilloise,Gent,btts_no,Ambos marcan,0.54364,0.46565,0,1
-B1,2026-11-29,St. Gilloise,Gent,1t_mas:0.5,1er tiempo,0.72596,0.72493,1,1
-B1,2026-11-29,St. Gilloise,Gent,1t_menos:0.5,1er tiempo,0.27404,0.27507,0,1
-B1,2026-11-29,St. Gilloise,Gent,1t_mas:1.5,1er tiempo,0.36362,0.35721,0,1
-B1,2026-11-29,St. Gilloise,Gent,1t_menos:1.5,1er tiempo,0.63638,0.64279,1,1
-B1,2026-11-29,St. Gilloise,Gent,tap_mas:8.5,Tiros a puerta,0.55501,0.55778,0,1
-B1,2026-11-29,St. Gilloise,Gent,tap_menos:8.5,Tiros a puerta,0.44499,0.44222,1,1
-B1,2026-11-29,St. Gilloise,Gent,tap_mas:9.5,Tiros a puerta,0.43068,0.4384,0,1
-B1,2026-11-29,St. Gilloise,Gent,tap_menos:9.5,Tiros a puerta,0.56932,0.5616,1,1
-B1,2026-11-29,St. Gilloise,Gent,tap_mas:10.5,Tiros a puerta,0.31939,0.33238,0,1
-B1,2026-11-29,St. Gilloise,Gent,tap_menos:10.5,Tiros a puerta,0.68061,0.66762,1,1
-B1,2026-11-29,St. Gilloise,Gent,cor_mas:9.5,Córners,0.52852,0.53104,0,1
-B1,2026-11-29,St. Gilloise,Gent,cor_menos:9.5,Córners,0.47148,0.46896,1,1
-B1,2026-11-29,St. Gilloise,Gent,cor_mas:10.5,Córners,0.42251,0.42598,0,1
-B1,2026-11-29,St. Gilloise,Gent,cor_menos:10.5,Córners,0.57749,0.57402,1,1
-B1,2026-11-29,St. Gilloise,Gent,cor_mas:11.5,Córners,0.30835,0.30086,0,1
-B1,2026-11-29,St. Gilloise,Gent,cor_menos:11.5,Córners,0.69165,0.69914,1,1
-B1,2026-11-29,St. Gilloise,Gent,ama_mas:3.5,Amarillas,0.53988,0.54155,0,1
-B1,2026-11-29,St. Gilloise,Gent,ama_menos:3.5,Amarillas,0.46012,0.45845,1,1
-B1,2026-11-29,St. Gilloise,Gent,ama_mas:4.5,Amarillas,0.34963,0.35435,0,1
-B1,2026-11-29,St. Gilloise,Gent,ama_menos:4.5,Amarillas,0.65037,0.64565,1,1
-B1,2026-11-29,St. Gilloise,Gent,ama_mas:5.5,Amarillas,0.18985,0.18816,0,1
-B1,2026-11-29,St. Gilloise,Gent,ama_menos:5.5,Amarillas,0.81015,0.81184,1,1
-B1,2026-11-29,St. Gilloise,Gent,hc_l:-1.5,Hándicap,0.43428,0.22996,1,1
-B1,2026-11-29,St. Gilloise,Gent,hc_v:+1.5,Hándicap,0.56572,0.77004,0,1
-B1,2026-11-29,St. Gilloise,Gent,hc_l:+1.5,Hándicap,0.96641,0.86164,1,1
-B1,2026-11-29,St. Gilloise,Gent,hc_v:-1.5,Hándicap,0.03359,0.13836,0,1
-B1,2026-11-29,St. Gilloise,Gent,hc_l:-2.5,Hándicap,0.22632,0.11927,0,1
-B1,2026-11-29,St. Gilloise,Gent,hc_v:+2.5,Hándicap,0.77368,0.88073,1,1
-B1,2026-11-29,St. Gilloise,Gent,hc_l:+2.5,Hándicap,0.99302,0.94943,1,1
-B1,2026-11-29,St. Gilloise,Gent,hc_v:-2.5,Hándicap,0.00698,0.05057,0,1
-B1,2026-11-29,St. Gilloise,Gent,dnb_1,Empate no válido,0.84886,0.59021,1,1
-B1,2026-11-29,St. Gilloise,Gent,dnb_2,Empate no válido,0.15114,0.40979,0,1
-B1,2026-11-29,St. Gilloise,Gent,gl_mas:0.5,Goles por equipo,0.87238,0.77672,1,1
-B1,2026-11-29,St. Gilloise,Gent,gl_menos:0.5,Goles por equipo,0.12762,0.22328,0,1
-B1,2026-11-29,St. Gilloise,Gent,gl_mas:1.5,Goles por equipo,0.61029,0.43989,1,1
-B1,2026-11-29,St. Gilloise,Gent,gl_menos:1.5,Goles por equipo,0.38971,0.56011,0,1
-B1,2026-11-29,St. Gilloise,Gent,gl_mas:2.5,Goles por equipo,0.34078,0.21565,1,1
-B1,2026-11-29,St. Gilloise,Gent,gl_menos:2.5,Goles por equipo,0.65922,0.78435,0,1
-B1,2026-11-29,St. Gilloise,Gent,gv_mas:0.5,Goles por equipo,0.52209,0.68798,1,1
-B1,2026-11-29,St. Gilloise,Gent,gv_menos:0.5,Goles por equipo,0.47791,0.31202,0,1
-B1,2026-11-29,St. Gilloise,Gent,gv_mas:1.5,Goles por equipo,0.16914,0.34542,0,1
-B1,2026-11-29,St. Gilloise,Gent,gv_menos:1.5,Goles por equipo,0.83086,0.65458,1,1
-B1,2026-11-29,St. Gilloise,Gent,gv_mas:2.5,Goles por equipo,0.03886,0.13359,0,1
-B1,2026-11-29,St. Gilloise,Gent,gv_menos:2.5,Goles por equipo,0.96114,0.86641,1,1
-B1,2026-11-29,St. Gilloise,Gent,gana_cero_1,Goles por equipo,0.41496,0.24237,0,1
-B1,2026-11-29,St. Gilloise,Gent,gana_cero_2,Goles por equipo,0.06468,0.15363,0,1
-B1,2026-11-29,St. Gilloise,Gent,par,Goles,0.50656,0.50382,1,1
-B1,2026-11-29,St. Gilloise,Gent,impar,Goles,0.49344,0.49618,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:2-0,Marcador exacto,0.12881,0.06393,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:1-0,Marcador exacto,0.12277,0.09447,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:1-1,Marcador exacto,0.095,0.12309,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:2-1,Marcador exacto,0.09463,0.08111,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:3-0,Marcador exacto,0.08898,0.04676,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:3-1,Marcador exacto,0.06537,0.03531,1,1
-B1,2026-11-29,St. Gilloise,Gent,ms:0-0,Marcador exacto,0.06294,0.06966,0,1
-B1,2026-11-29,St. Gilloise,Gent,ms:4-0,Marcador exacto,0.0461,0.0229,0,1
-B1,2026-11-29,St. Gilloise,Gent,1t_1,1er tiempo,0.47679,0.34288,1,1
-B1,2026-11-29,St. Gilloise,Gent,1t_X,1er tiempo,0.37617,0.39733,0,1
-B1,2026-11-29,St. Gilloise,Gent,1t_2,1er tiempo,0.14704,0.25979,0,1
-B1,2026-11-29,St. Gilloise,Gent,2t_mas:0.5,2º tiempo,0.77898,0.77937,1,1
-B1,2026-11-29,St. Gilloise,Gent,2t_menos:0.5,2º tiempo,0.22102,0.22063,0,1
-B1,2026-11-29,St. Gilloise,Gent,2t_mas:1.5,2º tiempo,0.45686,0.46514,1,1
-B1,2026-11-29,St. Gilloise,Gent,2t_menos:1.5,2º tiempo,0.54314,0.53486,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:1/1,Descanso/final,0.44034,0.27412,1,1
-B1,2026-11-29,St. Gilloise,Gent,htft:X/1,Descanso/final,0.21197,0.13658,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:X/X,Descanso/final,0.12119,0.15664,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:2/2,Descanso/final,0.07242,0.17956,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:X/2,Descanso/final,0.04301,0.10411,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:2/X,Descanso/final,0.04184,0.05444,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:2/1,Descanso/final,0.03278,0.02579,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:1/X,Descanso/final,0.0308,0.04871,0,1
-B1,2026-11-29,St. Gilloise,Gent,htft:1/2,Descanso/final,0.00565,0.02006,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,goles_mas:1.5,Goles,0.81595,0.76336,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,goles_menos:1.5,Goles,0.18405,0.23664,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,goles_mas:2.5,Goles,0.59701,0.53053,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,goles_menos:2.5,Goles,0.40299,0.46947,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,goles_mas:3.5,Goles,0.37327,0.30821,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,goles_menos:3.5,Goles,0.62673,0.69179,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,btts_si,Ambos marcan,0.62096,0.53435,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,btts_no,Ambos marcan,0.37904,0.46565,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_mas:0.5,1er tiempo,0.73866,0.72493,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_menos:0.5,1er tiempo,0.26134,0.27507,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_mas:1.5,1er tiempo,0.3809,0.35721,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_menos:1.5,1er tiempo,0.6191,0.64279,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,tap_mas:8.5,Tiros a puerta,0.55672,0.55778,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,tap_menos:8.5,Tiros a puerta,0.44328,0.44222,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,tap_mas:9.5,Tiros a puerta,0.43241,0.4384,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,tap_menos:9.5,Tiros a puerta,0.56759,0.5616,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,tap_mas:10.5,Tiros a puerta,0.32095,0.33238,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,tap_menos:10.5,Tiros a puerta,0.67905,0.66762,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,cor_mas:9.5,Córners,0.52137,0.53104,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,cor_menos:9.5,Córners,0.47863,0.46896,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,cor_mas:10.5,Córners,0.4155,0.42598,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,cor_menos:10.5,Córners,0.5845,0.57402,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,cor_mas:11.5,Córners,0.30192,0.30086,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,cor_menos:11.5,Córners,0.69808,0.69914,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ama_mas:3.5,Amarillas,0.51373,0.54155,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ama_menos:3.5,Amarillas,0.48627,0.45845,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ama_mas:4.5,Amarillas,0.32547,0.35435,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ama_menos:4.5,Amarillas,0.67453,0.64565,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ama_mas:5.5,Amarillas,0.17199,0.18816,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ama_menos:5.5,Amarillas,0.82801,0.81184,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_l:-1.5,Hándicap,0.18236,0.22996,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_v:+1.5,Hándicap,0.81764,0.77004,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_l:+1.5,Hándicap,0.82374,0.86164,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_v:-1.5,Hándicap,0.17626,0.13836,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_l:-2.5,Hándicap,0.07189,0.11927,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_v:+2.5,Hándicap,0.92811,0.88073,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_l:+2.5,Hándicap,0.93113,0.94943,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,hc_v:-2.5,Hándicap,0.06887,0.05057,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gl_mas:0.5,Goles por equipo,0.78971,0.77672,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gl_menos:0.5,Goles por equipo,0.21029,0.22328,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gl_mas:1.5,Goles por equipo,0.45724,0.43989,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gl_menos:1.5,Goles por equipo,0.54276,0.56011,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gl_mas:2.5,Goles por equipo,0.20127,0.21565,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gl_menos:2.5,Goles por equipo,0.79873,0.78435,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gv_mas:0.5,Goles por equipo,0.7852,0.68798,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gv_menos:0.5,Goles por equipo,0.2148,0.31202,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gv_mas:1.5,Goles por equipo,0.45033,0.34542,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gv_menos:1.5,Goles por equipo,0.54967,0.65458,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gv_mas:2.5,Goles por equipo,0.19616,0.13359,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gv_menos:2.5,Goles por equipo,0.80384,0.86641,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gana_cero_1,Goles por equipo,0.16259,0.24237,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,gana_cero_2,Goles por equipo,0.15808,0.15363,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,par,Goles,0.52128,0.50382,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,impar,Goles,0.47872,0.49618,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:1-1,Marcador exacto,0.12192,0.12309,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:2-1,Marcador exacto,0.08182,0.08111,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:1-2,Marcador exacto,0.08036,0.07156,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:2-2,Marcador exacto,0.07162,0.05153,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:1-0,Marcador exacto,0.06671,0.09447,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:0-1,Marcador exacto,0.0655,0.07252,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:2-0,Marcador exacto,0.0532,0.06393,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,ms:0-0,Marcador exacto,0.0522,0.06966,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_1,1er tiempo,0.25928,0.34288,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_X,1er tiempo,0.3768,0.39733,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,1t_2,1er tiempo,0.36392,0.25979,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,2t_mas:0.5,2º tiempo,0.79214,0.77937,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,2t_menos:0.5,2º tiempo,0.20786,0.22063,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,2t_mas:1.5,2º tiempo,0.47772,0.46514,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,2t_menos:1.5,2º tiempo,0.52228,0.53486,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:2/2,Descanso/final,0.25667,0.17956,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:1/1,Descanso/final,0.20194,0.27412,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:X/1,Descanso/final,0.14419,0.13658,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:X/X,Descanso/final,0.12892,0.15664,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:X/2,Descanso/final,0.10369,0.10411,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:2/X,Descanso/final,0.06938,0.05444,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:1/X,Descanso/final,0.04057,0.04871,1,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:2/1,Descanso/final,0.03787,0.02579,0,1
+B1,2026-11-29 00:00:00,St Truiden,Genk,htft:1/2,Descanso/final,0.01676,0.02006,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,goles_mas:1.5,Goles,0.80966,0.76336,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,goles_menos:1.5,Goles,0.19034,0.23664,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,goles_mas:2.5,Goles,0.58731,0.53053,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,goles_menos:2.5,Goles,0.41269,0.46947,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,goles_mas:3.5,Goles,0.36335,0.30821,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,goles_menos:3.5,Goles,0.63665,0.69179,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,btts_si,Ambos marcan,0.6135,0.53435,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,btts_no,Ambos marcan,0.3865,0.46565,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_mas:0.5,1er tiempo,0.72861,0.72493,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_menos:0.5,1er tiempo,0.27139,0.27507,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_mas:1.5,1er tiempo,0.36709,0.35721,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_menos:1.5,1er tiempo,0.63291,0.64279,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,tap_mas:8.5,Tiros a puerta,0.58131,0.55778,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,tap_menos:8.5,Tiros a puerta,0.41869,0.44222,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,tap_mas:9.5,Tiros a puerta,0.45788,0.4384,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,tap_menos:9.5,Tiros a puerta,0.54212,0.5616,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,tap_mas:10.5,Tiros a puerta,0.3447,0.33238,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,tap_menos:10.5,Tiros a puerta,0.6553,0.66762,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,cor_mas:9.5,Córners,0.51918,0.53104,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,cor_menos:9.5,Córners,0.48082,0.46896,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,cor_mas:10.5,Córners,0.41336,0.42598,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,cor_menos:10.5,Córners,0.58664,0.57402,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,cor_mas:11.5,Córners,0.29998,0.30086,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,cor_menos:11.5,Córners,0.70002,0.69914,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ama_mas:3.5,Amarillas,0.57923,0.54155,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ama_menos:3.5,Amarillas,0.42077,0.45845,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ama_mas:4.5,Amarillas,0.39003,0.35435,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ama_menos:4.5,Amarillas,0.60997,0.64565,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ama_mas:5.5,Amarillas,0.22308,0.18816,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ama_menos:5.5,Amarillas,0.77692,0.81184,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_l:-1.5,Hándicap,0.16672,0.22996,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_v:+1.5,Hándicap,0.83328,0.77004,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_l:+1.5,Hándicap,0.808,0.86164,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_v:-1.5,Hándicap,0.192,0.13836,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_l:-2.5,Hándicap,0.06453,0.11927,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_v:+2.5,Hándicap,0.93547,0.88073,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_l:+2.5,Hándicap,0.92503,0.94943,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,hc_v:-2.5,Hándicap,0.07497,0.05057,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,dnb_1,Empate no válido,0.46674,0.59021,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,dnb_2,Empate no válido,0.53326,0.40979,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gl_mas:0.5,Goles por equipo,0.77133,0.77672,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gl_menos:0.5,Goles por equipo,0.22867,0.22328,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gl_mas:1.5,Goles por equipo,0.43103,0.43989,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gl_menos:1.5,Goles por equipo,0.56897,0.56011,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gl_mas:2.5,Goles por equipo,0.18352,0.21565,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gl_menos:2.5,Goles por equipo,0.81648,0.78435,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gv_mas:0.5,Goles por equipo,0.79356,0.68798,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gv_menos:0.5,Goles por equipo,0.20644,0.31202,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gv_mas:1.5,Goles por equipo,0.46386,0.34542,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gv_menos:1.5,Goles por equipo,0.53614,0.65458,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gv_mas:2.5,Goles por equipo,0.20511,0.13359,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gv_menos:2.5,Goles por equipo,0.79489,0.86641,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gana_cero_1,Goles por equipo,0.15347,0.24237,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,gana_cero_2,Goles por equipo,0.17571,0.15363,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,par,Goles,0.51663,0.50382,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,impar,Goles,0.48337,0.49618,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:1-1,Marcador exacto,0.12031,0.12309,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:1-2,Marcador exacto,0.08711,0.07156,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:2-1,Marcador exacto,0.07683,0.08111,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:0-1,Marcador exacto,0.07313,0.07252,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:2-2,Marcador exacto,0.06866,0.05153,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:1-0,Marcador exacto,0.06448,0.09447,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:0-2,Marcador exacto,0.05746,0.0458,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,ms:0-0,Marcador exacto,0.05297,0.06966,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_1,1er tiempo,0.37043,0.34288,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_X,1er tiempo,0.39209,0.39733,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,1t_2,1er tiempo,0.23748,0.25979,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,2t_mas:0.5,2º tiempo,0.79618,0.77937,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,2t_menos:0.5,2º tiempo,0.20382,0.22063,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,2t_mas:1.5,2º tiempo,0.48457,0.46514,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,2t_menos:1.5,2º tiempo,0.51543,0.53486,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:1/1,Descanso/final,0.2556,0.27412,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:2/2,Descanso/final,0.18499,0.17956,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:X/2,Descanso/final,0.15577,0.10411,1,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:X/X,Descanso/final,0.13111,0.15664,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:X/1,Descanso/final,0.10521,0.13658,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:1/X,Descanso/final,0.07268,0.04871,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:1/2,Descanso/final,0.04215,0.02006,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:2/X,Descanso/final,0.03705,0.05444,0,1
+B1,2026-11-29 00:00:00,Antwerp,Anderlecht,htft:2/1,Descanso/final,0.01544,0.02579,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,goles_mas:1.5,Goles,0.8551,0.76336,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,goles_menos:1.5,Goles,0.1449,0.23664,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,goles_mas:2.5,Goles,0.66106,0.53053,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,goles_menos:2.5,Goles,0.33894,0.46947,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,goles_mas:3.5,Goles,0.44254,0.30821,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,goles_menos:3.5,Goles,0.55746,0.69179,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,btts_si,Ambos marcan,0.6201,0.53435,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,btts_no,Ambos marcan,0.3799,0.46565,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_mas:0.5,1er tiempo,0.74016,0.72493,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_menos:0.5,1er tiempo,0.25984,0.27507,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_mas:1.5,1er tiempo,0.38305,0.35721,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_menos:1.5,1er tiempo,0.61695,0.64279,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,tap_mas:8.5,Tiros a puerta,0.5637,0.55778,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,tap_menos:8.5,Tiros a puerta,0.4363,0.44222,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,tap_mas:9.5,Tiros a puerta,0.4395,0.4384,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,tap_menos:9.5,Tiros a puerta,0.5605,0.5616,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,tap_mas:10.5,Tiros a puerta,0.32744,0.33238,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,tap_menos:10.5,Tiros a puerta,0.67256,0.66762,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,cor_mas:9.5,Córners,0.54459,0.53104,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,cor_menos:9.5,Córners,0.45541,0.46896,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,cor_mas:10.5,Córners,0.43861,0.42598,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,cor_menos:10.5,Córners,0.56139,0.57402,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,cor_mas:11.5,Córners,0.32339,0.30086,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,cor_menos:11.5,Córners,0.67661,0.69914,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ama_mas:3.5,Amarillas,0.5081,0.54155,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ama_menos:3.5,Amarillas,0.4919,0.45845,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ama_mas:4.5,Amarillas,0.32054,0.35435,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ama_menos:4.5,Amarillas,0.67946,0.64565,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ama_mas:5.5,Amarillas,0.16853,0.18816,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ama_menos:5.5,Amarillas,0.83147,0.81184,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_l:-1.5,Hándicap,0.06977,0.22996,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_v:+1.5,Hándicap,0.93023,0.77004,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_l:+1.5,Hándicap,0.6239,0.86164,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_v:-1.5,Hándicap,0.3761,0.13836,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_l:-2.5,Hándicap,0.02134,0.11927,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_v:+2.5,Hándicap,0.97866,0.88073,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_l:+2.5,Hándicap,0.80191,0.94943,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,hc_v:-2.5,Hándicap,0.19809,0.05057,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,dnb_1,Empate no válido,0.23277,0.59021,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,dnb_2,Empate no válido,0.76723,0.40979,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gl_mas:0.5,Goles por equipo,0.6954,0.77672,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gl_menos:0.5,Goles por equipo,0.3046,0.22328,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gl_mas:1.5,Goles por equipo,0.32931,0.43989,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gl_menos:1.5,Goles por equipo,0.67069,0.56011,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gl_mas:2.5,Goles por equipo,0.11411,0.21565,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gl_menos:2.5,Goles por equipo,0.88589,0.78435,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gv_mas:0.5,Goles por equipo,0.89177,0.68798,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gv_menos:0.5,Goles por equipo,0.10823,0.31202,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gv_mas:1.5,Goles por equipo,0.64616,0.34542,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gv_menos:1.5,Goles por equipo,0.35384,0.65458,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gv_mas:2.5,Goles por equipo,0.37712,0.13359,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gv_menos:2.5,Goles por equipo,0.62288,0.86641,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gana_cero_1,Goles por equipo,0.06916,0.24237,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,gana_cero_2,Goles por equipo,0.26553,0.15363,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,par,Goles,0.51988,0.50382,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,impar,Goles,0.48012,0.49618,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:1-1,Marcador exacto,0.1,0.12309,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:1-2,Marcador exacto,0.09493,0.07156,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:0-2,Marcador exacto,0.08016,0.0458,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:0-1,Marcador exacto,0.07077,0.07252,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:1-3,Marcador exacto,0.07024,0.0334,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:2-2,Marcador exacto,0.06463,0.05153,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:0-3,Marcador exacto,0.05932,0.0229,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,ms:2-1,Marcador exacto,0.04841,0.08111,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_1,1er tiempo,0.15713,0.34288,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_X,1er tiempo,0.35241,0.39733,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,1t_2,1er tiempo,0.49046,0.25979,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,2t_mas:0.5,2º tiempo,0.81153,0.77937,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,2t_menos:0.5,2º tiempo,0.18847,0.22063,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,2t_mas:1.5,2º tiempo,0.5128,0.46514,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,2t_menos:1.5,2º tiempo,0.4872,0.53486,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:2/2,Descanso/final,0.41324,0.17956,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:X/2,Descanso/final,0.16615,0.10411,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:X/X,Descanso/final,0.10576,0.15664,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:1/1,Descanso/final,0.09142,0.27412,1,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:X/1,Descanso/final,0.0805,0.13658,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:2/X,Descanso/final,0.05515,0.05444,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:1/X,Descanso/final,0.03695,0.04871,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:1/2,Descanso/final,0.02876,0.02006,0,1
+B1,2026-11-29 00:00:00,Standard,Club Brugge,htft:2/1,Descanso/final,0.02207,0.02579,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,goles_mas:1.5,Goles,0.77165,0.76336,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,goles_menos:1.5,Goles,0.22835,0.23664,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,goles_mas:2.5,Goles,0.5322,0.53053,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,goles_menos:2.5,Goles,0.4678,0.46947,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,goles_mas:3.5,Goles,0.3096,0.30821,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,goles_menos:3.5,Goles,0.6904,0.69179,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,btts_si,Ambos marcan,0.45636,0.53435,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,btts_no,Ambos marcan,0.54364,0.46565,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_mas:0.5,1er tiempo,0.72596,0.72493,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_menos:0.5,1er tiempo,0.27404,0.27507,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_mas:1.5,1er tiempo,0.36362,0.35721,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_menos:1.5,1er tiempo,0.63638,0.64279,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,tap_mas:8.5,Tiros a puerta,0.55501,0.55778,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,tap_menos:8.5,Tiros a puerta,0.44499,0.44222,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,tap_mas:9.5,Tiros a puerta,0.43068,0.4384,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,tap_menos:9.5,Tiros a puerta,0.56932,0.5616,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,tap_mas:10.5,Tiros a puerta,0.31939,0.33238,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,tap_menos:10.5,Tiros a puerta,0.68061,0.66762,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,cor_mas:9.5,Córners,0.52852,0.53104,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,cor_menos:9.5,Córners,0.47148,0.46896,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,cor_mas:10.5,Córners,0.42251,0.42598,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,cor_menos:10.5,Córners,0.57749,0.57402,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,cor_mas:11.5,Córners,0.30835,0.30086,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,cor_menos:11.5,Córners,0.69165,0.69914,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ama_mas:3.5,Amarillas,0.53988,0.54155,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ama_menos:3.5,Amarillas,0.46012,0.45845,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ama_mas:4.5,Amarillas,0.34963,0.35435,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ama_menos:4.5,Amarillas,0.65037,0.64565,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ama_mas:5.5,Amarillas,0.18985,0.18816,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ama_menos:5.5,Amarillas,0.81015,0.81184,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_l:-1.5,Hándicap,0.43428,0.22996,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_v:+1.5,Hándicap,0.56572,0.77004,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_l:+1.5,Hándicap,0.96641,0.86164,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_v:-1.5,Hándicap,0.03359,0.13836,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_l:-2.5,Hándicap,0.22632,0.11927,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_v:+2.5,Hándicap,0.77368,0.88073,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_l:+2.5,Hándicap,0.99302,0.94943,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,hc_v:-2.5,Hándicap,0.00698,0.05057,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,dnb_1,Empate no válido,0.84886,0.59021,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,dnb_2,Empate no válido,0.15114,0.40979,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gl_mas:0.5,Goles por equipo,0.87238,0.77672,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gl_menos:0.5,Goles por equipo,0.12762,0.22328,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gl_mas:1.5,Goles por equipo,0.61029,0.43989,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gl_menos:1.5,Goles por equipo,0.38971,0.56011,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gl_mas:2.5,Goles por equipo,0.34078,0.21565,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gl_menos:2.5,Goles por equipo,0.65922,0.78435,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gv_mas:0.5,Goles por equipo,0.52209,0.68798,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gv_menos:0.5,Goles por equipo,0.47791,0.31202,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gv_mas:1.5,Goles por equipo,0.16914,0.34542,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gv_menos:1.5,Goles por equipo,0.83086,0.65458,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gv_mas:2.5,Goles por equipo,0.03886,0.13359,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gv_menos:2.5,Goles por equipo,0.96114,0.86641,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gana_cero_1,Goles por equipo,0.41496,0.24237,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,gana_cero_2,Goles por equipo,0.06468,0.15363,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,par,Goles,0.50656,0.50382,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,impar,Goles,0.49344,0.49618,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:2-0,Marcador exacto,0.12881,0.06393,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:1-0,Marcador exacto,0.12277,0.09447,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:1-1,Marcador exacto,0.095,0.12309,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:2-1,Marcador exacto,0.09463,0.08111,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:3-0,Marcador exacto,0.08898,0.04676,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:3-1,Marcador exacto,0.06537,0.03531,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:0-0,Marcador exacto,0.06294,0.06966,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,ms:4-0,Marcador exacto,0.0461,0.0229,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_1,1er tiempo,0.47679,0.34288,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_X,1er tiempo,0.37617,0.39733,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,1t_2,1er tiempo,0.14704,0.25979,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,2t_mas:0.5,2º tiempo,0.77898,0.77937,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,2t_menos:0.5,2º tiempo,0.22102,0.22063,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,2t_mas:1.5,2º tiempo,0.45686,0.46514,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,2t_menos:1.5,2º tiempo,0.54314,0.53486,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:1/1,Descanso/final,0.44034,0.27412,1,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:X/1,Descanso/final,0.21197,0.13658,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:X/X,Descanso/final,0.12119,0.15664,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:2/2,Descanso/final,0.07242,0.17956,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:X/2,Descanso/final,0.04301,0.10411,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:2/X,Descanso/final,0.04184,0.05444,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:2/1,Descanso/final,0.03278,0.02579,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:1/X,Descanso/final,0.0308,0.04871,0,1
+B1,2026-11-29 00:00:00,St. Gilloise,Gent,htft:1/2,Descanso/final,0.00565,0.02006,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,goles_mas:1.5,Goles,0.8078,0.76331,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,goles_menos:1.5,Goles,0.1922,0.23669,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,goles_mas:2.5,Goles,0.58561,0.53137,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,goles_menos:2.5,Goles,0.41439,0.46863,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,goles_mas:3.5,Goles,0.36162,0.30989,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,goles_menos:3.5,Goles,0.63838,0.69011,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,btts_si,Ambos marcan,0.54337,0.53517,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,btts_no,Ambos marcan,0.45663,0.46483,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_mas:0.5,1er tiempo,0.71611,0.72502,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_menos:0.5,1er tiempo,0.28389,0.27498,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_mas:1.5,1er tiempo,0.35036,0.35585,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_menos:1.5,1er tiempo,0.64964,0.64415,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,tap_mas:8.5,Tiros a puerta,0.55732,0.55756,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,tap_menos:8.5,Tiros a puerta,0.44268,0.44244,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,tap_mas:9.5,Tiros a puerta,0.43328,0.43863,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,tap_menos:9.5,Tiros a puerta,0.56672,0.56137,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,tap_mas:10.5,Tiros a puerta,0.32143,0.33206,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,tap_menos:10.5,Tiros a puerta,0.67857,0.66794,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,cor_mas:9.5,Córners,0.55789,0.52997,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,cor_menos:9.5,Córners,0.44211,0.47003,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,cor_mas:10.5,Córners,0.45243,0.42531,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,cor_menos:10.5,Córners,0.54757,0.57469,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,cor_mas:11.5,Córners,0.33679,0.30067,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,cor_menos:11.5,Córners,0.66321,0.69933,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ama_mas:3.5,Amarillas,0.554,0.54044,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ama_menos:3.5,Amarillas,0.446,0.45956,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ama_mas:4.5,Amarillas,0.36397,0.35395,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ama_menos:4.5,Amarillas,0.63603,0.64605,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ama_mas:5.5,Amarillas,0.20093,0.18744,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ama_menos:5.5,Amarillas,0.79907,0.81256,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_l:-1.5,Hándicap,0.38218,0.23099,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_v:+1.5,Hándicap,0.61782,0.76901,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_l:+1.5,Hándicap,0.94449,0.86217,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_v:-1.5,Hándicap,0.05551,0.13783,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_l:-2.5,Hándicap,0.19505,0.11882,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_v:+2.5,Hándicap,0.80495,0.88118,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_l:+2.5,Hándicap,0.98544,0.94962,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,hc_v:-2.5,Hándicap,0.01456,0.05038,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,dnb_1,Empate no válido,0.78982,0.5905,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,dnb_2,Empate no válido,0.21018,0.4095,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gl_mas:0.5,Goles por equipo,0.87171,0.77662,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gl_menos:0.5,Goles por equipo,0.12829,0.22338,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gl_mas:1.5,Goles por equipo,0.60643,0.44106,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gl_menos:1.5,Goles por equipo,0.39357,0.55894,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gl_mas:2.5,Goles por equipo,0.33682,0.21768,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gl_menos:2.5,Goles por equipo,0.66318,0.78232,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gv_mas:0.5,Goles por equipo,0.6233,0.68916,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gv_menos:0.5,Goles por equipo,0.3767,0.31084,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gv_mas:1.5,Goles por equipo,0.25354,0.34506,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gv_menos:1.5,Goles por equipo,0.74646,0.65494,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gv_mas:2.5,Goles por equipo,0.07434,0.13403,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gv_menos:2.5,Goles por equipo,0.92566,0.86597,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gana_cero_1,Goles por equipo,0.32397,0.24144,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,gana_cero_2,Goles por equipo,0.07556,0.15399,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,par,Goles,0.5133,0.50475,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,impar,Goles,0.4867,0.49525,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:1-1,Marcador exacto,0.10458,0.12262,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:2-0,Marcador exacto,0.10056,0.06369,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:2-1,Marcador exacto,0.09743,0.0808,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:1-0,Marcador exacto,0.09603,0.09411,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:3-0,Marcador exacto,0.06941,0.04658,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:3-1,Marcador exacto,0.06725,0.03707,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:0-0,Marcador exacto,0.05273,0.06939,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,ms:2-2,Marcador exacto,0.05185,0.05133,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_1,1er tiempo,0.39159,0.34443,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_X,1er tiempo,0.40887,0.39676,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,1t_2,1er tiempo,0.19954,0.2588,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,2t_mas:0.5,2º tiempo,0.80373,0.78021,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,2t_menos:0.5,2º tiempo,0.19627,0.21979,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,2t_mas:1.5,2º tiempo,0.49772,0.46622,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,2t_menos:1.5,2º tiempo,0.50228,0.53378,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:1/1,Descanso/final,0.34956,0.27498,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:X/1,Descanso/final,0.23092,0.13606,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:X/X,Descanso/final,0.11837,0.15604,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:2/2,Descanso/final,0.0995,0.17888,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:X/2,Descanso/final,0.05958,0.10466,1,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:2/X,Descanso/final,0.05271,0.05423,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:2/1,Descanso/final,0.04733,0.02569,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:1/X,Descanso/final,0.03314,0.04948,0,1
+B1,2026-12-11,Genk,Oud-Heverlee Leuven,htft:1/2,Descanso/final,0.00889,0.01998,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,goles_mas:1.5,Goles,0.79744,0.76331,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,goles_menos:1.5,Goles,0.20256,0.23669,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,goles_mas:2.5,Goles,0.56976,0.53137,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,goles_menos:2.5,Goles,0.43024,0.46863,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,goles_mas:3.5,Goles,0.34576,0.30989,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,goles_menos:3.5,Goles,0.65424,0.69011,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,btts_si,Ambos marcan,0.5975,0.53517,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,btts_no,Ambos marcan,0.4025,0.46483,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_mas:0.5,1er tiempo,0.70286,0.72502,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_menos:0.5,1er tiempo,0.29714,0.27498,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_mas:1.5,1er tiempo,0.335,0.35585,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_menos:1.5,1er tiempo,0.665,0.64415,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,tap_mas:8.5,Tiros a puerta,0.53053,0.55756,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,tap_menos:8.5,Tiros a puerta,0.46947,0.44244,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,tap_mas:9.5,Tiros a puerta,0.40696,0.43863,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,tap_menos:9.5,Tiros a puerta,0.59304,0.56137,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,tap_mas:10.5,Tiros a puerta,0.29814,0.33206,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,tap_menos:10.5,Tiros a puerta,0.70186,0.66794,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,cor_mas:9.5,Córners,0.54185,0.52997,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,cor_menos:9.5,Córners,0.45815,0.47003,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,cor_mas:10.5,Córners,0.43597,0.42531,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,cor_menos:10.5,Córners,0.56403,0.57469,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,cor_mas:11.5,Córners,0.32105,0.30067,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,cor_menos:11.5,Córners,0.67895,0.69933,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,ama_mas:3.5,Amarillas,0.51645,0.54044,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ama_menos:3.5,Amarillas,0.48355,0.45956,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,ama_mas:4.5,Amarillas,0.32824,0.35395,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ama_menos:4.5,Amarillas,0.67176,0.64605,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,ama_mas:5.5,Amarillas,0.1737,0.18744,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ama_menos:5.5,Amarillas,0.8263,0.81256,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_l:-1.5,Hándicap,0.14005,0.23099,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_v:+1.5,Hándicap,0.85995,0.76901,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_l:+1.5,Hándicap,0.79271,0.86217,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_v:-1.5,Hándicap,0.20729,0.13783,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_l:-2.5,Hándicap,0.05061,0.11882,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_v:+2.5,Hándicap,0.94939,0.88118,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_l:+2.5,Hándicap,0.91655,0.94962,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,hc_v:-2.5,Hándicap,0.08345,0.05038,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gl_mas:0.5,Goles por equipo,0.74666,0.77662,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,gl_menos:0.5,Goles por equipo,0.25334,0.22338,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gl_mas:1.5,Goles por equipo,0.39294,0.44106,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gl_menos:1.5,Goles por equipo,0.60706,0.55894,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,gl_mas:2.5,Goles por equipo,0.15516,0.21768,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gl_menos:2.5,Goles por equipo,0.84484,0.78232,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,gv_mas:0.5,Goles por equipo,0.79921,0.68916,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,gv_menos:0.5,Goles por equipo,0.20079,0.31084,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gv_mas:1.5,Goles por equipo,0.46987,0.34506,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gv_menos:1.5,Goles por equipo,0.53013,0.65494,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,gv_mas:2.5,Goles por equipo,0.20995,0.13403,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gv_menos:2.5,Goles por equipo,0.79005,0.86597,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,gana_cero_1,Goles por equipo,0.14084,0.24144,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,gana_cero_2,Goles por equipo,0.19339,0.15399,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,par,Goles,0.52659,0.50475,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,impar,Goles,0.47341,0.49525,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:1-1,Marcador exacto,0.12981,0.12262,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:1-2,Marcador exacto,0.08781,0.07129,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:0-1,Marcador exacto,0.07871,0.07319,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:2-1,Marcador exacto,0.07174,0.0808,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:2-2,Marcador exacto,0.07041,0.05133,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:1-0,Marcador exacto,0.06416,0.09411,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:0-2,Marcador exacto,0.06303,0.04563,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,ms:0-0,Marcador exacto,0.05995,0.06939,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_1,1er tiempo,0.30497,0.34443,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_X,1er tiempo,0.43918,0.39676,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,1t_2,1er tiempo,0.25585,0.2588,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,2t_mas:0.5,2º tiempo,0.80593,0.78021,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,2t_menos:0.5,2º tiempo,0.19407,0.21979,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,2t_mas:1.5,2º tiempo,0.50178,0.46622,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,2t_menos:1.5,2º tiempo,0.49822,0.53378,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:1/1,Descanso/final,0.20081,0.27498,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:2/2,Descanso/final,0.19778,0.17888,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:X/2,Descanso/final,0.18011,0.10466,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:X/X,Descanso/final,0.13983,0.15604,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:X/1,Descanso/final,0.11924,0.13606,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:1/X,Descanso/final,0.06345,0.04948,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:1/2,Descanso/final,0.04071,0.01998,0,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:2/X,Descanso/final,0.04007,0.05423,1,1
+B1,2026-12-12,Kortrijk,Lommel SK,htft:2/1,Descanso/final,0.018,0.02569,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,goles_mas:1.5,Goles,0.72516,0.76331,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,goles_menos:1.5,Goles,0.27484,0.23669,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,goles_mas:2.5,Goles,0.47007,0.53137,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,goles_menos:2.5,Goles,0.52993,0.46863,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,goles_mas:3.5,Goles,0.25412,0.30989,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,goles_menos:3.5,Goles,0.74588,0.69011,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,btts_si,Ambos marcan,0.52139,0.53517,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,btts_no,Ambos marcan,0.47861,0.46483,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_mas:0.5,1er tiempo,0.68972,0.72502,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_menos:0.5,1er tiempo,0.31028,0.27498,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_mas:1.5,1er tiempo,0.32107,0.35585,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_menos:1.5,1er tiempo,0.67893,0.64415,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,tap_mas:8.5,Tiros a puerta,0.54683,0.55756,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,tap_menos:8.5,Tiros a puerta,0.45317,0.44244,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,tap_mas:9.5,Tiros a puerta,0.4228,0.43863,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,tap_menos:9.5,Tiros a puerta,0.5772,0.56137,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,tap_mas:10.5,Tiros a puerta,0.312,0.33206,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,tap_menos:10.5,Tiros a puerta,0.688,0.66794,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,cor_mas:9.5,Córners,0.5039,0.52997,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,cor_menos:9.5,Córners,0.4961,0.47003,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,cor_mas:10.5,Córners,0.3988,0.42531,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,cor_menos:10.5,Córners,0.6012,0.57469,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,cor_mas:11.5,Córners,0.28707,0.30067,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,cor_menos:11.5,Córners,0.71293,0.69933,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ama_mas:3.5,Amarillas,0.53927,0.54044,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ama_menos:3.5,Amarillas,0.46073,0.45956,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ama_mas:4.5,Amarillas,0.34944,0.35395,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ama_menos:4.5,Amarillas,0.65056,0.64605,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ama_mas:5.5,Amarillas,0.18947,0.18744,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ama_menos:5.5,Amarillas,0.81053,0.81256,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_l:-1.5,Hándicap,0.15327,0.23099,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_v:+1.5,Hándicap,0.84673,0.76901,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_l:+1.5,Hándicap,0.83298,0.86217,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_v:-1.5,Hándicap,0.16702,0.13783,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_l:-2.5,Hándicap,0.05174,0.11882,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_v:+2.5,Hándicap,0.94826,0.88118,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_l:+2.5,Hándicap,0.94152,0.94962,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,hc_v:-2.5,Hándicap,0.05848,0.05038,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gl_mas:0.5,Goles por equipo,0.71525,0.77662,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gl_menos:0.5,Goles por equipo,0.28475,0.22338,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gl_mas:1.5,Goles por equipo,0.35664,0.44106,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gl_menos:1.5,Goles por equipo,0.64336,0.55894,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gl_mas:2.5,Goles por equipo,0.13202,0.21768,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gl_menos:2.5,Goles por equipo,0.86798,0.78232,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gv_mas:0.5,Goles por equipo,0.72673,0.68916,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gv_menos:0.5,Goles por equipo,0.27327,0.31084,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gv_mas:1.5,Goles por equipo,0.37165,0.34506,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gv_menos:1.5,Goles por equipo,0.62835,0.65494,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gv_mas:2.5,Goles por equipo,0.14205,0.13403,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gv_menos:2.5,Goles por equipo,0.85795,0.86597,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gana_cero_1,Goles por equipo,0.19262,0.24144,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,gana_cero_2,Goles por equipo,0.2041,0.15399,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,par,Goles,0.50925,0.50475,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,impar,Goles,0.49075,0.49525,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:1-1,Marcador exacto,0.13055,0.12262,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:0-1,Marcador exacto,0.09845,0.07319,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:1-0,Marcador exacto,0.09589,0.09411,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:1-2,Marcador exacto,0.08145,0.07129,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:0-0,Marcador exacto,0.08065,0.06939,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:2-1,Marcador exacto,0.07938,0.0808,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:0-2,Marcador exacto,0.06511,0.04563,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,ms:2-0,Marcador exacto,0.0609,0.06369,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_1,1er tiempo,0.19359,0.34443,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_X,1er tiempo,0.45694,0.39676,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,1t_2,1er tiempo,0.34947,0.2588,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,2t_mas:0.5,2º tiempo,0.78252,0.78021,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,2t_menos:0.5,2º tiempo,0.21748,0.21979,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,2t_mas:1.5,2º tiempo,0.46215,0.46622,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,2t_menos:1.5,2º tiempo,0.53785,0.53378,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:2/2,Descanso/final,0.24408,0.17888,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:X/1,Descanso/final,0.17036,0.13606,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:X/X,Descanso/final,0.16407,0.15604,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:1/1,Descanso/final,0.14851,0.27498,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:X/2,Descanso/final,0.12252,0.10466,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:2/X,Descanso/final,0.06991,0.05423,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:2/1,Descanso/final,0.03549,0.02569,0,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:1/X,Descanso/final,0.03258,0.04948,1,1
+B1,2026-12-12,RAAL La Louviere,Antwerp,htft:1/2,Descanso/final,0.0125,0.01998,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,goles_mas:1.5,Goles,0.79901,0.76331,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,goles_menos:1.5,Goles,0.20099,0.23669,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,goles_mas:2.5,Goles,0.57209,0.53137,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,goles_menos:2.5,Goles,0.42791,0.46863,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,goles_mas:3.5,Goles,0.34806,0.30989,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,goles_menos:3.5,Goles,0.65194,0.69011,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,btts_si,Ambos marcan,0.60119,0.53517,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,btts_no,Ambos marcan,0.39881,0.46483,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_mas:0.5,1er tiempo,0.71952,0.72502,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_menos:0.5,1er tiempo,0.28048,0.27498,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_mas:1.5,1er tiempo,0.35455,0.35585,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_menos:1.5,1er tiempo,0.64545,0.64415,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,tap_mas:8.5,Tiros a puerta,0.573,0.55756,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,tap_menos:8.5,Tiros a puerta,0.427,0.44244,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,tap_mas:9.5,Tiros a puerta,0.4494,0.43863,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,tap_menos:9.5,Tiros a puerta,0.5506,0.56137,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,tap_mas:10.5,Tiros a puerta,0.33634,0.33206,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,tap_menos:10.5,Tiros a puerta,0.66366,0.66794,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,cor_mas:9.5,Córners,0.55305,0.52997,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,cor_menos:9.5,Córners,0.44695,0.47003,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,cor_mas:10.5,Córners,0.44741,0.42531,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,cor_menos:10.5,Córners,0.55259,0.57469,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,cor_mas:11.5,Córners,0.33195,0.30067,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,cor_menos:11.5,Córners,0.66805,0.69933,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ama_mas:3.5,Amarillas,0.52204,0.54044,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ama_menos:3.5,Amarillas,0.47796,0.45956,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,ama_mas:4.5,Amarillas,0.3333,0.35395,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ama_menos:4.5,Amarillas,0.6667,0.64605,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,ama_mas:5.5,Amarillas,0.17735,0.18744,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ama_menos:5.5,Amarillas,0.82265,0.81256,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_l:-1.5,Hándicap,0.18327,0.23099,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_v:+1.5,Hándicap,0.81673,0.76901,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_l:+1.5,Hándicap,0.82884,0.86217,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_v:-1.5,Hándicap,0.17116,0.13783,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_l:-2.5,Hándicap,0.07009,0.11882,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_v:+2.5,Hándicap,0.92991,0.88118,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_l:+2.5,Hándicap,0.93438,0.94962,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,hc_v:-2.5,Hándicap,0.06562,0.05038,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,dnb_1,Empate no válido,0.51763,0.5905,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,dnb_2,Empate no válido,0.48237,0.4095,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gl_mas:0.5,Goles por equipo,0.78074,0.77662,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gl_menos:0.5,Goles por equipo,0.21926,0.22338,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gl_mas:1.5,Goles por equipo,0.44485,0.44106,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gl_menos:1.5,Goles por equipo,0.55515,0.55894,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gl_mas:2.5,Goles por equipo,0.19137,0.21768,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gl_menos:2.5,Goles por equipo,0.80863,0.78232,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gv_mas:0.5,Goles por equipo,0.76885,0.68916,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gv_menos:0.5,Goles por equipo,0.23115,0.31084,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gv_mas:1.5,Goles por equipo,0.42802,0.34506,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gv_menos:1.5,Goles por equipo,0.57198,0.65494,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gv_mas:2.5,Goles por equipo,0.18108,0.13403,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,gv_menos:2.5,Goles por equipo,0.81892,0.86597,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gana_cero_1,Goles por equipo,0.17586,0.24144,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,gana_cero_2,Goles por equipo,0.16397,0.15399,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,par,Goles,0.51367,0.50475,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,impar,Goles,0.48633,0.49525,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:1-1,Marcador exacto,0.12097,0.12262,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:2-1,Marcador exacto,0.08535,0.0808,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:1-2,Marcador exacto,0.07937,0.07129,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:1-0,Marcador exacto,0.0756,0.09411,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:0-1,Marcador exacto,0.07031,0.07319,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:2-2,Marcador exacto,0.06632,0.05133,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:2-0,Marcador exacto,0.05722,0.06369,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,ms:0-0,Marcador exacto,0.05529,0.06939,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_1,1er tiempo,0.20004,0.34443,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_X,1er tiempo,0.40269,0.39676,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,1t_2,1er tiempo,0.39727,0.2588,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,2t_mas:0.5,2º tiempo,0.79769,0.78021,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,2t_menos:0.5,2º tiempo,0.20231,0.21979,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,2t_mas:1.5,2º tiempo,0.48696,0.46622,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,2t_menos:1.5,2º tiempo,0.51304,0.53378,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:2/2,Descanso/final,0.2667,0.17888,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:X/1,Descanso/final,0.16954,0.13606,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:1/1,Descanso/final,0.1578,0.27498,1,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:X/X,Descanso/final,0.1329,0.15604,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:X/2,Descanso/final,0.10024,0.10466,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:2/X,Descanso/final,0.08082,0.05423,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:2/1,Descanso/final,0.04975,0.02569,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:1/X,Descanso/final,0.03026,0.04948,0,1
+B1,2026-12-12,Beveren,Cercle Brugge,htft:1/2,Descanso/final,0.01198,0.01998,0,1
+B1,2026-12-12,Waregem,Standard,goles_mas:1.5,Goles,0.7591,0.76331,1,1
+B1,2026-12-12,Waregem,Standard,goles_menos:1.5,Goles,0.2409,0.23669,0,1
+B1,2026-12-12,Waregem,Standard,goles_mas:2.5,Goles,0.51504,0.53137,1,1
+B1,2026-12-12,Waregem,Standard,goles_menos:2.5,Goles,0.48496,0.46863,0,1
+B1,2026-12-12,Waregem,Standard,goles_mas:3.5,Goles,0.29376,0.30989,1,1
+B1,2026-12-12,Waregem,Standard,goles_menos:3.5,Goles,0.70624,0.69011,0,1
+B1,2026-12-12,Waregem,Standard,btts_si,Ambos marcan,0.54677,0.53517,1,1
+B1,2026-12-12,Waregem,Standard,btts_no,Ambos marcan,0.45323,0.46483,0,1
+B1,2026-12-12,Waregem,Standard,1t_mas:0.5,1er tiempo,0.71399,0.72502,1,1
+B1,2026-12-12,Waregem,Standard,1t_menos:0.5,1er tiempo,0.28601,0.27498,0,1
+B1,2026-12-12,Waregem,Standard,1t_mas:1.5,1er tiempo,0.34781,0.35585,1,1
+B1,2026-12-12,Waregem,Standard,1t_menos:1.5,1er tiempo,0.65219,0.64415,0,1
+B1,2026-12-12,Waregem,Standard,tap_mas:8.5,Tiros a puerta,0.55182,0.55756,1,1
+B1,2026-12-12,Waregem,Standard,tap_menos:8.5,Tiros a puerta,0.44818,0.44244,0,1
+B1,2026-12-12,Waregem,Standard,tap_mas:9.5,Tiros a puerta,0.42776,0.43863,0,1
+B1,2026-12-12,Waregem,Standard,tap_menos:9.5,Tiros a puerta,0.57224,0.56137,1,1
+B1,2026-12-12,Waregem,Standard,tap_mas:10.5,Tiros a puerta,0.31644,0.33206,0,1
+B1,2026-12-12,Waregem,Standard,tap_menos:10.5,Tiros a puerta,0.68356,0.66794,1,1
+B1,2026-12-12,Waregem,Standard,cor_mas:9.5,Córners,0.53243,0.52997,0,1
+B1,2026-12-12,Waregem,Standard,cor_menos:9.5,Córners,0.46757,0.47003,1,1
+B1,2026-12-12,Waregem,Standard,cor_mas:10.5,Córners,0.42652,0.42531,0,1
+B1,2026-12-12,Waregem,Standard,cor_menos:10.5,Córners,0.57348,0.57469,1,1
+B1,2026-12-12,Waregem,Standard,cor_mas:11.5,Córners,0.31221,0.30067,0,1
+B1,2026-12-12,Waregem,Standard,cor_menos:11.5,Córners,0.68779,0.69933,1,1
+B1,2026-12-12,Waregem,Standard,ama_mas:3.5,Amarillas,0.51455,0.54044,0,1
+B1,2026-12-12,Waregem,Standard,ama_menos:3.5,Amarillas,0.48545,0.45956,1,1
+B1,2026-12-12,Waregem,Standard,ama_mas:4.5,Amarillas,0.32655,0.35395,0,1
+B1,2026-12-12,Waregem,Standard,ama_menos:4.5,Amarillas,0.67345,0.64605,1,1
+B1,2026-12-12,Waregem,Standard,ama_mas:5.5,Amarillas,0.17249,0.18744,0,1
+B1,2026-12-12,Waregem,Standard,ama_menos:5.5,Amarillas,0.82751,0.81256,1,1
+B1,2026-12-12,Waregem,Standard,hc_l:-1.5,Hándicap,0.20987,0.23099,1,1
+B1,2026-12-12,Waregem,Standard,hc_v:+1.5,Hándicap,0.79013,0.76901,0,1
+B1,2026-12-12,Waregem,Standard,hc_l:+1.5,Hándicap,0.87004,0.86217,1,1
+B1,2026-12-12,Waregem,Standard,hc_v:-1.5,Hándicap,0.12996,0.13783,0,1
+B1,2026-12-12,Waregem,Standard,hc_l:-2.5,Hándicap,0.0855,0.11882,0,1
+B1,2026-12-12,Waregem,Standard,hc_v:+2.5,Hándicap,0.9145,0.88118,1,1
+B1,2026-12-12,Waregem,Standard,hc_l:+2.5,Hándicap,0.95916,0.94962,1,1
+B1,2026-12-12,Waregem,Standard,hc_v:-2.5,Hándicap,0.04084,0.05038,0,1
+B1,2026-12-12,Waregem,Standard,dnb_1,Empate no válido,0.56026,0.5905,1,1
+B1,2026-12-12,Waregem,Standard,dnb_2,Empate no válido,0.43974,0.4095,0,1
+B1,2026-12-12,Waregem,Standard,gl_mas:0.5,Goles por equipo,0.7677,0.77662,1,1
+B1,2026-12-12,Waregem,Standard,gl_menos:0.5,Goles por equipo,0.2323,0.22338,0,1
+B1,2026-12-12,Waregem,Standard,gl_mas:1.5,Goles por equipo,0.4305,0.44106,1,1
+B1,2026-12-12,Waregem,Standard,gl_menos:1.5,Goles por equipo,0.5695,0.55894,0,1
+B1,2026-12-12,Waregem,Standard,gl_mas:2.5,Goles por equipo,0.18718,0.21768,1,1
+B1,2026-12-12,Waregem,Standard,gl_menos:2.5,Goles por equipo,0.81282,0.78232,0,1
+B1,2026-12-12,Waregem,Standard,gv_mas:0.5,Goles por equipo,0.71379,0.68916,1,1
+B1,2026-12-12,Waregem,Standard,gv_menos:0.5,Goles por equipo,0.28621,0.31084,0,1
+B1,2026-12-12,Waregem,Standard,gv_mas:1.5,Goles por equipo,0.3528,0.34506,1,1
+B1,2026-12-12,Waregem,Standard,gv_menos:1.5,Goles por equipo,0.6472,0.65494,0,1
+B1,2026-12-12,Waregem,Standard,gv_mas:2.5,Goles por equipo,0.1268,0.13403,0,1
+B1,2026-12-12,Waregem,Standard,gv_menos:2.5,Goles por equipo,0.8732,0.86597,1,1
+B1,2026-12-12,Waregem,Standard,gana_cero_1,Goles por equipo,0.21599,0.24144,0,1
+B1,2026-12-12,Waregem,Standard,gana_cero_2,Goles por equipo,0.16208,0.15399,0,1
+B1,2026-12-12,Waregem,Standard,par,Goles,0.51254,0.50475,1,1
+B1,2026-12-12,Waregem,Standard,impar,Goles,0.48746,0.49525,0,1
+B1,2026-12-12,Waregem,Standard,ms:1-1,Marcador exacto,0.12737,0.12262,0,1
+B1,2026-12-12,Waregem,Standard,ms:1-0,Marcador exacto,0.08854,0.09411,0,1
+B1,2026-12-12,Waregem,Standard,ms:0-1,Marcador exacto,0.08466,0.07319,0,1
+B1,2026-12-12,Waregem,Standard,ms:2-1,Marcador exacto,0.08219,0.0808,0,1
+B1,2026-12-12,Waregem,Standard,ms:1-2,Marcador exacto,0.07896,0.07129,0,1
+B1,2026-12-12,Waregem,Standard,ms:2-0,Marcador exacto,0.07032,0.06369,0,1
+B1,2026-12-12,Waregem,Standard,ms:0-0,Marcador exacto,0.07022,0.06939,0,1
+B1,2026-12-12,Waregem,Standard,ms:2-2,Marcador exacto,0.05764,0.05133,0,1
+B1,2026-12-12,Waregem,Standard,1t_1,1er tiempo,0.2688,0.34443,1,1
+B1,2026-12-12,Waregem,Standard,1t_X,1er tiempo,0.42031,0.39676,0,1
+B1,2026-12-12,Waregem,Standard,1t_2,1er tiempo,0.31089,0.2588,0,1
+B1,2026-12-12,Waregem,Standard,2t_mas:0.5,2º tiempo,0.78238,0.78021,1,1
+B1,2026-12-12,Waregem,Standard,2t_menos:0.5,2º tiempo,0.21762,0.21979,0,1
+B1,2026-12-12,Waregem,Standard,2t_mas:1.5,2º tiempo,0.46193,0.46622,1,1
+B1,2026-12-12,Waregem,Standard,2t_menos:1.5,2º tiempo,0.53807,0.53378,0,1
+B1,2026-12-12,Waregem,Standard,htft:1/1,Descanso/final,0.22701,0.27498,1,1
+B1,2026-12-12,Waregem,Standard,htft:2/2,Descanso/final,0.19343,0.17888,0,1
+B1,2026-12-12,Waregem,Standard,htft:X/1,Descanso/final,0.19333,0.13606,0,1
+B1,2026-12-12,Waregem,Standard,htft:X/X,Descanso/final,0.14562,0.15604,0,1
+B1,2026-12-12,Waregem,Standard,htft:X/2,Descanso/final,0.08135,0.10466,0,1
+B1,2026-12-12,Waregem,Standard,htft:2/X,Descanso/final,0.07241,0.05423,0,1
+B1,2026-12-12,Waregem,Standard,htft:2/1,Descanso/final,0.04505,0.02569,0,1
+B1,2026-12-12,Waregem,Standard,htft:1/X,Descanso/final,0.0324,0.04948,0,1
+B1,2026-12-12,Waregem,Standard,htft:1/2,Descanso/final,0.00939,0.01998,0,1
+B1,2026-12-13,Club Brugge,Westerlo,goles_mas:1.5,Goles,0.91475,0.76331,1,1
+B1,2026-12-13,Club Brugge,Westerlo,goles_menos:1.5,Goles,0.08525,0.23669,0,1
+B1,2026-12-13,Club Brugge,Westerlo,goles_mas:2.5,Goles,0.77332,0.53137,1,1
+B1,2026-12-13,Club Brugge,Westerlo,goles_menos:2.5,Goles,0.22668,0.46863,0,1
+B1,2026-12-13,Club Brugge,Westerlo,goles_mas:3.5,Goles,0.58188,0.30989,0,1
+B1,2026-12-13,Club Brugge,Westerlo,goles_menos:3.5,Goles,0.41812,0.69011,1,1
+B1,2026-12-13,Club Brugge,Westerlo,btts_si,Ambos marcan,0.6496,0.53517,1,1
+B1,2026-12-13,Club Brugge,Westerlo,btts_no,Ambos marcan,0.3504,0.46483,0,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_mas:0.5,1er tiempo,0.76873,0.72502,1,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_menos:0.5,1er tiempo,0.23127,0.27498,0,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_mas:1.5,1er tiempo,0.42808,0.35585,1,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_menos:1.5,1er tiempo,0.57192,0.64415,0,1
+B1,2026-12-13,Club Brugge,Westerlo,tap_mas:8.5,Tiros a puerta,0.60907,0.55756,0,1
+B1,2026-12-13,Club Brugge,Westerlo,tap_menos:8.5,Tiros a puerta,0.39093,0.44244,1,1
+B1,2026-12-13,Club Brugge,Westerlo,tap_mas:9.5,Tiros a puerta,0.48859,0.43863,0,1
+B1,2026-12-13,Club Brugge,Westerlo,tap_menos:9.5,Tiros a puerta,0.51141,0.56137,1,1
+B1,2026-12-13,Club Brugge,Westerlo,tap_mas:10.5,Tiros a puerta,0.37468,0.33206,0,1
+B1,2026-12-13,Club Brugge,Westerlo,tap_menos:10.5,Tiros a puerta,0.62532,0.66794,1,1
+B1,2026-12-13,Club Brugge,Westerlo,cor_mas:9.5,Córners,0.56038,0.52997,1,1
+B1,2026-12-13,Club Brugge,Westerlo,cor_menos:9.5,Córners,0.43962,0.47003,0,1
+B1,2026-12-13,Club Brugge,Westerlo,cor_mas:10.5,Córners,0.45503,0.42531,1,1
+B1,2026-12-13,Club Brugge,Westerlo,cor_menos:10.5,Córners,0.54497,0.57469,0,1
+B1,2026-12-13,Club Brugge,Westerlo,cor_mas:11.5,Córners,0.33932,0.30067,1,1
+B1,2026-12-13,Club Brugge,Westerlo,cor_menos:11.5,Córners,0.66068,0.69933,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ama_mas:3.5,Amarillas,0.52521,0.54044,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ama_menos:3.5,Amarillas,0.47479,0.45956,1,1
+B1,2026-12-13,Club Brugge,Westerlo,ama_mas:4.5,Amarillas,0.3362,0.35395,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ama_menos:4.5,Amarillas,0.6638,0.64605,1,1
+B1,2026-12-13,Club Brugge,Westerlo,ama_mas:5.5,Amarillas,0.17948,0.18744,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ama_menos:5.5,Amarillas,0.82052,0.81256,1,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_l:-1.5,Hándicap,0.54856,0.23099,0,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_v:+1.5,Hándicap,0.45144,0.76901,1,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_l:+1.5,Hándicap,0.96203,0.86217,1,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_v:-1.5,Hándicap,0.03797,0.13783,0,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_l:-2.5,Hándicap,0.34751,0.11882,0,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_v:+2.5,Hándicap,0.65249,0.88118,1,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_l:+2.5,Hándicap,0.989,0.94962,1,1
+B1,2026-12-13,Club Brugge,Westerlo,hc_v:-2.5,Hándicap,0.011,0.05038,0,1
+B1,2026-12-13,Club Brugge,Westerlo,dnb_1,Empate no válido,0.8768,0.5905,1,1
+B1,2026-12-13,Club Brugge,Westerlo,dnb_2,Empate no válido,0.1232,0.4095,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gl_mas:0.5,Goles por equipo,0.95075,0.77662,1,1
+B1,2026-12-13,Club Brugge,Westerlo,gl_menos:0.5,Goles por equipo,0.04925,0.22338,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gl_mas:1.5,Goles por equipo,0.79872,0.44106,1,1
+B1,2026-12-13,Club Brugge,Westerlo,gl_menos:1.5,Goles por equipo,0.20128,0.55894,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gl_mas:2.5,Goles por equipo,0.56881,0.21768,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gl_menos:2.5,Goles por equipo,0.43119,0.78232,1,1
+B1,2026-12-13,Club Brugge,Westerlo,gv_mas:0.5,Goles por equipo,0.67976,0.68916,1,1
+B1,2026-12-13,Club Brugge,Westerlo,gv_menos:0.5,Goles por equipo,0.32024,0.31084,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gv_mas:1.5,Goles por equipo,0.31238,0.34506,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gv_menos:1.5,Goles por equipo,0.68762,0.65494,1,1
+B1,2026-12-13,Club Brugge,Westerlo,gv_mas:2.5,Goles por equipo,0.10491,0.13403,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gv_menos:2.5,Goles por equipo,0.89509,0.86597,1,1
+B1,2026-12-13,Club Brugge,Westerlo,gana_cero_1,Goles por equipo,0.30259,0.24144,0,1
+B1,2026-12-13,Club Brugge,Westerlo,gana_cero_2,Goles por equipo,0.03161,0.15399,0,1
+B1,2026-12-13,Club Brugge,Westerlo,par,Goles,0.5043,0.50475,0,1
+B1,2026-12-13,Club Brugge,Westerlo,impar,Goles,0.4957,0.49525,1,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:2-1,Marcador exacto,0.08531,0.0808,1,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:3-1,Marcador exacto,0.08309,0.03707,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:2-0,Marcador exacto,0.07367,0.06369,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:3-0,Marcador exacto,0.07175,0.04658,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:4-1,Marcador exacto,0.06069,0.02091,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:1-1,Marcador exacto,0.05811,0.12262,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:4-0,Marcador exacto,0.05242,0.02281,0,1
+B1,2026-12-13,Club Brugge,Westerlo,ms:1-0,Marcador exacto,0.04975,0.09411,0,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_1,1er tiempo,0.60349,0.34443,1,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_X,1er tiempo,0.27927,0.39676,0,1
+B1,2026-12-13,Club Brugge,Westerlo,1t_2,1er tiempo,0.11723,0.2588,0,1
+B1,2026-12-13,Club Brugge,Westerlo,2t_mas:0.5,2º tiempo,0.82731,0.78021,1,1
+B1,2026-12-13,Club Brugge,Westerlo,2t_menos:0.5,2º tiempo,0.17269,0.21979,0,1
+B1,2026-12-13,Club Brugge,Westerlo,2t_mas:1.5,2º tiempo,0.54576,0.46622,0,1
+B1,2026-12-13,Club Brugge,Westerlo,2t_menos:1.5,2º tiempo,0.45424,0.53378,1,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:1/1,Descanso/final,0.54181,0.27498,1,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:X/1,Descanso/final,0.16011,0.13606,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:X/X,Descanso/final,0.07094,0.15604,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:2/2,Descanso/final,0.0564,0.17888,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:X/2,Descanso/final,0.04822,0.10466,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:1/X,Descanso/final,0.0451,0.04948,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:2/1,Descanso/final,0.03174,0.02569,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:2/X,Descanso/final,0.02909,0.05423,0,1
+B1,2026-12-13,Club Brugge,Westerlo,htft:1/2,Descanso/final,0.01658,0.01998,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,goles_mas:1.5,Goles,0.80958,0.76331,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,goles_menos:1.5,Goles,0.19042,0.23669,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,goles_mas:2.5,Goles,0.58836,0.53137,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,goles_menos:2.5,Goles,0.41164,0.46863,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,goles_mas:3.5,Goles,0.36441,0.30989,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,goles_menos:3.5,Goles,0.63559,0.69011,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,btts_si,Ambos marcan,0.53861,0.53517,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,btts_no,Ambos marcan,0.46139,0.46483,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_mas:0.5,1er tiempo,0.73471,0.72502,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_menos:0.5,1er tiempo,0.26529,0.27498,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_mas:1.5,1er tiempo,0.37446,0.35585,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_menos:1.5,1er tiempo,0.62554,0.64415,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,tap_mas:8.5,Tiros a puerta,0.53991,0.55756,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,tap_menos:8.5,Tiros a puerta,0.46009,0.44244,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,tap_mas:9.5,Tiros a puerta,0.416,0.43863,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,tap_menos:9.5,Tiros a puerta,0.584,0.56137,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,tap_mas:10.5,Tiros a puerta,0.306,0.33206,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,tap_menos:10.5,Tiros a puerta,0.694,0.66794,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,cor_mas:9.5,Córners,0.51888,0.52997,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,cor_menos:9.5,Córners,0.48112,0.47003,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,cor_mas:10.5,Córners,0.41318,0.42531,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,cor_menos:10.5,Córners,0.58682,0.57469,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,cor_mas:11.5,Córners,0.29996,0.30067,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,cor_menos:11.5,Córners,0.70004,0.69933,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,ama_mas:3.5,Amarillas,0.56244,0.54044,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,ama_menos:3.5,Amarillas,0.43756,0.45956,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ama_mas:4.5,Amarillas,0.37261,0.35395,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ama_menos:4.5,Amarillas,0.62739,0.64605,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,ama_mas:5.5,Amarillas,0.20801,0.18744,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ama_menos:5.5,Amarillas,0.79199,0.81256,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_l:-1.5,Hándicap,0.04622,0.23099,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_v:+1.5,Hándicap,0.95378,0.76901,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_l:+1.5,Hándicap,0.58722,0.86217,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_v:-1.5,Hándicap,0.41278,0.13783,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_l:-2.5,Hándicap,0.01188,0.11882,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_v:+2.5,Hándicap,0.98812,0.88118,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_l:+2.5,Hándicap,0.78642,0.94962,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,hc_v:-2.5,Hándicap,0.21358,0.05038,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,dnb_1,Empate no válido,0.17467,0.5905,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,dnb_2,Empate no válido,0.82533,0.4095,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gl_mas:0.5,Goles por equipo,0.60245,0.77662,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gl_menos:0.5,Goles por equipo,0.39755,0.22338,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gl_mas:1.5,Goles por equipo,0.23309,0.44106,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gl_menos:1.5,Goles por equipo,0.76691,0.55894,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gl_mas:2.5,Goles por equipo,0.06507,0.21768,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gl_menos:2.5,Goles por equipo,0.93493,0.78232,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gv_mas:0.5,Goles por equipo,0.88661,0.68916,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gv_menos:0.5,Goles por equipo,0.11339,0.31084,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gv_mas:1.5,Goles por equipo,0.63389,0.34506,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gv_menos:1.5,Goles por equipo,0.36611,0.65494,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gv_mas:2.5,Goles por equipo,0.36026,0.13403,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,gv_menos:2.5,Goles por equipo,0.63974,0.86597,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gana_cero_1,Goles por equipo,0.06424,0.24144,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,gana_cero_2,Goles por equipo,0.34839,0.15399,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,par,Goles,0.50814,0.50475,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,impar,Goles,0.49186,0.49525,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:0-2,Marcador exacto,0.10744,0.04563,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:1-2,Marcador exacto,0.10175,0.07129,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:0-1,Marcador exacto,0.10096,0.07319,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:1-1,Marcador exacto,0.09688,0.12262,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:0-3,Marcador exacto,0.07539,0.02281,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:1-3,Marcador exacto,0.07139,0.03327,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:0-0,Marcador exacto,0.04916,0.06939,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,ms:2-2,Marcador exacto,0.04773,0.05133,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_1,1er tiempo,0.16582,0.34443,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_X,1er tiempo,0.36575,0.39676,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,1t_2,1er tiempo,0.46843,0.2588,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,2t_mas:0.5,2º tiempo,0.79274,0.78021,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,2t_menos:0.5,2º tiempo,0.20726,0.21979,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,2t_mas:1.5,2º tiempo,0.47853,0.46622,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,2t_menos:1.5,2º tiempo,0.52147,0.53378,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:2/2,Descanso/final,0.41663,0.17888,1,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:X/2,Descanso/final,0.19026,0.10466,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:X/X,Descanso/final,0.11608,0.15604,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:1/1,Descanso/final,0.08947,0.27498,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:X/1,Descanso/final,0.05942,0.13606,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:1/X,Descanso/final,0.04327,0.04948,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:2/X,Descanso/final,0.0409,0.05423,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:1/2,Descanso/final,0.03308,0.01998,0,1
+B1,2026-12-13,Mechelen,St. Gilloise,htft:2/1,Descanso/final,0.0109,0.02569,0,1
+B1,2026-12-13,Anderlecht,Charleroi,goles_mas:1.5,Goles,0.77832,0.76331,1,1
+B1,2026-12-13,Anderlecht,Charleroi,goles_menos:1.5,Goles,0.22168,0.23669,0,1
+B1,2026-12-13,Anderlecht,Charleroi,goles_mas:2.5,Goles,0.54192,0.53137,1,1
+B1,2026-12-13,Anderlecht,Charleroi,goles_menos:2.5,Goles,0.45808,0.46863,0,1
+B1,2026-12-13,Anderlecht,Charleroi,goles_mas:3.5,Goles,0.31877,0.30989,0,1
+B1,2026-12-13,Anderlecht,Charleroi,goles_menos:3.5,Goles,0.68123,0.69011,1,1
+B1,2026-12-13,Anderlecht,Charleroi,btts_si,Ambos marcan,0.57018,0.53517,0,1
+B1,2026-12-13,Anderlecht,Charleroi,btts_no,Ambos marcan,0.42982,0.46483,1,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_mas:0.5,1er tiempo,0.72833,0.72502,0,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_menos:0.5,1er tiempo,0.27167,0.27498,1,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_mas:1.5,1er tiempo,0.36584,0.35585,0,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_menos:1.5,1er tiempo,0.63416,0.64415,1,1
+B1,2026-12-13,Anderlecht,Charleroi,tap_mas:8.5,Tiros a puerta,0.55673,0.55756,1,1
+B1,2026-12-13,Anderlecht,Charleroi,tap_menos:8.5,Tiros a puerta,0.44327,0.44244,0,1
+B1,2026-12-13,Anderlecht,Charleroi,tap_mas:9.5,Tiros a puerta,0.43269,0.43863,1,1
+B1,2026-12-13,Anderlecht,Charleroi,tap_menos:9.5,Tiros a puerta,0.56731,0.56137,0,1
+B1,2026-12-13,Anderlecht,Charleroi,tap_mas:10.5,Tiros a puerta,0.32089,0.33206,0,1
+B1,2026-12-13,Anderlecht,Charleroi,tap_menos:10.5,Tiros a puerta,0.67911,0.66794,1,1
+B1,2026-12-13,Anderlecht,Charleroi,cor_mas:9.5,Córners,0.53138,0.52997,0,1
+B1,2026-12-13,Anderlecht,Charleroi,cor_menos:9.5,Córners,0.46862,0.47003,1,1
+B1,2026-12-13,Anderlecht,Charleroi,cor_mas:10.5,Córners,0.42547,0.42531,0,1
+B1,2026-12-13,Anderlecht,Charleroi,cor_menos:10.5,Córners,0.57453,0.57469,1,1
+B1,2026-12-13,Anderlecht,Charleroi,cor_mas:11.5,Córners,0.31123,0.30067,0,1
+B1,2026-12-13,Anderlecht,Charleroi,cor_menos:11.5,Córners,0.68877,0.69933,1,1
+B1,2026-12-13,Anderlecht,Charleroi,ama_mas:3.5,Amarillas,0.55156,0.54044,1,1
+B1,2026-12-13,Anderlecht,Charleroi,ama_menos:3.5,Amarillas,0.44844,0.45956,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ama_mas:4.5,Amarillas,0.36152,0.35395,1,1
+B1,2026-12-13,Anderlecht,Charleroi,ama_menos:4.5,Amarillas,0.63848,0.64605,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ama_mas:5.5,Amarillas,0.19897,0.18744,1,1
+B1,2026-12-13,Anderlecht,Charleroi,ama_menos:5.5,Amarillas,0.80103,0.81256,0,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_l:-1.5,Hándicap,0.22598,0.23099,1,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_v:+1.5,Hándicap,0.77402,0.76901,0,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_l:+1.5,Hándicap,0.8757,0.86217,1,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_v:-1.5,Hándicap,0.1243,0.13783,0,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_l:-2.5,Hándicap,0.09312,0.11882,1,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_v:+2.5,Hándicap,0.90688,0.88118,0,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_l:+2.5,Hándicap,0.95895,0.94962,1,1
+B1,2026-12-13,Anderlecht,Charleroi,hc_v:-2.5,Hándicap,0.04105,0.05038,0,1
+B1,2026-12-13,Anderlecht,Charleroi,dnb_1,Empate no válido,0.59765,0.5905,1,1
+B1,2026-12-13,Anderlecht,Charleroi,dnb_2,Empate no válido,0.40235,0.4095,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gl_mas:0.5,Goles por equipo,0.79466,0.77662,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gl_menos:0.5,Goles por equipo,0.20534,0.22338,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gl_mas:1.5,Goles por equipo,0.46723,0.44106,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gl_menos:1.5,Goles por equipo,0.53277,0.55894,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gl_mas:2.5,Goles por equipo,0.21085,0.21768,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gl_menos:2.5,Goles por equipo,0.78915,0.78232,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gv_mas:0.5,Goles por equipo,0.71662,0.68916,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gv_menos:0.5,Goles por equipo,0.28338,0.31084,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gv_mas:1.5,Goles por equipo,0.35639,0.34506,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gv_menos:1.5,Goles por equipo,0.64361,0.65494,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gv_mas:2.5,Goles por equipo,0.1311,0.13403,0,1
+B1,2026-12-13,Anderlecht,Charleroi,gv_menos:2.5,Goles por equipo,0.8689,0.86597,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gana_cero_1,Goles por equipo,0.21984,0.24144,1,1
+B1,2026-12-13,Anderlecht,Charleroi,gana_cero_2,Goles por equipo,0.1418,0.15399,0,1
+B1,2026-12-13,Anderlecht,Charleroi,par,Goles,0.5158,0.50475,0,1
+B1,2026-12-13,Anderlecht,Charleroi,impar,Goles,0.4842,0.49525,1,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:1-1,Marcador exacto,0.1254,0.12262,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:2-1,Marcador exacto,0.08923,0.0808,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:1-0,Marcador exacto,0.0881,0.09411,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:1-2,Marcador exacto,0.07188,0.07129,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:2-0,Marcador exacto,0.0716,0.06369,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:0-1,Marcador exacto,0.07067,0.07319,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:0-0,Marcador exacto,0.06354,0.06939,0,1
+B1,2026-12-13,Anderlecht,Charleroi,ms:2-2,Marcador exacto,0.06186,0.05133,0,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_1,1er tiempo,0.30541,0.34443,0,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_X,1er tiempo,0.3965,0.39676,1,1
+B1,2026-12-13,Anderlecht,Charleroi,1t_2,1er tiempo,0.29808,0.2588,0,1
+B1,2026-12-13,Anderlecht,Charleroi,2t_mas:0.5,2º tiempo,0.7812,0.78021,1,1
+B1,2026-12-13,Anderlecht,Charleroi,2t_menos:0.5,2º tiempo,0.2188,0.21979,0,1
+B1,2026-12-13,Anderlecht,Charleroi,2t_mas:1.5,2º tiempo,0.46013,0.46622,1,1
+B1,2026-12-13,Anderlecht,Charleroi,2t_menos:1.5,2º tiempo,0.53987,0.53378,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:1/1,Descanso/final,0.25252,0.27498,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:2/2,Descanso/final,0.1961,0.17888,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:X/1,Descanso/final,0.16731,0.13606,1,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:X/X,Descanso/final,0.14081,0.15604,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:X/2,Descanso/final,0.08838,0.10466,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:2/X,Descanso/final,0.06511,0.05423,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:1/X,Descanso/final,0.04001,0.04948,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:2/1,Descanso/final,0.03688,0.02569,0,1
+B1,2026-12-13,Anderlecht,Charleroi,htft:1/2,Descanso/final,0.01288,0.01998,0,1
+B1,2026-12-13,Gent,St Truiden,goles_mas:1.5,Goles,0.79431,0.76331,1,1
+B1,2026-12-13,Gent,St Truiden,goles_menos:1.5,Goles,0.20569,0.23669,0,1
+B1,2026-12-13,Gent,St Truiden,goles_mas:2.5,Goles,0.56511,0.53137,1,1
+B1,2026-12-13,Gent,St Truiden,goles_menos:2.5,Goles,0.43489,0.46863,0,1
+B1,2026-12-13,Gent,St Truiden,goles_mas:3.5,Goles,0.34117,0.30989,1,1
+B1,2026-12-13,Gent,St Truiden,goles_menos:3.5,Goles,0.65883,0.69011,0,1
+B1,2026-12-13,Gent,St Truiden,btts_si,Ambos marcan,0.59387,0.53517,1,1
+B1,2026-12-13,Gent,St Truiden,btts_no,Ambos marcan,0.40613,0.46483,0,1
+B1,2026-12-13,Gent,St Truiden,1t_mas:0.5,1er tiempo,0.73251,0.72502,1,1
+B1,2026-12-13,Gent,St Truiden,1t_menos:0.5,1er tiempo,0.26749,0.27498,0,1
+B1,2026-12-13,Gent,St Truiden,1t_mas:1.5,1er tiempo,0.37145,0.35585,0,1
+B1,2026-12-13,Gent,St Truiden,1t_menos:1.5,1er tiempo,0.62855,0.64415,1,1
+B1,2026-12-13,Gent,St Truiden,tap_mas:8.5,Tiros a puerta,0.55712,0.55756,1,1
+B1,2026-12-13,Gent,St Truiden,tap_menos:8.5,Tiros a puerta,0.44288,0.44244,0,1
+B1,2026-12-13,Gent,St Truiden,tap_mas:9.5,Tiros a puerta,0.43308,0.43863,1,1
+B1,2026-12-13,Gent,St Truiden,tap_menos:9.5,Tiros a puerta,0.56692,0.56137,0,1
+B1,2026-12-13,Gent,St Truiden,tap_mas:10.5,Tiros a puerta,0.32125,0.33206,1,1
+B1,2026-12-13,Gent,St Truiden,tap_menos:10.5,Tiros a puerta,0.67875,0.66794,0,1
+B1,2026-12-13,Gent,St Truiden,cor_mas:9.5,Córners,0.52957,0.52997,1,1
+B1,2026-12-13,Gent,St Truiden,cor_menos:9.5,Córners,0.47043,0.47003,0,1
+B1,2026-12-13,Gent,St Truiden,cor_mas:10.5,Córners,0.42368,0.42531,0,1
+B1,2026-12-13,Gent,St Truiden,cor_menos:10.5,Córners,0.57632,0.57469,1,1
+B1,2026-12-13,Gent,St Truiden,cor_mas:11.5,Córners,0.30957,0.30067,0,1
+B1,2026-12-13,Gent,St Truiden,cor_menos:11.5,Córners,0.69043,0.69933,1,1
+B1,2026-12-13,Gent,St Truiden,ama_mas:3.5,Amarillas,0.50582,0.54044,1,1
+B1,2026-12-13,Gent,St Truiden,ama_menos:3.5,Amarillas,0.49418,0.45956,0,1
+B1,2026-12-13,Gent,St Truiden,ama_mas:4.5,Amarillas,0.31889,0.35395,1,1
+B1,2026-12-13,Gent,St Truiden,ama_menos:4.5,Amarillas,0.68111,0.64605,0,1
+B1,2026-12-13,Gent,St Truiden,ama_mas:5.5,Amarillas,0.16713,0.18744,1,1
+B1,2026-12-13,Gent,St Truiden,ama_menos:5.5,Amarillas,0.83287,0.81256,0,1
+B1,2026-12-13,Gent,St Truiden,hc_l:-1.5,Hándicap,0.22349,0.23099,0,1
+B1,2026-12-13,Gent,St Truiden,hc_v:+1.5,Hándicap,0.77651,0.76901,1,1
+B1,2026-12-13,Gent,St Truiden,hc_l:+1.5,Hándicap,0.86542,0.86217,1,1
+B1,2026-12-13,Gent,St Truiden,hc_v:-1.5,Hándicap,0.13458,0.13783,0,1
+B1,2026-12-13,Gent,St Truiden,hc_l:-2.5,Hándicap,0.08959,0.11882,0,1
+B1,2026-12-13,Gent,St Truiden,hc_v:+2.5,Hándicap,0.91041,0.88118,1,1
+B1,2026-12-13,Gent,St Truiden,hc_l:+2.5,Hándicap,0.95162,0.94962,1,1
+B1,2026-12-13,Gent,St Truiden,hc_v:-2.5,Hándicap,0.04838,0.05038,0,1
+B1,2026-12-13,Gent,St Truiden,gl_mas:0.5,Goles por equipo,0.80696,0.77662,1,1
+B1,2026-12-13,Gent,St Truiden,gl_menos:0.5,Goles por equipo,0.19304,0.22338,0,1
+B1,2026-12-13,Gent,St Truiden,gl_mas:1.5,Goles por equipo,0.48483,0.44106,1,1
+B1,2026-12-13,Gent,St Truiden,gl_menos:1.5,Goles por equipo,0.51517,0.55894,0,1
+B1,2026-12-13,Gent,St Truiden,gl_mas:2.5,Goles por equipo,0.22038,0.21768,0,1
+B1,2026-12-13,Gent,St Truiden,gl_menos:2.5,Goles por equipo,0.77962,0.78232,1,1
+B1,2026-12-13,Gent,St Truiden,gv_mas:0.5,Goles por equipo,0.73311,0.68916,1,1
+B1,2026-12-13,Gent,St Truiden,gv_menos:0.5,Goles por equipo,0.26689,0.31084,0,1
+B1,2026-12-13,Gent,St Truiden,gv_mas:1.5,Goles por equipo,0.37855,0.34506,1,1
+B1,2026-12-13,Gent,St Truiden,gv_menos:1.5,Goles por equipo,0.62145,0.65494,0,1
+B1,2026-12-13,Gent,St Truiden,gv_mas:2.5,Goles por equipo,0.14773,0.13403,0,1
+B1,2026-12-13,Gent,St Truiden,gv_menos:2.5,Goles por equipo,0.85227,0.86597,1,1
+B1,2026-12-13,Gent,St Truiden,gana_cero_1,Goles por equipo,0.21093,0.24144,0,1
+B1,2026-12-13,Gent,St Truiden,gana_cero_2,Goles por equipo,0.13708,0.15399,0,1
+B1,2026-12-13,Gent,St Truiden,par,Goles,0.51148,0.50475,1,1
+B1,2026-12-13,Gent,St Truiden,impar,Goles,0.48852,0.49525,0,1
+B1,2026-12-13,Gent,St Truiden,ms:1-1,Marcador exacto,0.11953,0.12262,0,1
+B1,2026-12-13,Gent,St Truiden,ms:2-1,Marcador exacto,0.09505,0.0808,0,1
+B1,2026-12-13,Gent,St Truiden,ms:1-0,Marcador exacto,0.08641,0.09411,0,1
+B1,2026-12-13,Gent,St Truiden,ms:1-2,Marcador exacto,0.0693,0.07129,0,1
+B1,2026-12-13,Gent,St Truiden,ms:2-0,Marcador exacto,0.06875,0.06369,0,1
+B1,2026-12-13,Gent,St Truiden,ms:2-2,Marcador exacto,0.06394,0.05133,1,1
+B1,2026-12-13,Gent,St Truiden,ms:0-1,Marcador exacto,0.06286,0.07319,0,1
+B1,2026-12-13,Gent,St Truiden,ms:0-0,Marcador exacto,0.05596,0.06939,0,1
+B1,2026-12-13,Gent,St Truiden,1t_1,1er tiempo,0.35253,0.34443,0,1
+B1,2026-12-13,Gent,St Truiden,1t_X,1er tiempo,0.38764,0.39676,0,1
+B1,2026-12-13,Gent,St Truiden,1t_2,1er tiempo,0.25982,0.2588,1,1
+B1,2026-12-13,Gent,St Truiden,2t_mas:0.5,2º tiempo,0.78628,0.78021,1,1
+B1,2026-12-13,Gent,St Truiden,2t_menos:0.5,2º tiempo,0.21372,0.21979,0,1
+B1,2026-12-13,Gent,St Truiden,2t_mas:1.5,2º tiempo,0.46803,0.46622,1,1
+B1,2026-12-13,Gent,St Truiden,2t_menos:1.5,2º tiempo,0.53197,0.53378,0,1
+B1,2026-12-13,Gent,St Truiden,htft:1/1,Descanso/final,0.26767,0.27498,0,1
+B1,2026-12-13,Gent,St Truiden,htft:2/2,Descanso/final,0.18972,0.17888,0,1
+B1,2026-12-13,Gent,St Truiden,htft:X/X,Descanso/final,0.13764,0.15604,0,1
+B1,2026-12-13,Gent,St Truiden,htft:X/1,Descanso/final,0.12836,0.13606,0,1
+B1,2026-12-13,Gent,St Truiden,htft:X/2,Descanso/final,0.12164,0.10466,0,1
+B1,2026-12-13,Gent,St Truiden,htft:1/X,Descanso/final,0.05888,0.04948,0,1
+B1,2026-12-13,Gent,St Truiden,htft:2/X,Descanso/final,0.04779,0.05423,1,1
+B1,2026-12-13,Gent,St Truiden,htft:1/2,Descanso/final,0.02598,0.01998,0,1
+B1,2026-12-13,Gent,St Truiden,htft:2/1,Descanso/final,0.02231,0.02569,0,1
